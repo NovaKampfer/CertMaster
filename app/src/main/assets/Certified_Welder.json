@@ -13,7 +13,8 @@
         "Magnesium Tungsten (White)"
       ],
       "correctIndex": 1,
-      "reasoning": "Thoriated tungsten (EWTh-2/Red) contains thorium oxide, which aids in electron emission, arc starting, and stability, making it the standard for DCEN welding on steel. Green is for AC aluminum; Zirconiated is also for AC."
+      "reasoning": "Thoriated tungsten (EWTh-2/Red) contains thorium oxide, which aids in electron emission, arc starting, and stability, making it the standard for DCEN welding on steel. Green is for AC aluminum; Zirconiated is also for AC.",
+      "id": "welding-a3c1ea90b1"
     },
     {
       "text": "A welder complains of chills, fever, and muscle aches a few hours after welding on galvanized strut without a respirator. What condition are they likely suffering from?",
@@ -24,7 +25,8 @@
         "Carbon Monoxide Poisoning"
       ],
       "correctIndex": 0,
-      "reasoning": "Zinc fumes from galvanized steel cause 'Metal Fume Fever,' a temporary flu-like illness. Flash burn affects the eyes; heat exhaustion is physical fatigue; CO poisoning causes dizziness/unconsciousness."
+      "reasoning": "Zinc fumes from galvanized steel cause 'Metal Fume Fever,' a temporary flu-like illness. Flash burn affects the eyes; heat exhaustion is physical fatigue; CO poisoning causes dizziness/unconsciousness.",
+      "id": "welding-84c0389c30"
     },
     {
       "text": "After performing a guided bend test, you observe a dark, non-metallic linear discontinuity running through the center of the weld metal. What is this defect?",
@@ -35,7 +37,8 @@
         "Overlap"
       ],
       "correctIndex": 1,
-      "reasoning": "Slag inclusion is non-metallic solid material entrapped in the weld metal or between the weld and base metal. It appears as dark inclusions in tests. Porosity is gas bubbles; undercut is a groove in the base metal."
+      "reasoning": "Slag inclusion is non-metallic solid material entrapped in the weld metal or between the weld and base metal. It appears as dark inclusions in tests. Porosity is gas bubbles; undercut is a groove in the base metal.",
+      "id": "welding-2c0c561fa4"
     },
     {
       "text": "You are reviewing a WPS that requires a minimum tensile strength of 70,000 psi. Which of the following electrodes meets this specific requirement?",
@@ -46,7 +49,8 @@
         "E11018"
       ],
       "correctIndex": 1,
-      "reasoning": "In the AWS classification system (e.g., E7018), the first two digits '70' indicate a minimum tensile strength of 70,000 psi. E6010 is 60k; E8018 is 80k."
+      "reasoning": "In the AWS classification system (e.g., E7018), the first two digits '70' indicate a minimum tensile strength of 70,000 psi. E6010 is 60k; E8018 is 80k.",
+      "id": "welding-6bdfbc093b"
     },
     {
       "text": "A welder works without safety glasses near another arc and later feels a gritty 'sand-like' sensation in their eyes. This is a primary symptom of:",
@@ -57,7 +61,8 @@
         "Glaucoma"
       ],
       "correctIndex": 1,
-      "reasoning": "Flash burn is caused by UV radiation scorching the cornea. The classic symptom is a feeling of sand in the eyes that develops hours after exposure."
+      "reasoning": "Flash burn is caused by UV radiation scorching the cornea. The classic symptom is a feeling of sand in the eyes that develops hours after exposure.",
+      "id": "welding-c4b61d996d"
     },
     {
       "text": "You observe a pipe welder resting the ceramic nozzle on the pipe bevel and rocking it back and forth to create a weave pattern. This technique is known as:",
@@ -68,7 +73,8 @@
         "Freehanding"
       ],
       "correctIndex": 2,
-      "reasoning": "Walking the cup involves resting the TIG cup on the work surface and manipulating it to weave the arc. It is a common technique for pipe welding."
+      "reasoning": "Walking the cup involves resting the TIG cup on the work surface and manipulating it to weave the arc. It is a common technique for pipe welding.",
+      "id": "welding-983b98c424"
     },
     {
       "text": "When TIG welding aluminum, why is AC (Alternating Current) generally required instead of DC?",
@@ -79,7 +85,8 @@
         "To prevent tungsten contamination"
       ],
       "correctIndex": 1,
-      "reasoning": "The positive half-cycle of AC provides a cathodic cleaning action that blasts away the refractory aluminum oxide layer, which has a much higher melting point than the base aluminum."
+      "reasoning": "The positive half-cycle of AC provides a cathodic cleaning action that blasts away the refractory aluminum oxide layer, which has a much higher melting point than the base aluminum.",
+      "id": "welding-b48787b2a4"
     },
     {
       "text": "A welder is testing on a pipe fixed at a 45-degree angle, unable to rotate the pipe. Which AWS certification position is this?",
@@ -90,7 +97,8 @@
         "1G"
       ],
       "correctIndex": 2,
-      "reasoning": "6G is the fixed 45-degree position. 1G is flat (rotated), 2G is vertical fixed (welding horizontally), and 5G is horizontal fixed (welding vertically up or down)."
+      "reasoning": "6G is the fixed 45-degree position. 1G is flat (rotated), 2G is vertical fixed (welding horizontally), and 5G is horizontal fixed (welding vertically up or down).",
+      "id": "welding-38431f7d0e"
     },
     {
       "text": "You notice slag inclusions in a multipass SMAW weld. Which procedural error most likely caused this defect?",
@@ -101,7 +109,8 @@
         "Arc length too short"
       ],
       "correctIndex": 1,
-      "reasoning": "The most common cause of slag inclusion in multipass welds is inadequate cleaning of the previous weld bead. If slag isn't chipped and brushed away, the next pass buries it."
+      "reasoning": "The most common cause of slag inclusion in multipass welds is inadequate cleaning of the previous weld bead. If slag isn't chipped and brushed away, the next pass buries it.",
+      "id": "welding-65c6ec0d87"
     },
     {
       "text": "A welding machine is rated with a 60% duty cycle at 200 amps. What does this practically mean for the operator?",
@@ -112,7 +121,8 @@
         "The machine delivers 60% of the set amperage"
       ],
       "correctIndex": 0,
-      "reasoning": "Duty cycle is based on a 10-minute period. 60% means 6 minutes of welding and 4 minutes of cooling. Exceeding this risks overheating the machine."
+      "reasoning": "Duty cycle is based on a 10-minute period. 60% means 6 minutes of welding and 4 minutes of cooling. Exceeding this risks overheating the machine.",
+      "id": "welding-4ed6e10466"
     },
     {
       "text": "You need maximum penetration on a thick steel plate using SMAW. Which polarity should you select?",
@@ -123,7 +133,8 @@
         "DCNP (Direct Current Negative Polarity)"
       ],
       "correctIndex": 0,
-      "reasoning": "DCEP (Electrode Positive) concentrates about 70% of the arc heat at the electrode tip and directs the force into the plate, providing deeper penetration than DCEN."
+      "reasoning": "DCEP (Electrode Positive) concentrates about 70% of the arc heat at the electrode tip and directs the force into the plate, providing deeper penetration than DCEN.",
+      "id": "welding-da6e345400"
     },
     {
       "text": "After a MIG weld, you see many small, spherical metal droplets fused to the base metal around the weld. What is this called?",
@@ -134,7 +145,8 @@
         "Undercut"
       ],
       "correctIndex": 1,
-      "reasoning": "Spatter consists of molten metal droplets expelled from the arc that adhere to the base metal. It is often caused by incorrect parameters or magnetic arc blow."
+      "reasoning": "Spatter consists of molten metal droplets expelled from the arc that adhere to the base metal. It is often caused by incorrect parameters or magnetic arc blow.",
+      "id": "welding-5cb039d722"
     },
     {
       "text": "You see a welding symbol with a right triangle placed on the lower side of the reference line. Where should the fillet weld be applied?",
@@ -145,7 +157,8 @@
         "Field Weld"
       ],
       "correctIndex": 0,
-      "reasoning": "Symbols below the reference line refer to the 'Arrow Side' (the side the arrow points to). Symbols above the line refer to the 'Other Side'."
+      "reasoning": "Symbols below the reference line refer to the 'Arrow Side' (the side the arrow points to). Symbols above the line refer to the 'Other Side'.",
+      "id": "welding-a7a367c412"
     },
     {
       "text": "Which welding process uses a consumable metal electrode coated in flux to lay the weld?",
@@ -156,7 +169,8 @@
         "FCAW (Flux Core)"
       ],
       "correctIndex": 0,
-      "reasoning": "SMAW (Shielded Metal Arc Welding) uses a flux-coated stick electrode. MIG uses gas; TIG uses a non-consumable tungsten; FCAW uses a tubular wire."
+      "reasoning": "SMAW (Shielded Metal Arc Welding) uses a flux-coated stick electrode. MIG uses gas; TIG uses a non-consumable tungsten; FCAW uses a tubular wire.",
+      "id": "welding-bba288a231"
     },
     {
       "text": "You are attempting to cut a piece of aluminum plate with an oxy-acetylene torch, but the metal just melts and doesn't cut. Why?",
@@ -167,7 +181,8 @@
         "Aluminum requires a neutral flame"
       ],
       "correctIndex": 0,
-      "reasoning": "Oxy-fuel cutting is an oxidation process (rapid rusting). It only works on metals containing iron (ferrous). Non-ferrous metals like aluminum and stainless steel generally require Plasma or Mechanical cutting."
+      "reasoning": "Oxy-fuel cutting is an oxidation process (rapid rusting). It only works on metals containing iron (ferrous). Non-ferrous metals like aluminum and stainless steel generally require Plasma or Mechanical cutting.",
+      "id": "welding-241b69b2c8"
     },
     {
       "text": "You are setting up to MIG weld mild steel in Short Circuit transfer mode. Which shielding gas mixture provides the best balance of penetration and arc stability?",
@@ -178,7 +193,8 @@
         "100% Nitrogen"
       ],
       "correctIndex": 2,
-      "reasoning": "75% Argon / 25% CO2 is the industry standard for short-circuit MIG on steel. Pure Argon causes undercut on steel; Pure CO2 has high spatter."
+      "reasoning": "75% Argon / 25% CO2 is the industry standard for short-circuit MIG on steel. Pure Argon causes undercut on steel; Pure CO2 has high spatter.",
+      "id": "welding-00ddb4234f"
     },
     {
       "text": "Visual inspection reveals the weld bead creates a sharp angle with the base metal and rolls over the edge without bonding. What is this defect?",
@@ -189,7 +205,8 @@
         "Crater Crack"
       ],
       "correctIndex": 1,
-      "reasoning": "Cold lap (or overlap) occurs when the weld metal flows onto the base metal but does not fuse with it, usually due to insufficient heat or incorrect travel speed."
+      "reasoning": "Cold lap (or overlap) occurs when the weld metal flows onto the base metal but does not fuse with it, usually due to insufficient heat or incorrect travel speed.",
+      "id": "welding-ff97d9ca2a"
     },
     {
       "text": "When adjusting the regulator for an oxy-acetylene torch, why must the line pressure for acetylene never exceed 15 psi?",
@@ -200,7 +217,8 @@
         "It produces a carburizing flame"
       ],
       "correctIndex": 1,
-      "reasoning": "Acetylene becomes unstable above 15 psi (30 psi absolute) and can decompose explosively without a spark. Working pressure is typically 5-7 psi."
+      "reasoning": "Acetylene becomes unstable above 15 psi (30 psi absolute) and can decompose explosively without a spark. Working pressure is typically 5-7 psi.",
+      "id": "welding-a766f57de5"
     },
     {
       "text": "According to OSHA/ANSI Z49.1, what is the generally accepted minimum filter shade for SMAW welding currents between 60-160 Amps?",
@@ -211,7 +229,8 @@
         "Shade 14"
       ],
       "correctIndex": 2,
-      "reasoning": "Shade 10 is the standard minimum recommendation for general arc welding up to 160 amps to prevent flash burn. Shades 5-8 are for cutting/brazing."
+      "reasoning": "Shade 10 is the standard minimum recommendation for general arc welding up to 160 amps to prevent flash burn. Shades 5-8 are for cutting/brazing.",
+      "id": "welding-872639dfca"
     },
     {
       "text": "After terminating a TIG weld, why is it critical to hold the torch in place while the post-flow gas continues?",
@@ -222,7 +241,8 @@
         "To save gas"
       ],
       "correctIndex": 0,
-      "reasoning": "Post-flow protects the hot tungsten and the solidifying weld pool from atmospheric contamination (oxidation) until they have cooled sufficiently."
+      "reasoning": "Post-flow protects the hot tungsten and the solidifying weld pool from atmospheric contamination (oxidation) until they have cooled sufficiently.",
+      "id": "welding-65b7549a20"
     },
     {
       "text": "When welding an open root V-groove on a plate, you ensure a small opening is maintained at the leading edge of the puddle. What is this feature called?",
@@ -233,7 +253,8 @@
         "Fish eye"
       ],
       "correctIndex": 1,
-      "reasoning": "The 'keyhole' ensures the arc is reaching the bottom of the root, guaranteeing 100% penetration. If the keyhole closes, you are likely not penetrating fully."
+      "reasoning": "The 'keyhole' ensures the arc is reaching the bottom of the root, guaranteeing 100% penetration. If the keyhole closes, you are likely not penetrating fully.",
+      "id": "welding-e609429015"
     },
     {
       "text": "A blueprint welding symbol shows a small flag at the junction of the reference line and the arrow. What does this indicate?",
@@ -244,7 +265,8 @@
         "Inspect with X-Ray"
       ],
       "correctIndex": 0,
-      "reasoning": "The flag symbol indicates a 'Field Weld,' meaning the welding must be performed at the installation site, not in the fabrication shop."
+      "reasoning": "The flag symbol indicates a 'Field Weld,' meaning the welding must be performed at the installation site, not in the fabrication shop.",
+      "id": "welding-218b5d0fce"
     },
     {
       "text": "GMAW is the formal AWS term for what is commonly known in the shop as:",
@@ -255,7 +277,8 @@
         "Flux Core Welding"
       ],
       "correctIndex": 0,
-      "reasoning": "GMAW (Gas Metal Arc Welding) is technically known as MIG (Metal Inert Gas). TIG is GTAW; Stick is SMAW; Flux Core is FCAW."
+      "reasoning": "GMAW (Gas Metal Arc Welding) is technically known as MIG (Metal Inert Gas). TIG is GTAW; Stick is SMAW; Flux Core is FCAW.",
+      "id": "welding-c79c41966f"
     },
     {
       "text": "You need to join two overlapping plates where there is no access to the edges. A hole is drilled in the top plate to be filled with weld metal. What is this joint called?",
@@ -266,7 +289,8 @@
         "Spot weld"
       ],
       "correctIndex": 1,
-      "reasoning": "A plug weld fills a hole in one member to join it to another member positioned beneath it. A slot weld is similar but uses an elongated hole."
+      "reasoning": "A plug weld fills a hole in one member to join it to another member positioned beneath it. A slot weld is similar but uses an elongated hole.",
+      "id": "welding-a22b430f86"
     },
     {
       "text": "When preparing a standard V-groove butt joint on 3/8 inch plate, what is the typical bevel angle ground onto each plate edge?",
@@ -277,7 +301,8 @@
         "60 degrees"
       ],
       "correctIndex": 0,
-      "reasoning": "Standard bevel angles are typically 30 to 37.5 degrees. When two plates are joined, this creates an included angle of 60 to 75 degrees."
+      "reasoning": "Standard bevel angles are typically 30 to 37.5 degrees. When two plates are joined, this creates an included angle of 60 to 75 degrees.",
+      "id": "welding-96d3d8bbf7"
     },
     {
       "text": "Which process uses a non-consumable tungsten electrode and inert gas shielding?",
@@ -288,7 +313,8 @@
         "FCAW (Flux Core)"
       ],
       "correctIndex": 0,
-      "reasoning": "GTAW (Gas Tungsten Arc Welding) uses a tungsten electrode that does not melt (non-consumable) to establish the arc. Filler metal is added separately."
+      "reasoning": "GTAW (Gas Tungsten Arc Welding) uses a tungsten electrode that does not melt (non-consumable) to establish the arc. Filler metal is added separately.",
+      "id": "welding-24e9eb928a"
     },
     {
       "text": "According to AWS D1.1, if you change an 'Essential Variable' in your welding procedure (such as changing from F3 to F4 electrodes), what must be done?",
@@ -299,7 +325,8 @@
         "Increase the amperage to compensate"
       ],
       "correctIndex": 0,
-      "reasoning": "Essential variables affect the mechanical properties of the weld. Changing them requires re-testing to prove the new procedure produces a sound weld."
+      "reasoning": "Essential variables affect the mechanical properties of the weld. Changing them requires re-testing to prove the new procedure produces a sound weld.",
+      "id": "welding-399afda2a5"
     },
     {
       "text": "When using the 'Pull' or 'Drag' technique with MIG, how does the weld profile generally differ from 'Pushing'?",
@@ -310,7 +337,8 @@
         "More spatter"
       ],
       "correctIndex": 1,
-      "reasoning": "Pulling (dragging) the gun directs the arc into the puddle, resulting in deeper penetration and a taller bead. Pushing directs the arc ahead, creating a flatter, wider bead."
+      "reasoning": "Pulling (dragging) the gun directs the arc into the puddle, resulting in deeper penetration and a taller bead. Pushing directs the arc ahead, creating a flatter, wider bead.",
+      "id": "welding-eedc35e1bd"
     },
     {
       "text": "An X-ray of a TIG weld shows a bright white spot that is denser than the base metal. What procedural error likely caused this?",
@@ -321,7 +349,8 @@
         "Incomplete Penetration"
       ],
       "correctIndex": 0,
-      "reasoning": "Tungsten is very dense. If the electrode touches the puddle, a piece can break off. On an X-ray, this dense material blocks radiation, appearing as a bright white spot."
+      "reasoning": "Tungsten is very dense. If the electrode touches the puddle, a piece can break off. On an X-ray, this dense material blocks radiation, appearing as a bright white spot.",
+      "id": "welding-07900e815b"
     },
     {
       "text": "You are TIG welding 304 stainless steel pipe. Which shielding gas offers the best protection and arc characteristics?",
@@ -332,7 +361,8 @@
         "98% Argon / 2% Oxygen"
       ],
       "correctIndex": 1,
-      "reasoning": "100% Argon is the standard for TIG welding most metals, including stainless steel. CO2 or Oxygen would oxidize the tungsten electrode immediately."
+      "reasoning": "100% Argon is the standard for TIG welding most metals, including stainless steel. CO2 or Oxygen would oxidize the tungsten electrode immediately.",
+      "id": "welding-a8129dfffb"
     },
     {
       "text": "You find a tungsten electrode with a Green band. What type of tungsten is this, and what is it primarily used for?",
@@ -343,7 +373,8 @@
         "Ceriated Tungsten, used for low amp DC"
       ],
       "correctIndex": 0,
-      "reasoning": "Green is Pure Tungsten. It balls up easily and maintains a stable arc on AC, making it ideal for Aluminum and Magnesium. It is poor for DC."
+      "reasoning": "Green is Pure Tungsten. It balls up easily and maintains a stable arc on AC, making it ideal for Aluminum and Magnesium. It is poor for DC.",
+      "id": "welding-88d56a0bd4"
     },
     {
       "text": "The WPS specifies a maximum interpass temperature of 500°F. What does this mean for the welder?",
@@ -354,7 +385,8 @@
         "The arc temperature cannot exceed 500°F"
       ],
       "correctIndex": 0,
-      "reasoning": "Interpass temperature is the temperature of the weldment between passes. Exceeding the max interpass temp can degrade the mechanical properties (e.g., toughness) of the metal."
+      "reasoning": "Interpass temperature is the temperature of the weldment between passes. Exceeding the max interpass temp can degrade the mechanical properties (e.g., toughness) of the metal.",
+      "id": "welding-71575face8"
     },
     {
       "text": "When laying out a cut list for plasma cutting, you must account for the material removed by the cutting arc. What is this width called?",
@@ -365,7 +397,8 @@
         "Heat Affected Zone"
       ],
       "correctIndex": 0,
-      "reasoning": "Kerf is the width of the cut itself—the material turned into slag/dust. If not accounted for, parts will be smaller than intended."
+      "reasoning": "Kerf is the width of the cut itself—the material turned into slag/dust. If not accounted for, parts will be smaller than intended.",
+      "id": "welding-0bd905c9ef"
     },
     {
       "text": "You are MIG welding outdoors and notice wormhole-like bubbles in the weld bead. What is the most likely cause?",
@@ -376,7 +409,8 @@
         "Wrong wire size"
       ],
       "correctIndex": 0,
-      "reasoning": "Porosity (wormholes) is caused by gas entrapment. Outdoors, wind often blows away the shielding gas, allowing atmospheric nitrogen/oxygen to contaminate the molten pool."
+      "reasoning": "Porosity (wormholes) is caused by gas entrapment. Outdoors, wind often blows away the shielding gas, allowing atmospheric nitrogen/oxygen to contaminate the molten pool.",
+      "id": "welding-bf6726134e"
     },
     {
       "text": "The WPS calls for 'Stringer Beads Only' on a high-strength pipe weld. What motion must the welder avoid?",
@@ -387,7 +421,8 @@
         "Stop and start"
       ],
       "correctIndex": 0,
-      "reasoning": "A stringer bead is a straight bead with no side-to-side motion. Weaving increases heat input, which can reduce the impact toughness of high-strength steels."
+      "reasoning": "A stringer bead is a straight bead with no side-to-side motion. Weaving increases heat input, which can reduce the impact toughness of high-strength steels.",
+      "id": "welding-728f08c884"
     },
     {
       "text": "When fitting up two plates for a groove weld, the gap distance set between the two pieces is called the:",
@@ -398,7 +433,8 @@
         "Groove Angle"
       ],
       "correctIndex": 0,
-      "reasoning": "The root opening (or root gap) is the separation between the members to be joined. It ensures the weld can penetrate through to the back side."
+      "reasoning": "The root opening (or root gap) is the separation between the members to be joined. It ensures the weld can penetrate through to the back side.",
+      "id": "welding-72c810e784"
     },
     {
       "text": "Which welding process uses a tubular wire filled with flux components?",
@@ -409,7 +445,8 @@
         "SAW (Submerged Arc Welding)"
       ],
       "correctIndex": 0,
-      "reasoning": "FCAW uses a hollow wire filled with flux. This flux provides shielding (and sometimes alloying elements), similar to the coating on a stick electrode."
+      "reasoning": "FCAW uses a hollow wire filled with flux. This flux provides shielding (and sometimes alloying elements), similar to the coating on a stick electrode.",
+      "id": "welding-c5ff64887c"
     },
     {
       "text": "Decoding the classification 'E7018', what does the digit '1' represent regarding welding positions?",
@@ -420,7 +457,8 @@
         "Vertical Down Only"
       ],
       "correctIndex": 0,
-      "reasoning": "1 = All positions. 2 = Flat and Horizontal Fillet only. 4 = Vertical Down."
+      "reasoning": "1 = All positions. 2 = Flat and Horizontal Fillet only. 4 = Vertical Down.",
+      "id": "welding-dfc9ae8f4d"
     },
     {
       "text": "Which of the following SMAW electrodes is classified as 'Low Hydrogen' and requires storage in a rod oven?",
@@ -431,7 +469,8 @@
         "E6013"
       ],
       "correctIndex": 2,
-      "reasoning": "E7018 is a low-hydrogen electrode. If it absorbs moisture from the air, it causes hydrogen cracking in the weld. It must be stored in an oven (usually >250°F)."
+      "reasoning": "E7018 is a low-hydrogen electrode. If it absorbs moisture from the air, it causes hydrogen cracking in the weld. It must be stored in an oven (usually >250°F).",
+      "id": "welding-aae723ffe1"
     },
     {
       "text": "In a metallurgical cross-section, what do we call the area of base metal that was not melted but had its microstructure altered by the heat of welding?",
@@ -442,7 +481,8 @@
         "Base Metal"
       ],
       "correctIndex": 0,
-      "reasoning": "The HAZ is the band of base metal adjacent to the weld that was heated enough to change its grain structure (and properties) but did not melt. This is often the weakest point."
+      "reasoning": "The HAZ is the band of base metal adjacent to the weld that was heated enough to change its grain structure (and properties) but did not melt. This is often the weakest point.",
+      "id": "welding-4068bf3a9d"
     },
     {
       "text": "You are working in a tight, damp crawlspace. What specific safety precaution is critical regarding your welding gloves?",
@@ -453,7 +493,8 @@
         "They must be rubber"
       ],
       "correctIndex": 0,
-      "reasoning": "Water decreases electrical resistance. Wet gloves significantly increase the risk of lethal electric shock, especially when the welder is in contact with the workpiece in a confined space."
+      "reasoning": "Water decreases electrical resistance. Wet gloves significantly increase the risk of lethal electric shock, especially when the welder is in contact with the workpiece in a confined space.",
+      "id": "welding-3222637765"
     },
     {
       "text": "You finish using an oxygen cylinder. Before leaving the area, you must:",
@@ -464,7 +505,8 @@
         "Bleed the line but leave the valve open"
       ],
       "correctIndex": 0,
-      "reasoning": "Cylinders must always be secured upright and have the protective cap installed when not in use to prevent the valve from being sheared off if it falls."
+      "reasoning": "Cylinders must always be secured upright and have the protective cap installed when not in use to prevent the valve from being sheared off if it falls.",
+      "id": "welding-148529287d"
     },
     {
       "text": "You are tasked with welding stainless steel. What specific respiratory hazard is most associated with stainless steel fumes?",
@@ -475,7 +517,8 @@
         "Lead"
       ],
       "correctIndex": 0,
-      "reasoning": "Stainless steel contains chromium. Welding it generates hexavalent chromium (CrVI), a known carcinogen. Proper ventilation/respiration is mandatory."
+      "reasoning": "Stainless steel contains chromium. Welding it generates hexavalent chromium (CrVI), a known carcinogen. Proper ventilation/respiration is mandatory.",
+      "id": "welding-f4ab6ff736"
     },
     {
       "text": "You are assigned to weld inside a storage tank. What is the most important safety requirement before entering?",
@@ -486,7 +529,8 @@
         "Ear plugs"
       ],
       "correctIndex": 0,
-      "reasoning": "Confined spaces present risks of fume accumulation or oxygen displacement. A permit and a dedicated attendant outside the hole are legal requirements."
+      "reasoning": "Confined spaces present risks of fume accumulation or oxygen displacement. A permit and a dedicated attendant outside the hole are legal requirements.",
+      "id": "welding-5aea0c6ab9"
     },
     {
       "text": "While SMAW welding a corner joint with DC current, the arc wanders uncontrollably and blows out the side. What is this phenomenon?",
@@ -497,7 +541,8 @@
         "Short Circuit"
       ],
       "correctIndex": 0,
-      "reasoning": "Arc blow is the deflection of the arc caused by magnetic field distortion, common in DC welding near corners or ends of joints."
+      "reasoning": "Arc blow is the deflection of the arc caused by magnetic field distortion, common in DC welding near corners or ends of joints.",
+      "id": "welding-7448f32994"
     },
     {
       "text": "You open a fresh hermetically sealed container of E7018 electrodes. According to AWS D1.1, how long can these electrodes be exposed to the atmosphere before they must be baked or discarded?",
@@ -508,7 +553,8 @@
         "Indefinitely"
       ],
       "correctIndex": 0,
-      "reasoning": "Standard E7018 allows 4 hours of exposure. E7018-1 (moisture resistant) allows 9 hours. After this, they must be rebaked to remove absorbed moisture."
+      "reasoning": "Standard E7018 allows 4 hours of exposure. E7018-1 (moisture resistant) allows 9 hours. After this, they must be rebaked to remove absorbed moisture.",
+      "id": "welding-ec7d6c0a1b"
     },
     {
       "text": "When setting up a machine, increasing the amperage primarily affects which weld characteristic?",
@@ -519,7 +565,8 @@
         "Voltage"
       ],
       "correctIndex": 0,
-      "reasoning": "Amperage (current) controls the heat input and burn-off rate. Higher amps = deeper penetration and faster wire/rod melting."
+      "reasoning": "Amperage (current) controls the heat input and burn-off rate. Higher amps = deeper penetration and faster wire/rod melting.",
+      "id": "welding-9162115771"
     },
     {
       "text": "In a CV (Constant Voltage) process like MIG, increasing the Voltage primarily affects:",
@@ -530,7 +577,8 @@
         "Amperage"
       ],
       "correctIndex": 0,
-      "reasoning": "Voltage controls the arc length. Higher voltage makes the arc longer and the bead wider/flatter (wets out more)."
+      "reasoning": "Voltage controls the arc length. Higher voltage makes the arc longer and the bead wider/flatter (wets out more).",
+      "id": "welding-9403d56899"
     },
     {
       "text": "You notice undercut along the toes of your vertical-up fillet weld. Which combination of errors causes this?",
@@ -541,7 +589,8 @@
         "Push angle too steep"
       ],
       "correctIndex": 0,
-      "reasoning": "Undercut is gouging of the base metal. It is caused by excessive heat (high amps) and failing to pause at the toes (sides) of the weld to fill the crater."
+      "reasoning": "Undercut is gouging of the base metal. It is caused by excessive heat (high amps) and failing to pause at the toes (sides) of the weld to fill the crater.",
+      "id": "welding-e4908d9cbd"
     },
     {
       "text": "While MIG welding aluminum with a push-pull gun, the wire tangles at the drive rolls ('bird nesting'). What is the most likely cause?",
@@ -552,7 +601,8 @@
         "Stickout too long"
       ],
       "correctIndex": 0,
-      "reasoning": "Aluminum wire is soft. If drive roll tension is too high, it deforms the wire. If the wire encounters resistance (like a burnback), it buckles at the rolls instead of feeding."
+      "reasoning": "Aluminum wire is soft. If drive roll tension is too high, it deforms the wire. If the wire encounters resistance (like a burnback), it buckles at the rolls instead of feeding.",
+      "id": "welding-c22826deaa"
     },
     {
       "text": "You are setting up to run Flux Cored wire (FCAW). Which type of drive rolls should be installed?",
@@ -563,7 +613,8 @@
         "Flat"
       ],
       "correctIndex": 0,
-      "reasoning": "Flux cored wire is tubular and can be crushed by smooth rolls. Knurled rolls grip the wire with less pressure, preventing crushing while ensuring feeding."
+      "reasoning": "Flux cored wire is tubular and can be crushed by smooth rolls. Knurled rolls grip the wire with less pressure, preventing crushing while ensuring feeding.",
+      "id": "welding-62b13fa6e7"
     },
     {
       "text": "In MIG welding, how does increasing the Contact Tip to Work Distance (Stickout) affect the amperage?",
@@ -574,7 +625,8 @@
         "Voltage increases"
       ],
       "correctIndex": 0,
-      "reasoning": "A longer stickout increases electrical resistance in the wire. In a CV system, this resistance causes the amperage to drop, lowering penetration."
+      "reasoning": "A longer stickout increases electrical resistance in the wire. In a CV system, this resistance causes the amperage to drop, lowering penetration.",
+      "id": "welding-7ab8b7721f"
     },
     {
       "text": "You are MIG welding thin sheet metal. Which transfer mode uses low voltage and causes the wire to touch the puddle repeatedly?",
@@ -585,7 +637,8 @@
         "Pulsed Transfer"
       ],
       "correctIndex": 0,
-      "reasoning": "Short circuit transfer operates at low voltage/amps. The wire physically shorts to the work up to 200 times per second, making it ideal for thin metal."
+      "reasoning": "Short circuit transfer operates at low voltage/amps. The wire physically shorts to the work up to 200 times per second, making it ideal for thin metal.",
+      "id": "welding-fecb19cec7"
     },
     {
       "text": "You are TIG welding steel and want to start the arc without touching the tungsten to the work. What machine feature allows this?",
@@ -596,7 +649,8 @@
         "Hot Start"
       ],
       "correctIndex": 0,
-      "reasoning": "High Frequency creates a high-voltage spark that jumps the gap, ionizing the air and establishing the welding arc without physical contact (preventing contamination)."
+      "reasoning": "High Frequency creates a high-voltage spark that jumps the gap, ionizing the air and establishing the welding arc without physical contact (preventing contamination).",
+      "id": "welding-305c6a70c5"
     },
     {
       "text": "When grinding a tungsten electrode for DC TIG welding, how should the grinding marks run?",
@@ -607,7 +661,8 @@
         "Flat on the end"
       ],
       "correctIndex": 0,
-      "reasoning": "Grinding marks should run lengthwise. Radial marks (rings) make the arc wander and unstable."
+      "reasoning": "Grinding marks should run lengthwise. Radial marks (rings) make the arc wander and unstable.",
+      "id": "welding-eb47faed32"
     },
     {
       "text": "Before TIG welding aluminum, you clean the metal with a stainless steel wire brush. Why must this brush be used ONLY on aluminum?",
@@ -618,7 +673,8 @@
         "To polish the surface"
       ],
       "correctIndex": 0,
-      "reasoning": "If you use a brush that was used on steel, iron particles embed in the soft aluminum. These particles rust and cause defects/inclusions in the weld."
+      "reasoning": "If you use a brush that was used on steel, iron particles embed in the soft aluminum. These particles rust and cause defects/inclusions in the weld.",
+      "id": "welding-68cea98fb8"
     },
     {
       "text": "You are running Self-Shielded Flux Core (FCAW-S). Which polarity is generally required?",
@@ -629,7 +685,8 @@
         "DCNP"
       ],
       "correctIndex": 0,
-      "reasoning": "Most (but not all) self-shielded wires require DCEN (Electrode Negative). This is opposite to gas-shielded wires which usually run DCEP."
+      "reasoning": "Most (but not all) self-shielded wires require DCEN (Electrode Negative). This is opposite to gas-shielded wires which usually run DCEP.",
+      "id": "welding-38d6b1c9e8"
     },
     {
       "text": "Why is gas-shielded Flux Core (FCAW-G) generally not recommended for outdoor field work?",
@@ -640,7 +697,8 @@
         "The wire rusts outdoors"
       ],
       "correctIndex": 0,
-      "reasoning": "Like MIG, Dual Shield relies on external gas. A breeze >5 mph can disrupt the shield, causing porosity. Self-shielded (FCAW-S) is preferred outdoors."
+      "reasoning": "Like MIG, Dual Shield relies on external gas. A breeze >5 mph can disrupt the shield, causing porosity. Self-shielded (FCAW-S) is preferred outdoors.",
+      "id": "welding-f977ba0c84"
     },
     {
       "text": "While cutting with oxy-fuel, you hear a loud hissing/squealing sound inside the torch body. What is this dangerous condition?",
@@ -651,7 +709,8 @@
         "Oxidizing"
       ],
       "correctIndex": 0,
-      "reasoning": "Flashback occurs when the flame burns back into the torch or hoses. It is an emergency; oxygen and fuel must be shut off immediately."
+      "reasoning": "Flashback occurs when the flame burns back into the torch or hoses. It is an emergency; oxygen and fuel must be shut off immediately.",
+      "id": "welding-c4d771d617"
     },
     {
       "text": "When adjusting an oxy-acetylene flame, you aim for a 'Neutral Flame'. What defines this flame?",
@@ -662,7 +721,8 @@
         "Yellow smoky flame"
       ],
       "correctIndex": 0,
-      "reasoning": "A neutral flame consumes all fuel and oxygen efficiently (1:1 ratio). It is the standard flame for welding and heating."
+      "reasoning": "A neutral flame consumes all fuel and oxygen efficiently (1:1 ratio). It is the standard flame for welding and heating.",
+      "id": "welding-6e4f878933"
     },
     {
       "text": "You inspect a manual oxy-fuel cut and see distinct drag lines that curve backward at the bottom. What does this indicate?",
@@ -673,7 +733,8 @@
         "Preheat was too hot"
       ],
       "correctIndex": 0,
-      "reasoning": "Drag lines are the vertical striations on the cut face. If they curve back significantly, it means the torch was moving faster than the oxidation reaction could penetrate."
+      "reasoning": "Drag lines are the vertical striations on the cut face. If they curve back significantly, it means the torch was moving faster than the oxidation reaction could penetrate.",
+      "id": "welding-f375e2c58e"
     },
     {
       "text": "To reduce distortion when welding a long seam, you weld short sections in the opposite direction of the general progression. This technique is called:",
@@ -684,7 +745,8 @@
         "Weaving"
       ],
       "correctIndex": 0,
-      "reasoning": "Back-stepping involves welding small segments (e.g., A to B, then B to C) while the overall direction is C to A. This balances thermal stresses."
+      "reasoning": "Back-stepping involves welding small segments (e.g., A to B, then B to C) while the overall direction is C to A. This balances thermal stresses.",
+      "id": "welding-729379a746"
     },
     {
       "text": "You are fitting a T-joint. To compensate for the weld pulling the vertical plate out of square, you tilt the plate slightly away from the weld side before welding. This is called:",
@@ -695,7 +757,8 @@
         "Tacking"
       ],
       "correctIndex": 0,
-      "reasoning": "Presetting anticipates the distortion. As the weld cools and shrinks, it pulls the plate into the correct square position."
+      "reasoning": "Presetting anticipates the distortion. As the weld cools and shrinks, it pulls the plate into the correct square position.",
+      "id": "welding-b3eb0ba57d"
     },
     {
       "text": "You are welding 2-inch thick steel plate. Why is preheating required?",
@@ -706,7 +769,8 @@
         "To use less amperage"
       ],
       "correctIndex": 0,
-      "reasoning": "Thick metal acts as a heat sink, cooling the weld rapidly. Rapid cooling promotes brittle martensite formation and cracking. Preheat slows cooling."
+      "reasoning": "Thick metal acts as a heat sink, cooling the weld rapidly. Rapid cooling promotes brittle martensite formation and cracking. Preheat slows cooling.",
+      "id": "welding-f07bd3ab64"
     },
     {
       "text": "If a weld cools too rapidly, the microstructure may become hard and brittle. What phase of steel is associated with this brittleness?",
@@ -717,7 +781,8 @@
         "Pearlite"
       ],
       "correctIndex": 0,
-      "reasoning": "Martensite is a hard, brittle grain structure formed by rapid quenching (cooling) of steel. It is prone to cracking."
+      "reasoning": "Martensite is a hard, brittle grain structure formed by rapid quenching (cooling) of steel. It is prone to cracking.",
+      "id": "welding-b346389f5b"
     },
     {
       "text": "You are welding a root pass on an open butt joint. Why might you choose E6010 over E7018 for the root?",
@@ -728,7 +793,8 @@
         "Low hydrogen content"
       ],
       "correctIndex": 0,
-      "reasoning": "E6010 is a fast-freeze rod with digging penetration. It is ideal for burning through the root land and solidifying quickly to bridge the gap."
+      "reasoning": "E6010 is a fast-freeze rod with digging penetration. It is ideal for burning through the root land and solidifying quickly to bridge the gap.",
+      "id": "welding-aab863c9e5"
     },
     {
       "text": "When welding aluminum, you notice the puddle looks shiny but doesn't flow, and then suddenly the base metal falls away. Why?",
@@ -739,7 +805,8 @@
         "You used the wrong gas"
       ],
       "correctIndex": 0,
-      "reasoning": "Aluminum melts at ~1200°F, but its oxide melts at ~3700°F. The oxide skin holds the molten pool until it collapses suddenly."
+      "reasoning": "Aluminum melts at ~1200°F, but its oxide melts at ~3700°F. The oxide skin holds the molten pool until it collapses suddenly.",
+      "id": "welding-46ab85a686"
     },
     {
       "text": "You weld stainless steel without proper back-purging (shielding the back side). The root side becomes rough, black, and 'cauliflower-like'. What is this defect?",
@@ -750,7 +817,8 @@
         "Undercut"
       ],
       "correctIndex": 0,
-      "reasoning": "Sugaring is severe oxidation of the back side of a stainless weld when it reacts with atmospheric oxygen at high heat."
+      "reasoning": "Sugaring is severe oxidation of the back side of a stainless weld when it reacts with atmospheric oxygen at high heat.",
+      "id": "welding-c54ffbc0e5"
     },
     {
       "text": "A welding symbol shows a fillet weld symbol with '2-4' to the right of it. What does this mean?",
@@ -761,7 +829,8 @@
         "Weld size 2 to 4 inches"
       ],
       "correctIndex": 0,
-      "reasoning": "This indicates an intermittent stitch weld. The first number is the length of the weld segment; the second is the pitch (distance between centers)."
+      "reasoning": "This indicates an intermittent stitch weld. The first number is the length of the weld segment; the second is the pitch (distance between centers).",
+      "id": "welding-76b7d93050"
     },
     {
       "text": "A welding symbol shows a curved line (convex) over the face of the fillet weld symbol. What does this require?",
@@ -772,7 +841,8 @@
         "Use a convex electrode"
       ],
       "correctIndex": 0,
-      "reasoning": "Contour symbols dictate the final shape. A curve outward means convex; a straight line means flush/flat; a curve inward means concave."
+      "reasoning": "Contour symbols dictate the final shape. A curve outward means convex; a straight line means flush/flat; a curve inward means concave.",
+      "id": "welding-2129dfc141"
     },
     {
       "text": "A symbol shows a melt-through symbol (solid half-circle) on the side opposite the arrow. What is required?",
@@ -783,7 +853,8 @@
         "Gouging the root"
       ],
       "correctIndex": 0,
-      "reasoning": "Melt-through indicates that the weld must penetrate fully through the joint, leaving reinforcement on the root side."
+      "reasoning": "Melt-through indicates that the weld must penetrate fully through the joint, leaving reinforcement on the root side.",
+      "id": "welding-0d01ea6c48"
     },
     {
       "text": "What is the first and most cost-effective Non-Destructive Testing (NDT) method used on every weld?",
@@ -794,7 +865,8 @@
         "PT (Penetrant Testing)"
       ],
       "correctIndex": 0,
-      "reasoning": "Visual inspection is performed before, during, and after welding. It catches the majority of surface defects and costs very little."
+      "reasoning": "Visual inspection is performed before, during, and after welding. It catches the majority of surface defects and costs very little.",
+      "id": "welding-f34cf28984"
     },
     {
       "text": "Liquid Penetrant Testing (PT) is effective for detecting:",
@@ -805,7 +877,8 @@
         "Grain structure"
       ],
       "correctIndex": 0,
-      "reasoning": "PT relies on capillary action to draw dye into a crack. If the crack is subsurface and not open to the surface, the dye cannot enter."
+      "reasoning": "PT relies on capillary action to draw dye into a crack. If the crack is subsurface and not open to the surface, the dye cannot enter.",
+      "id": "welding-9fbbdd7c12"
     },
     {
       "text": "You need to detect internal defects in a thick section weld without the safety hazards of radiation. Which NDT method is best?",
@@ -816,7 +889,8 @@
         "VT (Visual)"
       ],
       "correctIndex": 0,
-      "reasoning": "Ultrasonic testing uses sound waves to detect internal flaws. It is safe (no radiation) and excellent for thick sections."
+      "reasoning": "Ultrasonic testing uses sound waves to detect internal flaws. It is safe (no radiation) and excellent for thick sections.",
+      "id": "welding-ecea6c9df7"
     },
     {
       "text": "At the end of a weld, you pull the arc away quickly, leaving a depression. A small crack forms in the center of this depression. What is this?",
@@ -827,7 +901,8 @@
         "Lamellar Tear"
       ],
       "correctIndex": 0,
-      "reasoning": "A crater crack (or star crack) forms when the weld pool shrinks as it solidifies in the crater. It is prevented by pausing to fill the crater before extinguishing the arc."
+      "reasoning": "A crater crack (or star crack) forms when the weld pool shrinks as it solidifies in the crater. It is prevented by pausing to fill the crater before extinguishing the arc.",
+      "id": "welding-c5d835f30c"
     },
     {
       "text": "You strike an arc on the base metal outside of the weld joint path. Why is this considered a defect?",
@@ -838,7 +913,8 @@
         "It magnetizes the steel"
       ],
       "correctIndex": 0,
-      "reasoning": "Arc strikes cause rapid heating and cooling in a tiny spot, creating hard, brittle martensite that can initiate failure under stress."
+      "reasoning": "Arc strikes cause rapid heating and cooling in a tiny spot, creating hard, brittle martensite that can initiate failure under stress.",
+      "id": "welding-657c3bdd41"
     },
     {
       "text": "You are measuring a fillet weld. You need to verify the length of the legs. Which tool do you use?",
@@ -849,7 +925,8 @@
         "Hi-Lo Gauge"
       ],
       "correctIndex": 0,
-      "reasoning": "A fillet weld gauge allows you to measure leg length and throat dimension to ensure the weld meets size specifications."
+      "reasoning": "A fillet weld gauge allows you to measure leg length and throat dimension to ensure the weld meets size specifications.",
+      "id": "welding-b90bdeadfb"
     },
     {
       "text": "You are fitting up pipe and need to check the internal alignment (high-low) of the root faces. Which tool is designed for this?",
@@ -860,7 +937,8 @@
         "Spirit Level"
       ],
       "correctIndex": 0,
-      "reasoning": "A Hi-Lo gauge is inserted into the gap, rotated, and pulled back to measure the mismatch (misalignment) between the inside pipe walls."
+      "reasoning": "A Hi-Lo gauge is inserted into the gap, rotated, and pulled back to measure the mismatch (misalignment) between the inside pipe walls.",
+      "id": "welding-3c2ae3399e"
     },
     {
       "text": "A welder qualifies by welding a 6G pipe coupon. According to AWS D1.1, what positions are they qualified to weld in production?",
@@ -871,7 +949,8 @@
         "Pipe only"
       ],
       "correctIndex": 0,
-      "reasoning": "6G is the most difficult position. Qualifying on 6G typically qualifies the welder for all positions (F, H, V, OH) on both pipe and plate."
+      "reasoning": "6G is the most difficult position. Qualifying on 6G typically qualifies the welder for all positions (F, H, V, OH) on both pipe and plate.",
+      "id": "welding-984c8d325e"
     },
     {
       "text": "Under AWS D1.1, how long does a welder's qualification remain effective if they are not welding with that process?",
@@ -882,7 +961,8 @@
         "3 months"
       ],
       "correctIndex": 0,
-      "reasoning": "A welder's certification remains valid indefinitely *unless* they do not engage in the process for a period exceeding 6 months, at which point they must requalify."
+      "reasoning": "A welder's certification remains valid indefinitely *unless* they do not engage in the process for a period exceeding 6 months, at which point they must requalify.",
+      "id": "welding-a12f6348d7"
     },
     {
       "text": "You are setting up a wire feeder for GMAW (MIG). What type of output characteristics must the welding power source provide?",
@@ -893,7 +973,8 @@
         "Variable Frequency"
       ],
       "correctIndex": 0,
-      "reasoning": "Wire welding (MIG/FCAW) requires Constant Voltage. The machine maintains voltage while the amperage fluctuates to burn off the wire at the rate it is fed."
+      "reasoning": "Wire welding (MIG/FCAW) requires Constant Voltage. The machine maintains voltage while the amperage fluctuates to burn off the wire at the rate it is fed.",
+      "id": "welding-a76b76b22c"
     },
     {
       "text": "Which welding position is designated as '2G' for pipe welding?",
@@ -904,7 +985,8 @@
         "Pipe rotates flat"
       ],
       "correctIndex": 0,
-      "reasoning": "In 2G pipe, the axis of the pipe is vertical (like a column), and the welding is performed in the horizontal position around the pipe."
+      "reasoning": "In 2G pipe, the axis of the pipe is vertical (like a column), and the welding is performed in the horizontal position around the pipe.",
+      "id": "welding-7e38d44d18"
     },
     {
       "text": "What is the designation for a Fillet Weld performed in the Overhead position?",
@@ -915,7 +997,8 @@
         "1F"
       ],
       "correctIndex": 0,
-      "reasoning": "F stands for Fillet. G stands for Groove. 4 is the overhead position. Therefore, Overhead Fillet is 4F."
+      "reasoning": "F stands for Fillet. G stands for Groove. 4 is the overhead position. Therefore, Overhead Fillet is 4F.",
+      "id": "welding-05debabc1c"
     },
     {
       "text": "You are welding a butt joint from one side using a backing strip. After welding, what must be done to the backing strip if the drawing does not specify removal?",
@@ -926,7 +1009,8 @@
         "It must be painted"
       ],
       "correctIndex": 0,
-      "reasoning": "In many structural applications (like box columns), backing strips are left in place (fused). However, cyclically loaded structures often require removal to prevent stress risers."
+      "reasoning": "In many structural applications (like box columns), backing strips are left in place (fused). However, cyclically loaded structures often require removal to prevent stress risers.",
+      "id": "welding-791131c047"
     },
     {
       "text": "You find a crack in a weld that needs repair. How should you prepare the crack before welding?",
@@ -937,7 +1021,8 @@
         "Preheat only"
       ],
       "correctIndex": 0,
-      "reasoning": "Drilling holes at the tips of the crack prevents it from spreading further due to thermal stress during the repair. The crack itself must be completely ground out."
+      "reasoning": "Drilling holes at the tips of the crack prevents it from spreading further due to thermal stress during the repair. The crack itself must be completely ground out.",
+      "id": "welding-e9bd55c76b"
     },
     {
       "text": "A coworker suggests drinking milk to prevent Metal Fume Fever from galvanized steel. Is this correct?",
@@ -948,7 +1033,8 @@
         "Yes, but only chocolate milk"
       ],
       "correctIndex": 0,
-      "reasoning": "The 'milk myth' is persistent in welding culture but false. Milk does not prevent zinc particles from entering the lungs. Respirators and ventilation are the only protection."
+      "reasoning": "The 'milk myth' is persistent in welding culture but false. Milk does not prevent zinc particles from entering the lungs. Respirators and ventilation are the only protection.",
+      "id": "welding-5edb0c78e9"
     },
     {
       "text": "Why must you never use oil or grease on oxygen cylinder regulators or fittings?",
@@ -959,7 +1045,8 @@
         "It attracts dirt"
       ],
       "correctIndex": 0,
-      "reasoning": "High-purity oxygen lowers the flash point of hydrocarbons. Oil or grease in the presence of pure oxygen can explode violently without a spark."
+      "reasoning": "High-purity oxygen lowers the flash point of hydrocarbons. Oil or grease in the presence of pure oxygen can explode violently without a spark.",
+      "id": "welding-ef8710d9f9"
     },
     {
       "text": "What document provides the welder with the specific electrical parameters, travel speeds, and consumables for a code-quality weld?",
@@ -970,7 +1057,8 @@
         "MTR (Mill Test Report)"
       ],
       "correctIndex": 0,
-      "reasoning": "The WPS is the 'recipe' for the welder, listing volts, amps, speed, electrode type, etc. The PQR is the test record that supports the WPS."
+      "reasoning": "The WPS is the 'recipe' for the welder, listing volts, amps, speed, electrode type, etc. The PQR is the test record that supports the WPS.",
+      "id": "welding-3a19db734e"
     },
     {
       "text": "What is the purpose of the Procedure Qualification Record (PQR)?",
@@ -981,7 +1069,8 @@
         "To certify the welder's hand skills"
       ],
       "correctIndex": 0,
-      "reasoning": "The PQR is the proof that the welding procedure works. It records the destructive test results (tensile, bend) of the sample weld."
+      "reasoning": "The PQR is the proof that the welding procedure works. It records the destructive test results (tensile, bend) of the sample weld.",
+      "id": "welding-bb636c45dc"
     },
     {
       "text": "Which welding process typically provides the highest deposition rate for heavy plate fabrication?",
@@ -992,7 +1081,8 @@
         "GMAW-S (Short Circuit MIG)"
       ],
       "correctIndex": 0,
-      "reasoning": "SAW uses granular flux and heavy wire (often multiple wires) with high amperage, offering deposition rates far exceeding handheld processes."
+      "reasoning": "SAW uses granular flux and heavy wire (often multiple wires) with high amperage, offering deposition rates far exceeding handheld processes.",
+      "id": "welding-a01a765fb2"
     },
     {
       "text": "In Plasma Arc Cutting (PAC), what is the most common cause of poor cut quality and rapid consumable wear?",
@@ -1003,7 +1093,8 @@
         "Ground clamp position"
       ],
       "correctIndex": 0,
-      "reasoning": "Dry, clean air is critical for plasma. Moisture causes the arc to sputter and rapidly destroys the electrode and nozzle."
+      "reasoning": "Dry, clean air is critical for plasma. Moisture causes the arc to sputter and rapidly destroys the electrode and nozzle.",
+      "id": "welding-b26f67e8ab"
     },
     {
       "text": "Which filler wire classification would you choose for MIG welding mild steel if you needed high levels of deoxidizers for dirty metal?",
@@ -1014,7 +1105,8 @@
         "E71T-1"
       ],
       "correctIndex": 0,
-      "reasoning": "ER70S-6 contains higher levels of Silicon and Manganese deoxidizers compared to S-2 or S-3, making it better suited for mill scale or slightly dirty steel."
+      "reasoning": "ER70S-6 contains higher levels of Silicon and Manganese deoxidizers compared to S-2 or S-3, making it better suited for mill scale or slightly dirty steel.",
+      "id": "welding-fb3edec6cb"
     },
     {
       "text": "A welder is qualified to tack weld only. Can they perform the root pass on a production weld?",
@@ -1025,7 +1117,8 @@
         "Yes, if they feel confident"
       ],
       "correctIndex": 0,
-      "reasoning": "A Tack Welder qualification is limited. It does not qualify the person to deposit production weld metal."
+      "reasoning": "A Tack Welder qualification is limited. It does not qualify the person to deposit production weld metal.",
+      "id": "welding-4bd31f1563"
     },
     {
       "text": "You are fitting a strongback to a butt joint plate. What is its purpose?",
@@ -1036,7 +1129,8 @@
         "To test the weld"
       ],
       "correctIndex": 0,
-      "reasoning": "Strongbacks are temporary stiffeners welded across a joint to prevent the plates from butterfly-ing (angular distortion) as the weld shrinks."
+      "reasoning": "Strongbacks are temporary stiffeners welded across a joint to prevent the plates from butterfly-ing (angular distortion) as the weld shrinks.",
+      "id": "welding-9e2f53bf99"
     },
     {
       "text": "What is the primary function of the 'inductance' setting on a MIG welder?",
@@ -1047,7 +1141,8 @@
         "It controls the gas flow"
       ],
       "correctIndex": 0,
-      "reasoning": "Inductance changes how fast the current rises when the wire shorts. Higher inductance creates a wetter puddle and less spatter; lower inductance creates a crisp, fast-freezing puddle."
+      "reasoning": "Inductance changes how fast the current rises when the wire shorts. Higher inductance creates a wetter puddle and less spatter; lower inductance creates a crisp, fast-freezing puddle.",
+      "id": "welding-bfd2f761d6"
     },
     {
       "text": "You are using a pure CO2 shielding gas for MIG welding. What arc characteristic should you expect compared to Argon mixes?",
@@ -1058,7 +1153,8 @@
         "Cleaner weld appearance"
       ],
       "correctIndex": 0,
-      "reasoning": "CO2 is a reactive gas. It provides deep, broad penetration but creates a harsh arc with significantly more spatter than Argon/CO2 blends."
+      "reasoning": "CO2 is a reactive gas. It provides deep, broad penetration but creates a harsh arc with significantly more spatter than Argon/CO2 blends.",
+      "id": "welding-292a09594e"
     },
     {
       "text": "Why is it important to remove the slag from a flame-cut edge before welding over it?",
@@ -1069,7 +1165,8 @@
         "It makes the arc too hot"
       ],
       "correctIndex": 0,
-      "reasoning": "Flame-cut slag is oxidized iron. It melts at a much higher temperature than steel. If welded over, it doesn't melt, getting trapped in the weld as an inclusion."
+      "reasoning": "Flame-cut slag is oxidized iron. It melts at a much higher temperature than steel. If welded over, it doesn't melt, getting trapped in the weld as an inclusion.",
+      "id": "welding-e1de3b77dc"
     },
     {
       "text": "When using a 'back-gouge' procedure on a double-sided groove weld, what are you removing?",
@@ -1080,7 +1177,8 @@
         "The backing strip"
       ],
       "correctIndex": 0,
-      "reasoning": "Back-gouging ensures 100% penetration. You weld side A, then gouge out the root from side B down to sound metal before welding side B."
+      "reasoning": "Back-gouging ensures 100% penetration. You weld side A, then gouge out the root from side B down to sound metal before welding side B.",
+      "id": "welding-42e1183b82"
     },
     {
       "text": "Which welding defect is most associated with wet or contaminated low-hydrogen electrodes?",
@@ -1091,7 +1189,8 @@
         "Warpage"
       ],
       "correctIndex": 0,
-      "reasoning": "Moisture introduces hydrogen into the weld pool. In high-strength steels, this trapped hydrogen causes delayed cracking (cold cracking) often hours or days later."
+      "reasoning": "Moisture introduces hydrogen into the weld pool. In high-strength steels, this trapped hydrogen causes delayed cracking (cold cracking) often hours or days later.",
+      "id": "welding-bafb4af530"
     }
   ]
 }

@@ -13,7 +13,8 @@
         "The tension transfers to the hook"
       ],
       "correctIndex": 0,
-      "reasoning": "Lower sling angles drastically increase the tension on the sling legs. At 30 degrees, the tension in each leg equals the total weight of the load. Below 30 degrees is generally prohibited."
+      "reasoning": "Lower sling angles drastically increase the tension on the sling legs. At 30 degrees, the tension in each leg equals the total weight of the load. Below 30 degrees is generally prohibited.",
+      "id": "crane-ff2efea986"
     },
     {
       "text": "Before setting up outriggers on uncompacted soil, you must ensure the Ground Bearing Pressure (GBP) exerted by the crane is:",
@@ -24,7 +25,8 @@
         "Equal to the tire pressure"
       ],
       "correctIndex": 0,
-      "reasoning": "The ground must be strong enough to support the crane. The pressure exerted by the outrigger pad (GBP) must be lower than the soil's maximum bearing capacity to prevent sinking or tipping."
+      "reasoning": "The ground must be strong enough to support the crane. The pressure exerted by the outrigger pad (GBP) must be lower than the soil's maximum bearing capacity to prevent sinking or tipping.",
+      "id": "crane-271b56d1a2"
     },
     {
       "text": "When setting up a crane on asphalt or concrete, why is it necessary to use blocking (cribbing) under the outrigger floats?",
@@ -35,7 +37,8 @@
         "To ground the crane electrically"
       ],
       "correctIndex": 0,
-      "reasoning": "Outrigger floats concentrate massive force. Blocking spreads this force over a larger area, reducing the ground bearing pressure to preventing punching through the surface."
+      "reasoning": "Outrigger floats concentrate massive force. Blocking spreads this force over a larger area, reducing the ground bearing pressure to preventing punching through the surface.",
+      "id": "crane-fdc6593f7d"
     },
     {
       "text": "You are lifting a large, flat panel in windy conditions. What is the primary purpose of attaching a tagline to the load?",
@@ -46,7 +49,8 @@
         "To measure the height of the lift"
       ],
       "correctIndex": 1,
-      "reasoning": "Taglines are non-conductive ropes used by ground personnel to control the rotation or swing of a load without standing under or too close to it."
+      "reasoning": "Taglines are non-conductive ropes used by ground personnel to control the rotation or swing of a load without standing under or too close to it.",
+      "id": "crane-ed5a568ca9"
     },
     {
       "text": "When operating a crawler crane on soft ground, what is the primary function of using timber mats?",
@@ -57,7 +61,8 @@
         "To increase travel speed"
       ],
       "correctIndex": 0,
-      "reasoning": "Mats act like large snowshoes, spreading the heavy weight of the crawler tracks over a wider area to prevent sinking and maintain level."
+      "reasoning": "Mats act like large snowshoes, spreading the heavy weight of the crawler tracks over a wider area to prevent sinking and maintain level.",
+      "id": "crane-fd7a291692"
     },
     {
       "text": "The Anti-Two-Block (A2B) alarm sounds while you are hoisting up. What mechanical event is imminent if you do not stop?",
@@ -68,7 +73,8 @@
         "The swing brake engaging"
       ],
       "correctIndex": 0,
-      "reasoning": "Two-blocking occurs when the hook block hits the boom tip. This can snap the hoist line, causing the load to fall. The A2B system automatically stops the hoist up function."
+      "reasoning": "Two-blocking occurs when the hook block hits the boom tip. This can snap the hoist line, causing the load to fall. The A2B system automatically stops the hoist up function.",
+      "id": "crane-992d387305"
     },
     {
       "text": "A crane's load chart specifies different capacities for 'Over Front', 'Over Side', and 'Over Rear'. These specific working areas are known as:",
@@ -79,7 +85,8 @@
         "Working Ranges"
       ],
       "correctIndex": 0,
-      "reasoning": "Load charts are divided into quadrants (Front, Rear, Side). Capacities vary significantly between them due to the leverage and counterweight position relative to the tipping axis."
+      "reasoning": "Load charts are divided into quadrants (Front, Rear, Side). Capacities vary significantly between them due to the leverage and counterweight position relative to the tipping axis.",
+      "id": "crane-47ffbab1a2"
     },
     {
       "text": "According to OSHA regulations, when is it permissible to use a crane to hoist personnel in a suspended platform (man basket)?",
@@ -90,7 +97,8 @@
         "Whenever the supervisor requests it"
       ],
       "correctIndex": 0,
-      "reasoning": "Hoisting personnel with a crane is a last resort. It is allowed only when conventional methods are demonstrated to be more dangerous or structurally impossible."
+      "reasoning": "Hoisting personnel with a crane is a last resort. It is allowed only when conventional methods are demonstrated to be more dangerous or structurally impossible.",
+      "id": "crane-16933fe013"
     },
     {
       "text": "You are calculating the Net Capacity for a lift. Which formula is correct?",
@@ -101,7 +109,8 @@
         "Counterweight minus Load"
       ],
       "correctIndex": 0,
-      "reasoning": "The Load Chart gives Gross Capacity. To find what you can actually lift (Net Capacity), you must subtract the weight of the block, ball, rigging, and any deployed jibs."
+      "reasoning": "The Load Chart gives Gross Capacity. To find what you can actually lift (Net Capacity), you must subtract the weight of the block, ball, rigging, and any deployed jibs.",
+      "id": "crane-ac9a976529"
     },
     {
       "text": "On many truck-mounted telescopic boom cranes, why is the 'Over the Front' quadrant often the area of lowest capacity or prohibited?",
@@ -112,7 +121,8 @@
         "The cab obstructs the view"
       ],
       "correctIndex": 0,
-      "reasoning": "Over the front, the tipping axis is the front outriggers. The heavy engine and cab are on the load side of the tipping axis, reducing stability compared to lifting over the rear."
+      "reasoning": "Over the front, the tipping axis is the front outriggers. The heavy engine and cab are on the load side of the tipping axis, reducing stability compared to lifting over the rear.",
+      "id": "crane-4758bef3e2"
     },
     {
       "text": "Rapidly starting or stopping a hoist motion creates forces that increase the effective weight of the load. This phenomenon is known as:",
@@ -123,7 +133,8 @@
         "Side Loading"
       ],
       "correctIndex": 0,
-      "reasoning": "Dynamic loads are caused by acceleration/deceleration. Shock loading is a severe form of this. It can stress the crane far beyond the actual weight of the object."
+      "reasoning": "Dynamic loads are caused by acceleration/deceleration. Shock loading is a severe form of this. It can stress the crane far beyond the actual weight of the object.",
+      "id": "crane-529adc1a9a"
     },
     {
       "text": "Which material is recommended for a tagline used near electrical hazards?",
@@ -134,7 +145,8 @@
         "Steel Chain"
       ],
       "correctIndex": 0,
-      "reasoning": "Taglines must be non-conductive to prevent electrocution of the ground crew if the crane touches a power line. Dry synthetic rope is the standard."
+      "reasoning": "Taglines must be non-conductive to prevent electrocution of the ground crew if the crane touches a power line. Dry synthetic rope is the standard.",
+      "id": "crane-dd0bc23d2d"
     },
     {
       "text": "What specific condition occurs when the lower load block comes into contact with the upper boom tip sheaves?",
@@ -145,7 +157,8 @@
         "Side Loading"
       ],
       "correctIndex": 0,
-      "reasoning": "Two-blocking is the dangerous contact between the block and the boom tip. It puts immense stress on the wire rope and sheaves."
+      "reasoning": "Two-blocking is the dangerous contact between the block and the boom tip. It puts immense stress on the wire rope and sheaves.",
+      "id": "crane-ac061da07c"
     },
     {
       "text": "Modern mobile cranes are equipped with an LMI system. What does LMI stand for?",
@@ -156,7 +169,8 @@
         "Lever Motion Input"
       ],
       "correctIndex": 0,
-      "reasoning": "LMI (Load Moment Indicator) monitors the crane's configuration and load to warn the operator when approaching capacity limits."
+      "reasoning": "LMI (Load Moment Indicator) monitors the crane's configuration and load to warn the operator when approaching capacity limits.",
+      "id": "crane-9b4eb25a2a"
     },
     {
       "text": "A signal person extends their arm horizontally with the thumb pointing down. What crane motion are they directing?",
@@ -167,7 +181,8 @@
         "Stop"
       ],
       "correctIndex": 0,
-      "reasoning": "Thumb down indicates 'Lower the Boom'. Do not confuse this with 'Lower the Load' (finger pointing down, circling)."
+      "reasoning": "Thumb down indicates 'Lower the Boom'. Do not confuse this with 'Lower the Load' (finger pointing down, circling).",
+      "id": "crane-0dad3718c7"
     },
     {
       "text": "Assuming the same wire rope sling is used, which hitch configuration theoretically provides the greatest lifting capacity?",
@@ -178,7 +193,8 @@
         "Double Wrap Choker"
       ],
       "correctIndex": 0,
-      "reasoning": "A vertical basket hitch distributes the load across two legs of the sling, effectively doubling the capacity compared to a single vertical hitch (assuming 90-degree legs)."
+      "reasoning": "A vertical basket hitch distributes the load across two legs of the sling, effectively doubling the capacity compared to a single vertical hitch (assuming 90-degree legs).",
+      "id": "crane-baf1de602d"
     },
     {
       "text": "During a daily inspection of wire rope, you notice a section where the outer strands have opened up and the core is exposed. This condition is known as:",
@@ -189,7 +205,8 @@
         "Abrasion"
       ],
       "correctIndex": 0,
-      "reasoning": "Bird caging is permanent deformation where outer strands are forced open, usually due to sudden release of tension (shock loading). The rope must be replaced."
+      "reasoning": "Bird caging is permanent deformation where outer strands are forced open, usually due to sudden release of tension (shock loading). The rope must be replaced.",
+      "id": "crane-6e0e866c18"
     },
     {
       "text": "When reading a load chart, 'Boom Angle' is defined as the angle between the horizontal axis of the boom and:",
@@ -200,7 +217,8 @@
         "The boom tip"
       ],
       "correctIndex": 0,
-      "reasoning": "Boom angle is always measured relative to the horizontal plane. 90 degrees is straight up; 0 degrees is flat."
+      "reasoning": "Boom angle is always measured relative to the horizontal plane. 90 degrees is straight up; 0 degrees is flat.",
+      "id": "crane-92f8753e2e"
     },
     {
       "text": "A thunderstorm is approaching the job site. What is the safest course of action for the crane operator?",
@@ -211,7 +229,8 @@
         "Sit in the cab and wait"
       ],
       "correctIndex": 0,
-      "reasoning": "Cranes are lightning rods. The operator should lower the boom to reduce risk, turn off the engine, and evacuate to a safe structure away from the crane."
+      "reasoning": "Cranes are lightning rods. The operator should lower the boom to reduce risk, turn off the engine, and evacuate to a safe structure away from the crane.",
+      "id": "crane-c37480ecb1"
     },
     {
       "text": "If a crane attempts a lift that exceeds its stability rating (tipping load), what is the likely result before structural failure occurs?",
@@ -222,7 +241,8 @@
         "The hydraulics will stall"
       ],
       "correctIndex": 0,
-      "reasoning": "Load charts have a 'Stability' portion and a 'Structural' portion. In the stability range (usually longer radii), the crane will tip before the metal breaks."
+      "reasoning": "Load charts have a 'Stability' portion and a 'Structural' portion. In the stability range (usually longer radii), the crane will tip before the metal breaks.",
+      "id": "crane-59af72689a"
     },
     {
       "text": "When placing cribbing under outrigger floats, which arrangement provides the most stability?",
@@ -233,7 +253,8 @@
         "Placed on wet soil"
       ],
       "correctIndex": 0,
-      "reasoning": "Cribbing must be solid without gaps to effectively transfer the load. Gaps can cause the outrigger pad to punch through or break the timber."
+      "reasoning": "Cribbing must be solid without gaps to effectively transfer the load. Gaps can cause the outrigger pad to punch through or break the timber.",
+      "id": "crane-548525b9c8"
     },
     {
       "text": "According to OSHA Table A, what is the minimum clearance distance required for operations near power lines up to 50kV?",
@@ -244,7 +265,8 @@
         "4 feet"
       ],
       "correctIndex": 0,
-      "reasoning": "10 feet is the absolute minimum clearance for lines up to 50kV. For higher voltages, the distance increases."
+      "reasoning": "10 feet is the absolute minimum clearance for lines up to 50kV. For higher voltages, the distance increases.",
+      "id": "crane-b1297e0c98"
     },
     {
       "text": "When attaching a shackle to a hook, how should the shackle be oriented?",
@@ -255,7 +277,8 @@
         "It does not matter"
       ],
       "correctIndex": 0,
-      "reasoning": "The shackle pin should rest in the hook. If the load is on the pin, the moving line can unscrew the pin. Additionally, the hook saddle is wider and fits the pin better."
+      "reasoning": "The shackle pin should rest in the hook. If the load is on the pin, the moving line can unscrew the pin. Additionally, the hook saddle is wider and fits the pin better.",
+      "id": "crane-b53313d6ac"
     },
     {
       "text": "Load Radius is the critical measurement for determining capacity. How is it measured?",
@@ -266,7 +289,8 @@
         "Vertical height of the boom tip"
       ],
       "correctIndex": 0,
-      "reasoning": "Radius is always measured horizontally from the Center of Rotation (center pin) to the Center of Gravity of the load (hoist line)."
+      "reasoning": "Radius is always measured horizontally from the Center of Rotation (center pin) to the Center of Gravity of the load (hoist line).",
+      "id": "crane-a57d23f02c"
     },
     {
       "text": "You need to lift a load that exceeds the single-line pull capacity of the hoist. What must you do?",
@@ -277,7 +301,8 @@
         "Swing the load to gain momentum"
       ],
       "correctIndex": 0,
-      "reasoning": "Reeving (adding parts of line) trades speed for mechanical advantage. 2 parts of line doubles the lifting capacity of the hoist drum."
+      "reasoning": "Reeving (adding parts of line) trades speed for mechanical advantage. 2 parts of line doubles the lifting capacity of the hoist drum.",
+      "id": "crane-b8cc842dbb"
     },
     {
       "text": "How often must rigging hardware (slings, shackles, hooks) be visually inspected by a competent person?",
@@ -288,7 +313,8 @@
         "Annually"
       ],
       "correctIndex": 0,
-      "reasoning": "OSHA requires a visual inspection of all rigging before every shift or use to identify damage like cuts, abrasion, or deformation."
+      "reasoning": "OSHA requires a visual inspection of all rigging before every shift or use to identify damage like cuts, abrasion, or deformation.",
+      "id": "crane-ace8279d26"
     },
     {
       "text": "The term 'Slew' or 'Swing' refers to which crane motion?",
@@ -299,7 +325,8 @@
         "Extending the boom"
       ],
       "correctIndex": 0,
-      "reasoning": "Slew (or Swing) is the horizontal rotation of the crane's upper works around its center axis."
+      "reasoning": "Slew (or Swing) is the horizontal rotation of the crane's upper works around its center axis.",
+      "id": "crane-cd0c0ef91d"
     },
     {
       "text": "For load chart values to be valid, the crane must be level within what tolerance?",
@@ -310,7 +337,8 @@
         "Visual estimation is sufficient"
       ],
       "correctIndex": 0,
-      "reasoning": "Cranes must be within 1% of level. Being out of level imposes severe side loads on the boom and reduces stability, invalidating the chart."
+      "reasoning": "Cranes must be within 1% of level. Being out of level imposes severe side loads on the boom and reduces stability, invalidating the chart.",
+      "id": "crane-775611b6a7"
     },
     {
       "text": "To utilize the 'Outriggers Fully Extended' load chart, what condition must be met?",
@@ -321,7 +349,8 @@
         "Front outriggers out, rear outriggers in"
       ],
       "correctIndex": 0,
-      "reasoning": "The 'Fully Extended' chart assumes the crane is fully supported by the outriggers with the tires free of the ground. If tires touch, they take load, destabilizing the crane."
+      "reasoning": "The 'Fully Extended' chart assumes the crane is fully supported by the outriggers with the tires free of the ground. If tires touch, they take load, destabilizing the crane.",
+      "id": "crane-15310e2cee"
     },
     {
       "text": "Statistics show that the majority of crane-related fatalities are caused by:",
@@ -332,7 +361,8 @@
         "Rigging failure"
       ],
       "correctIndex": 0,
-      "reasoning": "Power line contact is the #1 killer in the crane industry. Operators must maintain MAD (Minimum Approach Distance)."
+      "reasoning": "Power line contact is the #1 killer in the crane industry. Operators must maintain MAD (Minimum Approach Distance).",
+      "id": "crane-2271750f0c"
     },
     {
       "text": "If the manufacturer does not specify a maximum wind speed, what is the general industry guideline for ceasing critical lifting operations?",
@@ -343,7 +373,8 @@
         "100 mph"
       ],
       "correctIndex": 0,
-      "reasoning": "While manufacturers vary, most standard lifts become dangerous around 20-30 mph due to dynamic wind loading on the boom and load."
+      "reasoning": "While manufacturers vary, most standard lifts become dangerous around 20-30 mph due to dynamic wind loading on the boom and load.",
+      "id": "crane-53c1ee5e4b"
     },
     {
       "text": "When calculating Net Capacity, which of the following items is considered a 'deduction' from the Gross Capacity listed in the chart?",
@@ -354,7 +385,8 @@
         "Weight of the operator"
       ],
       "correctIndex": 0,
-      "reasoning": "The Load Chart assumes a 'bare boom'. Anything hanging off the tip (block, ball, slings, jibs) is considered part of the load and must be subtracted."
+      "reasoning": "The Load Chart assumes a 'bare boom'. Anything hanging off the tip (block, ball, slings, jibs) is considered part of the load and must be subtracted.",
+      "id": "crane-113be3c1db"
     },
     {
       "text": "Increasing the number of 'parts of line' (reeving) has what effect on hoist speed and capacity?",
@@ -365,7 +397,8 @@
         "No effect"
       ],
       "correctIndex": 0,
-      "reasoning": "Mechanical advantage trades distance/speed for force. More lines mean the hook moves slower (more rope to spool), but it can lift more weight."
+      "reasoning": "Mechanical advantage trades distance/speed for force. More lines mean the hook moves slower (more rope to spool), but it can lift more weight.",
+      "id": "crane-99ef459bb0"
     },
     {
       "text": "Heavy loads cause the boom to bend downward (deflection). How does this affect the load radius?",
@@ -376,7 +409,8 @@
         "It raises the boom angle"
       ],
       "correctIndex": 0,
-      "reasoning": "As the boom bends down, the tip moves farther away from the center of rotation, increasing the radius. This can push the crane into a lower capacity zone."
+      "reasoning": "As the boom bends down, the tip moves farther away from the center of rotation, increasing the radius. This can push the crane into a lower capacity zone.",
+      "id": "crane-680be76377"
     },
     {
       "text": "What is the primary purpose of attaching a lattice jib extension to a telescopic boom?",
@@ -387,7 +421,8 @@
         "To act as a counterweight"
       ],
       "correctIndex": 0,
-      "reasoning": "Jibs are lightweight extensions used to reach higher or farther (e.g., over a building). They typically have lower lifting capacities than the main boom."
+      "reasoning": "Jibs are lightweight extensions used to reach higher or farther (e.g., over a building). They typically have lower lifting capacities than the main boom.",
+      "id": "crane-17eb61f030"
     },
     {
       "text": "The signal person extends one arm horizontally with the palm down and swings it back and forth. What does this signal mean?",
@@ -398,7 +433,8 @@
         "Dog Everything"
       ],
       "correctIndex": 0,
-      "reasoning": "Arm horizontal, palm down, swinging back and forth is the standard hand signal for 'Stop'."
+      "reasoning": "Arm horizontal, palm down, swinging back and forth is the standard hand signal for 'Stop'.",
+      "id": "crane-a04b90b3bb"
     },
     {
       "text": "On a telescopic boom crane, 'Boom Length' is measured from:",
@@ -409,7 +445,8 @@
         "The center of rotation to the load"
       ],
       "correctIndex": 0,
-      "reasoning": "Boom length is the physical length of the boom structure, measured from the pivot pin at the base to the center of the sheave shaft at the tip."
+      "reasoning": "Boom length is the physical length of the boom structure, measured from the pivot pin at the base to the center of the sheave shaft at the tip.",
+      "id": "crane-6afc99068e"
     },
     {
       "text": "On a standard load chart, values separated by a bold line or shaded area indicate the transition between:",
@@ -420,7 +457,8 @@
         "On-outrigger and On-rubber ratings"
       ],
       "correctIndex": 0,
-      "reasoning": "Upper chart values (structural) mean the crane will break before tipping. Lower values (stability) mean the crane will tip before breaking. The bold line marks this boundary."
+      "reasoning": "Upper chart values (structural) mean the crane will break before tipping. Lower values (stability) mean the crane will tip before breaking. The bold line marks this boundary.",
+      "id": "crane-e3b296a095"
     },
     {
       "text": "You are planning a lift. The 'Gross Load' includes the weight of the object being lifted plus:",
@@ -431,7 +469,8 @@
         "The fuel in the tank"
       ],
       "correctIndex": 0,
-      "reasoning": "Gross load is everything the boom is lifting. The operator must account for the object PLUS the gear used to lift it (block, slings, shackles)."
+      "reasoning": "Gross load is everything the boom is lifting. The operator must account for the object PLUS the gear used to lift it (block, slings, shackles).",
+      "id": "crane-6d2b2e7365"
     },
     {
       "text": "A lift is generally classified as a 'Critical Lift' if the load weight exceeds what percentage of the crane's rated capacity?",
@@ -442,7 +481,8 @@
         "25%"
       ],
       "correctIndex": 0,
-      "reasoning": "While company policies vary, 75% is the industry standard threshold for requiring a Critical Lift Plan."
+      "reasoning": "While company policies vary, 75% is the industry standard threshold for requiring a Critical Lift Plan.",
+      "id": "crane-580cc41c77"
     },
     {
       "text": "A signal person raises their forearm vertically, points the forefinger up, and rotates their hand in a small horizontal circle. What is the command?",
@@ -453,7 +493,8 @@
         "Travel"
       ],
       "correctIndex": 0,
-      "reasoning": "Finger up + Circle = Hoist Up. Finger down + Circle = Lower Load."
+      "reasoning": "Finger up + Circle = Hoist Up. Finger down + Circle = Lower Load.",
+      "id": "crane-90e9a9a0f5"
     },
     {
       "text": "According to physics and standard load charts, as the load radius increases, the crane's lifting capacity:",
@@ -464,7 +505,8 @@
         "Fluctuates"
       ],
       "correctIndex": 0,
-      "reasoning": "Leverage. The farther the load is from the tipping axis, the more leverage it exerts on the crane, reducing the amount of weight that can be balanced."
+      "reasoning": "Leverage. The farther the load is from the tipping axis, the more leverage it exerts on the crane, reducing the amount of weight that can be balanced.",
+      "id": "crane-87bc0cb324"
     },
     {
       "text": "When is a dedicated signal person required during crane operations?",
@@ -475,7 +517,8 @@
         "Only when working at night"
       ],
       "correctIndex": 0,
-      "reasoning": "If the operator cannot see the load, the landing zone, or the travel path, a signal person is mandatory to direct operations."
+      "reasoning": "If the operator cannot see the load, the landing zone, or the travel path, a signal person is mandatory to direct operations.",
+      "id": "crane-20ff6909f7"
     },
     {
       "text": "Side loading a boom is strictly prohibited because:",
@@ -486,7 +529,8 @@
         "It uses too much fuel"
       ],
       "correctIndex": 0,
-      "reasoning": "Crane booms are designed to handle downward forces. Side forces (dragging loads, wind) twist the boom, which can cause catastrophic structural buckling."
+      "reasoning": "Crane booms are designed to handle downward forces. Side forces (dragging loads, wind) twist the boom, which can cause catastrophic structural buckling.",
+      "id": "crane-52f6af941a"
     },
     {
       "text": "Sudden starting or stopping of the hoist can cause 'Shock Loading'. Why is this dangerous?",
@@ -497,7 +541,8 @@
         "It activates the LMI prematurely"
       ],
       "correctIndex": 0,
-      "reasoning": "F=ma. Sudden acceleration increases force. A 5-ton load dropped and caught suddenly can exert forces equal to 10 or 15 tons, snapping the boom or rope."
+      "reasoning": "F=ma. Sudden acceleration increases force. A 5-ton load dropped and caught suddenly can exert forces equal to 10 or 15 tons, snapping the boom or rope.",
+      "id": "crane-fefa93e20a"
     },
     {
       "text": "If a lift exceeds the structural rating of the crane (upper portion of the chart), what is the likely mode of failure?",
@@ -508,7 +553,8 @@
         "Hydraulic overheating"
       ],
       "correctIndex": 0,
-      "reasoning": "In the structural zone, the crane is stable enough to stay upright, but the metal components (boom, pins, rope) are stressed beyond their yield point."
+      "reasoning": "In the structural zone, the crane is stable enough to stay upright, but the metal components (boom, pins, rope) are stressed beyond their yield point.",
+      "id": "crane-cf76d8bd6a"
     },
     {
       "text": "When operating near an excavation, what is the general rule of thumb for outrigger placement?",
@@ -519,7 +565,8 @@
         "It does not matter if the soil is dry"
       ],
       "correctIndex": 0,
-      "reasoning": "The Zone of Influence exerted by the outrigger extends down at a 45-degree angle. If placed too close, the trench wall will collapse. The 1:1 rule prevents this."
+      "reasoning": "The Zone of Influence exerted by the outrigger extends down at a 45-degree angle. If placed too close, the trench wall will collapse. The 1:1 rule prevents this.",
+      "id": "crane-7c7ea9c25b"
     },
     {
       "text": "If the Measured Radius falls exactly between two radius values listed on the load chart, which capacity should you use?",
@@ -530,7 +577,8 @@
         "Measure again until it matches"
       ],
       "correctIndex": 0,
-      "reasoning": "Unless the manufacturer explicitly allows interpolation, always choose the safer option. The longer radius has a lower capacity, providing a safety margin."
+      "reasoning": "Unless the manufacturer explicitly allows interpolation, always choose the safer option. The longer radius has a lower capacity, providing a safety margin.",
+      "id": "crane-b33afd2597"
     },
     {
       "text": "The signal person extends their arm with the thumb pointing outward. What command are they giving?",
@@ -541,7 +589,8 @@
         "Swing Right"
       ],
       "correctIndex": 0,
-      "reasoning": "Thumb pointing Outward = Boom Out (Extend). Thumb pointing Inward = Boom In (Retract)."
+      "reasoning": "Thumb pointing Outward = Boom Out (Extend). Thumb pointing Inward = Boom In (Retract).",
+      "id": "crane-6a5011ae8e"
     },
     {
       "text": "You clasp your hands together in front of your body. What signal are you giving?",
@@ -552,7 +601,8 @@
         "Use Whipline"
       ],
       "correctIndex": 0,
-      "reasoning": "Clasped hands means 'Dog Everything' - stop all operations and hold the load."
+      "reasoning": "Clasped hands means 'Dog Everything' - stop all operations and hold the load.",
+      "id": "crane-2e31d9bffe"
     },
     {
       "text": "A wire rope sling has a safety factor (Design Factor) of:",
@@ -563,7 +613,8 @@
         "10 to 1"
       ],
       "correctIndex": 0,
-      "reasoning": "General rigging slings require a 5:1 safety factor. The breaking strength must be 5 times the Working Load Limit."
+      "reasoning": "General rigging slings require a 5:1 safety factor. The breaking strength must be 5 times the Working Load Limit.",
+      "id": "crane-8477905d34"
     },
     {
       "text": "If a hook's throat opening has increased by more than _____%, it must be removed from service.",
@@ -574,7 +625,8 @@
         "0%"
       ],
       "correctIndex": 0,
-      "reasoning": "Per ASME B30.10, a hook is rejected if the throat opening increases by more than 5% (or 1/4 inch, whichever is less), indicating overload deformation."
+      "reasoning": "Per ASME B30.10, a hook is rejected if the throat opening increases by more than 5% (or 1/4 inch, whichever is less), indicating overload deformation.",
+      "id": "crane-bf2c94175d"
     },
     {
       "text": "When performing a 'Pick and Carry' operation, the load should be positioned:",
@@ -585,7 +637,8 @@
         "Over the rear"
       ],
       "correctIndex": 0,
-      "reasoning": "Pick and carry is most stable over the front. The load must be kept low to prevent pendulum action and tethered to the chassis to prevent swinging."
+      "reasoning": "Pick and carry is most stable over the front. The load must be kept low to prevent pendulum action and tethered to the chassis to prevent swinging.",
+      "id": "crane-ffaf08f3e6"
     },
     {
       "text": "What is the correct way to measure the load radius if the boom is deflected?",
@@ -596,7 +649,8 @@
         "Use the unloaded radius"
       ],
       "correctIndex": 0,
-      "reasoning": "Deflection increases radius. The only accurate way to confirm compliance is to physically measure the horizontal distance to the suspended load."
+      "reasoning": "Deflection increases radius. The only accurate way to confirm compliance is to physically measure the horizontal distance to the suspended load.",
+      "id": "crane-6112e911e1"
     },
     {
       "text": "When using synthetic web slings, which environmental factor is a major concern?",
@@ -607,7 +661,8 @@
         "Cold temperatures"
       ],
       "correctIndex": 0,
-      "reasoning": "Synthetic slings degrade in sunlight (UV) and can be dissolved by acids or caustics. They must be inspected for bleaching/fading."
+      "reasoning": "Synthetic slings degrade in sunlight (UV) and can be dissolved by acids or caustics. They must be inspected for bleaching/fading.",
+      "id": "crane-eef7490e24"
     },
     {
       "text": "You are operating a crane with a 'Range Diagram'. What information does this chart primarily provide?",
@@ -618,7 +673,8 @@
         "Wind speed limits"
       ],
       "correctIndex": 0,
-      "reasoning": "A Range Diagram (or Working Range) visualizes the geometry of the crane to help plan tip height and reach. It does not list weight capacities."
+      "reasoning": "A Range Diagram (or Working Range) visualizes the geometry of the crane to help plan tip height and reach. It does not list weight capacities.",
+      "id": "crane-ebac87f584"
     },
     {
       "text": "What is the effect of 'eccentric' reeving (reeving to one side of the boom tip)?",
@@ -629,7 +685,8 @@
         "It increases swing speed"
       ],
       "correctIndex": 0,
-      "reasoning": "Reeving should be symmetrical. If line is run to one side, the weight pulls the boom tip sideways, causing torsional stress which booms are not designed to handle."
+      "reasoning": "Reeving should be symmetrical. If line is run to one side, the weight pulls the boom tip sideways, causing torsional stress which booms are not designed to handle.",
+      "id": "crane-9b488b82f4"
     },
     {
       "text": "When inspecting a lattice boom, you find a bent lacings (lattice member). What is the requirement?",
@@ -640,7 +697,8 @@
         "Reduce capacity by 50%"
       ],
       "correctIndex": 0,
-      "reasoning": "Lattice booms rely on the geometry of the chords and lacings. A bent lacing compromises the structural integrity of the entire boom section."
+      "reasoning": "Lattice booms rely on the geometry of the chords and lacings. A bent lacing compromises the structural integrity of the entire boom section.",
+      "id": "crane-93a03a84b5"
     },
     {
       "text": "The 'Center of Gravity' (CG) of a load is:",
@@ -651,7 +709,8 @@
         "The bottom of the object"
       ],
       "correctIndex": 0,
-      "reasoning": "The CG is the balance point. The crane hook must be directly over the CG to lift the load level. If not, the load will swing when lifted."
+      "reasoning": "The CG is the balance point. The crane hook must be directly over the CG to lift the load level. If not, the load will swing when lifted.",
+      "id": "crane-248d8e1901"
     },
     {
       "text": "If a crane is set up 1 degree off level, how much capacity can be lost when operating with a long boom at short radius?",
@@ -662,7 +721,8 @@
         "0%"
       ],
       "correctIndex": 0,
-      "reasoning": "Being out of level creates side load. On long booms, a 3-degree tilt reduces capacity by 50%. Even 1 degree can cause significant loss."
+      "reasoning": "Being out of level creates side load. On long booms, a 3-degree tilt reduces capacity by 50%. Even 1 degree can cause significant loss.",
+      "id": "crane-1d3cc4c820"
     },
     {
       "text": "Who is responsible for the ground conditions beneath the crane?",
@@ -673,7 +733,8 @@
         "The Rigger"
       ],
       "correctIndex": 0,
-      "reasoning": "Per OSHA 1926.1402, the Controlling Entity must ensure ground conditions are firm, drained, and graded. However, the operator must refuse to lift if they feel it is unsafe."
+      "reasoning": "Per OSHA 1926.1402, the Controlling Entity must ensure ground conditions are firm, drained, and graded. However, the operator must refuse to lift if they feel it is unsafe.",
+      "id": "crane-e41741dfc2"
     },
     {
       "text": "When operating multiple cranes to lift a single load (Multi-crane lift), the capacity of each crane should generally be derated by:",
@@ -684,7 +745,8 @@
         "10%"
       ],
       "correctIndex": 0,
-      "reasoning": "Multi-crane lifts are complex. To account for imperfect synchronization and load shifting, engineers typically require cranes to operate at no more than 75% of their chart."
+      "reasoning": "Multi-crane lifts are complex. To account for imperfect synchronization and load shifting, engineers typically require cranes to operate at no more than 75% of their chart.",
+      "id": "crane-898f2dbc5f"
     },
     {
       "text": "A 'blind lift' is defined as:",
@@ -695,7 +757,8 @@
         "A lift done inside a building"
       ],
       "correctIndex": 0,
-      "reasoning": "Blind lifts require a signal person or radio communication because the operator relies entirely on external eyes."
+      "reasoning": "Blind lifts require a signal person or radio communication because the operator relies entirely on external eyes.",
+      "id": "crane-756c0a61c6"
     },
     {
       "text": "What is the purpose of the 'Swing Brake' or 'Swing Lock'?",
@@ -706,7 +769,8 @@
         "To brake the winch drum"
       ],
       "correctIndex": 0,
-      "reasoning": "The swing brake holds the turret in position. It should be applied when the crane is parked or holding a load stationary against wind."
+      "reasoning": "The swing brake holds the turret in position. It should be applied when the crane is parked or holding a load stationary against wind.",
+      "id": "crane-5cd835e546"
     },
     {
       "text": "When hoisting a load submerged in water, what happens when the load breaks the surface?",
@@ -717,7 +781,8 @@
         "The crane becomes unstable"
       ],
       "correctIndex": 0,
-      "reasoning": "Archimedes' principle: Water supports weight. When the object exits the water, that support is lost, shocking the crane with the full dry weight."
+      "reasoning": "Archimedes' principle: Water supports weight. When the object exits the water, that support is lost, shocking the crane with the full dry weight.",
+      "id": "crane-245f96628c"
     },
     {
       "text": "The pinch point area between the rotating upper works and the stationary lower chassis is called the:",
@@ -728,7 +793,8 @@
         "Operator Cab"
       ],
       "correctIndex": 0,
-      "reasoning": "This area creates a crushing hazard. It must be barricaded to prevent personnel from entering and being crushed by the counterweight."
+      "reasoning": "This area creates a crushing hazard. It must be barricaded to prevent personnel from entering and being crushed by the counterweight.",
+      "id": "crane-ac6fbebbcb"
     },
     {
       "text": "If the operator takes medication that causes drowsiness, they must:",
@@ -739,7 +805,8 @@
         "Only operate small cranes"
       ],
       "correctIndex": 0,
-      "reasoning": "Operators must be physically and mentally fit. Impairment from prescription or OTC drugs is a violation of safety standards."
+      "reasoning": "Operators must be physically and mentally fit. Impairment from prescription or OTC drugs is a violation of safety standards.",
+      "id": "crane-8f79a7e88b"
     },
     {
       "text": "When inspecting wire rope, how many broken wires in one rope lay generally require removal from service?",
@@ -750,7 +817,8 @@
         "Any rust"
       ],
       "correctIndex": 0,
-      "reasoning": "OSHA standard: 6 broken wires in one rope lay, or 3 broken wires in one strand in one lay, requires replacement."
+      "reasoning": "OSHA standard: 6 broken wires in one rope lay, or 3 broken wires in one strand in one lay, requires replacement.",
+      "id": "crane-015c354c37"
     },
     {
       "text": "Using a chain sling, you notice a link is stretched. This indicates:",
@@ -761,7 +829,8 @@
         "The chain needs heat treating"
       ],
       "correctIndex": 0,
-      "reasoning": "Alloy chains stretch just before breaking. Any visible stretch means the metal has yielded permanently and is unsafe."
+      "reasoning": "Alloy chains stretch just before breaking. Any visible stretch means the metal has yielded permanently and is unsafe.",
+      "id": "crane-dd3a8f3fe5"
     },
     {
       "text": "What is the primary function of the 'Rooster Sheave' (Auxiliary Boom Point)?",
@@ -772,7 +841,8 @@
         "To measure wind speed"
       ],
       "correctIndex": 0,
-      "reasoning": "The rooster sheave extends forward of the main boom tip, allowing the single part line (whipline) to hang clear of the large main block."
+      "reasoning": "The rooster sheave extends forward of the main boom tip, allowing the single part line (whipline) to hang clear of the large main block.",
+      "id": "crane-7fb7c5e37d"
     },
     {
       "text": "When making a lift on tires (Pick and Carry), which tire pressure is required?",
@@ -783,7 +853,8 @@
         "It doesn't matter"
       ],
       "correctIndex": 0,
-      "reasoning": "Load charts for 'On Rubber' lifts are based on specific tire pressures (usually higher than highway driving) to reduce tire sidewall deflection."
+      "reasoning": "Load charts for 'On Rubber' lifts are based on specific tire pressures (usually higher than highway driving) to reduce tire sidewall deflection.",
+      "id": "crane-1e5cfb3b8d"
     },
     {
       "text": "If the LMI display goes blank during a lift, what should the operator do?",
@@ -794,7 +865,8 @@
         "Ask the rigger for weights"
       ],
       "correctIndex": 0,
-      "reasoning": "The LMI is a safety aid. If it fails, you are operating blind regarding capacity limits. Operations must cease until it is fixed or a manual plan is established."
+      "reasoning": "The LMI is a safety aid. If it fails, you are operating blind regarding capacity limits. Operations must cease until it is fixed or a manual plan is established.",
+      "id": "crane-6e9828728c"
     },
     {
       "text": "You touch your head with your hand. What signal is this?",
@@ -805,7 +877,8 @@
         "Stop"
       ],
       "correctIndex": 0,
-      "reasoning": "Tapping the head (helmet) signals the operator to use the Main Hoist."
+      "reasoning": "Tapping the head (helmet) signals the operator to use the Main Hoist.",
+      "id": "crane-c1d0440d9f"
     },
     {
       "text": "You tap your elbow with your hand. What signal is this?",
@@ -816,7 +889,8 @@
         "Travel"
       ],
       "correctIndex": 0,
-      "reasoning": "Tapping the elbow signals the operator to use the Whipline (Auxiliary Hoist)."
+      "reasoning": "Tapping the elbow signals the operator to use the Whipline (Auxiliary Hoist).",
+      "id": "crane-30443b2fb7"
     },
     {
       "text": "When extending a telescopic boom, sections should generally be extended:",
@@ -827,7 +901,8 @@
         "Randomly"
       ],
       "correctIndex": 0,
-      "reasoning": "Manufacturers specify extension modes. Usually, equal extension ensures the boom acts as a uniform beam. Extending just the tip leaves a thin section supporting the load."
+      "reasoning": "Manufacturers specify extension modes. Usually, equal extension ensures the boom acts as a uniform beam. Extending just the tip leaves a thin section supporting the load.",
+      "id": "crane-f2b0a35e9d"
     },
     {
       "text": "What is the risk of using a crane with a level indicator that is malfunctioning?",
@@ -838,7 +913,8 @@
         "Broken windows"
       ],
       "correctIndex": 0,
-      "reasoning": "If you cannot verify level, you cannot guarantee the load chart is valid. The crane may be structurally overloaded or less stable than assumed."
+      "reasoning": "If you cannot verify level, you cannot guarantee the load chart is valid. The crane may be structurally overloaded or less stable than assumed.",
+      "id": "crane-404d5821df"
     },
     {
       "text": "A 'Softener' is used in rigging to:",
@@ -849,7 +925,8 @@
         "Clean the hook"
       ],
       "correctIndex": 0,
-      "reasoning": "Sharp edges can cut synthetic slings or kink wire rope. Softeners (pads, wood) radius the corner to protect the rigging."
+      "reasoning": "Sharp edges can cut synthetic slings or kink wire rope. Softeners (pads, wood) radius the corner to protect the rigging.",
+      "id": "crane-e8566eb8d5"
     },
     {
       "text": "When working near a transmitter tower (Radio/TV), what hazard exists for the crane?",
@@ -860,7 +937,8 @@
         "Heat radiation"
       ],
       "correctIndex": 0,
-      "reasoning": "Cranes act as antennas. Strong radio waves can induce electrical current in the boom and line, causing shocks or sparks."
+      "reasoning": "Cranes act as antennas. Strong radio waves can induce electrical current in the boom and line, causing shocks or sparks.",
+      "id": "crane-d7973328f1"
     },
     {
       "text": "Why must the hoist line be vertical before lifting a load?",
@@ -871,7 +949,8 @@
         "To decrease radius"
       ],
       "correctIndex": 0,
-      "reasoning": "If the line is not vertical, the load will swing horizontally as soon as it leaves the ground, creating dynamic side loads and hazards."
+      "reasoning": "If the line is not vertical, the load will swing horizontally as soon as it leaves the ground, creating dynamic side loads and hazards.",
+      "id": "crane-54ab903e25"
     },
     {
       "text": "Which component transfers the entire weight of the crane's upper structure to the carrier?",
@@ -882,7 +961,8 @@
         "Counterweight"
       ],
       "correctIndex": 0,
-      "reasoning": "The turntable bearing supports the upper works and allows it to rotate. It bears the full moment load of the boom and counterweight."
+      "reasoning": "The turntable bearing supports the upper works and allows it to rotate. It bears the full moment load of the boom and counterweight.",
+      "id": "crane-4672f26146"
     },
     {
       "text": "When disassembling a lattice boom, why must you never remove the bottom pins of a boom section that is resting on the ground (cantilevered)?",
@@ -893,7 +973,8 @@
         "The wire rope will tangle"
       ],
       "correctIndex": 0,
-      "reasoning": "If the boom is supported at the ends, the bottom pins are under massive compression. Removing them causes the boom to buckle upwards or collapse instantly."
+      "reasoning": "If the boom is supported at the ends, the bottom pins are under massive compression. Removing them causes the boom to buckle upwards or collapse instantly.",
+      "id": "crane-748894a4e3"
     },
     {
       "text": "A 'Part of Line' refers to:",
@@ -904,7 +985,8 @@
         "The jib"
       ],
       "correctIndex": 0,
-      "reasoning": "In a block and tackle system, each strand of rope running between the boom tip and the block shares the load. 4 parts of line = 4 strands supporting."
+      "reasoning": "In a block and tackle system, each strand of rope running between the boom tip and the block shares the load. 4 parts of line = 4 strands supporting.",
+      "id": "crane-5f6f78043e"
     },
     {
       "text": "When lifting a load with a crawler crane over the front, stability is determined by the:",
@@ -915,7 +997,8 @@
         "Boom angle"
       ],
       "correctIndex": 0,
-      "reasoning": "The tipping axis for a crawler over the front/rear is the axis of the idler or drive tumbler wheels."
+      "reasoning": "The tipping axis for a crawler over the front/rear is the axis of the idler or drive tumbler wheels.",
+      "id": "crane-de30c6b9b8"
     },
     {
       "text": "If you are lifting 10,000 lbs with a 2-part line, how much tension is on the winch drum (ignoring friction)?",
@@ -926,7 +1009,8 @@
         "2,500 lbs"
       ],
       "correctIndex": 0,
-      "reasoning": "Mechanical advantage. The weight is split between the two lines. 10,000 / 2 = 5,000 lbs tension per line."
+      "reasoning": "Mechanical advantage. The weight is split between the two lines. 10,000 / 2 = 5,000 lbs tension per line.",
+      "id": "crane-ed468d7d0e"
     },
     {
       "text": "What is the purpose of the 'Dead End' on a wire rope wedge socket?",
@@ -937,7 +1021,8 @@
         "To lift the load"
       ],
       "correctIndex": 1,
-      "reasoning": "The dead end (tail) should be secured with a clip to the live line (or looped back) to prevent the wedge from working loose during slack conditions."
+      "reasoning": "The dead end (tail) should be secured with a clip to the live line (or looped back) to prevent the wedge from working loose during slack conditions.",
+      "id": "crane-cfc18935a4"
     },
     {
       "text": "Operating a crane with a side list (tilt) results in:",
@@ -948,7 +1033,8 @@
         "Reduced fuel consumption"
       ],
       "correctIndex": 0,
-      "reasoning": "List causes the boom to swing downhill and the radius to increase, imposing dangerous side loads."
+      "reasoning": "List causes the boom to swing downhill and the radius to increase, imposing dangerous side loads.",
+      "id": "crane-c94fbbf844"
     },
     {
       "text": "You are verifying the crane's setup. The tires on a truck crane are touching the ground while on outriggers. Is this acceptable?",
@@ -959,7 +1045,8 @@
         "Yes, if the tires are inflated"
       ],
       "correctIndex": 0,
-      "reasoning": "To be considered 'On Outriggers', the crane's weight must be solely on the pads. Tires compress and bounce, introducing elasticity that destabilizes the lift."
+      "reasoning": "To be considered 'On Outriggers', the crane's weight must be solely on the pads. Tires compress and bounce, introducing elasticity that destabilizes the lift.",
+      "id": "crane-cddf8b7694"
     },
     {
       "text": "Which knot reduces the strength of a rope by approximately 50%?",
@@ -970,7 +1057,8 @@
         "Overhand Knot"
       ],
       "correctIndex": 0,
-      "reasoning": "Knots significantly reduce rope strength. A square knot reduces it by ~50%. A bowline retains ~60-70%."
+      "reasoning": "Knots significantly reduce rope strength. A square knot reduces it by ~50%. A bowline retains ~60-70%.",
+      "id": "crane-072ebd7bd1"
     },
     {
       "text": "When lifting a beam with two slings, the 'Included Angle' is the angle between:",
@@ -981,7 +1069,8 @@
         "The load and the ground"
       ],
       "correctIndex": 0,
-      "reasoning": "The included angle is the angle formed at the hook where the legs meet. A larger included angle increases tension on the legs."
+      "reasoning": "The included angle is the angle formed at the hook where the legs meet. A larger included angle increases tension on the legs.",
+      "id": "crane-153e5c5ebd"
     },
     {
       "text": "What is the primary danger of using a crane to drag a load sideways?",
@@ -992,7 +1081,8 @@
         "Tangling the line"
       ],
       "correctIndex": 0,
-      "reasoning": "Dragging loads imposes horizontal force on the boom, which is designed for vertical compression. This causes boom collapse."
+      "reasoning": "Dragging loads imposes horizontal force on the boom, which is designed for vertical compression. This causes boom collapse.",
+      "id": "crane-bd24f15a89"
     },
     {
       "text": "If a crane's capacity is listed as 50 tons, this means:",
@@ -1003,7 +1093,8 @@
         "It can lift 50 tons fully extended"
       ],
       "correctIndex": 0,
-      "reasoning": "Maximum capacity is a marketing number based on the shortest boom and closest radius (often unusable in real life). Capacity drops rapidly as radius increases."
+      "reasoning": "Maximum capacity is a marketing number based on the shortest boom and closest radius (often unusable in real life). Capacity drops rapidly as radius increases.",
+      "id": "crane-72d27efc40"
     },
     {
       "text": "A 'Trial Lift' is mandatory before:",
@@ -1014,7 +1105,8 @@
         "Moving the crane"
       ],
       "correctIndex": 0,
-      "reasoning": "Before lifting people, the operator must lift a test weight (125% of intended load) to prove the crane setup and stability."
+      "reasoning": "Before lifting people, the operator must lift a test weight (125% of intended load) to prove the crane setup and stability.",
+      "id": "crane-564621500c"
     },
     {
       "text": "When reading a Range Diagram, the arc of the boom tip height is based on:",
@@ -1025,7 +1117,8 @@
         "Boom without jib"
       ],
       "correctIndex": 0,
-      "reasoning": "Range diagrams usually show the path of the UNLOADED boom tip. Under load, deflection lowers the tip height."
+      "reasoning": "Range diagrams usually show the path of the UNLOADED boom tip. Under load, deflection lowers the tip height.",
+      "id": "crane-c9b1ce7bb6"
     },
     {
       "text": "Using a block with 4 sheaves allows for how many parts of line?",
@@ -1036,7 +1129,8 @@
         "16"
       ],
       "correctIndex": 0,
-      "reasoning": "The number of parts of line is determined by the number of sheaves in the moving block and the fixed block. A 4-sheave block can support 8 lines (4 down, 4 up)."
+      "reasoning": "The number of parts of line is determined by the number of sheaves in the moving block and the fixed block. A 4-sheave block can support 8 lines (4 down, 4 up).",
+      "id": "crane-f1ef2f5969"
     },
     {
       "text": "When lifting a load with a large surface area, what weather factor is critical?",
@@ -1047,7 +1141,8 @@
         "Sunlight"
       ],
       "correctIndex": 0,
-      "reasoning": "Large panels act as sails. Even moderate wind can exert massive side load force on the boom or cause the load to spin out of control."
+      "reasoning": "Large panels act as sails. Even moderate wind can exert massive side load force on the boom or cause the load to spin out of control.",
+      "id": "crane-3c10bc707e"
     },
     {
       "text": "Which federal agency regulates crane safety standards in the USA?",
@@ -1058,7 +1153,8 @@
         "FAA"
       ],
       "correctIndex": 0,
-      "reasoning": "OSHA 1926 Subpart CC is the governing standard for cranes in construction."
+      "reasoning": "OSHA 1926 Subpart CC is the governing standard for cranes in construction.",
+      "id": "crane-8cb3080c47"
     },
     {
       "text": "Why must the operator keep their hands off the controls when a signal person gives the 'Dog Everything' signal?",
@@ -1069,7 +1165,8 @@
         "To reset the LMI"
       ],
       "correctIndex": 0,
-      "reasoning": "Dog Everything means an immediate pause for safety. Removing hands signals compliance and ensures no inadvertent motion occurs while the issue is addressed."
+      "reasoning": "Dog Everything means an immediate pause for safety. Removing hands signals compliance and ensures no inadvertent motion occurs while the issue is addressed.",
+      "id": "crane-0d0ba7ac36"
     },
     {
       "text": "The load chart ratings are based on the crane being set up on:",
@@ -1080,7 +1177,8 @@
         "Wet mud"
       ],
       "correctIndex": 0,
-      "reasoning": "All load charts assume ideal conditions: firm ground and a level crane. Any deviation requires derating or ground improvement."
+      "reasoning": "All load charts assume ideal conditions: firm ground and a level crane. Any deviation requires derating or ground improvement.",
+      "id": "crane-a9fe9aaffb"
     },
     {
       "text": "If you replace the wire rope on your crane, the new rope must have:",
@@ -1091,7 +1189,8 @@
         "A synthetic core"
       ],
       "correctIndex": 0,
-      "reasoning": "The sheaves, drums, and LMI are calibrated for a specific rope. Changing diameter or type can cause damage or failure."
+      "reasoning": "The sheaves, drums, and LMI are calibrated for a specific rope. Changing diameter or type can cause damage or failure.",
+      "id": "crane-20b8150a4d"
     },
     {
       "text": "What is the primary function of the crane's counterweight?",
@@ -1102,7 +1201,8 @@
         "To store fuel"
       ],
       "correctIndex": 0,
-      "reasoning": "The counterweight provides the moment force necessary to balance the load moment on the other side of the tipping axis."
+      "reasoning": "The counterweight provides the moment force necessary to balance the load moment on the other side of the tipping axis.",
+      "id": "crane-bbf12cf592"
     },
     {
       "text": "When hoisting a load, the operator should ensure the hoist line is:",
@@ -1113,7 +1213,8 @@
         "Slack"
       ],
       "correctIndex": 0,
-      "reasoning": "Keeping the line plumb prevents swinging and side loading. The boom tip must be directly over the load's CG."
+      "reasoning": "Keeping the line plumb prevents swinging and side loading. The boom tip must be directly over the load's CG.",
+      "id": "crane-52c9df3ff6"
     },
     {
       "text": "A 'Four-Leg Bridle' sling is attached to a load. If the legs are not equal length, what is the risk?",
@@ -1124,7 +1225,8 @@
         "The master link will fail"
       ],
       "correctIndex": 0,
-      "reasoning": "Rigging geometry is exact. If legs are unequal, the short legs take all the weight while the long legs go slack, potentially overloading the short legs."
+      "reasoning": "Rigging geometry is exact. If legs are unequal, the short legs take all the weight while the long legs go slack, potentially overloading the short legs.",
+      "id": "crane-4dc2f4e7ff"
     }
   ]
 }
