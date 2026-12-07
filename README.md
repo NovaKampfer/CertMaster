@@ -4,6 +4,28 @@ Practice exams for 31 trade certifications, from Electrician and HVAC to CDL Cla
 
 Android app, Kotlin + Jetpack Compose (Material 3). Package `com.MatthewBaerg.certmaster`.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/02_home.png" width="240" alt="Home screen: mastery ring, daily goal and study modes"><br><sub>Home: mastery, streak and daily goal</sub></td>
+    <td align="center"><img src="docs/screenshots/03_question.png" width="240" alt="Practice question answered correctly with its explanation"><br><sub>Practice with explanations</sub></td>
+    <td align="center"><img src="docs/screenshots/05_results.png" width="240" alt="Results screen: 90 percent, 9 of 10 correct"><br><sub>Results and answer review</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04_exam.png" width="240" alt="Timed exam question with timer and flag"><br><sub>Timed exam (Pro)</sub></td>
+    <td align="center"><img src="docs/screenshots/06_flashcards.png" width="240" alt="Flashcard showing the answer and explanation"><br><sub>Flashcards</sub></td>
+    <td align="center"><img src="docs/screenshots/07_progress.png" width="240" alt="Progress screen: streak, accuracy, last 7 days and mastery per trade"><br><sub>Progress</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01_trades.png" width="240" alt="Trade picker with search"><br><sub>31 trades</sub></td>
+    <td align="center"><img src="docs/screenshots/08_pro.png" width="240" alt="CertMaster Pro plans: yearly, monthly and lifetime"><br><sub>CertMaster Pro</sub></td>
+    <td align="center"><img src="docs/screenshots/09_home_dark.png" width="240" alt="Home screen in dark theme"><br><sub>Dark theme</sub></td>
+  </tr>
+</table>
+
+<sub>Taken on the Android emulator with sample study progress. Store prices come from Google Play and may differ.</sub>
+
 ## Features
 
 - **Smart practice**: 10-question sessions that ask the questions you missed first, then ones you haven't seen, then the ones due for review.
