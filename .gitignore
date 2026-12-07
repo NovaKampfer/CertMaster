@@ -1,0 +1,32 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Gradle and build output
+.gradle/
+build/
+
+# Release bundles and APKs (signed builds carry the Firebase config)
+app/release/
+*.aab
+*.apk
+
+# Local machine settings (SDK path)
+local.properties
+
+# Firebase config (holds the API key)
+google-services.json
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Environment files
+.env
+.env.*

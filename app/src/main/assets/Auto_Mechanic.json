@@ -1,0 +1,1208 @@
+{
+  "icon": "car",
+  "title": "Auto Mechanic",
+  "desc": "ASE A1-A8 (100 Question Full Exam)",
+  "id": "auto",
+  "questions": [
+    {
+      "reasoning": "White smoke indicates water/coolant entering the combustion chamber. Milky oil indicates coolant mixing with the oil supply. These are classic signs of a head gasket failure where the seal between the water jacket and cylinder/oil passages is breached.",
+      "options": [
+        "Blue smoke from exhaust",
+        "Black soot in the tailpipe",
+        "Engine misfires only at high RPM",
+        "Milky oil and white exhaust smoke"
+      ],
+      "text": "A customer complains of an overheating engine. You check the oil dipstick and see fluid resembling chocolate milk. You also notice white smoke from the tailpipe. What is the most likely failure?",
+      "correctIndex": 3,
+      "id": "2A6pMV7RTAfhwvtg1HQt"
+    },
+    {
+      "reasoning": "Toe-in means the front edges of the tires on the same axle are closer together than the rear edges. This is used to improve straight-line stability. Toe-out is the opposite.",
+      "options": [
+        "Front edges of the tires are closer together than the rear edges",
+        "Top edges of the tires tilt inward toward the engine",
+        "Bottom edges of the tires tilt outward away from the car",
+        "The rear axle is offset from the front axle"
+      ],
+      "text": "You are reading an alignment printout. It indicates the vehicle has 'Toe-In'. What does this physically mean regarding the tire position?",
+      "correctIndex": 0,
+      "id": "2GBaYTq2fw2LGIT978Oi"
+    },
+    {
+      "reasoning": "EGR stands for Exhaust Gas Recirculation. It introduces inert exhaust gas back into the intake to lower peak combustion temperatures, which inhibits the formation of Nitrogen Oxides (NOx).",
+      "options": [
+        "Exhaust Gas Recirculation",
+        "Electronic Gear Ratio",
+        "Engine Gas Return",
+        "Emission Governor Relay"
+      ],
+      "text": "A vehicle fails an emissions test for high NOx levels. The technician suspects a fault in the EGR system. What does EGR stand for?",
+      "correctIndex": 0,
+      "id": "2PVtHwHNM8FCruu8EcZo"
+    },
+    {
+      "reasoning": "Parasitic draw is an electrical load that draws current from the battery even when the ignition is off (e.g., a stuck relay or glove box light). This depletes the battery over time.",
+      "options": [
+        "A current drain on the battery when the vehicle is off",
+        "A short circuit in the alternator while driving",
+        "High resistance in the starter cable",
+        "Voltage drop across a fuse"
+      ],
+      "text": "A customer's battery dies every time the car sits for more than 24 hours. The battery and alternator test good. What are you testing for?",
+      "correctIndex": 0,
+      "id": "3qlPuR6iVbUzOmoWJ7eR"
+    },
+    {
+      "reasoning": "Air is compressible; hydraulic fluid is not. If air enters the brake lines, the energy from the pedal compresses the air rather than moving the caliper pistons, resulting in a 'spongy' feel. Bleeding removes this air.",
+      "options": [
+        "Old hydraulic fluid",
+        "Trapped air bubbles",
+        "Brake dust",
+        "Surface rust on lines"
+      ],
+      "text": "After replacing a brake caliper, the brake pedal feels spongy and travels to the floor. What must be removed from the system to fix this?",
+      "correctIndex": 1,
+      "id": "5DN3mGrZyshNu776w9Lo"
+    },
+    {
+      "reasoning": "Viscosity is a fluid's resistance to flow. High viscosity oil (thick) flows slowly; low viscosity oil (thin) flows quickly. Temperature affects viscosity (oil thins as it heats).",
+      "options": [
+        "The color of the fluid",
+        "The flammability rating",
+        "The fluid's resistance to flow",
+        "The boiling point"
+      ],
+      "text": "When selecting engine oil (e.g., 5W-30), you are primarily choosing based on viscosity. What is the definition of viscosity?",
+      "correctIndex": 2,
+      "id": "5SlXety8Y8Fq300MrPtJ"
+    },
+    {
+      "reasoning": "The thermostat regulates engine temp by blocking coolant flow to the radiator until the engine is hot. If stuck open, coolant flows immediately, preventing the engine from reaching operating temp, causing poor heater performance.",
+      "options": [
+        "The engine will overheat rapidly",
+        "The engine will fail to reach operating temperature",
+        "The water pump will cavitate",
+        "Coolant will leak from the weep hole"
+      ],
+      "text": "A customer complains that their heater blows cold air and the temperature gauge never rises above 'C', even after 20 minutes of driving. What is the likely cause?",
+      "correctIndex": 1,
+      "id": "5kR4onm7Bl22EeTCGo0B"
+    },
+    {
+      "reasoning": "The Malfunction Indicator Lamp (MIL) or Check Engine Light is primarily mandated to alert the driver to faults that affect vehicle emissions, such as misfires or evap leaks.",
+      "options": [
+        "Oil pressure levels",
+        "Tire pressure",
+        "Emissions control systems",
+        "Headlight functionality"
+      ],
+      "text": "The 'Check Engine' light (MIL) is illuminated. By federal mandate, this light is primarily intended to monitor faults in which system?",
+      "correctIndex": 2,
+      "id": "6mq5DT02MtfpSyUL2xuJ"
+    },
+    {
+      "reasoning": "In a disc brake system, the caliper is the hydraulic component that clamps the brake pads against the spinning rotor to create friction and stop the vehicle.",
+      "options": [
+        "Drum",
+        "Brake Shoe",
+        "Caliper",
+        "Wheel Cylinder"
+      ],
+      "text": "You are performing a brake job on a vehicle with disc brakes. Which component creates the clamping force on the rotor?",
+      "correctIndex": 2,
+      "id": "8b4W40ixCaLKt8RZz8GT"
+    },
+    {
+      "reasoning": "Coil-on-Plug (COP) places an individual ignition coil directly on top of each spark plug, eliminating the need for high-tension spark plug wires and a distributor.",
+      "options": [
+        "It uses a single coil and a distributor",
+        "It uses one coil pack for every two cylinders (Waste Spark)",
+        "It relies on high-tension spark plug wires",
+        "It places an ignition coil directly on each spark plug"
+      ],
+      "text": "Modern engines often use a 'Coil-on-Plug' (COP) ignition system. How does this differ from older distributor systems?",
+      "correctIndex": 3,
+      "id": "9SzJ3tt6QbFSoSUqojjb"
+    },
+    {
+      "reasoning": "The camshaft has eccentric lobes that push against lifters/rocker arms to open the intake and exhaust valves at precise times. The crankshaft controls the pistons.",
+      "options": [
+        "The speed of the wheels",
+        "The opening and closing of valves",
+        "The compression of the pistons",
+        "The firing of the spark plugs"
+      ],
+      "text": "If a timing belt snaps, the camshaft stops rotating. What is the primary function of the camshaft?",
+      "correctIndex": 1,
+      "id": "AdNxmkdEHXE6BfSmztid"
+    },
+    {
+      "reasoning": "An open differential sends power to the wheel with the least resistance (the slipping wheel). A Limited Slip Differential (LSD) uses clutches or gears to transfer power to the wheel with traction.",
+      "options": [
+        "It transfers power to the wheel with traction",
+        "It allows one wheel to spin freely while the other stays stationary",
+        "It permanently locks both axles together",
+        "It disengages the driveshaft during braking"
+      ],
+      "text": "A vehicle stuck in mud spins one wheel while the other sits still. This vehicle likely has an Open Differential. What would a Limited Slip Differential do differently?",
+      "correctIndex": 0,
+      "id": "AuRX7JiQpJ6aIVEhUYpf"
+    },
+    {
+      "reasoning": "In a standard ISO relay, pins 85 and 86 are the control circuit (coil). When energized, they create a magnetic field that closes the high-current switch (pins 30 and 87).",
+      "options": [
+        "High current load switch",
+        "Control coil circuit",
+        "Ground path only",
+        "Constant power input"
+      ],
+      "text": "You are bench testing a standard 4-pin automotive relay. What is the function of pins 85 and 86?",
+      "correctIndex": 1,
+      "id": "D2ZJnl4VXQi2oM9vF7FW"
+    },
+    {
+      "reasoning": "A rich mixture contains too much fuel relative to air (lower than 14.7:1 AFR). This results in incomplete combustion, often causing black smoke, soot buildup, and high Carbon Monoxide (CO) emissions.",
+      "options": [
+        "Too much air relative to fuel",
+        "Too much fuel relative to air",
+        "High octane fuel rating",
+        "Excessive oil in the combustion chamber"
+      ],
+      "text": "A scan tool shows a 'System Too Rich' code (P0172). What does this physically mean regarding the air/fuel mixture?",
+      "correctIndex": 1,
+      "id": "F9Yz5nz8KRNt0R1NhHus"
+    },
+    {
+      "reasoning": "Camber is the inward or outward tilt of the top of the tire when viewed from the front. Negative camber means the top tilts in; positive means it tilts out. Incorrect camber causes edge wear.",
+      "options": [
+        "Inward or outward tilt of the top of the tire",
+        "The angle of the steering axis",
+        "The difference in distance between the front and rear of the tires",
+        "The forward or backward tilt of the strut"
+      ],
+      "text": "You notice a vehicle has excessive wear on the inside edge of both front tires. Which alignment angle is usually responsible for this tilt?",
+      "correctIndex": 0,
+      "id": "IBlqDuavRTZ1nxoNIBsU"
+    },
+    {
+      "reasoning": "The 4-stroke cycle is: 1. Intake (Air/Fuel in), 2. Compression (Piston up, valves closed), 3. Power (Ignition forces piston down), 4. Exhaust (Piston up, exhaust out).",
+      "options": [
+        "Intake, Compression, Power, Exhaust",
+        "Ignition, Cooling, Lubrication, Exhaust",
+        "Intake, Ignition, Power, Exhaust",
+        "Spin, Turn, Stop, Idle"
+      ],
+      "text": "What is the correct sequence of events in a standard 4-stroke internal combustion engine?",
+      "correctIndex": 0,
+      "id": "J6EZU3uWbKlWHaSgeR6f"
+    },
+    {
+      "reasoning": "The DLC (Data Link Connector) is the standardized 16-pin OBD-II port located under the dashboard (usually driver's side) used to interface with the vehicle's computer networks.",
+      "options": [
+        "The battery terminals",
+        "The DLC (Data Link Connector)",
+        "The ECU fuse",
+        "The Alternator output post"
+      ],
+      "text": "To retrieve diagnostic trouble codes (DTCs) from a 2010 vehicle, where do you plug in the scan tool?",
+      "correctIndex": 1,
+      "id": "JPhQoWHvEsiD9yNS0sbM"
+    },
+    {
+      "reasoning": "The weep hole is designed to allow coolant to escape if the internal mechanical seal fails. This alerts the mechanic to the failure and prevents coolant from being forced into the bearing assembly.",
+      "options": [
+        "The pump is functioning normally",
+        "The internal shaft seal has failed",
+        "The radiator cap is faulty",
+        "The thermostat housing is loose"
+      ],
+      "text": "You inspect a water pump and notice coolant dripping from a small hole on the bottom of the housing (weep hole). What does this indicate?",
+      "correctIndex": 1,
+      "id": "JocwwZGLyR7hsUtO6h1p"
+    },
+    {
+      "reasoning": "1-8-4-3-6-5-7-2 is the classic firing order for the Small Block Chevy (SBC) and many GM V8 engines. Knowing this is essential for routing spark plug wires correctly on these engines.",
+      "options": [
+        "Honda Inline-4",
+        "Small Block Chevy V8",
+        "Ford V6",
+        "Toyota V8"
+      ],
+      "text": "You are routing spark plug wires on a vintage V8 engine. The manual lists the firing order as 1-8-4-3-6-5-7-2. Which engine family typically uses this order?",
+      "correctIndex": 1,
+      "id": "KaZj2xXOHUJ4S3JXqd85"
+    },
+    {
+      "reasoning": "A supercharger is a forced induction pump driven mechanically by the engine's crankshaft via a belt (or sometimes chain/gear). A turbocharger, in contrast, is driven by exhaust gases.",
+      "options": [
+        "Belt or chain from the crankshaft",
+        "Exhaust gases",
+        "Electric motor only",
+        "Hydraulic pressure"
+      ],
+      "text": "How is a Supercharger driven compared to a Turbocharger?",
+      "correctIndex": 0,
+      "id": "LJSkQSNoVDTATBjPG0Yo"
+    },
+    {
+      "reasoning": "PCV stands for Positive Crankcase Ventilation. It draws blow-by gases (combustion fumes that leak past rings) out of the crankcase and sends them back into the intake to be burned, preventing sludge buildup and pressure.",
+      "options": [
+        "Positive Crankcase Ventilation",
+        "Pressure Control Valve",
+        "Power Circuit Vent",
+        "Primary Cam Vane"
+      ],
+      "text": "A clogged valve causing excessive crankcase pressure and oil leaks is likely the:",
+      "correctIndex": 0,
+      "id": "Mn632SXPmrEbdxcJZapK"
+    },
+    {
+      "reasoning": "Blue smoke indicates burning oil (worn rings, valve seals). Black smoke is rich fuel. White smoke is coolant or condensation.",
+      "options": [
+        "Burning Oil",
+        "Burning Coolant",
+        "Rich Fuel Mixture",
+        "Lean Fuel Mixture"
+      ],
+      "text": "You observe blueish-gray smoke coming from the exhaust pipe during acceleration. What substance is being burned in the combustion chamber?",
+      "correctIndex": 0,
+      "id": "OgnWFu1XwL5OMRrSBT6w"
+    },
+    {
+      "reasoning": "The timing belt (or chain) synchronizes the rotation of the crankshaft and the camshaft(s) so that the engine's valves open and close at the proper times during each cylinder's intake and exhaust strokes.",
+      "options": [
+        "Crankshaft to Camshaft",
+        "Alternator to Battery",
+        "Water Pump to Radiator",
+        "Transmission to Differential"
+      ],
+      "text": "What two major engine components does a timing belt synchronize?",
+      "correctIndex": 0,
+      "id": "R0x5OO8sfxqyLTxflOfy"
+    },
+    {
+      "reasoning": "A short to ground means current bypasses the intended load (like a light bulb) and goes directly to the chassis ground. Since there is almost zero resistance, amperage spikes immediately, causing the fuse to blow.",
+      "options": [
+        "The fuse will blow immediately",
+        "The component will stay on permanently",
+        "The battery will overcharge",
+        "The circuit voltage will double"
+      ],
+      "text": "While troubleshooting a lighting circuit, you find a 'Short to Ground' before the load. What will be the result when power is applied?",
+      "correctIndex": 0,
+      "id": "RQCSN8EnXMuIPH1ujlAO"
+    },
+    {
+      "reasoning": "A knock sensor is a piezoelectric microphone tuned to the frequency of engine pinging (detonation/pre-ignition). When it detects this sound, the ECU retards ignition timing to save the engine.",
+      "options": [
+        "Low oil pressure",
+        "Engine detonation (Ping)",
+        "Rod bearing failure noise",
+        "Valve lifter ticking"
+      ],
+      "text": "The ECU is retarding ignition timing to protect the engine. Which sensor is likely reporting a problem?",
+      "correctIndex": 1,
+      "id": "SB8GIHiuOH5fbSWwBjXX"
+    },
+    {
+      "reasoning": "Turbochargers/Superchargers compress air, which heats it up. Hot air is less dense. An intercooler is a heat exchanger that cools this compressed intake air, making it denser for more power.",
+      "options": [
+        "Engine Coolant",
+        "Compressed Intake Air",
+        "Engine Oil",
+        "Transmission Fluid"
+      ],
+      "text": "In a turbocharged system, what is the function of the intercooler?",
+      "correctIndex": 1,
+      "id": "U4mkjrwOCKnr6QKjVzUR"
+    },
+    {
+      "reasoning": "Plastigage is a wax strip used during engine assembly. It is placed between the bearing journal and the cap. When torqued, it squishes; the width of the squish indicates the oil clearance.",
+      "options": [
+        "Measuring bearing oil clearance",
+        "Measuring tire tread depth",
+        "Checking spark plug gap",
+        "Sealing gasket surfaces"
+      ],
+      "text": "You are rebuilding an engine. What is 'Plastigage' used for?",
+      "correctIndex": 0,
+      "id": "U85npHupWpq2LPXcflDp"
+    },
+    {
+      "reasoning": "Diesel engines do not use spark plugs. They compress air to such a high degree (e.g., 20:1) that the heat of compression alone ignites the diesel fuel when it is injected.",
+      "options": [
+        "Spark plugs",
+        "Compression ignition",
+        "Distributor ignition",
+        "Carburetors"
+      ],
+      "text": "Why do diesel engines lack spark plugs?",
+      "correctIndex": 1,
+      "id": "VKx3eVCNRkARh6aNZFJg"
+    },
+    {
+      "reasoning": "When turning, the outside wheel travels a larger circle than the inside wheel. The differential allows them to rotate at different speeds to prevent the tires from scrubbing/binding.",
+      "options": [
+        "Both wheels to spin at the exact same speed always",
+        "Outside and inside wheels to rotate at different speeds in a turn",
+        "The vehicle to drive in reverse",
+        "The transmission to shift gears"
+      ],
+      "text": "What is the primary mechanical purpose of the differential gear set?",
+      "correctIndex": 1,
+      "id": "X4TRHVB8xL96MZDUVdWA"
+    },
+    {
+      "reasoning": "In a standard 4-pin relay, pin 30 is the Common (High Power Input) and pin 87 is the Normally Open (High Power Output). When the relay clicks, 30 connects to 87.",
+      "options": [
+        "High current load circuit (Switch)",
+        "Low current control coil",
+        "Ground path",
+        "Signal wire"
+      ],
+      "text": "You are testing a relay. Which two pins form the high-current switch that powers the load?",
+      "correctIndex": 0,
+      "id": "XOi7UnGKqKIqpCGpUpKK"
+    },
+    {
+      "reasoning": "Compression ratio is the ratio of the cylinder volume when the piston is at Bottom Dead Center (largest volume) vs Top Dead Center (smallest volume).",
+      "options": [
+        "Air to Fuel ratio",
+        "Cylinder volume at BDC vs TDC",
+        "Oil pressure vs Coolant pressure",
+        "Exhaust pressure vs Intake pressure"
+      ],
+      "text": "An engine spec sheet lists the compression ratio as 10:1. What does this compare?",
+      "correctIndex": 1,
+      "id": "ajzjPDI52JEbn4xbwVZC"
+    },
+    {
+      "reasoning": "A turbocharger uses the wasted energy of the expanding exhaust gases to spin a turbine, which is coupled to a compressor wheel that forces air into the engine.",
+      "options": [
+        "Accessory belt",
+        "Exhaust gas expansion",
+        "Timing gears",
+        "High voltage electricity"
+      ],
+      "text": "What is the driving force that spins the turbine wheel in a turbocharger?",
+      "correctIndex": 1,
+      "id": "ccSz4TdeHf1lVCpYCUQe"
+    },
+    {
+      "reasoning": "ABS stands for Anti-lock Braking System. It modulates brake pressure rapidly during panic stops to prevent wheel lockup, allowing the driver to maintain steering control.",
+      "options": [
+        "Automatic Brake System",
+        "Anti-lock Braking System",
+        "Air Bag Sensor",
+        "Auxiliary Brake Switch"
+      ],
+      "text": "A customer feels a rapid pulsation in the brake pedal during a panic stop on wet pavement. This is normal operation of which system?",
+      "correctIndex": 1,
+      "id": "csFZi4YkdWt9YHRf6TQf"
+    },
+    {
+      "reasoning": "The Oxygen (O2) sensor measures the amount of unburned oxygen in the exhaust. The computer uses this data to adjust fuel trim (Rich/Lean) to maintain the ideal stoichiometric ratio.",
+      "options": [
+        "Oxygen content in the exhaust stream",
+        "Oxygen content in the intake manifold",
+        "Fuel level in the tank",
+        "Oil temperature"
+      ],
+      "text": "What data does an upstream O2 sensor provide to the Engine Control Module (ECM)?",
+      "correctIndex": 0,
+      "id": "cwSDiixpvFveKGmCzLPS"
+    },
+    {
+      "reasoning": "Manual transmissions use a clutch to mechanically couple the engine to the transmission. Automatic transmissions use a fluid coupling called a torque converter to allow the engine to idle while the car is stopped.",
+      "options": [
+        "Clutch assembly",
+        "Flywheel",
+        "Transmission gears",
+        "Differential"
+      ],
+      "text": "In an automatic transmission, which component performs the function of the clutch found in a manual transmission?",
+      "correctIndex": 0,
+      "id": "e0vCPhEsAzpWUt9xweoa"
+    },
+    {
+      "reasoning": "Diesel engines rely on heat for ignition. In cold weather, the cylinder block absorbs the heat of compression, preventing ignition. Glow plugs pre-heat the combustion chamber to aid starting.",
+      "options": [
+        "Ignite the fuel in a gasoline engine",
+        "Pre-heat the cylinder for cold starting in a Diesel engine",
+        "Illuminate the dashboard indicators",
+        "Warm the cabin heater core"
+      ],
+      "text": "What is the function of glow plugs in a Diesel engine?",
+      "correctIndex": 1,
+      "id": "f0CTv8sMwXXFh6q5QuLx"
+    },
+    {
+      "reasoning": "DOT 3 and DOT 4 are standards for hydraulic brake fluid. They are hygroscopic (absorb water) and differ mainly by boiling point. They are not compatible with oil-based fluids like ATF or PS fluid.",
+      "options": [
+        "Automatic Transmission Fluid",
+        "Power Steering Fluid",
+        "Hydraulic Brake Fluid",
+        "Engine Coolant"
+      ],
+      "text": "You find a bottle labeled 'DOT 3' in the shop. Which system is this fluid designed for?",
+      "correctIndex": 2,
+      "id": "f14s8kBvukkHX03Sh14u"
+    },
+    {
+      "reasoning": "The Mass Air Flow (MAF) sensor measures the actual mass (weight) of the air entering the engine. The ECU uses this to calculate exactly how much fuel to inject.",
+      "options": [
+        "Manifold Absolute Pressure",
+        "Mass of air entering the intake",
+        "Motor Air Fuel ratio",
+        "Maximum Air Force"
+      ],
+      "text": "Diagnosing a lean condition: What does the Mass Air Flow (MAF) sensor measure?",
+      "correctIndex": 1,
+      "id": "g54NyNPfqL01SrAiQ3Ke"
+    },
+    {
+      "reasoning": "Overinflation causes the tire to balloon, putting more pressure on the center of the tread. Underinflation causes the tire to sag, wearing the outer edges.",
+      "options": [
+        "Underinflation",
+        "Overinflation",
+        "Bad camber alignment",
+        "Wheel imbalance"
+      ],
+      "text": "A tire shows excessive wear down the center of the tread, but the outer edges look new. What is the cause?",
+      "correctIndex": 1,
+      "id": "iddXk4KyMZwbFbK9TSUc"
+    },
+    {
+      "reasoning": "The master cylinder converts the mechanical force of the driver's foot on the pedal into hydraulic pressure that is sent to the wheel cylinders/calipers.",
+      "options": [
+        "Mechanical pedal force to hydraulic pressure",
+        "Hydraulic pressure to mechanical force",
+        "Vacuum pressure to electrical signal",
+        "Air pressure to liquid volume"
+      ],
+      "text": "What is the primary function of the brake master cylinder?",
+      "correctIndex": 0,
+      "id": "j07heEEeupZu2P2LoqWt"
+    },
+    {
+      "reasoning": "The three-way catalytic converter reduces Nitrogen Oxides (NOx) into Nitrogen/Oxygen, oxidizes Carbon Monoxide (CO) into CO2, and oxidizes Hydrocarbons (HC) into Water/CO2.",
+      "options": [
+        "Engine noise",
+        "NOx, Hydrocarbons (HC), and Carbon Monoxide (CO)",
+        "Fuel consumption",
+        "Vehicle speed"
+      ],
+      "text": "A catalytic converter is designed to reduce which three harmful exhaust emissions?",
+      "correctIndex": 1,
+      "id": "k5PDzmQ4RweEAHardDr2"
+    },
+    {
+      "reasoning": "Head bolts must be tightened in a specific spiral pattern, typically starting from the center and working outward. This ensures the gasket is flattened evenly, preventing warping or leaks.",
+      "options": [
+        "Random order",
+        "Center spiraling outward",
+        "Outside spiraling inward",
+        "Left to right in rows"
+      ],
+      "text": "When installing a cylinder head, why is the torque sequence critical?",
+      "correctIndex": 1,
+      "id": "mDmKMMWKJcTacBnat9VD"
+    },
+    {
+      "reasoning": "Automatic Transmission Fluid (ATF) is typically red (to distinguish it from oil) and serves as a hydraulic fluid for shifting, a lubricant for gears, and a coolant.",
+      "options": [
+        "Heavy gear oil (80W-90)",
+        "ATF (Red hydraulic fluid)",
+        "Standard motor oil (5W-30)",
+        "DOT 3 Brake fluid"
+      ],
+      "text": "You notice a red fluid leak under the center of the vehicle. Which system uses this fluid?",
+      "correctIndex": 1,
+      "id": "myIurw0TEhi3jHSwIvFJ"
+    },
+    {
+      "reasoning": "The alternator is belt-driven by the engine and generates electricity to power the car's electronics and recharge the battery while the engine is running.",
+      "options": [
+        "Starter Motor",
+        "Alternator",
+        "Distributor",
+        "Ignition Coil"
+      ],
+      "text": "Which component is responsible for recharging the battery while the engine is running?",
+      "correctIndex": 1,
+      "id": "oz6LlRAne8d0QjJnKkbQ"
+    },
+    {
+      "reasoning": "CV (Constant Velocity) joints are used on drive axles (mainly FWD or AWD) to transfer power smoothly even when the wheel is turned for steering or moving up and down with suspension.",
+      "options": [
+        "Solid rear axles",
+        "FWD or AWD drive axles",
+        "Steering columns only",
+        "Brake calipers"
+      ],
+      "text": "A customer hears a 'clicking' noise while turning. You suspect a torn boot on a CV joint. Where are CV joints located?",
+      "correctIndex": 1,
+      "id": "q8rCK7ZYkbzu5mvIX5kY"
+    },
+    {
+      "reasoning": "Core plugs (freeze plugs) are used to plug the holes left from the sand casting process. While they can pop out if coolant freezes (expanding), their primary origin is manufacturing.",
+      "options": [
+        "To drain water easily",
+        "To seal holes from the sand casting process",
+        "To allow oil addition",
+        "To test cylinder pressure"
+      ],
+      "text": "What is the primary manufacturing purpose of 'Freeze Plugs' (Core Plugs) in an engine block?",
+      "correctIndex": 1,
+      "id": "rUSUlnsCDbURPtb55bsy"
+    },
+    {
+      "reasoning": "OBD-II (On-Board Diagnostics II) became the federal standard for all cars sold in the US starting in 1996. It standardized the connector and trouble codes.",
+      "options": [
+        "On-Board Diagnostics generation II",
+        "Oil Brake Drum",
+        "Overall Body Dimensions",
+        "Official Dealer Data"
+      ],
+      "text": "You are trying to pull codes from a 1998 Honda. Which diagnostic standard does this vehicle use?",
+      "correctIndex": 0,
+      "id": "skREMinCVssYH9KRHTzS"
+    },
+    {
+      "reasoning": "A torque wrench is a precision instrument used to tighten fasteners to a specific tension (spec). It is critical for wheels, head bolts, and suspension parts.",
+      "options": [
+        "To remove stuck rusty bolts",
+        "To tighten fasteners to a specific specification",
+        "To speed up assembly",
+        "To cut threads"
+      ],
+      "text": "When installing lug nuts, why must you use a torque wrench?",
+      "correctIndex": 1,
+      "id": "vmjTXHpL9XnMQhCmqKNu"
+    },
+    {
+      "reasoning": "TPMS (Tire Pressure Monitoring System) illuminates a dashboard light (usually a horseshoe shape with an exclamation point) when tire pressure drops below a safe threshold.",
+      "options": [
+        "Tire Pressure Monitoring System",
+        "Total Power Management System",
+        "Transmission Position Master Sensor",
+        "Timing Position Motor Solenoid"
+      ],
+      "text": "A yellow dashboard light resembling a horseshoe with an exclamation point (!) appears. What system is this?",
+      "correctIndex": 0,
+      "id": "x31sbYUK5FeoJ057nxkg"
+    },
+    {
+      "reasoning": "For gasoline, the stoichiometric ratio (ideal combustion) is approximately 14.7 parts air to 1 part fuel. This is where Lambda = 1.0.",
+      "options": [
+        "10:1",
+        "12.5:1",
+        "14.7:1",
+        "20:1"
+      ],
+      "text": "What is the stoichiometric air/fuel ratio for a standard gasoline engine?",
+      "correctIndex": 2,
+      "id": "z27iylKA9HdenEST2lg4"
+    },
+    {
+      "reasoning": "A voltage drop test measures the resistance in a live circuit. Industry standard allows for a maximum of 0.2V drop on ground circuits. Anything higher indicates excessive resistance (rust, loose bolt) which steals voltage from the load.",
+      "options": [
+        "0.0 Volts",
+        "0.2 Volts",
+        "1.5 Volts",
+        "12 Volts"
+      ],
+      "text": "You are performing a voltage drop test on a starter ground circuit. What is the maximum acceptable voltage drop typically allowed?",
+      "correctIndex": 1,
+      "id": "gen_051"
+    },
+    {
+      "reasoning": "Hydro-lock occurs when liquid (water or coolant) enters the cylinder. Liquids cannot be compressed. When the piston travels up, it hits the liquid wall, causing the connecting rod to bend or break catastrophically.",
+      "options": [
+        "The piston rings will seize",
+        "The valves will melt",
+        "The connecting rod will bend or break",
+        "The spark plug will foul"
+      ],
+      "text": "If a vehicle drives through deep water and sucks water into the intake, 'Hydro-lock' occurs. What mechanical damage usually results?",
+      "correctIndex": 2,
+      "id": "gen_052"
+    },
+    {
+      "reasoning": "Brake fade is the loss of braking power due to excessive heat. As the pads and fluid overheat (e.g., riding brakes down a hill), friction decreases and fluid may boil, leading to a hard pedal with no stopping power or a pedal that goes to the floor.",
+      "options": [
+        "Loss of stopping power due to overheating components",
+        "Wearing out brake pads completely",
+        "Air entering the lines",
+        "ABS system activation"
+      ],
+      "text": "What is the definition of 'Brake Fade'?",
+      "correctIndex": 0,
+      "id": "gen_053"
+    },
+    {
+      "reasoning": "In a working AC system, the Low Side (suction) should be cold (around 30-40 psi) and the High Side (discharge) should be hot (around 150-250 psi). If both are the same, the compressor is not compressing.",
+      "options": [
+        "High Side Hot, Low Side Cold",
+        "High Side Cold, Low Side Hot",
+        "Both Sides Hot",
+        "Both Sides Cold"
+      ],
+      "text": "When touching the AC lines on a functioning system, what temperatures should you feel?",
+      "correctIndex": 0,
+      "id": "gen_054"
+    },
+    {
+      "reasoning": "Fuses are rated by Amperage (current flow). A 10A fuse will melt and open the circuit if more than 10 Amps of current flows through it, protecting the wiring from melting.",
+      "options": [
+        "Voltage capacity",
+        "Amperage (Current) limit",
+        "Resistance",
+        "Wattage"
+      ],
+      "text": "A fuse is labeled '10A'. What does this rating represent?",
+      "correctIndex": 1,
+      "id": "gen_055"
+    },
+    {
+      "reasoning": "Bump steer is when the wheels steer themselves without driver input as the suspension moves up and down. This is caused by the tie rods being at a different angle than the control arms, usually due to bad alignment or modification.",
+      "options": [
+        "The steering wheel vibrating at speed",
+        "The vehicle pulling to the left",
+        "The wheels steering unwantedly as the suspension compresses",
+        "The power steering pump whining"
+      ],
+      "text": "What is 'Bump Steer'?",
+      "correctIndex": 2,
+      "id": "gen_056"
+    },
+    {
+      "reasoning": "Pre-ignition is when the fuel ignites *before* the spark plug fires (due to a hot spot). Detonation is when the fuel ignites *after* the spark but explodes violently/uncontrolled (knocking). Both destroy engines.",
+      "options": [
+        "Pre-ignition happens after the spark; Detonation happens before",
+        "Pre-ignition happens before the spark; Detonation happens after",
+        "They are the same thing",
+        "Pre-ignition is normal; Detonation is bad"
+      ],
+      "text": "What is the difference between Pre-ignition and Detonation?",
+      "correctIndex": 1,
+      "id": "gen_057"
+    },
+    {
+      "reasoning": "A slipping clutch fails to hold the engine torque. As you accelerate, the engine RPM will rise (flare) but the vehicle speed will not increase proportionally, especially in high gear or under load.",
+      "options": [
+        "Grinding noise when shifting",
+        "Engine stalls when stopped",
+        "Engine RPM increases but vehicle speed does not",
+        "Clutch pedal stays on the floor"
+      ],
+      "text": "A customer with a manual transmission complains that the engine 'revs up' but the car doesn't speed up when going up a hill. What is the diagnosis?",
+      "correctIndex": 2,
+      "id": "gen_058"
+    },
+    {
+      "reasoning": "Shift solenoids control fluid flow to apply clutches/bands. If a solenoid fails, the computer cannot engage a specific gear, often resulting in the transmission being stuck in 'Limp Mode' (usually 2nd or 3rd gear) or failing to shift.",
+      "options": [
+        "The vehicle will not start",
+        "The transmission will overheat immediately",
+        "The transmission may fail to shift or be stuck in one gear",
+        "The speedometer will stop working"
+      ],
+      "text": "An automatic transmission has a faulty shift solenoid. What is a common symptom?",
+      "correctIndex": 2,
+      "id": "gen_059"
+    },
+    {
+      "reasoning": "Rack and Pinion is the most common modern steering system (lighter, precise). Recirculating Ball (steering box/pitman arm) is used on heavy trucks. Rack and Pinion uses a gear on a toothed rack.",
+      "options": [
+        "Recirculating Ball",
+        "Rack and Pinion",
+        "Worm Gear",
+        "Hydrostatic"
+      ],
+      "text": "Which steering system uses a pinion gear mesh with a flat toothed bar to move the tie rods?",
+      "correctIndex": 1,
+      "id": "gen_060"
+    },
+    {
+      "reasoning": "A Vacuum Brake Booster uses engine vacuum (or a pump) acting on a diaphragm to assist the driver. If the diaphragm ruptures or the check valve fails, the pedal becomes very hard to press because the assist is lost.",
+      "options": [
+        "The pedal will go to the floor",
+        "The pedal will be extremely hard to press",
+        "The brakes will lock up",
+        "The ABS light will turn on"
+      ],
+      "text": "A customer complains of a 'Hard Brake Pedal' that requires excessive force to stop. What component failure is most likely?",
+      "correctIndex": 1,
+      "id": "gen_061"
+    },
+    {
+      "reasoning": "The Evaporative Emission Control (EVAP) system captures fuel vapors from the gas tank in a charcoal canister and purges them into the engine to burn, preventing them from escaping into the atmosphere.",
+      "options": [
+        "To filter exhaust gases",
+        "To capture fuel vapors from the tank preventing atmospheric pollution",
+        "To improve fuel economy by heating the gas",
+        "To increase gas tank capacity"
+      ],
+      "text": "What is the purpose of the EVAP system?",
+      "correctIndex": 1,
+      "id": "gen_062"
+    },
+    {
+      "reasoning": "Caster is the forward or rearward tilt of the steering axis. Positive caster (top of axis tilted back) provides straight-line stability and self-centering of the steering wheel. It does not affect tire wear.",
+      "options": [
+        "Camber",
+        "Toe",
+        "Caster",
+        "Thrust Angle"
+      ],
+      "text": "Which alignment angle is responsible for the steering wheel returning to center after a turn?",
+      "correctIndex": 2,
+      "id": "gen_063"
+    },
+    {
+      "reasoning": "A Variable Valve Timing (VVT) solenoid directs oil pressure to the cam phaser to advance or retard timing. If it gets clogged with sludge from poor maintenance, it cannot move the cam, causing timing codes.",
+      "options": [
+        "Low coolant level",
+        "Dirty oil/Sludge clogging the solenoid screens",
+        "Worn spark plugs",
+        "Bad O2 sensor"
+      ],
+      "text": "A vehicle has a VVT (Variable Valve Timing) code. What is the most common cause related to maintenance?",
+      "correctIndex": 1,
+      "id": "gen_064"
+    },
+    {
+      "reasoning": "In a Series circuit, if one bulb blows, the path is broken and all turn off. In a Parallel circuit (how cars are wired), each bulb has its own path to power/ground, so others stay lit.",
+      "options": [
+        "Series Circuit",
+        "Parallel Circuit",
+        "Series-Parallel Circuit",
+        "Open Circuit"
+      ],
+      "text": "In this circuit type, if one light bulb burns out, the others remain lit. What type is it?",
+      "correctIndex": 1,
+      "id": "gen_065"
+    },
+    {
+      "reasoning": "A bad wheel bearing typically makes a growling or humming noise that changes pitch with speed. Loading the bearing (turning) often changes the sound (e.g., turning left loads the right bearing).",
+      "options": [
+        "Clicking when turning",
+        "Squealing when braking",
+        "Growling/Humming that increases with speed",
+        "Clunking over bumps"
+      ],
+      "text": "What is the most common audible symptom of a failed wheel bearing?",
+      "correctIndex": 2,
+      "id": "gen_066"
+    },
+    {
+      "reasoning": "The heater core is a small radiator under the dash. Hot engine coolant flows through it. If it leaks, coolant drips onto the passenger floorboard and steams up the windshield with a sweet smell.",
+      "options": [
+        "Evaporator Core leak",
+        "Heater Core leak",
+        "Door seal leak",
+        "Sunroof drain clog"
+      ],
+      "text": "A customer notices a sweet smell inside the cabin and a wet passenger floorboard. What is leaking?",
+      "correctIndex": 1,
+      "id": "gen_067"
+    },
+    {
+      "reasoning": "An engine needs 3 things to run: Compression, Fuel, and Spark. If an engine cranks (turns over) but won't start, you must check these three basics. Oil pressure won't prevent starting (though it causes damage).",
+      "options": [
+        "Compression, Fuel, Spark",
+        "Oil, Coolant, Air",
+        "Battery, Alternator, Starter",
+        "Tires, Brakes, Steering"
+      ],
+      "text": "An engine 'Cranks but No Start'. What are the three essential elements you must verify are present?",
+      "correctIndex": 0,
+      "id": "gen_068"
+    },
+    {
+      "reasoning": "A 'hard short' creates a direct path to ground, blowing the fuse immediately. An 'open' prevents operation but doesn't blow fuses. High resistance makes lights dim.",
+      "options": [
+        "An open circuit",
+        "High resistance",
+        "A short to ground",
+        "A short to power"
+      ],
+      "text": "Every time you replace the 'Radio' fuse, it blows immediately. What type of electrical fault is this?",
+      "correctIndex": 2,
+      "id": "gen_069"
+    },
+    {
+      "reasoning": "Modern charging systems are controlled by the PCM (Powertrain Control Module). The PCM monitors load and temperature and commands the alternator (via the field wire) to charge or idle. It is not just a simple regulator anymore.",
+      "options": [
+        "The Ignition Switch",
+        "The Powertrain Control Module (PCM/ECU)",
+        "The Battery Sensor",
+        "The Fuse Box"
+      ],
+      "text": "On most modern vehicles (post-2000), which component regulates the Alternator's output voltage?",
+      "correctIndex": 1,
+      "id": "gen_070"
+    },
+    {
+      "reasoning": "The Plenum (or intake manifold gasket) seals the intake air. If it leaks, unmetered air enters the engine (vacuum leak). This leans out the mixture, causing rough idle, but performance often improves at high RPM where vacuum is lower.",
+      "options": [
+        "Oil leaking externally",
+        "Coolant mixing with oil",
+        "Rough idle and 'Lean' codes due to vacuum leak",
+        "Overheating"
+      ],
+      "text": "What is a common symptom of a leaking Intake Manifold Plenum gasket?",
+      "correctIndex": 2,
+      "id": "gen_071"
+    },
+    {
+      "reasoning": "The Schrader valve is the standard valve used on fuel rails (for pressure testing) and tires (for air). It is a spring-loaded poppet valve.",
+      "options": [
+        "Butterfly valve",
+        "Schrader valve",
+        "Gate valve",
+        "Ball valve"
+      ],
+      "text": "What type of valve is found on the fuel rail test port?",
+      "correctIndex": 1,
+      "id": "gen_072"
+    },
+    {
+      "reasoning": "The accumulator is on the low side (outlet of evaporator) and prevents liquid from hitting the compressor. The receiver-drier is on the high side (outlet of condenser) and filters the liquid refrigerant.",
+      "options": [
+        "Accumulator is on Low Side; Receiver-Drier is on High Side",
+        "Accumulator is on High Side; Receiver-Drier is on Low Side",
+        "They are the same part",
+        "Neither are used in modern cars"
+      ],
+      "text": "What is the difference between an AC Accumulator and a Receiver-Drier?",
+      "correctIndex": 0,
+      "id": "gen_073"
+    },
+    {
+      "reasoning": "A 'Parasitic Draw Test' is performed by placing an Ammeter in series with the negative battery cable. You measure the amperage flow when the car is asleep. (Spec is usually <50mA).",
+      "options": [
+        "Voltmeter in parallel",
+        "Ohmmeter across terminals",
+        "Ammeter in series with the negative cable",
+        "Test light to positive"
+      ],
+      "text": "How do you correctly connect a multimeter to test for parasitic battery draw?",
+      "correctIndex": 2,
+      "id": "gen_074"
+    },
+    {
+      "reasoning": "A 'floating' caliper slides on pins to center itself over the rotor (pistons on one side). A 'fixed' caliper is bolted solid and has pistons on both sides to squeeze the rotor.",
+      "options": [
+        "Floating caliper has pistons on one side; Fixed has pistons on both",
+        "Floating caliper is loose; Fixed is welded",
+        "Floating caliper is for drums; Fixed is for discs",
+        "There is no difference"
+      ],
+      "text": "What is the difference between a 'Floating' and a 'Fixed' brake caliper?",
+      "correctIndex": 0,
+      "id": "gen_075"
+    },
+    {
+      "reasoning": "Brake fluid is hygroscopic, meaning it absorbs moisture from the air. Water lowers the boiling point of the fluid, which can lead to dangerous brake fade during heavy braking.",
+      "options": [
+        "It becomes flammable",
+        "It absorbs moisture (hygroscopic), lowering its boiling point",
+        "It turns into a solid",
+        "It becomes too thick"
+      ],
+      "text": "Why should brake fluid be flushed periodically?",
+      "correctIndex": 1,
+      "id": "gen_076"
+    },
+    {
+      "reasoning": "A stall test checks the holding power of the transmission clutches and the torque converter stator. You power-brake the engine (in gear) to see the max RPM. Too high = slipping clutches. Too low = bad converter/engine.",
+      "options": [
+        "To check engine compression",
+        "To check transmission clutch holding ability and torque converter operation",
+        "To check brake pad life",
+        "To test the cooling fan"
+      ],
+      "text": "What is the purpose of an automatic transmission 'Stall Test'?",
+      "correctIndex": 1,
+      "id": "gen_077"
+    },
+    {
+      "reasoning": "Torque to Yield (TTY) bolts are tightened to a point where they permanently stretch (plastic deformation). This provides consistent clamping force but means the bolt is ruined upon removal and CANNOT be reused.",
+      "options": [
+        "They can be reused indefinitely",
+        "They are made of plastic",
+        "They stretch permanently when tightened and must be replaced",
+        "They do not require a torque wrench"
+      ],
+      "text": "Cylinder head bolts are often 'Torque to Yield' (TTY). What does this mean?",
+      "correctIndex": 2,
+      "id": "gen_078"
+    },
+    {
+      "reasoning": "The Pitman arm connects the steering box output shaft to the center link. The Idler arm is on the opposite side (passenger) to support the center link and keep it level. It mirrors the Pitman arm's movement.",
+      "options": [
+        "To drive the wheels",
+        "To support the center link on the passenger side (mirroring the Pitman arm)",
+        "To connect the steering wheel to the box",
+        "To absorb shocks"
+      ],
+      "text": "In a parallelogram steering linkage, what is the function of the 'Idler Arm'?",
+      "correctIndex": 1,
+      "id": "gen_079"
+    },
+    {
+      "reasoning": "When the starter spins but doesn't turn the engine, the starter motor is working but the Bendix (drive gear) clutch is slipping or the solenoid isn't pushing the gear into the flywheel.",
+      "options": [
+        "Seized engine",
+        "Dead battery",
+        "Bad Starter Drive (Bendix) or Solenoid not engaging flywheel",
+        "Bad Alternator"
+      ],
+      "text": "You turn the key and hear a high-pitched whining/spinning sound, but the engine does not turn over. What is the cause?",
+      "correctIndex": 2,
+      "id": "gen_080"
+    },
+    {
+      "reasoning": "The Crankshaft Position Sensor (CKP) tells the ECU exactly where the pistons are. Without this signal, the ECU cannot time the spark or fuel injection, so the engine will not run.",
+      "options": [
+        "Mass Air Flow Sensor",
+        "Coolant Temp Sensor",
+        "Crankshaft Position Sensor",
+        "Oil Pressure Sensor"
+      ],
+      "text": "Which sensor failure will most likely cause a 'No Start' condition (No Spark/No Pulse)?",
+      "correctIndex": 2,
+      "id": "gen_081"
+    },
+    {
+      "reasoning": "Mode 6 ($06) is advanced diagnostic data. It shows the raw results of the ECU's self-tests (monitor limits vs actual values) for non-continuous monitors like EVAP or Catalyst efficiency. It helps predict pending failures.",
+      "options": [
+        "Live Data Stream",
+        "Freeze Frame",
+        "Non-Continuous Monitor Test Results (Raw test data)",
+        "Vehicle Info"
+      ],
+      "text": "On an OBD-II scanner, what information does 'Mode $06' provide?",
+      "correctIndex": 2,
+      "id": "gen_082"
+    },
+    {
+      "reasoning": "A Hall Effect sensor produces a digital square wave signal (on/off). A VR (Variable Reluctance) sensor produces an analog sine wave (AC voltage).",
+      "options": [
+        "Analog Sine Wave",
+        "Digital Square Wave",
+        "Constant DC voltage",
+        "Sawtooth wave"
+      ],
+      "text": "What type of signal waveform does a Hall Effect sensor produce?",
+      "correctIndex": 1,
+      "id": "gen_083"
+    },
+    {
+      "reasoning": "The expansion valve (TXV) restricts high-pressure liquid refrigerant, causing it to drop pressure and temperature rapidly as it sprays into the evaporator.",
+      "options": [
+        "Compresses gas",
+        "Drops pressure of liquid refrigerant, creating cold spray",
+        "Filters debris",
+        "Stores fluid"
+      ],
+      "text": "What is the function of the AC Expansion Valve (TXV) or Orifice Tube?",
+      "correctIndex": 1,
+      "id": "gen_084"
+    },
+    {
+      "reasoning": "Worn struts/shocks allow the tire to bounce uncontrollably (dribble) after a bump. This creates a 'cupped' or scalloped wear pattern on the tire tread.",
+      "options": [
+        "Center wear",
+        "Edge wear",
+        "Cupping or Scalloping",
+        "Sidewall bubbles"
+      ],
+      "text": "What tire wear pattern is indicative of worn shock absorbers or struts?",
+      "correctIndex": 2,
+      "id": "gen_085"
+    },
+    {
+      "reasoning": "If a fuse blows, you must never replace it with a higher rating. The fuse is the safety valve. A higher rating allows more current than the wire can handle, leading to melted wires or fire.",
+      "options": [
+        "Replace it with a higher amp fuse",
+        "Replace it with the same rating fuse",
+        "Wrap it in foil",
+        "Bypass it with a wire"
+      ],
+      "text": "A 15A fuse keeps blowing. What should you NEVER do?",
+      "correctIndex": 0,
+      "id": "gen_086"
+    },
+    {
+      "reasoning": "Carbon Monoxide (CO) is a byproduct of incomplete combustion (Rich mixture). If CO is high, there is not enough oxygen to burn the fuel, or too much fuel is being added.",
+      "options": [
+        "Lean mixture (Too much air)",
+        "Rich mixture (Incomplete combustion)",
+        "Perfect combustion",
+        "Coolant leak"
+      ],
+      "text": "High levels of Carbon Monoxide (CO) in the exhaust indicate what engine condition?",
+      "correctIndex": 1,
+      "id": "gen_087"
+    },
+    {
+      "reasoning": "The clutch slave cylinder is hydraulic. If the internal seal fails, fluid bypasses the piston instead of pushing it. The pedal loses resistance and stays on the floor, disengaging nothing.",
+      "options": [
+        "Worn clutch disc",
+        "Bad throw-out bearing",
+        "Failed Slave or Master Cylinder hydraulics",
+        "Broken shifter"
+      ],
+      "text": "A manual transmission clutch pedal goes to the floor with no resistance and does not return. What is the likely cause?",
+      "correctIndex": 2,
+      "id": "gen_088"
+    },
+    {
+      "reasoning": "Most hybrids use a high-voltage Orange cable for the traction battery (144V+). Blue or Yellow is usually 36V/42V intermediate. 12V is standard Red/Black. Cutting Orange is lethal.",
+      "options": [
+        "Red",
+        "Black",
+        "Orange",
+        "Green"
+      ],
+      "text": "On a Hybrid or Electric Vehicle, which color cabling indicates High Voltage lines?",
+      "correctIndex": 2,
+      "id": "gen_089"
+    },
+    {
+      "reasoning": "The PCV valve is a check valve. If you shake it, the pintle inside should rattle freely. If it doesn't rattle, it's gummed up with sludge and needs replacement.",
+      "options": [
+        "Taste test",
+        "Shake test (It should rattle)",
+        "Magnet test",
+        "Light test"
+      ],
+      "text": "What is the simple 'Shake Test' for a PCV valve?",
+      "correctIndex": 1,
+      "id": "gen_090"
+    },
+    {
+      "reasoning": "Thrust angle is the direction the rear wheels are pointing relative to the vehicle's centerline. If the rear axle is crooked (dog-tracking), the thrust angle is off, causing the steering wheel to be off-center to drive straight.",
+      "options": [
+        "Camber",
+        "Caster",
+        "Thrust Angle",
+        "SAI"
+      ],
+      "text": "A car 'dog-tracks' (moves sideways) down the road. Which alignment angle is incorrect?",
+      "correctIndex": 2,
+      "id": "gen_091"
+    },
+    {
+      "reasoning": "Using an impact wrench on a locking wheel nut key often shatters the key or the nut due to the hammering action. They should be removed by hand.",
+      "options": [
+        "Use a breaker bar",
+        "Use an impact wrench",
+        "Use a torque wrench",
+        "Heat it with a torch"
+      ],
+      "text": "When removing a locking wheel nut with a key, what tool should you avoid using to prevent breaking the key?",
+      "correctIndex": 1,
+      "id": "gen_092"
+    },
+    {
+      "reasoning": "The starter solenoid acts as a heavy-duty relay. It takes a small current from the ignition switch to close a large contact that sends battery current to the starter motor. It also pushes the drive gear out.",
+      "options": [
+        "Generates the spark",
+        "Acts as a high-current switch to power the starter motor",
+        "Regulates fuel pressure",
+        "Charges the battery"
+      ],
+      "text": "What is the primary function of the Starter Solenoid?",
+      "correctIndex": 1,
+      "id": "gen_093"
+    },
+    {
+      "reasoning": "When testing a diode with a multimeter (Diode setting), it should allow current one way (reading ~0.5V to 0.7V) and block it the other way (OL). If it reads OL both ways, it's open. If 0 both ways, it's shorted.",
+      "options": [
+        "It should read 0.0V in both directions",
+        "It should read OL in both directions",
+        "It should conduct in one direction and block in the other",
+        "It should beep continuously"
+      ],
+      "text": "You are testing a diode. What is the correct result?",
+      "correctIndex": 2,
+      "id": "gen_094"
+    },
+    {
+      "reasoning": "Piston rings have end gaps. These gaps must be staggered (e.g., 180 degrees apart) so they don't line up. If they line up, compression leaks straight through (blow-by).",
+      "options": [
+        "Line them all up",
+        "Stagger them around the piston",
+        "Remove them",
+        "Glue them"
+      ],
+      "text": "When installing piston rings, how should the ring end gaps be positioned?",
+      "correctIndex": 1,
+      "id": "gen_095"
+    },
+    {
+      "reasoning": "A vacuum leak allows unmetered air in. To compensate, the ECU adds fuel (Positive Fuel Trim). If Short Term Fuel Trim (STFT) is high positive (e.g., +15%), the computer is panic-adding fuel to fix a lean condition.",
+      "options": [
+        "Negative Fuel Trim (-15%)",
+        "Positive Fuel Trim (+15%)",
+        "Zero Fuel Trim (0%)",
+        "Fixed Fuel Trim"
+      ],
+      "text": "A scan tool shows the engine is running 'Lean'. What will the Short Term Fuel Trim (STFT) look like?",
+      "correctIndex": 1,
+      "id": "gen_096"
+    },
+    {
+      "reasoning": "Brake rotors have a minimum thickness stamped on them. If they are machined (turned) thinner than this spec, they cannot dissipate heat effectively and may crack or warp instantly.",
+      "options": [
+        "It looks ugly",
+        "The rotor becomes too thin to dissipate heat safely and may crack",
+        "The pads won't fit",
+        "The wheel won't bolt on"
+      ],
+      "text": "Why must you check the 'Minimum Thickness' specification before machining a brake rotor?",
+      "correctIndex": 1,
+      "id": "gen_097"
+    },
+    {
+      "reasoning": "A voltage drop test across the battery terminals while cranking is a load test. If voltage drops below 9.6V, the battery typically has a bad cell or insufficient capacity to start the car reliably.",
+      "options": [
+        "12.6 Volts",
+        "11.0 Volts",
+        "9.6 Volts",
+        "0 Volts"
+      ],
+      "text": "When performing a battery load test (cranking), voltage should not drop below which threshold (at 70°F)?",
+      "correctIndex": 2,
+      "id": "gen_098"
+    },
+    {
+      "reasoning": "The 'Clock Spring' is a spiraled ribbon cable inside the steering wheel hub. It maintains electrical connection to the airbag and horn while the wheel turns. If the wheel is spun freely while disconnected, this ribbon snaps.",
+      "options": [
+        "Ignition Switch",
+        "Clock Spring (Spiral Cable)",
+        "Turn Signal Cam",
+        "Steering Shaft U-joint"
+      ],
+      "text": "If the steering column is disconnected from the rack, the steering wheel must be locked. If it spins freely, what component will break?",
+      "correctIndex": 1,
+      "id": "gen_099"
+    },
+    {
+      "reasoning": "A misfire is a lack of combustion. It feels like a rhythmic jerk or stumble. It is most noticeable under load (acceleration) or at idle. At high speeds, momentum often masks the feeling.",
+      "options": [
+        "A constant whine",
+        "A rhythmic stumble or jerk, especially under load",
+        "A screeching noise",
+        "The steering wheel shaking"
+      ],
+      "text": "How does a cylinder 'Misfire' typically feel to the driver?",
+      "correctIndex": 1,
+      "id": "gen_100"
+    }
+  ]
+}

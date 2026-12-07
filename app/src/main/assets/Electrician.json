@@ -1,0 +1,1172 @@
+{
+  "icon": "bolt",
+  "title": "Electrician",
+  "desc": "NEC & Residential",
+  "id": "electrician",
+  "questions": [
+    {
+      "text": "You are trenching a line to a detached garage to install a subpanel. You are using direct burial UF-B cable (no conduit) and the circuit is not GFCI protected. According to NEC Table 300.5, how deep must you bury this cable?",
+      "options": [
+        "12 inches",
+        "18 inches",
+        "24 inches",
+        "6 inches"
+      ],
+      "correctIndex": 2,
+      "reasoning": "For direct burial cables (UF) in a trench without concrete encasement or GFCI protection, the NEC requires a minimum cover of 24 inches to protect the cable from physical damage (e.g., digging).",
+      "id": "0SFeHJvHmdezj7x2p7vE"
+    },
+    {
+      "text": "You are attempting to pull wire through a long run of 3/4\" EMT with multiple bends. You reach for a fish tape. Which material is most rigid and best suited for pushing through empty conduit, but dangerous to use in energized panels?",
+      "options": [
+        "Flat Steel",
+        "Nylon/Rope",
+        "Copper",
+        "Aluminum"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Steel fish tapes are rigid and excellent for pushing through long conduit runs. However, they are conductive and pose a high short-circuit risk if used near live bus bars. Fiberglass or nylon are non-conductive alternatives.",
+      "id": "1O8R08dxxH9l6oMzWakb"
+    },
+    {
+      "text": "You are replacing a switch at the bottom of a staircase. You notice the switch has three terminal screws: one black (common) and two brass (travelers), plus a ground screw. What type of switch is this?",
+      "options": [
+        "Single Pole",
+        "3-Way",
+        "4-Way",
+        "Double Pole"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A 3-way switch is identified by having three current-carrying terminals: one 'Common' screw (usually darker/black) and two 'Traveler' screws (usually brass/gold), allowing control from two locations.",
+      "id": "1yaAYGZcrPC90MLsvltS"
+    },
+    {
+      "text": "During an inspection, you find a 20-Amp circuit breaker protecting a circuit wired with 14 AWG copper wire. Why is this a code violation?",
+      "options": [
+        "14 AWG is too expensive",
+        "14 AWG is rated for a maximum of 15 Amps",
+        "20 Amp breakers require aluminum wire",
+        "The insulation color is wrong"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The NEC limits the overcurrent protection for 14 AWG copper wire to 15 Amps. Placing it on a 20 Amp breaker creates a fire hazard because the wire can overheat before the breaker trips.",
+      "id": "2BKWe2vG3JGseDG1cStK"
+    },
+    {
+      "text": "You are installing a circuit for a 240V electric water heater. Which type of circuit breaker occupies two slots in the panel and connects to both phase A and phase B bus bars?",
+      "options": [
+        "Single Pole",
+        "Double Pole",
+        "Twin (Tandem)",
+        "Quad"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A 240V circuit requires a Double Pole breaker. It connects to both hot bus bars (Phases A and B) to provide the potential difference of 240V. A twin/tandem breaker only connects to a single leg (120V).",
+      "id": "3GW7m0sUPKA9CRmXIKSy"
+    },
+    {
+      "text": "A client reports that the breaker for their bedroom trips instantly whenever they plug in an old vacuum cleaner, even though the vacuum works in the garage. The bedroom has an AFCI breaker. What is the likely cause?",
+      "options": [
+        "The AFCI is detecting dangerous arcing (sparking) in the vacuum motor",
+        "The vacuum is pulling too many amps",
+        "The voltage in the bedroom is too low",
+        "The breaker is defective"
+      ],
+      "correctIndex": 0,
+      "reasoning": "AFCI (Arc Fault Circuit Interrupter) breakers are designed to detect the unique wave patterns of arcing. Old motors often arc as brushes wear out. The AFCI is doing its job preventing a potential fire source.",
+      "id": "4vjdirUxQEndwF7rqhE3"
+    },
+    {
+      "text": "You open a switch box and see a white wire connected to a switch terminal. The white wire has black electrical tape wrapped around the insulation near the connection. What does this tape indicate?",
+      "options": [
+        "The insulation was damaged",
+        "The white wire has been re-identified as a 'Hot' conductor (Switch Loop)",
+        "The wire is a neutral",
+        "The wire is a ground"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In switch loops, a white wire may be used as a hot leg, but it must be permanently re-identified (usually with black or red tape/paint) to warn future electricians that it is not a neutral.",
+      "id": "5QBlM12HPrhDGtK3hjRh"
+    },
+    {
+      "text": "You are wiring a residential bathroom. According to NEC requirements, all 125-volt, single-phase, 15- and 20-amp receptacles installed in bathrooms must have what type of protection?",
+      "options": [
+        "AFCI only",
+        "Twist-lock",
+        "GFCI (Ground Fault Circuit Interrupter)",
+        "Dedicated circuit"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Because of the presence of water and the risk of shock, the NEC mandates GFCI protection for all bathroom receptacles to cut power if current leaks to ground.",
+      "id": "6CFOluDZayrjmyoi0WGr"
+    },
+    {
+      "text": "When pulling wire in conduit, you have a green insulated wire. According to code, what is the ONLY permissible use for this color?",
+      "options": [
+        "Neutral conductor",
+        "Equipment Grounding Conductor",
+        "Switch leg",
+        "Traveler"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Green (or green with yellow stripes) and bare copper are reserved exclusively for Equipment Grounding Conductors. They cannot be used as hot or neutral wires, even if taped.",
+      "id": "BJquB1bQ2ET7j7ipsfI0"
+    },
+    {
+      "text": "You are installing a metal conduit system that relies on the pipe itself for grounding. When tightening the locknuts at the panel, why is it critical to bite through the paint on the enclosure?",
+      "options": [
+        "To make it look clean",
+        "To ensure a low-impedance electrical bond between the conduit and the box",
+        "To prevent the nut from vibrating loose",
+        "To verify the paint thickness"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Paint is an insulator. If the locknut sits on top of the paint, the conduit is isolated from the panel's ground. You must scrape the paint or use bonding locknuts to ensure continuity.",
+      "id": "C7dXt4rof8mcqjyhmFQH"
+    },
+    {
+      "text": "You are wiring a kitchen appliance circuit using #12 THHN copper wire. What is the maximum size circuit breaker allowed to protect this wire?",
+      "options": [
+        "15 Amp",
+        "20 Amp",
+        "30 Amp",
+        "40 Amp"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard NEC ampacity rules limit 12 AWG copper to 20 Amps for overcurrent protection. Using a larger breaker could allow the wire to melt before the breaker trips.",
+      "id": "ClFWv4VtGgLfDlfXd8AZ"
+    },
+    {
+      "text": "You are inspecting an older service panel that does not have a single main breaker. Instead, it has multiple handle ties. According to the 'Six Disconnect Rule', what is the maximum number of breaker throws allowed to fully disconnect the service?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The NEC allows up to six service disconnects (switches or circuit breakers) grouped in a single enclosure or group of enclosures. If there are more than 6, a main disconnect is required.",
+      "id": "Fo0mu1H1HQZIOjKEkQmo"
+    },
+    {
+      "text": "You connect a multimeter to a standard US household outlet and set it to measure Frequency (Hz). What reading should you expect?",
+      "options": [
+        "50 Hz",
+        "60 Hz",
+        "120 Hz",
+        "10 Hz"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The standard frequency for Alternating Current (AC) in North America is 60 Hertz (cycles per second). 50 Hz is common in Europe.",
+      "id": "IxoZPbVqlz1ZhxuOAdsL"
+    },
+    {
+      "text": "You are running a 150-foot branch circuit to a shed. To prevent lights from dimming when power tools are used, the NEC recommends sizing the wire so the Voltage Drop does not exceed:",
+      "options": [
+        "2%",
+        "3%",
+        "5%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The NEC recommends (Fine Print Note) that voltage drop on a branch circuit should not exceed 3% to ensure equipment runs efficiently and prevents overheating.",
+      "id": "JA95k7YEgN4U5VyfSnTo"
+    },
+    {
+      "text": "You are strapping 1/2\" EMT conduit to a wall. According to the NEC, you must strap within 3 feet of a box, and thereafter at intervals not exceeding:",
+      "options": [
+        "3 ft",
+        "5 ft",
+        "10 ft",
+        "15 ft"
+      ],
+      "correctIndex": 2,
+      "reasoning": "EMT must be securely fastened at least every 10 feet and within 3 feet of every termination point (box, cabinet, or fitting).",
+      "id": "KaHVSbD68URRPNiEKiUp"
+    },
+    {
+      "text": "A motor is repeatedly tripping the breaker. You suspect the windings inside have melted and shorted to the frame. Which tool is best for testing the integrity of the wire insulation at high voltage?",
+      "options": [
+        "Standard Multimeter",
+        "Megohmmeter (Megger)",
+        "Clamp meter",
+        "Non-contact voltage tester"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Megohmmeter (Megger) applies a high voltage (e.g., 500V or 1000V) to test the insulation resistance. A standard multimeter usually doesn't use enough voltage to find pinhole leaks in insulation.",
+      "id": "NGtssxXt83Xhe7cmz06U"
+    },
+    {
+      "text": "What is the primary function of a transformer in an electrical distribution system?",
+      "options": [
+        "To convert AC to DC",
+        "To step voltage levels up or down",
+        "To change the frequency",
+        "To increase the power factor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Transformers use magnetic induction to transfer energy between circuits, changing the voltage and current levels (e.g., stepping down 4160V distribution to 120/240V residential) while keeping frequency the same.",
+      "id": "NLtYFYyCZmMV1dmgvgN0"
+    },
+    {
+      "text": "A confused apprentice asks you to explain 'Amperage'. Which analogy best describes it?",
+      "options": [
+        "The pressure in the water pipe",
+        "The volume/flow rate of water moving through the pipe",
+        "The friction inside the pipe",
+        "The size of the tank"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Amperage (Current) is the rate of electron flow, similar to gallons per minute (GPM) in plumbing. Voltage is the pressure, and Resistance is the friction.",
+      "id": "NmAOkLCSiwmUP1XXAC2v"
+    },
+    {
+      "text": "When laying out kitchen countertop outlets, what is the '2-foot/4-foot' rule regarding spacing?",
+      "options": [
+        "One outlet every 2 feet",
+        "No point along the wall line can be more than 24 inches (2 ft) from an outlet",
+        "Every 6 feet like a living room",
+        "Only one outlet required per counter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To prevent homeowners from stretching short appliance cords across sinks or burners, the NEC requires that no point on the countertop wall line be more than 24 inches from an outlet (requiring outlets approx every 4 feet).",
+      "id": "PYZ8FL8KxYKjRtyBdT0z"
+    },
+    {
+      "text": "You are installing conduit under a concrete slab that is in direct contact with the earth. How does the NEC define this location?",
+      "options": [
+        "Dry Location",
+        "Wet Location",
+        "Damp Location",
+        "Hazardous Location"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The interior of conduits in underground installations or in concrete slabs in direct contact with the earth is considered a Wet Location. You must use wire rated for wet conditions (e.g., THWN).",
+      "id": "PgUpqdwtDnH2RlExqtum"
+    },
+    {
+      "text": "While not strictly dictated by the NEC (except for ADA compliance), what is the standard industry height for installing wall switches (to the center of the box)?",
+      "options": [
+        "36 inches",
+        "48 inches",
+        "54 inches",
+        "60 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "48 inches (4 feet) is the standard industry practice. It puts the switch at a comfortable height for most adults and generally complies with ADA reach ranges.",
+      "id": "W19MoolfvejvQIsvCqzg"
+    },
+    {
+      "text": "You are installing a 30-Amp dryer circuit. Which copper wire gauge is the minimum required size for this circuit?",
+      "options": [
+        "12 AWG",
+        "10 AWG",
+        "14 AWG",
+        "8 AWG"
+      ],
+      "correctIndex": 1,
+      "reasoning": "10 AWG copper is rated for 30 Amps. 12 AWG is limited to 20A, and 14 AWG is limited to 15A.",
+      "id": "WGKsvxn0Ddb0FAMSmqu1"
+    },
+    {
+      "text": "You are selecting wire for a service entrance. Which of the following AWG sizes represents the thickest/largest conductor?",
+      "options": [
+        "12 AWG",
+        "10 AWG",
+        "14 AWG",
+        "8 AWG"
+      ],
+      "correctIndex": 3,
+      "reasoning": "American Wire Gauge (AWG) works in reverse: the smaller the number, the larger the wire. 8 AWG is larger than 10, 12, or 14.",
+      "id": "WcCCLXvGC1oWUkwO7kEA"
+    },
+    {
+      "text": "You reset a breaker, and it trips immediately with a loud 'pop' and a flash. You do not hear the hum of a motor starting. What is the most likely fault?",
+      "options": [
+        "Slow Overload",
+        "Dead Short (Short Circuit)",
+        "Open neutral",
+        "Voltage drop"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An immediate trip (instantaneous) usually indicates a direct path from hot to ground or hot to neutral (Dead Short), allowing massive current to flow instantly. Overloads usually take time to heat up the thermal element.",
+      "id": "Xkl4a5gxWdNat596mFGu"
+    },
+    {
+      "text": "You are installing a short nipple (less than 24 inches) between two panels. What is the maximum allowable conduit fill percentage for this specific nipple?",
+      "options": [
+        "40%",
+        "53%",
+        "60%",
+        "31%"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The NEC allows a 60% fill rate for nipples that are 24 inches or less in length. For longer runs, the limit is typically 40% to prevent damage during pulling and heat buildup.",
+      "id": "ZwrT6YQiKudUsxaOI18d"
+    },
+    {
+      "text": "You are trenching for a swimming pool feeder. You need a non-metallic conduit that is corrosion resistant. Which type is most common for underground use?",
+      "options": [
+        "EMT",
+        "PVC (Schedule 40 or 80)",
+        "Flexible Metal Conduit",
+        "AC Cable"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rigid Polyvinyl Chloride (PVC) conduit is standard for underground installations because it does not rust and is rated for direct burial.",
+      "id": "bQs17EV8lC3c2Hq8fBY3"
+    },
+    {
+      "text": "You are testing a heating element with a multimeter. The display reads '12'. The dial is set to the Omega symbol (Ω). What are you measuring?",
+      "options": [
+        "Volts",
+        "Amps",
+        "Ohms (Resistance)",
+        "Watts"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The Omega symbol (Ω) represents Ohms, which is the unit of measurement for electrical resistance.",
+      "id": "cOHKSscylIWO9qDJwaYV"
+    },
+    {
+      "text": "You find a coil of 14 AWG wire. What is the maximum standard circuit breaker size allowed for this wire in a general lighting or outlet circuit?",
+      "options": [
+        "15 Amp",
+        "20 Amp",
+        "30 Amp",
+        "10 Amp"
+      ],
+      "correctIndex": 0,
+      "reasoning": "14 AWG is limited to 15 Amps. Putting it on a 20A breaker is a code violation and fire hazard.",
+      "id": "eTsy37xZ0nBU3s2qOdBo"
+    },
+    {
+      "text": "When discussing transformers, what does the term 'Primary Side' refer to?",
+      "options": [
+        "The side connected to the power source (Input)",
+        "The side connected to the load (Output)",
+        "The grounded side",
+        "The low voltage side"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Primary winding is connected to the source voltage. The Secondary winding delivers the transformed voltage to the load.",
+      "id": "fVElORI3GqpIiPAjk7in"
+    },
+    {
+      "text": "In a standard residential single-phase panel, what is the phase relationship (electrical degrees) between Leg A and Leg B?",
+      "options": [
+        "90 degrees",
+        "120 degrees",
+        "180 degrees",
+        "270 degrees"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Residential power is single-phase, center-tapped. The two hot legs are 180 degrees out of phase. When one is swinging +120V, the other is swinging -120V, creating a 240V potential difference.",
+      "id": "fnOqspL5SFpJCNVVSkky"
+    },
+    {
+      "text": "You are explaining a basic circuit to an apprentice. Which statement accurately describes the path of current flow in an AC circuit?",
+      "options": [
+        "It flows from Source to Load and returns to Source on the Neutral",
+        "It is consumed entirely by the load and does not return",
+        "It flows randomly",
+        "It flows only through the ground wire"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A complete circuit requires a loop. Current leaves the source on the hot, does work at the load, and returns to the source on the neutral.",
+      "id": "hj9fZlbU6S7BuvtvT7Zs"
+    },
+    {
+      "text": "You are installing smoke detectors in a new construction home. According to modern building codes, how must they be powered?",
+      "options": [
+        "Battery only",
+        "Hardwired (120V) with battery backup and interconnected",
+        "Solar power",
+        "Plugged into a wall outlet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Code requires smoke alarms to be hardwired so they don't fail if batteries die, interconnected so all alarms sound if one triggers, and have battery backup for power outages.",
+      "id": "hxEXIFxHsqJgfeimHwMp"
+    },
+    {
+      "text": "You are working on a 120/240V 3-Phase Delta 'High Leg' system. Which color must be used to identify the High Leg (208V to ground)?",
+      "options": [
+        "Black",
+        "Red",
+        "Orange",
+        "Blue"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The NEC requires the conductor with the higher voltage to ground (the High Leg/Stinger) in a 4-wire Delta system to be identified with an orange finish or orange tape.",
+      "id": "iOj6JmpHGBwjNaR7g4fA"
+    },
+    {
+      "text": "What is the official NEC technical term for the white 'neutral' wire?",
+      "options": [
+        "Ungrounded Conductor",
+        "Grounded Conductor",
+        "Grounding Conductor",
+        "Hot Leg"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The neutral is the 'Grounded Conductor' because it carries current but is intentionally connected to earth at the main service. Do not confuse with 'Grounding Conductor' (green/bare safety wire).",
+      "id": "jIKNsYV51E0xmOq7RGQR"
+    },
+    {
+      "text": "A customer wants to control the hallway lights from three different locations (e.g., both ends of hall and a bedroom door). You have two 3-way switches. What additional switch do you need in the middle?",
+      "options": [
+        "4-Way Switch",
+        "Single Pole Switch",
+        "Double Pole Switch",
+        "Disconnect Switch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "To control a light from 3 or more locations, you use two 3-way switches at the ends and 4-way switches in the middle locations.",
+      "id": "kQ5pBUxeO2RJoBDRzkxr"
+    },
+    {
+      "text": "You are calculating box fill to see if you can add another wire. What is the volume allowance required for each #12 AWG conductor?",
+      "options": [
+        "2.00 cu in",
+        "2.25 cu in",
+        "2.50 cu in",
+        "3.00 cu in"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC Table 314.16(B) assigns a volume of 2.25 cubic inches for each 12 AWG conductor. (#14 is 2.00 cu in, #10 is 2.50 cu in).",
+      "id": "l15zR1NlTCqVcFKsXXHr"
+    },
+    {
+      "text": "You measure the voltage between the two hot wires (Red and Black) at a residential dryer outlet. What reading confirms the service is correct?",
+      "options": [
+        "120V",
+        "208V",
+        "240V",
+        "277V"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Residential split-phase service provides 240V between the two hot legs (Line 1 to Line 2) and 120V from either hot leg to neutral.",
+      "id": "myHwKKHknXGfLv9A7qzW"
+    },
+    {
+      "text": "In a main service panel, you see the white neutrals and bare grounds connected to the same bus bar. In a sub-panel installed in the detached garage, they are separated. Is this correct?",
+      "options": [
+        "No, they should always be bonded everywhere",
+        "Yes, the Neutral and Ground are only bonded at the first point of disconnect (Main Service)",
+        "No, they should never be bonded",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bonding neutral and ground downstream of the main service creates parallel paths for return current, which energizes the metal casings of appliances and creates a shock hazard. They are bonded ONLY at the main service.",
+      "id": "nBYyFKxsHpBCNjwOqD9H"
+    },
+    {
+      "text": "You are twisting wires together. Which wire nut color is standard for connecting 2 to 4 #12 AWG wires?",
+      "options": [
+        "Blue",
+        "Red",
+        "Orange",
+        "Grey"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While manufacturers vary slightly, Red wire nuts are the industry standard for common groups of #12 and #10 conductors (e.g., 2-4 #12s). Yellow is typically for #14s.",
+      "id": "nx4qhiJdkMcllWApNjno"
+    },
+    {
+      "text": "You are troubleshooting a doorbell transformer. You measure 120V on the input leads and 0V on the output screw terminals. Which side is the 'Secondary'?",
+      "options": [
+        "The 120V side",
+        "The output (low voltage) side",
+        "The ground",
+        "The mounting bracket"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Secondary side is the output side where the induced voltage is delivered to the load (the doorbell chime).",
+      "id": "pejs8uy3ThYO0Bu6WjCu"
+    },
+    {
+      "text": "You have a long conduit run with a pull string inside. You attach a foam cylinder to the string and use a vacuum to suck it through. What is this foam tool called?",
+      "options": [
+        "Snake",
+        "Mouse (or Piston)",
+        "Fish",
+        "Rat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A 'mouse' or conduit piston is a foam or rubber plug that fits the pipe tightly. Air pressure (vacuum or blower) forces it through the pipe, carrying the pull string with it.",
+      "id": "ts2iA0YCrr7JSX2EaZYk"
+    },
+    {
+      "text": "The blueprint calls for a 'Dedicated Circuit' for the refrigerator. What does this mean?",
+      "options": [
+        "The breaker serves ONLY that single receptacle/appliance and nothing else",
+        "The circuit serves the whole kitchen",
+        "The circuit is battery powered",
+        "The wire is extra thick"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A dedicated circuit ensures that a heavy load (like a fridge compressor) doesn't share amperage with other devices, preventing nuisance tripping that could spoil food.",
+      "id": "wjmfwcfKv48ZV2WvPQql"
+    },
+    {
+      "text": "When installing a service mast, you leave a drip loop in the conductors before they enter the weatherhead. What is the purpose of this 'Service Loop'?",
+      "options": [
+        "To prevent rainwater from tracking down the wire into the conduit/meter",
+        "To look decorative",
+        "To allow the wire to expand in summer",
+        "To hang a sign"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water runs down wires. A drip loop ensures the water flows down to the bottom of the loop and drips off, rather than flowing continuously into the pipe and meter base.",
+      "id": "wm7eZeIPf4UNLd2ZsQNR"
+    },
+    {
+      "text": "You are terminating Aluminum service entrance cables into a main breaker lugs. What substance must you apply to the wire to prevent corrosion and overheating?",
+      "options": [
+        "Dielectric Grease",
+        "Anti-Oxidant Compound (e.g., Noalox/De-ox)",
+        "WD-40",
+        "Pipe Dope"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum oxidizes instantly when exposed to air. This oxide layer is an insulator and causes heat. Anti-oxidant compound penetrates and prevents this oxidation to ensure a good connection.",
+      "id": "xPitoiPhWLCJtazmMn6J"
+    },
+    {
+      "text": "You need to calculate the Power (Watts) of a circuit. Which formula represents Watt's Law?",
+      "options": [
+        "P = I (Amps) x E (Volts)",
+        "P = I / R",
+        "P = E / R",
+        "P = V + A"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Power (Watts) is the product of Current (Amps) and Electromotive Force (Volts). P = I x E (or W = A x V).",
+      "id": "xVEV2ZKV4bLwGGBhnNdd"
+    },
+    {
+      "text": "You know the Current (I) is 10 Amps and the Resistance (R) is 12 Ohms. Using Ohm's Law (E = I x R), what is the Voltage?",
+      "options": [
+        "1.2 Volts",
+        "120 Volts",
+        "0.83 Volts",
+        "1200 Volts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Voltage (E) = Current (I) multiplied by Resistance (R). 10 Amps x 12 Ohms = 120 Volts.",
+      "id": "xrsn8GuEdfzRKTqsMpYN"
+    },
+    {
+      "text": "You stripped the threads on a device box while installing an outlet. You need to re-tap it. What is the standard thread size for device screws (outlet/switch mounting)?",
+      "options": [
+        "6-32",
+        "8-32",
+        "10-32",
+        "1/4-20"
+      ],
+      "correctIndex": 0,
+      "reasoning": "6-32 is the standard screw for mounting switches and receptacles. 8-32 is used for light fixture boxes/covers. 10-32 is used for ground screws.",
+      "id": "yFqev2opL2CHmBzZxfl7"
+    },
+    {
+      "text": "You are looking for rules regarding Grounding and Bonding. Which Article of the NEC must you reference?",
+      "options": [
+        "Article 100",
+        "Article 250",
+        "Article 310",
+        "Article 430"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC Article 250 is the definitive section for Grounding and Bonding requirements. It is considered one of the most important safety articles in the code.",
+      "id": "zRsXOWfIZ0e9EwB5AS1b"
+    },
+    {
+      "text": "You are stapling NM-B (Romex) cable to a stud. How close to a plastic box (without built-in clamps) must the first staple be?",
+      "options": [
+        "6 inches",
+        "8 inches",
+        "12 inches",
+        "18 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "For non-metallic boxes without internal cable clamps, the cable must be secured within 8 inches of the box. (If clamps are present, it is 12 inches).",
+      "id": "zY6D3ncyXMDfOEML0tzT"
+    },
+    {
+      "text": "In a 3-way switch setup, what is the specific name for the two wires that run between the two switches?",
+      "options": [
+        "Switch Legs",
+        "Travelers",
+        "Commons",
+        "Jumpers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Travelers are the pair of wires that carry current between the two 3-way switches, allowing the circuit to be made or broken from either end.",
+      "id": "zr9tLVVrIxSIGyekKipA"
+    },
+    {
+      "text": "You are performing a Lockout/Tagout (LOTO) procedure. After applying your lock and tag, what is the most critical final step before touching the wires?",
+      "options": [
+        "Call your boss",
+        "Put on gloves",
+        "Test for absence of voltage (Live-Dead-Live test)",
+        "Throw the key away"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Never assume a circuit is dead just because a breaker is off. You must verify zero energy using a tester, testing a known live source first, then the target circuit, then the live source again.",
+      "id": "new_001"
+    },
+    {
+      "text": "You are sizing a junction box. You have a box with three #12 wires and three #14 wires. Can you just add up the count?",
+      "options": [
+        "Yes, wire count is all that matters",
+        "No, different gauges require different volume allowances",
+        "Yes, as long as they are copper",
+        "No, you cannot mix gauges in a box"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Box fill is calculated by volume. #12 wires require 2.25 cu in each, while #14 wires require 2.0 cu in each. You must calculate the total volume required.",
+      "id": "new_002"
+    },
+    {
+      "text": "A homeowner asks why their LED dimmer is buzzing. You notice they are using a standard incandescent dimmer. What is the issue?",
+      "options": [
+        "The voltage is too high",
+        "LEDs require CL-rated or ELV dimmers designed for electronic drivers",
+        "The ground wire is loose",
+        "The bulb is screwed in too tight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard dimmers chop the AC wave in a way that electronic LED drivers struggle with, causing buzzing or flickering. You must use a dimmer rated for LED/CFL loads.",
+      "id": "new_003"
+    },
+    {
+      "text": "You measure continuity between the Neutral bar and the Ground bar in a sub-panel. The meter beeps (continuity). What does this indicate?",
+      "options": [
+        "The installation is correct",
+        "An improper bond exists; Neutrals and Grounds should be isolated in sub-panels",
+        "The main breaker is off",
+        "The wires are made of gold"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In a sub-panel, the neutral bus must be 'floating' (isolated from the can). If there is continuity to ground, the bonding screw was likely left in, creating an objectional current path.",
+      "id": "new_004"
+    },
+    {
+      "text": "What is the purpose of a 'pigtail' connection in a receptacle box?",
+      "options": [
+        "To make the wire longer",
+        "To ensure the neutral path remains unbroken even if the device is removed",
+        "To look professional",
+        "To use more wire nuts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you feed power 'through' a device using the device terminals, removing the device breaks the circuit for downstream outlets. Pigtailing ensures downstream continuity regardless of the device.",
+      "id": "new_005"
+    },
+    {
+      "text": "You are bending 1/2 inch EMT. You need a 90-degree stub-up that is 12 inches high. The 'Take-Up' for your bender is 5 inches. At what mark do you place the arrow?",
+      "options": [
+        "12 inches",
+        "7 inches",
+        "17 inches",
+        "5 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To get the correct stub height, you subtract the take-up from the desired height. 12\" (height) - 5\" (take-up) = 7\". You mark the pipe at 7\" and align the bender arrow there.",
+      "id": "new_006"
+    },
+    {
+      "text": "You are installing a Grounding Electrode Conductor (GEC) to a metal water pipe. Why must you jump over the water meter with a bonding jumper?",
+      "options": [
+        "The meter might be removed for service, breaking the ground path",
+        "The meter adds resistance",
+        "It looks better",
+        "The meter is made of plastic"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water meters are often removed for repair/replacement. A bonding jumper ensures the interior metal piping remains grounded even when the meter is physically removed from the plumbing loop.",
+      "id": "new_007"
+    },
+    {
+      "text": "Which type of screwdriver tip is square-shaped and commonly used on breaker lugs and device screws for high torque?",
+      "options": [
+        "Phillips",
+        "Flathead",
+        "Robertson (Square Drive)",
+        "Torx"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Robertson (Square) drive heads resist cam-out (slipping) much better than Phillips, allowing for higher torque tightening required for electrical connections.",
+      "id": "new_008"
+    },
+    {
+      "text": "You are wiring a 'Split Receptacle' where the top is switched and the bottom is always hot. What critical step must you take on the receptacle itself?",
+      "options": [
+        "Break the connecting tab on the brass (hot) side",
+        "Break the connecting tab on the silver (neutral) side",
+        "Remove the ground screw",
+        "Paint it red"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Receptacles have a metal tab connecting the top and bottom screws. To feed them with separate hot sources (one switched, one constant), you must break the tab on the hot side only.",
+      "id": "new_009"
+    },
+    {
+      "text": "According to NEC 210.52, what is the maximum distance from a doorway that you can place the first receptacle in a living room?",
+      "options": [
+        "6 feet",
+        "12 feet",
+        "2 feet",
+        "4 feet"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The '6-foot/12-foot' rule states that no point on a wall can be more than 6 feet from an outlet. Therefore, the first outlet must be within 6 feet of the door opening.",
+      "id": "new_010"
+    },
+    {
+      "text": "What is the primary danger of using a 'cheater plug' (3-prong to 2-prong adapter) without connecting the metal tab to the center screw?",
+      "options": [
+        "The appliance won't work",
+        "The appliance is ungrounded, creating a shock hazard if a fault occurs",
+        "It uses more electricity",
+        "It will melt the outlet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The third prong is the safety ground. If the adapter is not bonded to the grounded outlet box screw, the appliance case cannot trip the breaker during a ground fault, leaving the case electrified.",
+      "id": "new_011"
+    },
+    {
+      "text": "You are installing a ceiling fan. Why must you use a box marked 'Acceptable for Fan Support'?",
+      "options": [
+        "Standard boxes are too small",
+        "Standard device boxes are not rated for the dynamic vibration and weight of a motor",
+        "Fan boxes are fireproof",
+        "Fan boxes have more wires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ceiling fans vibrate and are heavy. Standard light fixture boxes (8-32 screws) can fail, causing the fan to fall. Fan boxes use heavier 10-32 screws and reinforced mounting.",
+      "id": "new_012"
+    },
+    {
+      "text": "When using a tick tracer (non-contact voltage tester), why should you test it on a known live source first?",
+      "options": [
+        "To warm it up",
+        "To verify the batteries are good and the tester is functioning",
+        "To calibrate the voltage",
+        "To clean the tip"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the batteries are dead, the tester will not beep, leading you to falsely believe a live wire is dead. Always Test-Before-Touch.",
+      "id": "new_013"
+    },
+    {
+      "text": "Which electrical component is designed to store a charge and opposes changes in voltage?",
+      "options": [
+        "Resistor",
+        "Inductor",
+        "Capacitor",
+        "Diode"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Capacitors store energy in an electric field. In AC motors, start capacitors provide the phase shift needed to get the motor spinning.",
+      "id": "new_014"
+    },
+    {
+      "text": "You are wiring a 4-wire dryer plug (14-30R). You have Black, Red, White, and Green wires. Where does the White wire go?",
+      "options": [
+        "The L-shaped slot",
+        "The round/U-shaped slot",
+        "X or Y terminal",
+        "The neutral terminal (usually marked silver or white)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "In a 4-wire setup, White is Neutral, Green is Ground (U-shaped), and Black/Red are Hots (X/Y). It separates the neutral current from the safety ground frame.",
+      "id": "new_015"
+    },
+    {
+      "text": "What is the maximum number of degrees of bends allowed in a conduit run between pull points?",
+      "options": [
+        "180 degrees",
+        "270 degrees",
+        "360 degrees",
+        "450 degrees"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The NEC limits bends to 360 degrees (e.g., four 90s) between pull boxes. More bends create too much friction, making it impossible to pull wire without damaging the insulation.",
+      "id": "new_016"
+    },
+    {
+      "text": "You are installing an outdoor receptacle. It has a GFCI, but what kind of cover is required if the receptacle is exposed to weather while something is plugged in (e.g., holiday lights)?",
+      "options": [
+        "Flat cover",
+        "While-In-Use (Bubble) Cover",
+        "Metal plate",
+        "Taped over"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC requires an 'Extra Duty' While-In-Use cover (bubble cover) for outdoor outlets in wet locations so the lid can close even with a cord plugged in.",
+      "id": "new_017"
+    },
+    {
+      "text": "What does the rating 'THHN' stand for regarding wire insulation?",
+      "options": [
+        "Thermoplastic High Heat Nylon",
+        "Total Heat High Number",
+        "Tested High Heat Neutral",
+        "Thick Heavy Hard Nylon"
+      ],
+      "correctIndex": 0,
+      "reasoning": "THHN is the most common building wire. It stands for Thermoplastic High Heat-resistant Nylon-coated.",
+      "id": "new_018"
+    },
+    {
+      "text": "You are installing a Ground Rod. What is the minimum length required by NEC for a rod electrode?",
+      "options": [
+        "4 feet",
+        "6 feet",
+        "8 feet",
+        "10 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Ground rods must be at least 8 feet long to reach moist earth and provide an effective path to ground.",
+      "id": "new_019"
+    },
+    {
+      "text": "If a single ground rod has a resistance higher than 25 Ohms, what does the NEC require you to do?",
+      "options": [
+        "Pour water on it",
+        "Drive a second rod and bond them together",
+        "Ignore it",
+        "Use a bigger wire"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC 250.53 requires a single rod to be augmented by an additional electrode if the resistance is >25 Ohms. Standard practice is to simply drive two rods 6 feet apart to satisfy code without testing.",
+      "id": "new_020"
+    },
+    {
+      "text": "What is the purpose of an 'offset' bend in conduit?",
+      "options": [
+        "To look fancy",
+        "To bring the conduit axis in line with a knockout in a box",
+        "To turn a corner",
+        "To drain water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An offset (two equal opposite bends) shifts the pipe's path to clear an obstacle or align with a box knockout while continuing in the same direction.",
+      "id": "new_021"
+    },
+    {
+      "text": "You are wiring a photovoltaic (Solar) system. The DC wires are colored Red and Black. Which is typically Positive?",
+      "options": [
+        "Black",
+        "Red",
+        "Both",
+        "Neither"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In DC systems (like automotive or solar), Red is conventionally Positive (+) and Black is Negative (-). This differs from AC where Black is Hot.",
+      "id": "new_022"
+    },
+    {
+      "text": "What is 'Phantom Voltage' (Ghost Voltage)?",
+      "options": [
+        "A voltage reading caused by induction from nearby energized wires on a disconnected wire",
+        "A scary noise",
+        "Voltage from a battery",
+        "Static electricity"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Digital multimeters have high impedance. They can pick up induced voltage on a dead wire that runs parallel to a live wire. Using a low-impedance meter (Wiggy) eliminates this.",
+      "id": "new_023"
+    },
+    {
+      "text": "Which class of fire extinguisher should be used on an electrical fire?",
+      "options": [
+        "Class A (Water)",
+        "Class C (Non-conductive)",
+        "Class K (Kitchen)",
+        "Sand"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class C extinguishers use non-conductive agents (like CO2 or dry chemical). Never use water (Class A) on an electrical fire as it conducts electricity and can shock the user.",
+      "id": "new_024"
+    },
+    {
+      "text": "You are connecting a motor. The nameplate reads 'FLA: 10A'. What does FLA stand for?",
+      "options": [
+        "Full Load Amps",
+        "Fast Line Amps",
+        "Frequency Load Area",
+        "Fuse Limit Amps"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Full Load Amps indicates the current the motor draws when producing its rated horsepower. Conductors and thermal overloads are sized based on this number.",
+      "id": "new_025"
+    },
+    {
+      "text": "What is a 'Ufer' ground?",
+      "options": [
+        "A rod driven in the ground",
+        "A concrete-encased electrode (rebar in the footer)",
+        "A water pipe ground",
+        "A gas pipe ground"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Named after engineer Herbert Ufer, this uses the steel reinforcing bars (rebar) inside the concrete foundation as a highly effective grounding electrode.",
+      "id": "new_026"
+    },
+    {
+      "text": "When wiring a plug, the brass screw is for the __ wire, and the silver screw is for the __ wire.",
+      "options": [
+        "Hot; Neutral",
+        "Neutral; Hot",
+        "Ground; Hot",
+        "Hot; Ground"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Mnemonic: 'Black to Brass' (Hot) and 'White to Light/Silver' (Neutral). Green goes to the green hex screw.",
+      "id": "new_027"
+    },
+    {
+      "text": "Which article of the NEC covers the installation of Solar Photovoltaic (PV) systems?",
+      "options": [
+        "Article 690",
+        "Article 250",
+        "Article 430",
+        "Article 100"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Article 690 is the dedicated section for Solar PV systems, covering inverters, arrays, and disconnects.",
+      "id": "new_028"
+    },
+    {
+      "text": "You are installing track lighting. What is the main concern with cutting the track to length?",
+      "options": [
+        "It is hard to cut",
+        "You must deburr the cut ends and ensure bus bars don't short to the housing",
+        "The track will leak electricity",
+        "The light won't fit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cutting track often bends the internal copper bus bars. If they touch the aluminum housing or each other, it creates a dead short. You must clean and inspect the cut ends carefully.",
+      "id": "new_029"
+    },
+    {
+      "text": "What is the minimum working space width required in front of a panelboard (up to 600V)?",
+      "options": [
+        "24 inches",
+        "30 inches",
+        "36 inches",
+        "48 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC 110.26 requires a working space width of 30 inches (or the width of the equipment, whichever is greater) to ensure safe access for electricians.",
+      "id": "new_030"
+    },
+    {
+      "text": "What is the minimum clear depth (working space) in front of a 120/240V residential panel?",
+      "options": [
+        "24 inches",
+        "30 inches",
+        "36 inches",
+        "3 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "For 151-600 Volts (which includes 240V to ground potential in some interpretations, but standard residential 240 is often categorized under Condition 1), 36 inches (3 feet) is the standard required clearance depth.",
+      "id": "new_031"
+    },
+    {
+      "text": "Can you use a gas pipe as a grounding electrode?",
+      "options": [
+        "Yes, it is metal",
+        "No, it is strictly prohibited",
+        "Only if it is iron",
+        "Only for stoves"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEC 250.52(B) strictly prohibits using metal underground gas piping systems as grounding electrodes due to the risk of explosion/fire.",
+      "id": "new_032"
+    },
+    {
+      "text": "You are wiring a hot tub. Where must the emergency maintenance disconnect be located?",
+      "options": [
+        "Inside the house",
+        "Within sight, at least 5 feet away but not more than 50 feet away",
+        "Under the tub skirt",
+        "On the roof"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The disconnect must be within sight so service personnel can see it, but at least 5 feet away so a person in the water cannot reach up and touch the switch.",
+      "id": "new_033"
+    },
+    {
+      "text": "What is the voltage to ground of a 'Hot' wire in a standard 120V system?",
+      "options": [
+        "0V",
+        "60V",
+        "120V",
+        "240V"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A hot wire carries the full system potential relative to the earth/neutral. In a standard US outlet, this is 120 Volts.",
+      "id": "new_034"
+    },
+    {
+      "text": "What is 'Induction' in the context of AC power?",
+      "options": [
+        "Conducting heat",
+        "The generation of electromotive force (voltage) across a conductor exposed to a changing magnetic field",
+        "A type of insulation",
+        "A hiring process"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Induction is the principle behind transformers, motors, and generators. Alternating current creates a magnetic field that 'induces' current in nearby conductors.",
+      "id": "new_035"
+    },
+    {
+      "text": "You are installing a 'Service Entrance Cable' (SER). It has 4 conductors: Black, Red, White, and Bare. What is the Bare wire for?",
+      "options": [
+        "Extra Neutral",
+        "Equipment Ground",
+        "Communications",
+        "Support strength"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In modern 4-wire service cables, the bare (or green) wire is the Equipment Grounding Conductor, separate from the insulated White Neutral.",
+      "id": "new_036"
+    },
+    {
+      "text": "Which device protects a motor from overheating due to mechanical overload (e.g., a jammed pump)?",
+      "options": [
+        "Fuse",
+        "Circuit Breaker",
+        "Thermal Overload Relay (Heater)",
+        "Disconnect Switch"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fuses/breakers protect against short circuits. Thermal overloads track the heat accumulation in the motor windings over time and trip if the motor works too hard for too long.",
+      "id": "new_037"
+    },
+    {
+      "text": "You need to measure current on a live circuit without disconnecting wires. Which tool do you use?",
+      "options": [
+        "Inline Ammeter",
+        "Clamp-on Ammeter",
+        "Voltmeter",
+        "Ohmmeter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Clamp-on meter uses the magnetic field around the wire to measure amperage non-intrusively. An inline meter would require breaking the circuit.",
+      "id": "new_038"
+    },
+    {
+      "text": "What is the maximum number of #14 wires allowed under a single standard wire staple?",
+      "options": [
+        "1 flat cable",
+        "2 flat cables",
+        "5 flat cables",
+        "As many as fit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard staples are rated for two 2-wire or 3-wire NM cables. Stacking more than two can damage the cables (crushing) and cause heating issues (derating).",
+      "id": "new_039"
+    },
+    {
+      "text": "Why are ARC-Flash boundaries established?",
+      "options": [
+        "To keep the area clean",
+        "To define the distance at which a person could receive a second-degree burn if an arc flash occurs",
+        "To park trucks",
+        "To store tools"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Arc flash boundaries (NFPA 70E) keep unprotected personnel far enough away that an explosion would not cause survivable burns. Inside the boundary, PPE is required.",
+      "id": "new_040"
+    },
+    {
+      "text": "You connect three 100-Ohm resistors in SERIES. What is the total resistance?",
+      "options": [
+        "33.3 Ohms",
+        "100 Ohms",
+        "300 Ohms",
+        "0 Ohms"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In a Series circuit, resistance adds up. R-total = R1 + R2 + R3. 100 + 100 + 100 = 300 Ohms.",
+      "id": "new_041"
+    },
+    {
+      "text": "You connect two 100-Ohm resistors in PARALLEL. What is the total resistance?",
+      "options": [
+        "200 Ohms",
+        "100 Ohms",
+        "50 Ohms",
+        "500 Ohms"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In parallel, resistance decreases. For two equal resistors, the total is half the value of one. (100 / 2 = 50).",
+      "id": "new_042"
+    },
+    {
+      "text": "What is the purpose of 'derating' wires in a hot attic?",
+      "options": [
+        "To save money",
+        "Because heat increases resistance and reduces the wire's ability to dissipate its own heat",
+        "Because insulation melts",
+        "To make the wire lighter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ampacity is based on thermal limits. If the ambient temperature is high (like 130°F in an attic), the wire cannot shed heat effectively, so you must reduce the allowable amperage (derate).",
+      "id": "new_043"
+    },
+    {
+      "text": "You are installing a receptacle for an electric range. It uses a NEMA 14-50R. What is the amperage rating?",
+      "options": [
+        "14 Amps",
+        "50 Amps",
+        "30 Amps",
+        "20 Amps"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NEMA nomenclature: The first number is the type (14 = 4-wire grounding), the second number is the Amperage (50 = 50A).",
+      "id": "new_044"
+    },
+    {
+      "text": "Which type of conduit is flexible, liquid-tight, and often used for AC whip connections outdoors?",
+      "options": [
+        "LFMC (Liquidtight Flexible Metal Conduit / Sealtite)",
+        "EMT",
+        "RMC",
+        "FMC (Greenfield)"
+      ],
+      "correctIndex": 0,
+      "reasoning": "LFMC (often called Sealtite) has a waterproof outer jacket, making it ideal for connecting vibrating outdoor equipment like A/C compressors.",
+      "id": "new_045"
+    },
+    {
+      "text": "When installing a light fixture weighing more than 50 lbs, what must you do?",
+      "options": [
+        "Use extra screws",
+        "Support the box independently from the building structure or use a box listed for the weight",
+        "Use glue",
+        "Use a plastic box"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard boxes are rated for 50 lbs. Heavier fixtures (chandeliers) require boxes rated for the weight or must be supported by the joist directly, independent of the box.",
+      "id": "new_046"
+    },
+    {
+      "text": "A 'GFCI Breaker' trips. You disconnect the load wire from the breaker, and it still trips instantly when reset. What is the problem?",
+      "options": [
+        "The breaker is defective",
+        "The wire is shorted",
+        "The neutral is touching ground",
+        "The outlet is bad"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the load wires are removed and the breaker still trips, the fault is internal to the breaker itself. It must be replaced.",
+      "id": "new_047"
+    }
+  ]
+}

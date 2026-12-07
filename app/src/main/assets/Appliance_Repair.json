@@ -1,0 +1,608 @@
+{
+    "icon": "settings_remote",
+    "title": "Appliance Repair",
+    "desc": "Washer/Dryer/HVAC",
+    "id": "appliance",
+    "questions": [
+        {
+            "reasoning": "Sediment screens are the first restriction point. If the screen is clogged, water pressure enters the valve but cannot pass through to the tub. A bad pressure switch would likely cause overfilling or no filling at all (electrical), not a slow fill. A drain pump issue would affect the end of the cycle.",
+            "options": [
+                "Clogged sediment screen on the water inlet valve",
+                "Faulty water level pressure switch",
+                "Obstructed drain pump filter",
+                "Worn agitator dogs"
+            ],
+            "text": "A customer reports their washing machine takes over 20 minutes to fill, despite having good household water pressure. What is the most common physical cause?",
+            "correctIndex": 0,
+            "id": "0JlXi1NNDmdI1KquDxXD"
+        },
+        {
+            "reasoning": "Compressor pins are arranged in a triangle: Common (C), Start (S), and Run (R). Identifying these is crucial for testing resistance windings. 'Pos, Neg, Ground' applies to DC circuits. 'High, Low, Med' applies to multi-speed fans.",
+            "options": [
+                "Common, Start, Run",
+                "High, Low, Medium",
+                "Positive, Negative, Ground",
+                "Phase A, Phase B, Neutral"
+            ],
+            "text": "When testing a standard single-phase hermetic compressor, how are the three electrical terminals typically designated?",
+            "correctIndex": 0,
+            "id": "0Qz2s22SMcRbmt6FtSJM"
+        },
+        {
+            "reasoning": "Gas dryers require 120V AC to power the motor, timer, and igniter coils, while using gas (Natural or LP) as the heat source. They do not require 240V like electric dryers. Batteries are only for spark ignition in some tankless heaters, not dryers.",
+            "options": [
+                "120V AC electricity and a Gas supply",
+                "240V AC electricity only",
+                "Gas supply only (no electricity required)",
+                "12V DC Battery and Gas"
+            ],
+            "text": "What are the utility requirements to install and operate a standard residential gas dryer?",
+            "correctIndex": 0,
+            "id": "1EUobHN0PaJMUkIusWWD"
+        },
+        {
+            "reasoning": "A continuity test checks for a complete electrical path. A broken heating element implies a physical break in the wire (open circuit), resulting in infinite resistance (no continuity). A pressure test is for plumbing/sealed systems.",
+            "options": [
+                "Continuity test (Resistance)",
+                "Voltage drop test",
+                "Pressure test",
+                "Capacitance test"
+            ],
+            "text": "An electric dryer drum spins but produces no heat. You suspect a break in the heating element coil. Which multimeter test confirms this?",
+            "correctIndex": 0,
+            "id": "1ywLZnuWLCmbrLTdV4WV"
+        },
+        {
+            "reasoning": "Most disposals have a hex socket on the bottom of the motor housing. Manually cranking this creates enough torque to break a mechanical jam safely. Using a hand inside is a major safety violation. Chemicals like bleach won't clear hard jams.",
+            "options": [
+                "Reach inside the drain to pull the object out",
+                "Insert a hex key into the bottom flywheel socket and crank",
+                "Pour industrial drain cleaner into the sink",
+                "Pulse the power switch rapidly to force it"
+            ],
+            "text": "A garbage disposal hums but does not rotate. What is the safest and most effective first step to clear the jam?",
+            "correctIndex": 1,
+            "id": "2j4EewrCI4ZH5Xidib4b"
+        },
+        {
+            "reasoning": "The Hall Effect sensor monitors the rotor's speed and position, sending feedback to the control board to manage motor torque and RPM. It does not measure temperature, weight, or water turbidity.",
+            "options": [
+                "Measures motor speed and rotor position",
+                "Detects water temperature changes",
+                "Weighs the clothing load",
+                "Senses water turbidity (clarity)"
+            ],
+            "text": "On a direct-drive front load washer, what is the primary function of the Hall Effect sensor located on the stator?",
+            "correctIndex": 0,
+            "id": "4bTQ1Dhs9n5omin8EWaK"
+        },
+        {
+            "reasoning": "Ohms represent resistance. When a component like a thermal fuse blows, the path is broken, and resistance becomes infinite (Open Line). Voltage measures potential difference; Amperage measures current flow.",
+            "options": [
+                "Voltage",
+                "Resistance",
+                "Power",
+                "Amperage"
+            ],
+            "text": "You are testing a thermal fuse. Your multimeter selector is set to the Omega (Ω) symbol. What electrical property are you measuring?",
+            "correctIndex": 1,
+            "id": "5Ko8yBGEVAJKUvoeKMBC"
+        },
+        {
+            "reasoning": "ECM stands for Electronically Commutated Motor. These are variable-speed DC motors that use a control module to adjust torque and speed for efficiency. They differ from standard PSC (Permanent Split Capacitor) motors which run at fixed speeds.",
+            "options": [
+                "Electronically Commutated Motor",
+                "Electric Coolant Module",
+                "Energy Control Main",
+                "External Capacitor Motor"
+            ],
+            "text": "Modern HVAC systems and variable speed washers often use an 'ECM' Motor. What does this acronym stand for?",
+            "correctIndex": 0,
+            "id": "5LEcHKrTJ04lICxS2m6k"
+        },
+        {
+            "reasoning": "A start capacitor stores a high-voltage electrical charge to create a phase shift, providing the torque necessary to start a motor. Once the motor reaches speed, the capacitor drops out of the circuit. It does not store data or heat.",
+            "options": [
+                "Water pressure",
+                "Electrical charge (for starting torque)",
+                "Thermal energy",
+                "Diagnostic error codes"
+            ],
+            "text": "What does a start capacitor store to assist a compressor or motor during startup?",
+            "correctIndex": 1,
+            "id": "8OIXJwZCJFroH7x9HqTD"
+        },
+        {
+            "reasoning": "The bail arm lifts as ice fills the bin. When the bin is full, the arm stays in the raised position, mechanically (or electronically via switch) signaling the ice maker to stop production to prevent overflow.",
+            "options": [
+                "Signals the maker to stop production when the bin is full",
+                "Pushes the ice out of the mold",
+                "Crushes the ice for the dispenser",
+                "Regulates the freezer temperature"
+            ],
+            "text": "What is the function of the metal bail arm on a standard mechanical ice maker?",
+            "correctIndex": 0,
+            "id": "9MC52zzU5CY72wf5HnYC"
+        },
+        {
+            "reasoning": "A solenoid is an electromechanical device. When the control board applies voltage (electricity), the magnetic coil lifts a plunger, allowing water to flow. It converts electrical energy into mechanical linear motion.",
+            "options": [
+                "Airflow",
+                "Water flow via electrical actuation",
+                "Gas pressure via manual valve",
+                "Refrigerant expansion"
+            ],
+            "text": "In a washing machine or dishwasher, a solenoid valve is responsible for controlling what?",
+            "correctIndex": 1,
+            "id": "B8EjvN1YamuUyESD9XHW"
+        },
+        {
+            "reasoning": "If a washer won't drain, the pump or the path to the pump is the first suspect. Coin traps often catch debris (coins, socks) protecting the pump but blocking flow. A lid switch usually stops the spin/agitate, not the pump logic. Belts drive the tub, not the water flow directly.",
+            "options": [
+                "Lid switch assembly",
+                "Drain pump and coin trap/filter",
+                "Inlet water hoses",
+                "Drive belt"
+            ],
+            "text": "A front-load washer completes the wash cycle but is full of water and displays a 'No Drain' error. What is the first component you should inspect?",
+            "correctIndex": 1,
+            "id": "B8ieQ4JYJdciU7RYIVwT"
+        },
+        {
+            "reasoning": "Bypassing a lid switch is strictly for diagnostic purposes (to observe mechanical operation with the lid open). Leaving it bypassed is a severe safety hazard as it allows the tub to spin at high RPM with the lid accessible, posing a risk of injury to the customer.",
+            "options": [
+                "A permanent repair solution",
+                "For testing/diagnostics only",
+                "A recommended safety upgrade",
+                "Required for high-efficiency cycles"
+            ],
+            "text": "You encounter a broken lid switch. You use a jumper wire to bypass it. This bypass is intended for:",
+            "correctIndex": 1,
+            "id": "FZ1BBN72owqO4su7rcyL"
+        },
+        {
+            "reasoning": "During the defrost cycle, ice melts off the coils. If the drain tube is frozen or clogged, that water has nowhere to go and will overflow the drain trough, pooling on the floor of the freezer or leaking into the fresh food compartment.",
+            "options": [
+                "Sheet of ice on the freezer floor or water leaking underneath",
+                "Ice maker stops producing ice",
+                "Loud fan noise from the evaporator",
+                "Freezer runs too cold (-20F)"
+            ],
+            "text": "Which symptom most strongly indicates a frozen or clogged defrost drain tube in a refrigerator?",
+            "correctIndex": 0,
+            "id": "GB9hwlJ4hQ5p5kdUVXZS"
+        },
+        {
+            "reasoning": "The bi-metal thermostat (or termination switch) opens the circuit to the defrost heater once the evaporator coils reach a certain temperature (usually around 45-50°F), preventing the freezer from overheating/melting plastic components once the ice is gone.",
+            "options": [
+                "It controls the fresh food damper",
+                "It terminates power to the defrost heater when ice is melted",
+                "It creates the heat to melt the ice",
+                "It acts as a fuse that must be replaced if tripped"
+            ],
+            "text": "What is the role of the bi-metal thermostat (defrost termination switch) clipped to the evaporator coil?",
+            "correctIndex": 1,
+            "id": "Gd7GxgVOyYfPr6mRoSDn"
+        },
+        {
+            "reasoning": "A thermocouple generates a small millivolt charge when heated by the pilot flame. This charge holds the gas safety valve open. If the pilot goes out, the thermocouple cools, voltage drops, and the valve snaps shut to prevent gas leaks.",
+            "options": [
+                "Detects water leaks in the pan",
+                "Detects pilot flame presence to keep the gas valve open",
+                "Detects carbon monoxide levels",
+                "Detects airflow in the flue"
+            ],
+            "text": "On older gas water heaters or furnaces with a standing pilot, what safety function does the thermocouple perform?",
+            "correctIndex": 1,
+            "id": "GjMeZ6XNvbdnqUgTx6gk"
+        },
+        {
+            "reasoning": "Most modern oven temperature sensors are RTDs (Resistance Temperature Detectors). The standard spec is approximately 1080 to 1100 ohms at room temperature (70°F). A reading of 0 indicates a short; infinite indicates a break.",
+            "options": [
+                "50 ohms",
+                "1000 to 1100 ohms",
+                "0 ohms (Continuity)",
+                "Infinite (Open Loop)"
+            ],
+            "text": "You are testing a standard RTD oven temperature sensor at room temperature. What resistance reading indicates the sensor is likely good?",
+            "correctIndex": 1,
+            "id": "HCBwXDiuchzTadWkKegW"
+        },
+        {
+            "reasoning": "If the evaporator fan is running, the control board is calling for cooling. If the compressor isn't running (and the fridge is warm), the failure is likely the compressor itself or its start relay/capacitor. A bad bulb or door seal wouldn't cause a total loss of cooling while fans run.",
+            "options": [
+                "Burned out interior light bulb",
+                "Failed Start Relay or Compressor",
+                "Torn door gasket",
+                "Unit is not level"
+            ],
+            "text": "A refrigerator is warm. You observe the evaporator fan inside the freezer is running, but you hear a clicking sound from the back and the compressor is silent. What is the suspect component?",
+            "correctIndex": 1,
+            "id": "HY8ss3scwsifdbmKEbGO"
+        },
+        {
+            "reasoning": "Rhythmic thumping or squeaking usually correlates with the rotation of the drum. Worn support rollers or a seized idler pulley are the most common mechanical causes. A belt usually snaps (no spin). A timer is electrical.",
+            "options": [
+                "Broken Drive Belt",
+                "Worn Drum Support Rollers or Idler Pulley",
+                "Defective Drive Motor",
+                "Faulty Timer Contact"
+            ],
+            "text": "A customer complains of a rhythmic 'thump-thump' or high-pitched squeak coming from their dryer while it spins. What is the most likely mechanical failure?",
+            "correctIndex": 1,
+            "id": "KcohnjlFuSSXYTNammlt"
+        },
+        {
+            "reasoning": "Flame sensors use flame rectification (microamps). Scratches from sandpaper create valleys that trap silica/carbon, causing the sensor to fail again quickly. Steel wool leaves conductive residue. A dollar bill or light Scotch-Brite pad removes carbon without damaging the metal rod.",
+            "options": [
+                "Use a dollar bill or fine steel wool (0000 grade)",
+                "Use coarse sandpaper (60 grit)",
+                "Use a wire brush",
+                "Apply a coat of dielectric grease"
+            ],
+            "text": "A gas furnace lights but shuts off after 3 seconds. The flame sensor is dirty. How should you clean it to ensure longevity?",
+            "correctIndex": 0,
+            "id": "OyKBYhxRpT9kMNjHgYCD"
+        },
+        {
+            "reasoning": "A magnetron should read low resistance across its terminals (filament), but MUST read infinite (Open Line) from either terminal to the metal casing (ground). If there is continuity to the case, the magnetron has shorted internally.",
+            "options": [
+                "Check for continuity from the terminals to the metal case (Ground)",
+                "Check for voltage output while running",
+                "Check for continuity between the two filament terminals",
+                "Check for physical cracks in the magnets"
+            ],
+            "text": "When bench testing a microwave magnetron for a short, which multimeter test is critical?",
+            "correctIndex": 0,
+            "id": "Oz0KFEd2NmLHTz375got"
+        },
+        {
+            "reasoning": "The magnetron is the high-voltage vacuum tube that generates the microwave frequencies required to heat food. It is the heart of the microwave oven. Washers, dryers, and fridges do not use magnetrons.",
+            "options": [
+                "Washing Machine",
+                "Electric Dryer",
+                "Microwave Oven",
+                "Refrigerator"
+            ],
+            "text": "In which appliance would you find a Magnetron?",
+            "correctIndex": 2,
+            "id": "Pwl2LdKIwUcRGdRgZd7v"
+        },
+        {
+            "reasoning": "If a washer 'walks' or vibrates excessively, it is almost always because the leveling legs are not firmly in contact with the floor, or the lock nuts aren't tightened. While bad suspension rods cause shaking, 'walking' across the room implies uneven footing.",
+            "options": [
+                "Leveling legs are uneven or lock nuts are loose",
+                "The timer is advancing too fast",
+                "The water inlet hoses are reversed",
+                "The water temperature is too cold"
+            ],
+            "text": "A customer complains their washing machine 'walks' across the laundry room floor during the spin cycle. What is the first thing you should check?",
+            "correctIndex": 0,
+            "id": "Ub6NiVbl336GkFrK0IWU"
+        },
+        {
+            "reasoning": "Frost looks like snow. Ice looks like a solid block. Frost builds up when warm, humid air enters the freezer and condenses immediately. This points to an air leak, usually a bad door seal or a door left ajar. Low freon usually causes a specific frost pattern on the *coils*, not general frost on food.",
+            "options": [
+                "Thermostat set too cold",
+                "Air leak due to a bad door gasket",
+                "Compressor failure",
+                "Low refrigerant charge"
+            ],
+            "text": "You see a heavy buildup of 'snowy' frost on the food packages and freezer walls (not just the coils). What does this indicate?",
+            "correctIndex": 1,
+            "id": "VZ5qhY1vum2SE7Hvywb6"
+        },
+        {
+            "reasoning": "The overfill float switch is a safety device. If it gets stuck in the 'up' (full) position due to gunk or debris, the control board thinks the tub is already full of water and will not energize the water inlet valve.",
+            "options": [
+                "The overfill float switch is stuck in the 'UP' position",
+                "The door latch is in the 'closed' position",
+                "The circulation motor is seized",
+                "The spray arms are clogged"
+            ],
+            "text": "A dishwasher starts the cycle and drains, but refuses to fill with water. You hear a hum. What common mechanical issue causes this?",
+            "correctIndex": 0,
+            "id": "WSGVVn4wk0hbz4eCyWpo"
+        },
+        {
+            "reasoning": "Condenser coils dissipate heat removed from the fridge. If they are blanketed in dust, they cannot shed heat. The compressor must run longer and hotter to compensate, eventually leading to cooling failure or compressor burnout.",
+            "options": [
+                "Improved cooling efficiency",
+                "Compressor overheating and poor cooling performance",
+                "Excessive ice production in the freezer",
+                "Quieter operation due to sound dampening"
+            ],
+            "text": "What is the consequence of leaving refrigerator condenser coils covered in heavy dust/pet hair?",
+            "correctIndex": 1,
+            "id": "XN9ayH36Xy0WYJ2y7h3L"
+        },
+        {
+            "reasoning": "The high limit thermostat is a safety backup. If the cycling thermostat fails (stuck closed) or airflow is restricted, the temperature rises dangerously. The high limit cuts power to the heater to prevent a fire. It does not cycle heat during normal operation.",
+            "options": [
+                "It cycles the heater on and off to maintain drying temp",
+                "It acts as a safety cutoff if the dryer overheats",
+                "It controls the timer motor speed",
+                "It regulates the drum rotation speed"
+            ],
+            "text": "What is the specific purpose of the 'High Limit' thermostat in a dryer?",
+            "correctIndex": 1,
+            "id": "Zq2YvqrqGcL5B8DAxFzr"
+        },
+        {
+            "reasoning": "High voltage capacitors can retain a lethal charge (2000V+) even after power is removed. You must bridge the terminals (using a resistor or insulated screwdriver) to bleed this charge to ground before touching any components.",
+            "options": [
+                "It is safe immediately after unplugging the unit",
+                "You must discharge it by bridging the terminals with an insulated tool",
+                "You should touch the terminals to check for heat",
+                "Wash it with water to cool it down"
+            ],
+            "text": "Before servicing a microwave's high-voltage section, why must you discharge the capacitor?",
+            "correctIndex": 1,
+            "id": "ZyMgBNiKBHo8k0mQb9ay"
+        },
+        {
+            "reasoning": "The motor coupling connects the motor to the transmission. It has plastic and rubber components designed to shear/break if the washer is overloaded or the transmission seizes, sacrificing the cheap coupling to save the expensive motor.",
+            "options": [
+                "Motor Coupling",
+                "Drive Belt",
+                "Idler Pulley",
+                "Agitator Cam"
+            ],
+            "text": "On a direct-drive top load washer, which component is designed to break sacrificially if the transmission locks up?",
+            "correctIndex": 0,
+            "id": "bXvrdDfd33BRHq2kMwZD"
+        },
+        {
+            "reasoning": "If a heavy object (like a turkey) is placed on an open oven door, the leverage can tip the entire range forward, spilling hot liquids. The anti-tip bracket secures the back legs to the floor or wall to prevent this.",
+            "options": [
+                "Prevents the range from tipping forward when the door is weighted",
+                "Supports the weight of the oven racks",
+                "Locks the oven door during self-clean",
+                "Acts as a handle for moving the unit"
+            ],
+            "text": "Why is an Anti-Tip bracket legally required for all residential freestanding ranges?",
+            "correctIndex": 0,
+            "id": "cbRCI9udazJkdaeu58vo"
+        },
+        {
+            "reasoning": "A convection fan circulates the heated air inside the oven cavity. This eliminates hot/cold spots, allowing for even cooking and often reducing the required cooking time or temperature.",
+            "options": [
+                "Circulates heated air for even cooking",
+                "Cools the electronics after cooking",
+                "Vents smoke to the outside",
+                "Cleans the oven glass"
+            ],
+            "text": "What is the primary benefit of the convection fan inside an oven?",
+            "correctIndex": 0,
+            "id": "cnE5xNHGOELytly9Is48"
+        },
+        {
+            "reasoning": "Gas oven safety valves are wired in series with the igniter. As the igniter heats up, its resistance drops and current flow increases. The valve only opens when the current (amperage) reaches a specific threshold (usually 3.2-3.6 amps). A weak igniter gets hot but doesn't draw enough amps to open the valve.",
+            "options": [
+                "A bad gas valve solenoid",
+                "A weak igniter not drawing enough amperage",
+                "Incorrect gas pressure",
+                "A faulty temperature sensor"
+            ],
+            "text": "A gas oven igniter glows orange for 60 seconds but the gas valve never opens to light the burner. What is the most likely cause?",
+            "correctIndex": 1,
+            "id": "fYdp1TkdKGPtVUdtJz5c"
+        },
+        {
+            "reasoning": "The boot spring (clamp) applies tension to the perimeter of the rubber door gasket (boot), creating a watertight seal against the front panel and the tub. Without it, the boot would slip off and leak massive amounts of water.",
+            "options": [
+                "Secures the rubber gasket (boot) to the tub/panel",
+                "Spring-loads the door hinge",
+                "Locks the door during the spin cycle",
+                "Filters lint from the water"
+            ],
+            "text": "What is the purpose of the metal wire clamp/spring found on the front of a front-load washer door seal?",
+            "correctIndex": 0,
+            "id": "fzkEisfvqONGTYOmdn3e"
+        },
+        {
+            "reasoning": "The waveguide cover (often made of Mica) is 'transparent' to microwaves but prevents fats, steam, and food particles from entering the waveguide. If food gets on it and carbonizes, it will arc/spark, damaging the magnetron.",
+            "options": [
+                "The Mica waveguide cover",
+                "The door glass",
+                "The control panel membrane",
+                "The interior light lens"
+            ],
+            "text": "You see arcing and sparks inside a microwave on the right wall. Which component is likely covered in food splatter and carbonized?",
+            "correctIndex": 0,
+            "id": "h2gl6SYz6xglVVXWT0mu"
+        },
+        {
+            "reasoning": "HE stands for High Efficiency. These detergents are formulated to produce very low suds. Modern washers use very little water; regular detergent creates too many suds, confusing the pressure sensor and causing 'Suds Lock' errors.",
+            "options": [
+                "Heavy Energy",
+                "High Efficiency",
+                "Hot Electric",
+                "Hard Enamel"
+            ],
+            "text": "Modern front-load washers require 'HE' detergent. What does HE stand for?",
+            "correctIndex": 1,
+            "id": "h40c5Zx8XQgZ53GnRHfK"
+        },
+        {
+            "reasoning": "In a dryer, the belt goes around the drum, the motor pulley, and the idler pulley (tensioner). The tensioner is spring-loaded to keep the belt tight against the motor pulley for traction.",
+            "options": [
+                "Microwave Turntable",
+                "Dryer Drum Drive",
+                "Oven Rack Rails",
+                "Refrigerator Compressor"
+            ],
+            "text": "In which system would you find a spring-loaded idler pulley used as a belt tensioner?",
+            "correctIndex": 1,
+            "id": "hhACF2vjT9kYeId3m8TE"
+        },
+        {
+            "reasoning": "Front loaders seal tightly. Water gets trapped in the folds of the rubber gasket. If not dried out or cleaned, mold and mildew grow, causing a 'locker room' smell. Motors or clothes are rarely the source of the mechanical smell.",
+            "options": [
+                "Mold/Mildew growth in the rubber door gasket",
+                "Burning motor windings",
+                "Fabric softener residue on the clothes",
+                "Stagnant water in the supply hoses"
+            ],
+            "text": "A customer complains of a foul 'mildew' odor coming from their front-load washer. What is the most common source?",
+            "correctIndex": 0,
+            "id": "i4KtE4vNu7BLtE17hIEX"
+        },
+        {
+            "reasoning": "If non-HE soap or too much soap is used, excessive suds fill the gap between the inner and outer tub. This creates fluid friction (drag) that prevents the basket from spinning up to speed, often triggering an error code.",
+            "options": [
+                "Excessive suds creating friction drag on the spin basket",
+                "A locked door latch mechanism",
+                "Clothes trapped between the door and seal",
+                "The belt slipping on the pulley"
+            ],
+            "text": "What is 'Suds Lock' in a washing machine?",
+            "correctIndex": 0,
+            "id": "iNiKbqbS0Gz694jjrciA"
+        },
+        {
+            "reasoning": "The agitator is a two-part system. The bottom oscillates, but the top should only ratchet one way to push clothes down. If the plastic 'dogs' (cams) inside are worn smooth, the top part won't move, and clothes will float on top without cycling properly.",
+            "options": [
+                "The transmission gearcase is stripped",
+                "The agitator directional cogs ('dogs') are worn out",
+                "The water level is too low",
+                "The lid switch is intermittent"
+            ],
+            "text": "Top load washer: The bottom of the agitator moves back and forth, but the top part does not rotate to pull clothes down. What is the failed part?",
+            "correctIndex": 1,
+            "id": "kpoEmaPqMjHCwMu9AYqp"
+        },
+        {
+            "reasoning": "UL or UE typically stands for Unbalanced Load. The washer senses the tub banging or wobbling excessively and stops the spin to prevent damage. It will often try to refill with water to redistribute the clothes.",
+            "options": [
+                "Unbalanced Load",
+                "Unlock Door",
+                "Upload Firmware",
+                "Under Level"
+            ],
+            "text": "A washing machine displays the error code 'UL' or 'UE' and stops spinning. What does this code indicate?",
+            "correctIndex": 0,
+            "id": "m9ijyUUpDqO8oJ30kjSM"
+        },
+        {
+            "reasoning": "A healthy sealed system should have a light, even frost pattern across the *entire* evaporator coil. If frost is only on the input side (where the capillary tube enters), the system is 'starved'—meaning there isn't enough refrigerant to fill the whole evaporator.",
+            "options": [
+                "Low refrigerant charge (Leak) or restriction",
+                "Failed evaporator fan motor",
+                "Defrost timer stuck in run",
+                "Leaking door gasket"
+            ],
+            "text": "You remove the freezer panel and see frost covering only the first 2 inches of the evaporator coil. The rest is bare aluminum. What is the diagnosis?",
+            "correctIndex": 0,
+            "id": "pGNeIuBNffs1RAqp3lOc"
+        },
+        {
+            "reasoning": "Top load washers hang the tub assembly on suspension rods. When the springs or friction pads in these rods wear out, the tub bounces uncontrollably during the spin cycle, banging against the cabinet.",
+            "options": [
+                "Worn suspension rods",
+                "Loose motor mount bolts",
+                "Broken drive belt",
+                "Defective drain pump"
+            ],
+            "text": "A top-load washer bangs violently against the sides of the cabinet during the spin cycle. The machine is level. What parts are likely worn?",
+            "correctIndex": 0,
+            "id": "qWcjVpw4QfWLrva0tiL7"
+        },
+        {
+            "reasoning": "Hidden bake elements are located beneath the metal floor of the oven cavity. This makes cleaning easier (no coil to wipe around) but makes replacement more difficult as you often have to remove the floor panel or access it from the back.",
+            "options": [
+                "Under the floor panel of the oven cavity",
+                "Behind the rear convection cover",
+                "Integrated into the broil element",
+                "Inside the control panel"
+            ],
+            "text": "You open an electric oven and do not see a heating element on the bottom, yet it bakes correctly. Where is the 'Hidden Bake' element located?",
+            "correctIndex": 0,
+            "id": "s02ckSqrYW86xnF5T6uE"
+        },
+        {
+            "reasoning": "As explained in the igniter question: The safety valve requires high amperage to open. A weak igniter glows but has high resistance, resulting in low amperage. It glows, but the gas valve never receives the signal to open.",
+            "options": [
+                "Weak igniter (amperage too low to open valve)",
+                "Bad timer motor",
+                "Faulty door seal",
+                "Tripped house breaker"
+            ],
+            "text": "A gas oven's igniter glows bright orange, but the burner flame never lights. The gas supply is confirmed on. What is the most likely failure?",
+            "correctIndex": 0,
+            "id": "tr2mCTozOw2kAIhv8emB"
+        },
+        {
+            "reasoning": "Thermal fuses blow when temperatures exceed safety limits. In dryers, the #1 cause of overheating is restricted airflow due to a clogged vent or lint trap. The heat can't escape, so it builds up until the fuse pops.",
+            "options": [
+                "Power surges from the grid",
+                "Restricted airflow (Clogged vent/duct)",
+                "Running the dryer empty",
+                "Excessive vibration"
+            ],
+            "text": "You find a blown thermal fuse in an electric dryer. You replace it, but it blows again after one load. What is the underlying cause you missed?",
+            "correctIndex": 1,
+            "id": "v0fo9QBzznEFnSMiPIfj"
+        },
+        {
+            "reasoning": "Transit bolts lock the heavy tub to the chassis to prevent damage during transport. If not removed, the tub cannot float on its suspension. The vibration transfers directly to the frame, causing the machine to jump and shake violently.",
+            "options": [
+                "They lock the tub for shipping and must be removed",
+                "They are permanent structural supports",
+                "They are motor mounts for the direct drive",
+                "They lock the door for safety"
+            ],
+            "text": "A customer just installed a new front-load washer. It shakes violently and walks on the first use. They likely forgot to remove:",
+            "correctIndex": 0,
+            "id": "vfuJmRT0shzk1d97m2Cb"
+        },
+        {
+            "reasoning": "The Venturi effect uses fluid pressure to create suction. In dishwashers (and some pumps), this effect is used to help pump water out of the sump assembly during the drain cycle.",
+            "options": [
+                "Assist in draining water via suction",
+                "Grind food particles into paste",
+                "Protect the pump from overheating",
+                "Measure water temperature"
+            ],
+            "text": "What is the function of the Venturi tube found in some dishwasher drain assemblies?",
+            "correctIndex": 0,
+            "id": "vlZc6B098rVB1I44gpYH"
+        },
+        {
+            "reasoning": "The thermal fuse is designed to sense the temperature of the air leaving the drum. It is almost always located on the blower wheel housing or the exhaust ducting to catch overheating caused by vent restrictions.",
+            "options": [
+                "On the control board",
+                "On the blower housing or exhaust duct",
+                "Inside the door switch",
+                "On the drive motor pulley"
+            ],
+            "text": "Where is the thermal fuse physically located on most residential dryers?",
+            "correctIndex": 1,
+            "id": "vyDO4DlH8j49uUDxu2HR"
+        },
+        {
+            "reasoning": "A solid-state start relay (PTC) can be shaken. If it rattles, it means the ceramic disc inside has shattered. This is a definitive confirmation that the relay is bad. A good relay should be solid and silent.",
+            "options": [
+                "If it rattles, the internal ceramic disc is broken (Bad)",
+                "It should rattle to indicate the contacts are loose (Good)",
+                "Rattling means it is fully charged",
+                "Rattling indicates it needs oil"
+            ],
+            "text": "You remove a PTC start relay from a refrigerator compressor and shake it next to your ear. What does a rattling sound indicate?",
+            "correctIndex": 0,
+            "id": "wE425NPt1hduUR7sqZeC"
+        },
+        {
+            "reasoning": "Mechanical defrost timers have a dial you can turn with a screwdriver. If you turn it and the fridge kicks out of cooling mode and into defrost (heater turns on), but never advances *out* of defrost on its own, the timer motor or gears are stripped/stuck.",
+            "options": [
+                "The timer motor or gears are stripped (Stuck)",
+                "The ice maker is broken",
+                "The interior lights are burned out",
+                "The door switch is defective"
+            ],
+            "text": "Diagnostic Scenario: A refrigerator is stuck in the defrost cycle (fans off, compressor off). You manually advance the defrost timer screw and the fridge starts cooling immediately. What is the diagnosis?",
+            "correctIndex": 0,
+            "id": "wbQ5jovyyXIpfr9L5ATF"
+        }
+    ]
+}

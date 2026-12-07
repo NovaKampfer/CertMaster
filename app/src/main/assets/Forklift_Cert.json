@@ -1,0 +1,1088 @@
+{
+  "icon": "forklift",
+  "title": "Forklift Cert",
+  "desc": "OSHA Warehouse Ops",
+  "id": "forklift",
+  "questions": [
+    {
+      "text": "You are preparing to drive a forklift into a semi-trailer. The gap between the dock and the trailer requires a bridge. You see a metal plate with curbs welded to the sides. What is this device, and is it appropriate?",
+      "options": [
+        "It is a Dock Plate, used for hand trucks only",
+        "It is a Dock Board, designed for forklifts",
+        "It is a piece of scrap metal, do not use",
+        "It is a Plywood sheet, safe for light loads"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Dock Board has structural curbs (side edges) and high capacity designed to handle the weight of a forklift. A Dock Plate is flat and generally used only for hand trucks or pallet jacks. ",
+      "id": "0FSgEfJ2epOlshtxU2ZA"
+    },
+    {
+      "text": "You are operating a narrow-aisle truck equipped with a pantograph mechanism that allows the forks to extend into the racking. What type of truck is this?",
+      "options": [
+        "Order Picker",
+        "Counterbalance Truck",
+        "Reach Truck",
+        "Turret Truck"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A Reach Truck uses a scissor-like pantograph mechanism to extend the forks forward, allowing it to place loads into deep racking while the body remains stationary.",
+      "id": "27ZxFWR6U2yod8a3QLW1"
+    },
+    {
+      "text": "You are about to enter a trailer at a loading dock. The driver is sitting in the cab of the truck. What critical safety measure must be verified before you cross the threshold?",
+      "options": [
+        "The driver has honked the horn",
+        "The trailer wheels are chocked or the dock lock is engaged",
+        "The trailer lights are on",
+        "The trailer doors are closed"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To prevent the trailer from rolling away or creeping due to the momentum of the forklift entering, the wheels must be chocked or the trailer must be secured to the building with a dock locking system.",
+      "id": "2DaMHlM6ORCi760y1bXJ"
+    },
+    {
+      "text": "You are stacking palletized loads four tiers high in a warehouse. To ensure maximum stability of the stack, how should the loads be arranged?",
+      "options": [
+        "Heaviest loads on the bottom, lightest on top",
+        "Heaviest loads on top",
+        "Random order",
+        "Smallest loads on the bottom"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Placing the heaviest loads at the bottom lowers the center of gravity of the stack, reducing the risk of the stack collapsing.",
+      "id": "57u1zp6IXYFtP7zk1gDs"
+    },
+    {
+      "text": "You step off your sit-down forklift to adjust a load, leaving the engine running. You notice the forklift brakes automatically engage. What safety feature causes this?",
+      "options": [
+        "The Deadman Seat switch",
+        "The Parking Brake lever",
+        "The Transmission disconnect",
+        "The Hydraulic relief valve"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The 'Deadman' switch (often in the seat) detects when the operator's weight is removed and automatically disengages the transmission or applies the brake to prevent movement.",
+      "id": "5g8S9EVikiPxhCD3ml3F"
+    },
+    {
+      "text": "You need to lift a very long crate. The data plate lists capacity at a 24-inch load center. Your crate has a 48-inch load center. How does this affect the truck's lifting capacity?",
+      "options": [
+        "It increases the capacity",
+        "It has no effect on capacity",
+        "It significantly decreases the capacity",
+        "It doubles the capacity"
+      ],
+      "correctIndex": 2,
+      "reasoning": "As the load center distance increases (load sits further out), the leverage against the forklift increases, drastically reducing the weight it can safely lift without tipping forward.",
+      "id": "6UTEgobfU9qPCwmNam26"
+    },
+    {
+      "text": "You are transporting a pallet across the warehouse floor. To maintain maximum stability, at what height should the forks be positioned?",
+      "options": [
+        "At eye level",
+        "As high as possible",
+        "At the top of the mast",
+        "4 to 6 inches off the ground"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Traveling with the load low (4-6 inches) keeps the center of gravity low and stable. Raising the load while moving creates a severe tip-over hazard.",
+      "id": "972U6N89QjKIYYzzdt5Z"
+    },
+    {
+      "text": "When installing a liquid propane (LPG) tank, you notice a small pin on the tank bracket that fits into a hole on the tank rim. What is the purpose of this alignment pin?",
+      "options": [
+        "Ensures the fuel pickup tube is at the bottom of the tank",
+        "Locks the tank to prevent theft",
+        "It is for decoration",
+        "It acts as a handle"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The pin ensures the tank is oriented correctly so the internal pickup tube sits at the bottom of the liquid fuel, ensuring a steady flow to the engine.",
+      "id": "9EXt3MzGEK0h9Pnye8gw"
+    },
+    {
+      "text": "You are parking your forklift near a railway siding. According to safety regulations, what is the minimum distance you must keep between the parked forklift and the center of the tracks?",
+      "options": [
+        "2 feet",
+        "8 feet",
+        "20 feet",
+        "50 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA regulations require forklifts to be parked at least 8 feet away from the center of railroad tracks to avoid being struck by moving trains or overhang.",
+      "id": "9QKCobAH8bYOsdugfkld"
+    },
+    {
+      "text": "How often must a forklift be inspected for defects such as leaks, tire damage, or brake issues?",
+      "options": [
+        "Weekly",
+        "Monthly",
+        "Daily, or before each shift",
+        "Annually"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OSHA requires powered industrial trucks to be examined at least daily, or before each shift if used around the clock, to ensure safe operation.",
+      "id": "9booR1m3ybJDdnkLN3gO"
+    },
+    {
+      "text": "You attempt to lift a load that is too heavy. You hear a loud hissing noise and the forks will not rise. What is happening?",
+      "options": [
+        "The engine is stalling",
+        "The tires are deflating",
+        "The hydraulic relief valve is bypassing fluid to prevent damage",
+        "The forks are bending"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The hydraulic relief valve is a safety device that opens when pressure exceeds the limit (overload), redirecting fluid back to the tank to prevent cylinders or hoses from bursting.",
+      "id": "AIOwuV4D2yPqlFitPKbx"
+    },
+    {
+      "text": "You are driving an empty forklift (no load) down a steep ramp. In which direction should the forks point?",
+      "options": [
+        "Downhill (Forward)",
+        "Uphill (Backward)",
+        "Sideways",
+        "Doesn't matter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "When empty, the counterweight is the heaviest part of the forklift. Driving forward (forks downhill) keeps the heavy counterweight uphill, maintaining traction and stability.",
+      "id": "AeKaDLtmZxJoV3U3dNqS"
+    },
+    {
+      "text": "Your forklift begins to tip over sideways. What is the correct survival reaction?",
+      "options": [
+        "Jump out immediately",
+        "Stay in the seat, brace feet, hold the wheel, and lean away from the impact",
+        "Stand up and yell",
+        "Lean toward the fall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Jumping is the #1 cause of fatality in tip-overs (being crushed by the overhead guard). Staying inside the protective cage gives the best chance of survival.",
+      "id": "AsNKIBy3aO6Uo8niqMeq"
+    },
+    {
+      "text": "You see a blue spotlight moving across the floor at an intersection. What does this indicate?",
+      "options": [
+        "A spill needs cleaning",
+        "A forklift is approaching",
+        "The battery is charging",
+        "It is a decorative light"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blue safety lights project a spot on the floor ahead or behind a forklift to visually warn pedestrians of an approaching vehicle, especially at blind corners.",
+      "id": "DGmjIz1yzlEx3VmSDva8"
+    },
+    {
+      "text": "You are finished with your shift. Which of the following is the correct procedure for parking the forklift?",
+      "options": [
+        "Leave engine running, brake on",
+        "Forks raised, engine off",
+        "Forks lowered flat, controls neutral, brake set, engine off",
+        "Park on a ramp"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Proper parking secures the vehicle: Forks down prevents tripping, neutral prevents lurching on start, brake prevents rolling, and engine off secures the power.",
+      "id": "EdDbUnytd8fblxKDvvj5"
+    },
+    {
+      "text": "An operator has attached a spinner knob (suicide knob) to the steering wheel of a standard sit-down forklift. Is this allowed?",
+      "options": [
+        "Yes, it is mandatory",
+        "No, unless authorized because the truck layout requires one-handed steering",
+        "Yes, if the driver likes it",
+        "No, they are illegal in all cases"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Steering knobs are generally restricted because they can cause loss of control (kickback). However, they are permitted if the machine design requires one hand for controls and one for steering.",
+      "id": "FgRUr9frUmFmukBgwj3Z"
+    },
+    {
+      "text": "Forklifts steer with the rear wheels. What handling characteristic does this create during a sharp turn?",
+      "options": [
+        "The front swings out",
+        "The rear end swings out wide (Tail Swing)",
+        "The turning radius is very large",
+        "The truck stops"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rear-wheel steering allows tight turns, but the rear counterweight swings wide (tail swing). Operators must watch the rear clearance to avoid hitting pedestrians or racking.",
+      "id": "I8nhErgmuVI9MfLBHQv0"
+    },
+    {
+      "text": "You are carrying a wide load of lumber that obstructs your forward view. How should you travel?",
+      "options": [
+        "Drive forward slowly",
+        "Lean out the side to see",
+        "Drive in reverse",
+        "Use a spotter while driving forward"
+      ],
+      "correctIndex": 2,
+      "reasoning": "If the view is obstructed by the load, you must drive in reverse (trailing the load) to ensure visibility, unless traveling up a ramp.",
+      "id": "InU1oN7HhTDe8TjeszcF"
+    },
+    {
+      "text": "You are approaching a blind corner where visibility is restricted. What should you do?",
+      "options": [
+        "Speed up to get through quickly",
+        "Stop and sound the horn",
+        "Yell 'Coming through'",
+        "Turn off the lights"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stopping and sounding the horn warns pedestrians or other operators who may be hidden around the corner.",
+      "id": "NlpBNlilMDV5PlX6ZAzT"
+    },
+    {
+      "text": "During an inspection, you notice the heel of the fork is worn down by dragging. At what percentage of wear must the fork be removed from service?",
+      "options": [
+        "5%",
+        "50%",
+        "10%",
+        "20%"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OSHA/ANSI standards state that if the fork blade thickness is reduced by 10% (usually at the heel), the load capacity is reduced by 20%, and it must be replaced.",
+      "id": "Om1r9J1Twq3sCSt6Hoiq"
+    },
+    {
+      "text": "You are driving straight, but the forklift is moving diagonally or 'crabbing'. What is this condition called?",
+      "options": [
+        "Dog Tracking",
+        "Power Steering Failure",
+        "Drifting",
+        "Counterbalancing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dog tracking occurs when the rear wheels are misaligned with the front wheels (often due to bent frame or axle damage), causing the vehicle to move at an angle.",
+      "id": "QudyNB7e3y2rsBiFjIeK"
+    },
+    {
+      "text": "In addition to blind corners, when is it mandatory to sound the forklift horn?",
+      "options": [
+        "When backing up",
+        "At cross aisles and intersections",
+        "When parking",
+        "When lifting a load"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Horns are the primary communication tool at intersections and cross aisles to warn unseen traffic.",
+      "id": "R1i4An0spakrzxMnJr9D"
+    },
+    {
+      "text": "A forklift works on the principle of a cantilever/seesaw. What component acts as the fulcrum (pivot point)?",
+      "options": [
+        "The rear axle",
+        "The mast",
+        "The front drive wheels",
+        "The operator's seat"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The front wheels act as the fulcrum. The load on the forks tries to tip the truck forward, while the counterweight and engine try to keep the rear down.",
+      "id": "UdGAchDFDyMuBY6Mx3F9"
+    },
+    {
+      "text": "Most US forklifts are rated at a standard load center. What is this distance?",
+      "options": [
+        "12 inches",
+        "36 inches",
+        "48 inches",
+        "24 inches"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The standard load center is 24 inches, corresponding to the center of a standard 48-inch pallet. Capacity decreases if the load center extends beyond this.",
+      "id": "ZpElVKVWwpcEN4tcOz1g"
+    },
+    {
+      "text": "Why should you tilt the mast back slightly when traveling with a load?",
+      "options": [
+        "To stabilize the load against the backrest",
+        "To increase speed",
+        "To look cool",
+        "To raise the load higher"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tilting back cradles the load, using gravity to keep it secure against the load backrest and preventing it from sliding off during stops.",
+      "id": "aAuDZcYmiCPm3H0KJuWq"
+    },
+    {
+      "text": "You are working on a construction site with rough, uneven ground. Which class of forklift is designed for this environment?",
+      "options": [
+        "Class I (Electric Rider)",
+        "Class VII (Rough Terrain Telehandler)",
+        "Class II (Narrow Aisle)",
+        "Class III (Hand Truck)"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class VII trucks have large pneumatic tires and suspension/frame designs specifically for outdoor, rough terrain use.",
+      "id": "aH5mBRrFGrjMNkyZdlfb"
+    },
+    {
+      "text": "You need to drive up a slope. Is it safe to drive diagonally across the face of the slope?",
+      "options": [
+        "Yes, if you go slow",
+        "Yes, if the load is light",
+        "No, never",
+        "Only in reverse"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Driving across a slope shifts the center of gravity laterally, creating an extremely high risk of tipping over sideways. Always drive straight up or down.",
+      "id": "bK9dfKFdv7zA04ZXCmNo"
+    },
+    {
+      "text": "You are carrying a heavy load up a ramp. In which direction should you travel?",
+      "options": [
+        "Forward (Load Uphill)",
+        "Reverse (Load Downhill)",
+        "Zig-Zag",
+        "Walk beside it"
+      ],
+      "correctIndex": 0,
+      "reasoning": "When loaded, the load must always point uphill (forward going up, reverse going down) to prevent the load from sliding off the forks.",
+      "id": "cvundrEyT60KWAsJhKsS"
+    },
+    {
+      "text": "You notice the data plate on your forklift is unreadable. What should you do?",
+      "options": [
+        "Guess the capacity",
+        "Operate it anyway",
+        "Take the truck out of service until the plate is replaced",
+        "Write the capacity on the hood with a marker"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The data plate is critical safety information. If missing or illegible, the truck cannot be operated legally or safely.",
+      "id": "ezKZSwEUEED8HsIsmDHt"
+    },
+    {
+      "text": "What is the proper technique for mounting or dismounting a forklift?",
+      "options": [
+        "Jump off quickly",
+        "Use the steering wheel for support",
+        "Face away from the vehicle",
+        "Face the vehicle and use three points of contact"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The three-point contact rule (two hands and one foot, or two feet and one hand) prevents slips and falls, which are common causes of injury.",
+      "id": "i9fyVGKCqHGBrLxZRP1n"
+    },
+    {
+      "text": "You are changing a liquid propane tank. Why must you wear heavy gloves and safety glasses?",
+      "options": [
+        "Propane is toxic to touch",
+        "Liquid propane causes severe frostbite on skin contact",
+        "The tank is hot",
+        "To improve grip"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Propane is stored under pressure at very low temperatures. Escaping gas/liquid can freeze skin instantly (cold burn).",
+      "id": "idO6FjIwDwQrfpEaFr18"
+    },
+    {
+      "text": "You are loading a trailer. You notice the trailer moving slightly away from the dock every time you enter. What is this phenomenon called?",
+      "options": [
+        "Trailer Creep (or Dock Walk)",
+        "Suspension Bounce",
+        "Brake Fade",
+        "Tire Slip"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The momentum of the forklift entering the trailer can push the trailer forward, creating a dangerous gap between the dock and the trailer bed.",
+      "id": "iythyxXzyusRPbjAOWrS"
+    },
+    {
+      "text": "What is the primary function of the Load Backrest Extension?",
+      "options": [
+        "To support the mast",
+        "To prevent the load from falling backward onto the operator",
+        "To act as a counterweight",
+        "To protect the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The load backrest prevents loose items (like the top boxes on a pallet) from falling backward toward the operator when the mast is tilted back.",
+      "id": "jNmIL9m0LomG5cJInaUL"
+    },
+    {
+      "text": "The Overhead Guard is designed to protect the operator from:",
+      "options": [
+        "A falling forklift",
+        "Heavy loads falling from high racks",
+        "Small falling objects/packages",
+        "Rain and snow"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The guard protects against small packages or debris. It is NOT designed to withstand the impact of a full falling pallet load.",
+      "id": "jgpr18cmQgcrRkqU6Oix"
+    },
+    {
+      "text": "Why must battery charging areas be well-ventilated?",
+      "options": [
+        "Batteries emit explosive Hydrogen gas while charging",
+        "Batteries overheat",
+        "To cool the charger",
+        "To prevent dust"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Lead-acid batteries release hydrogen gas during the final stages of charging. Without ventilation, this gas can accumulate and explode.",
+      "id": "llUppbGZekyBssmpBqx3"
+    },
+    {
+      "text": "You need to make a turn while on a ramp. What should you do?",
+      "options": [
+        "Turn slowly",
+        "Turn only if empty",
+        "Never turn on a ramp",
+        "Turn wide"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Turning on a slope shifts the center of gravity outside the stability triangle, almost guaranteeing a lateral tip-over. Drive straight up or down until on level ground.",
+      "id": "lvdEpWUHFaQzANWS5P8M"
+    },
+    {
+      "text": "You are performing a pre-shift inspection. You find a crack in the heel of the fork. What is the correct action?",
+      "options": [
+        "Tag the truck Out of Service and report it",
+        "Weld the crack",
+        "Use it for light loads only",
+        "Ignore it if it's small"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Heel cracks are critical structural failures. The fork cannot be repaired by welding (heat weakens the temper) and must be replaced.",
+      "id": "mcfmtFQYBEs38pqzbXj2"
+    },
+    {
+      "text": "Which class of forklift is an Internal Combustion (IC) truck with pneumatic tires, typically used outdoors?",
+      "options": [
+        "Class I",
+        "Class V",
+        "Class IV",
+        "Class II"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class V are IC sit-down rider trucks with pneumatic tires for outdoor/rough surface use. Class IV are cushion tires for indoor use.",
+      "id": "n48J1Rfhv0FfXnr7AITV"
+    },
+    {
+      "text": "The 'Stability Triangle' is formed by which three points?",
+      "options": [
+        "The two rear wheels and the center of the front axle",
+        "The two front wheels and the center of the steer axle",
+        "The four wheels",
+        "The forks and the counterweight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The pivot point of the rear steer axle allows the axle to articulate. This creates a triangle of stability between the two front drive wheels and the center pivot of the rear axle.",
+      "id": "nbQbj1jgCLNoni0wiQzp"
+    },
+    {
+      "text": "Which forklift class refers to Electric Motor Rider Trucks (Sit-down or Stand-up)?",
+      "options": [
+        "Class III",
+        "Class V",
+        "Class I",
+        "Class VII"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Class I covers electric motor rider trucks, commonly used in warehouses for emission-free operation.",
+      "id": "oOmT4xZkZZP0VfpJ7nrk"
+    },
+    {
+      "text": "What is the definition of a 'Fulcrum' in the context of forklift physics?",
+      "options": [
+        "The weight of the load",
+        "The tipping point",
+        "The support point around which a lever turns",
+        "The hydraulic lifting ram"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The front axle acts as the fulcrum (pivot) for the seesaw effect between the load and the counterweight.",
+      "id": "ojY39wRvaS1IMqgnysRj"
+    },
+    {
+      "text": "You are picking up a wide load. How should you position the forks?",
+      "options": [
+        "Close together in the center",
+        "Spread as wide as possible to support the load",
+        "One fork only",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spreading the forks wide provides better stability for the load and prevents it from rocking or slipping off.",
+      "id": "rf4C74nkPQgozeE9cG34"
+    },
+    {
+      "text": "As you lift a load higher, what happens to the combined Center of Gravity (CG) of the forklift?",
+      "options": [
+        "It moves up and toward the rear",
+        "It moves up and toward the front (load)",
+        "It stays the same",
+        "It moves down"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lifting the load raises the CG. Since the load is in front of the fulcrum, the Combined CG also shifts forward, decreasing stability.",
+      "id": "uNzRiPWMRpMEcC4sSYwS"
+    },
+    {
+      "text": "Which specific OSHA regulation governs Powered Industrial Trucks?",
+      "options": [
+        "1910.1200",
+        "1910.147",
+        "1910.178",
+        "1926.500"
+      ],
+      "correctIndex": 2,
+      "reasoning": "29 CFR 1910.178 is the specific standard for materials handling and storage using powered industrial trucks.",
+      "id": "vPbKtHEnGqhKjrKp2318"
+    },
+    {
+      "text": "When traveling empty (no load), how high should the forks be positioned?",
+      "options": [
+        "Touching the floor",
+        "Eye level",
+        "All the way up",
+        "4 to 6 inches off the ground"
+      ],
+      "correctIndex": 3,
+      "reasoning": "4-6 inches provides clearance for uneven floors while keeping the forks low enough to prevent injury or damage if the truck stops suddenly.",
+      "id": "vPcMVbWs9m4dbENGiqrC"
+    },
+    {
+      "text": "What does 'Free Lift' refer to?",
+      "options": [
+        "Lifting without using fuel",
+        "The height the forks can rise before the mast channels extend",
+        "The max lifting height",
+        "Lifting a light load"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Free lift is crucial when working in areas with low overhead clearance (like inside trailers). It allows you to lift a load without the top of the mast hitting the ceiling.",
+      "id": "wJYF6h28ScLmymUZCp1z"
+    },
+    {
+      "text": "You are unloading a truck and immediately loading the goods onto an outbound truck without storage in between. What is this logistics method called?",
+      "options": [
+        "Warehousing",
+        "Cross-docking",
+        "Staging",
+        "Dead-heading"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cross-docking minimizes storage time and handling by moving goods directly across the dock from receiving to shipping.",
+      "id": "xTzoqjsnpacgQ4U91uBj"
+    },
+    {
+      "text": "A trailer has been spotted at the dock without a tractor attached. What safety device must be used under the nose of the trailer?",
+      "options": [
+        "A pallet",
+        "A spare tire",
+        "A Trailer Jack Stand",
+        "Nothing"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Without the tractor, the landing gear may collapse or the trailer may nose-dive when a forklift enters. A jack stand supports the nose preventing collapse.",
+      "id": "xW0XgcN9i0X108Z68BoT"
+    },
+    {
+      "text": "Who has the right-of-way in a warehouse?",
+      "options": [
+        "The largest forklift",
+        "The forklift with a load",
+        "Pedestrians",
+        "The forklift moving fastest"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Pedestrians always have the right of way. Forklifts are heavy machinery and must yield to people on foot.",
+      "id": "y90ptDOcHbjVWc116bL9"
+    },
+    {
+      "text": "You attempt to lift a load while simultaneously tilting the mast. Is this recommended?",
+      "options": [
+        "No, it increases instability and hydraulic demand",
+        "Yes, it saves time",
+        "Yes, if you are skilled",
+        "It doesn't matter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Splitting hydraulic power between lift and tilt can result in erratic movement. It is safer to perform one function at a time.",
+      "id": "yapiXMDE0QoC18Hqqvab"
+    },
+    {
+      "text": "You need to add a specialized attachment (e.g., a drum clamp) to your forklift. What must you do before using it?",
+      "options": [
+        "Paint it yellow",
+        "Obtain written approval from the manufacturer and a new data plate",
+        "Just install it",
+        "Test it once"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Attachments alter the capacity and center of gravity. OSHA requires manufacturer approval and an updated data plate reflecting the new, lower capacity (derating).",
+      "id": "new_001"
+    },
+    {
+      "text": "A worker asks you to lift them up on the forks to change a lightbulb. Is this permitted?",
+      "options": [
+        "Yes, if they hold on tight",
+        "Yes, if you use a pallet",
+        "No, unless using an approved safety cage/man-basket",
+        "Yes, if you go slow"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Lifting personnel directly on forks or pallets is strictly prohibited due to fall risk. Only an approved platform with guardrails and a safety harness tie-off is allowed.",
+      "id": "new_002"
+    },
+    {
+      "text": "You are driving on a wet, slippery floor. How does this affect your operation?",
+      "options": [
+        "It doesn't affect anything",
+        "You can turn faster",
+        "You must increase stopping distance and reduce speed",
+        "You should use the horn more"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Wet floors reduce traction significantly. Stopping distances increase, and turning risks (skidding/tipping) increase.",
+      "id": "new_003"
+    },
+    {
+      "text": "You are carrying a loose load of pipe that is not strapped. What is the risk?",
+      "options": [
+        "The pipes could roll off the forks",
+        "The truck will go faster",
+        "It is safer than strapping",
+        "No risk"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Loose loads are unstable. Pipes or round objects must be strapped or blocked to prevent them from rolling off and striking pedestrians.",
+      "id": "new_004"
+    },
+    {
+      "text": "You are operating an Internal Combustion (propane) forklift inside a closed trailer. You start to feel a headache and dizziness. What is the likely cause?",
+      "options": [
+        "Dehydration",
+        "Carbon Monoxide (CO) poisoning",
+        "Motion sickness",
+        "Eye strain"
+      ],
+      "correctIndex": 1,
+      "reasoning": "IC engines produce Carbon Monoxide. In confined spaces like trailers, CO can build up to deadly levels quickly. Ventilate and exit immediately.",
+      "id": "new_005"
+    },
+    {
+      "text": "Where should the fire extinguisher be located on an electric forklift?",
+      "options": [
+        "In the battery compartment",
+        "On the overhead guard leg or easily accessible area",
+        "In the office",
+        "Under the seat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Extinguishers need to be immediately accessible to the operator in case of fire, typically mounted on the ROPS (Roll Over Protection Structure).",
+      "id": "new_006"
+    },
+    {
+      "text": "You leave your forklift unattended. You remain within view of it, but are 30 feet away. What is the status of the forklift?",
+      "options": [
+        "It is considered 'Attended'",
+        "It is considered 'Unattended'",
+        "It is parked",
+        "It is active"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA defines unattended as being more than 25 feet away OR out of view. Even if you see it, at 30 feet it is unattended and forks must be down, engine off.",
+      "id": "new_007"
+    },
+    {
+      "text": "You need to cross railroad tracks with a loaded forklift. How should you cross?",
+      "options": [
+        "Straight on (90 degrees)",
+        "Diagonally (45 degrees)",
+        "Backwards",
+        "Fast"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Crossing diagonally allows one wheel to cross at a time, smoothing out the bump and preventing the load from jarring off the forks.",
+      "id": "new_008"
+    },
+    {
+      "text": "You discover a propane leak while operating. You smell rotten eggs. What should you do?",
+      "options": [
+        "Keep working",
+        "Shut off the valve if safe, park in a well-ventilated area, and report it",
+        "Light a match to find the leak",
+        "Spray water on it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Propane leaks are explosion hazards. Isolate the source (close valve) and ventilate. Never use a flame.",
+      "id": "new_009"
+    },
+    {
+      "text": "While charging a battery, you spill some acid on the floor. What should you use to neutralize it?",
+      "options": [
+        "Water only",
+        "Baking Soda (Sodium Bicarbonate)",
+        "Oil",
+        "Sawdust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Battery acid is sulfuric acid. Baking soda is a base that neutralizes the acid, making it safer to clean up.",
+      "id": "new_010"
+    },
+    {
+      "text": "Why must you disconnect the battery charger by turning it off before pulling the plug?",
+      "options": [
+        "To save electricity",
+        "To prevent an electrical arc/spark that could ignite hydrogen gas",
+        "It is polite",
+        "To cool the battery"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Unplugging a live charger creates a spark. Near a gassing battery (hydrogen), this spark causes an explosion.",
+      "id": "new_011"
+    },
+    {
+      "text": "You see a fine mist of oil spraying from a hydraulic hose. Why should you NOT check it with your bare hand?",
+      "options": [
+        "It is hot",
+        "High-pressure fluid can inject into the skin (Injection Injury)",
+        "It is messy",
+        "It stains"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hydraulic fluid under pressure can penetrate skin like a needle (pinhole leak). This causes gangrene and often requires amputation. Use cardboard to find leaks.",
+      "id": "new_012"
+    },
+    {
+      "text": "What is the difference between Cushion Tires and Pneumatic Tires?",
+      "options": [
+        "Cushion are for indoor/smooth floors; Pneumatic are for outdoor/rough terrain",
+        "Cushion are air-filled; Pneumatic are solid",
+        "There is no difference",
+        "Pneumatic are cheaper"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Cushion tires are solid rubber for smooth concrete. Pneumatic tires (air or solid) provide traction and clearance for asphalt, gravel, or dirt.",
+      "id": "new_013"
+    },
+    {
+      "text": "You approach a pallet that looks damaged and unstable. What should you do?",
+      "options": [
+        "Lift it carefully",
+        "Repalletize the load onto a good pallet before moving",
+        "Push it",
+        "Drag it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lifting a damaged pallet is dangerous; it may collapse in transit. Move the goods to a sound pallet first.",
+      "id": "new_014"
+    },
+    {
+      "text": "Can a standard pallet jack lift as much as a standard forklift?",
+      "options": [
+        "Yes",
+        "No, generally pallet jacks have lower capacities",
+        "Only manual ones",
+        "Only electric ones"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While heavy-duty jacks exist, forklifts generally handle much heavier loads and, crucially, can lift them high.",
+      "id": "new_015"
+    },
+    {
+      "text": "You are using the forks to push a load across the floor rather than lifting it. Is this allowed?",
+      "options": [
+        "Yes, it saves time",
+        "No, 'bulldozing' damages the floor, the load, and the forklift mast",
+        "Yes, if the floor is smooth",
+        "Yes, for short distances"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Forklifts are designed to lift and carry. Pushing puts stress on the mast components they aren't designed for and damages the floor.",
+      "id": "new_016"
+    },
+    {
+      "text": "You enter an elevator with a forklift. What is the correct procedure?",
+      "options": [
+        "Drive in forward",
+        "Drive in reverse (if allowed), neutralize controls, shut off engine",
+        "Leave it running",
+        "Do not enter elevators"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ensure the elevator is rated for the weight. Enter squarely. Shut off the unit to prevent carbon monoxide buildup or accidental movement.",
+      "id": "new_017"
+    },
+    {
+      "text": "Does a forklift operator need a valid driver's license?",
+      "options": [
+        "Yes, always",
+        "No, they need a specific Forklift Certification/Evaluation",
+        "Only for propane trucks",
+        "Only for outdoor trucks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A state driver's license is for public roads. Forklift operation requires specific employer-led training and certification under OSHA 1910.178.",
+      "id": "new_018"
+    },
+    {
+      "text": "When must an operator undergo refresher training?",
+      "options": [
+        "Every year",
+        "Every 3 years, OR after an accident/near-miss/unsafe operation",
+        "Never",
+        "Only when hired"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Evaluation is required every 3 years. Immediate retraining is triggered by accidents, near-misses, or observed unsafe driving.",
+      "id": "new_019"
+    },
+    {
+      "text": "You engage the dock lock, but the light stays red. What do you do?",
+      "options": [
+        "Enter anyway",
+        "Assume it's broken",
+        "Do not enter; verify the lock engaged visually or wheel chock the trailer",
+        "Call the police"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A red light means the lock failed to engage the ICC bar. You must use an alternative restraint (chocks) before entering.",
+      "id": "new_020"
+    },
+    {
+      "text": "You are stacking boxes. What is 'Interlocking'?",
+      "options": [
+        "Turning the forklift",
+        "Placing boxes in an alternating pattern to increase stack stability",
+        "Locking the dock",
+        "Using shrink wrap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Column stacking is unstable. Interlocking (brick pattern) ties the layers together, making the pallet load much more stable.",
+      "id": "new_021"
+    },
+    {
+      "text": "What should you do if you encounter a known overhead obstruction like a low steam pipe?",
+      "options": [
+        "Duck",
+        "Hit it slowly",
+        "Stop and ensure adequate clearance before passing",
+        "Raise the forks"
+      ],
+      "correctIndex": 2,
+      "reasoning": " Hitting overhead pipes can cause catastrophic building damage (floods/gas leaks). Always know your mast height and clearance.",
+      "id": "new_022"
+    },
+    {
+      "text": "Is it safe to carry a passenger on the forklift?",
+      "options": [
+        "Yes, if they hold on",
+        "Yes, on the fender",
+        "No, unless the truck is designed with a second seat and seatbelt",
+        "Yes, on the forks"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Most forklifts are single-rider. Passengers are strictly forbidden due to fall risk.",
+      "id": "new_023"
+    },
+    {
+      "text": "You are parking on a slight incline. What additional step must you take?",
+      "options": [
+        "None",
+        "Turn wheels toward the curb or chock the wheels",
+        "Leave it in gear",
+        "Lift the forks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard parking brakes may fail. Chocking wheels blocks physical movement on slopes.",
+      "id": "new_024"
+    },
+    {
+      "text": "Why is it dangerous to turn sharply at high speed?",
+      "options": [
+        "It wears out tires",
+        "Center of gravity shifts outside the stability triangle, causing a lateral tip-over",
+        "It makes you dizzy",
+        "The engine stalls"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lateral stability is the forklift's weakest point. Centrifugal force pushes the CG sideways, easily tipping the truck.",
+      "id": "new_025"
+    },
+    {
+      "text": "What is the primary visual aid for checking behind you when reversing?",
+      "options": [
+        "The mirrors",
+        "Looking over your shoulder physically",
+        "The backup camera",
+        "The horn"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mirrors have blind spots. Operators must physically turn their heads to see the path of travel clearly.",
+      "id": "new_026"
+    },
+    {
+      "text": "You are lifting a load that blocks your headlights. The warehouse is dimly lit. What should you do?",
+      "options": [
+        "Drive fast",
+        "Use auxiliary lighting or fix the building lights",
+        "Use a flashlight",
+        "Guess"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA requires auxiliary lighting on the truck if the general lighting is less than 2 lumens/sq ft.",
+      "id": "new_027"
+    },
+    {
+      "text": "What is the 'Inch-Pound' rating on a forklift?",
+      "options": [
+        "The tire pressure",
+        "The maximum Moment (Weight x Distance) the truck can handle",
+        "The fuel capacity",
+        "The speed"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Forklifts are rated by moment. A 4000lb truck at 24\" center is rated for 96,000 inch-pounds. If the load center doubles, capacity halves.",
+      "id": "new_028"
+    },
+    {
+      "text": "When are you allowed to pass another forklift traveling in the same direction?",
+      "options": [
+        "Always",
+        "Only at intersections, blind spots, or dangerous locations",
+        "Only if there is clear visibility and safe clearance",
+        "Never"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Passing is dangerous in narrow aisles. It should only be done where aisles are wide enough and visibility is perfect.",
+      "id": "new_029"
+    },
+    {
+      "text": "What happens to the capacity if you install fork extensions?",
+      "options": [
+        "It stays the same",
+        "It increases",
+        "It decreases",
+        "It doubles"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Extensions push the load center further out, which reduces the lifting capacity.",
+      "id": "new_030"
+    },
+    {
+      "text": "If a load obscures your vision, you should:",
+      "options": [
+        "Drive faster",
+        "Travel in reverse",
+        "Lean out",
+        "Honk continuously"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Trailing the load (reverse) gives a clear line of sight.",
+      "id": "new_031"
+    },
+    {
+      "text": "What is the minimum age to operate a forklift?",
+      "options": [
+        "16",
+        "18",
+        "21",
+        "25"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Federal labor laws prohibit anyone under 18 from operating hazardous machinery like forklifts.",
+      "id": "new_032"
+    },
+    {
+      "text": "Which part of the forklift acts as the counterweight?",
+      "options": [
+        "The forks",
+        "The overhead guard",
+        "The heavy metal casting at the rear",
+        "The mast"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The rear casting balances the load on the front.",
+      "id": "new_033"
+    },
+    {
+      "text": "Why should you never grab the overhead guard during a tip-over?",
+      "options": [
+        "It is hot",
+        "It is dirty",
+        "Your fingers can be crushed between the guard and the ground",
+        "It breaks"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Keep hands and arms inside the cage. Grabbing the outside bar exposes limbs to crushing injury.",
+      "id": "new_034"
+    },
+    {
+      "text": "Can you use a forklift to open a boxcar door?",
+      "options": [
+        "Yes, push it with forks",
+        "No, unless using a specifically designed device",
+        "Yes, hit it fast",
+        "Yes, pull with a chain"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Using forks to force doors damages the door and the truck. Use approved door-opening attachments.",
+      "id": "new_035"
+    },
+    {
+      "text": "What is the maximum speed in a warehouse?",
+      "options": [
+        "5 mph",
+        "10 mph",
+        "A speed that allows the vehicle to be stopped safely",
+        "As fast as possible"
+      ],
+      "correctIndex": 2,
+      "reasoning": "There is no single number. Speed must be adjusted for conditions (wet floors, pedestrians, blind spots).",
+      "id": "new_036"
+    },
+    {
+      "text": "You are inspecting tires. What is 'Chunking'?",
+      "options": [
+        "Adding air",
+        "Pieces of rubber missing from the tire",
+        "New tires",
+        "Mud on tires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Chunking makes the ride bumpy and unstable. Badly chunked tires must be replaced.",
+      "id": "new_037"
+    },
+    {
+      "text": "What is the purpose of the 'Deadman Brake'?",
+      "options": [
+        "To stop the truck if the operator dies",
+        "To apply brakes automatically when the operator leaves the seat",
+        "To kill the engine",
+        "To save fuel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "It ensures the truck doesn't roll away if the operator falls ill or dismounts without setting the handbrake.",
+      "id": "new_038"
+    },
+    {
+      "text": "When lifting a round object (like a roll of paper), what attachment is best?",
+      "options": [
+        "Standard forks",
+        "Paper Roll Clamp",
+        "Carpet pole",
+        "Push-pull"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Clamps grip the roll securely without damaging it, unlike flat forks.",
+      "id": "new_039"
+    },
+    {
+      "text": "Can you modify a forklift (e.g., drill holes in forks)?",
+      "options": [
+        "Yes",
+        "No, not without written manufacturer approval",
+        "Yes, if you are a welder",
+        "Yes, if it helps"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Modifications can weaken the structure. Manufacturer approval is mandatory.",
+      "id": "new_040"
+    }
+  ]
+}

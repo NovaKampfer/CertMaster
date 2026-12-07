@@ -1,0 +1,1160 @@
+{
+  "icon": "lock",
+  "title": "Locksmithing",
+  "desc": "Keys & Security",
+  "id": "locksmith",
+  "questions": [
+    {
+      "reasoning": "A master wafer is a flat spacer placed between pins in a chamber. It creates a second shear line, allowing two different key bittings (the tenant key and the master key) to operate the same lock.",
+      "options": [
+        "Master wafer",
+        "Driver pin",
+        "Spool pin",
+        "Retaining clip"
+      ],
+      "text": "You are rekeying a cylinder to work with both a tenant key and a building master key. What specific component must you add to the pin stack to create a second shear line?",
+      "correctIndex": 0,
+      "id": "2cANfXyoHVQRjnUsvq84"
+    },
+    {
+      "reasoning": "A plug spinner uses a spring-loaded mechanism to rotate the plug so rapidly that the driver pins do not have time to drop into the keyway and relock the cylinder as it passes the shear line.",
+      "options": [
+        "Re-pick the lock",
+        "Use a plug spinner",
+        "Drill the shear line",
+        "Use a bump key"
+      ],
+      "text": "You successfully pick a deadbolt cylinder counter-clockwise, only to realize the bolt retracts clockwise. What tool allows you to flip the plug past the locked position without picking it again?",
+      "correctIndex": 1,
+      "id": "4HOiEfsuUhHIhlBeUpuf"
+    },
+    {
+      "reasoning": "Mushroom and spool pins are designed to 'false set' or catch on the shear line when picked, providing false tactile feedback and making it harder to lift them to the correct height without dropping others.",
+      "options": [
+        "Security pin",
+        "Master wafer",
+        "Key blank",
+        "Tailpiece"
+      ],
+      "text": "While picking a high-end lock, you feel the core rotate slightly and stop (a 'false set'), but it doesn't open. This behavior is characteristic of what type of internal component?",
+      "correctIndex": 0,
+      "id": "4kbUa7UEYC1fIajm64Vs"
+    },
+    {
+      "reasoning": "Paracentric keyways have wards that extend past the center line of the keyway, often in a zig-zag pattern. This makes it difficult to insert straight picks or tools directly to the pins.",
+      "options": [
+        "Open keyway",
+        "Warded keyway",
+        "Paracentric keyway",
+        "Tubular keyway"
+      ],
+      "text": "You encounter a keyway where the wards on the left and right sides cross the center line, preventing you from inserting a straight pick. What is this keyway profile called?",
+      "correctIndex": 2,
+      "id": "6e4eVqQzzktMeJlB0Msq"
+    },
+    {
+      "reasoning": "The tension wrench applies rotational torque to the plug, creating a binding force on the pins. This binding friction is what allows the picker to find and set pins one by one.",
+      "options": [
+        "Top or Bottom of the keyway",
+        "Directly on the pins",
+        "In the cam",
+        "Between the door and jamb"
+      ],
+      "text": "To pick a lock, you must apply rotational torque to bind the pins. Where is the tension wrench typically placed to achieve this?",
+      "correctIndex": 0,
+      "id": "85bkbrfgEalP8Kyvh0DM"
+    },
+    {
+      "reasoning": "Double cylinder deadbolts (keyed on both sides) can trap occupants inside during a fire if the key is missing. Life safety codes often prohibit them on egress doors in residential rentals.",
+      "options": [
+        "It poses a safety hazard during a fire (entrapment)",
+        "It is easier to pick",
+        "It is too expensive",
+        "It cannot be master keyed"
+      ],
+      "text": "A landlord asks you to install a double-cylinder deadbolt (keyed inside and out) on a rental property's main exit. Why might this violate Life Safety codes?",
+      "correctIndex": 0,
+      "id": "8fczAK9BmQLo0D2FJb43"
+    },
+    {
+      "reasoning": "Impressioning involves inserting a blank key, binding the pins, and wiggling it. The binding pins leave small marks on the blank, indicating where to file. Repeating this process produces a working key.",
+      "options": [
+        "Decoding the VIN",
+        "Impressioning",
+        "Disassembling the lock",
+        "Shim attacking"
+      ],
+      "text": "You need to generate a key for an old cam lock but cannot take it apart. You insert a blank, torque it, and file where marks appear. What is this technique called?",
+      "correctIndex": 1,
+      "id": "98cLA70R271Vwkaiqeop"
+    },
+    {
+      "reasoning": "The bow is the large, flat part of the key held by the user. It often contains the manufacturer's logo or key code. The blade is the part inserted into the lock.",
+      "options": [
+        "The Bow",
+        "The Blade",
+        "The Tip",
+        "The Shoulder"
+      ],
+      "text": "A customer hands you a key and asks for a copy. You identify the brand by looking at the large head of the key that you hold. What is this part of the key called?",
+      "correctIndex": 0,
+      "id": "9VTQT57msjliidlFyrsI"
+    },
+    {
+      "reasoning": "Wafer locks use flat metal plates (wafers) instead of pins. They are cheaper to manufacture and are standard for low-security applications like automobiles, cabinets, and desks.",
+      "options": [
+        "Bank vaults",
+        "Filing cabinets and Cars",
+        "High-security storefronts",
+        "Detention facilities"
+      ],
+      "text": "You are servicing a standard filing cabinet lock. Unlike a front door lock which uses pins, what internal tumbling mechanism does this likely use?",
+      "correctIndex": 1,
+      "id": "BkhDGLyhejGdcKBjn4f4"
+    },
+    {
+      "reasoning": "Oil-based lubricants (like WD-40) attract dust and dirt, eventually creating a sticky sludge that jams the pins. Graphite is a dry lubricant that provides smooth action without attracting debris.",
+      "options": [
+        "Vegetable oil",
+        "Dry Graphite or Teflon spray",
+        "Water",
+        "Lithium grease"
+      ],
+      "text": "A customer complains their key is sticking. You should lubricate the cylinder with which substance to avoid attracting dust and gumming up the pins?",
+      "correctIndex": 1,
+      "id": "BvsyaEIIEcI03P2MZjer"
+    },
+    {
+      "reasoning": "Cam locks are simple mechanisms where the tailpiece is a flat metal arm (cam) that rotates to hook behind a frame. They are universally used on mailboxes and drawers.",
+      "options": [
+        "USPS Mailboxes",
+        "Commercial glass doors",
+        "Automotive ignitions",
+        "Panic bars"
+      ],
+      "text": "You are replacing a lock on a cluster mailbox unit. The lock consists of a cylinder that rotates a flat metal arm to secure the door. What type of lock is this?",
+      "correctIndex": 0,
+      "id": "C1s7rIM14Wiw7wgFavRi"
+    },
+    {
+      "reasoning": "RFID (Radio Frequency Identification) uses radio waves to transmit credential data from the card to the reader without physical contact.",
+      "options": [
+        "Magnetic Stripe",
+        "RFID (Radio Frequency ID)",
+        "Biometric",
+        "Barcode"
+      ],
+      "text": "An office uses 'proximity badges' that employees wave near a reader to unlock doors. What technology is primarily used in these credentials?",
+      "correctIndex": 1,
+      "id": "C4PqVuEZAggTOq2LgJrv"
+    },
+    {
+      "reasoning": "A deadlatch has a small plunger that, when depressed by the strike plate, prevents the main latch from being pushed back. This stops attackers from using a credit card or knife (loiding) to slip the latch.",
+      "options": [
+        "Drill attacks",
+        "Loiding / Credit card attacks",
+        "Lock picking",
+        "Bumping"
+      ],
+      "text": "You inspect a door latch and see a small plunger pin next to the main latch bolt. When installed correctly, this plunger prevents which type of bypass attack?",
+      "correctIndex": 1,
+      "id": "FvvkHoF07cjnA2TbfaGx"
+    },
+    {
+      "reasoning": "The .115-inch diameter pin is the industry standard for most American pin tumbler locks (Schlage, Kwikset, Yale). Lab pinning kits are usually stocked with this size.",
+      "options": [
+        ".115 inch",
+        ".500 inch",
+        ".050 inch",
+        ".003 inch"
+      ],
+      "text": "You are refilling your pinning kit for standard residential locks (Schlage/Kwikset). What is the standard diameter of these pins?",
+      "correctIndex": 0,
+      "id": "G2QszrZMOUXpiPRE2Kqm"
+    },
+    {
+      "reasoning": "Pin tumbler locks rely on a stack of key pins (touching the key) and driver pins (blocking the shear line) that must be aligned to turn the plug.",
+      "options": [
+        "Discs and spacers",
+        "Driver pins and Key pins",
+        "Levers and gates",
+        "Wafers and springs"
+      ],
+      "text": "When explaining how a standard house lock works, you describe a mechanism where a key lifts pairs of components to a shear line. What are these components called?",
+      "correctIndex": 1,
+      "id": "GgETwxi53aOUd2Uf26QX"
+    },
+    {
+      "reasoning": "A spool pin has a narrow center. When picked, the wide top part catches the shear line, allowing the plug to turn slightly (false set). Pushing it further causes the plug to rotate backward (counter-rotation) before setting.",
+      "options": [
+        "A 'false set' followed by counter-rotation",
+        "A solid click immediately",
+        "A complete lockout",
+        "The key breaking"
+      ],
+      "text": "While single-pin picking, you feel the plug turn a few degrees and stop. When you try to push the binding pin further, the tension wrench pushes back against your finger. This is caused by:",
+      "correctIndex": 0,
+      "id": "K0diQzdQYLL4XlH8k5dB"
+    },
+    {
+      "reasoning": "A key extractor hook is a thin tool designed to slide alongside a broken key fragment, hook onto a cut, and pull the fragment out of the keyway.",
+      "options": [
+        "Remove broken key fragments",
+        "Pick the lock",
+        "Turn the tailpiece",
+        "Decode the pins"
+      ],
+      "text": "A customer has snapped their key off inside the lock. You insert a specialized tool with a small barb on the tip. What is this tool designed to do?",
+      "correctIndex": 0,
+      "id": "KSUGURnXhLUJzHLQZxW0"
+    },
+    {
+      "reasoning": "KW1 (Kwikset 5-pin) and SC1 (Schlage 5-pin) are the most common keyway profiles in the US residential market. Identifying them is the first step in key duplication.",
+      "options": [
+        "Keyway profiles (Kwikset & Schlage)",
+        "Lock picking codes",
+        "Safe grades",
+        "Drill bit sizes"
+      ],
+      "text": "You are looking at a rack of key blanks. The tags 'KW1' and 'SC1' refer to what attribute?",
+      "correctIndex": 0,
+      "id": "PBS38PvK61juyiHl0sEQ"
+    },
+    {
+      "reasoning": "A bitting of 5-5-5-5-5 means the key is cut straight across at the deepest depth. This is insecure because it is susceptible to rake attacks and creates a weak key blank.",
+      "options": [
+        "Highly secure",
+        "Insecure and susceptible to easy raking/comb attacks",
+        "A master key",
+        "A control key"
+      ],
+      "text": "You encounter a Kwikset lock keyed to 5-5-5-5-5 (all maximum depth cuts). How would you assess the security of this bitting?",
+      "correctIndex": 1,
+      "id": "Qe3KRNOaH3mJc0e66gk8"
+    },
+    {
+      "reasoning": "The Schlage C keyway is the most common commercial and residential profile in North America. It is easily identified by its shape.",
+      "options": [
+        "Restricted keyway",
+        "The most common residential/commercial profile",
+        "Only used on safes",
+        "Automotive only"
+      ],
+      "text": "A customer needs a duplicate key for their apartment. The key has 'SC1' stamped on it. Which keyway profile is this?",
+      "correctIndex": 1,
+      "id": "RtLemVBpLailEFFbO0iI"
+    },
+    {
+      "reasoning": "Spiral extractors are screwed into the soft brass of a broken key to grip it, while hook extractors pull it out. Both are for removing debris/broken keys.",
+      "options": [
+        "Removing broken key fragments",
+        "Drilling out the pins",
+        "Re-threading the cylinder",
+        "Measuring pin heights"
+      ],
+      "text": "You have a spiral-shaped tool in your pick set that resembles a tiny drill bit. What is the specific purpose of this tool?",
+      "correctIndex": 0,
+      "id": "SNUQfzsyTmUExZ3kSLFC"
+    },
+    {
+      "reasoning": "The shoulder is the ridge where the key blade widens to the bow. It hits the face of the lock (or the guide on the duplicator) to align the cuts correctly with the pin chambers.",
+      "options": [
+        "Align the key depth in the duplicator/lock",
+        "Turn the lock",
+        "Break the pins",
+        "Hold the key ring"
+      ],
+      "text": "When placing a key into a duplication machine, you butt the 'shoulder' of the key against the guide. What is the function of the shoulder?",
+      "correctIndex": 0,
+      "id": "TcCi4shbguuRaeLZI0n9"
+    },
+    {
+      "reasoning": "A Request to Exit (REX) device (motion sensor or push button) cuts power to the maglock when someone approaches from the inside, allowing them to leave without a key or credential.",
+      "options": [
+        "Unlock the door for egress (exiting)",
+        "Trigger the alarm",
+        "Call the police",
+        "Lock the door instantly"
+      ],
+      "text": "In an access control system utilizing magnetic locks, what is the purpose of a PIR Motion Sensor (REX) mounted above the door on the inside?",
+      "correctIndex": 0,
+      "id": "U7eEJX9vDSLLhR5WqkCU"
+    },
+    {
+      "reasoning": "A heavy-duty strike box (often with 3-inch screws) reinforces the jamb. Without it, the wood jamb is the weak point and will splinter easily during a kick-in attack.",
+      "options": [
+        "Reinforce the jamb against kick-in attacks",
+        "Make the door look nicer",
+        "Hold the door open",
+        "Silence the latch noise"
+      ],
+      "text": "You are installing a deadbolt on an exterior door. Why is it critical to install the metal 'strike box' with 3-inch screws into the stud?",
+      "correctIndex": 0,
+      "id": "VR2YwAWWqlhC8bRO2GOQ"
+    },
+    {
+      "reasoning": "Fail Safe means the lock releases (unlocks) when power is cut. This is mandatory for fire doors so people can exit during an emergency power outage. Fail Secure stays locked without power.",
+      "options": [
+        "Fail Safe (Unlocks on power loss)",
+        "Fail Secure (Locks on power loss)",
+        "Fail Fixed",
+        "Fail Open"
+      ],
+      "text": "You are wiring a magnetic lock for a fire exit door. According to fire code, how must the lock behave if the building loses power?",
+      "correctIndex": 0,
+      "id": "WMS8u9kj9walTUQoUqqz"
+    },
+    {
+      "reasoning": "Master keying is a hierarchy where one key opens all locks (Grand Master), while other keys (Change Keys) open only specific individual locks.",
+      "options": [
+        "A single key to open multiple, differently keyed locks",
+        "Making a key without the original",
+        "Drilling a lock open",
+        "Using a credit card to open a latch"
+      ],
+      "text": "A building manager wants a single key that opens every office, but wants individual employees to only open their own specific office. What is this system called?",
+      "correctIndex": 0,
+      "id": "YRP9vSAsnCoNoJ91zO7L"
+    },
+    {
+      "reasoning": "Rekeying involves disassembling the cylinder and changing the bottom pins (and sometimes top pins) to match a new key bitting, rendering the old key useless.",
+      "options": [
+        "Cleaning the lock mechanism",
+        "Changing the internal pins so old keys no longer work",
+        "Replacing the entire lock hardware",
+        "Lubricating the core"
+      ],
+      "text": "A homeowner just bought a house and wants to ensure the previous owners cannot enter. The hardware is in good condition. What is the most cost-effective service to offer?",
+      "correctIndex": 1,
+      "id": "ZRZtOrELm9DzBw1dU0yR"
+    },
+    {
+      "reasoning": "Mortise cylinders use a threaded body (specifically 1.150\" x 32 UNS) to screw directly into the lock body.",
+      "options": [
+        "Smooth",
+        "Threaded",
+        "Square",
+        "Hexagonal"
+      ],
+      "text": "You are replacing a cylinder on an aluminum storefront door. You note the cylinder body is threaded. What type of cylinder is this?",
+      "correctIndex": 1,
+      "id": "ZVqjRKd9icItUOE1AG0d"
+    },
+    {
+      "reasoning": "Standard commercial maglocks are rated for 600 lbs (traffic control) or 1200 lbs (high security) of holding force.",
+      "options": [
+        "50 lbs",
+        "1200 lbs",
+        "10 lbs",
+        "5 lbs"
+      ],
+      "text": "A client needs a magnetic lock for a high-security perimeter door. What is the standard 'high security' holding force rating for a commercial maglock?",
+      "correctIndex": 1,
+      "id": "ZwXNtH2yeatkkj82uk7S"
+    },
+    {
+      "reasoning": "A tubular lock pick creates a variable key by using feelers that adjust to the pin heights as the tool is torqued. It simulates the circular arrangement of pins found on vending machines.",
+      "options": [
+        "Padlocks",
+        "Tubular locks (vending machines/bike locks)",
+        "Deadbolts",
+        "Car doors"
+      ],
+      "text": "You are called to open a vending machine with a lost key. The lock has a circular keyway with pins arranged in a ring. What specialized tool is best for this?",
+      "correctIndex": 1,
+      "id": "aPbemI6sBjwV3qRdc0bU"
+    },
+    {
+      "reasoning": "Rim cylinders are used on surface-mounted locks like panic bars (exit devices) and jimmy-proof deadbolts. They have a long tailpiece that extends through the door.",
+      "options": [
+        "Rim cylinder",
+        "Mortise cylinder",
+        "Knob cylinder",
+        "Cam lock"
+      ],
+      "text": "You are installing a cylinder on a surface-mounted panic bar. The cylinder needs a long tailpiece that goes through the door to engage the device. What type of cylinder is this?",
+      "correctIndex": 0,
+      "id": "bOapFwkRPkGh4I0kVJDh"
+    },
+    {
+      "reasoning": "An electric strike replaces the standard strike plate. When energized (or de-energized), a movable 'keeper' allows the latch to pass through without turning the knob, enabling remote buzzing in.",
+      "options": [
+        "Magnetic lock",
+        "Electric Strike",
+        "Request to Exit sensor",
+        "Door Closer"
+      ],
+      "text": "An apartment building wants to buzz visitors in from the lobby. The door has a standard knob set. What device replaces the frame hardware to allow remote unlocking?",
+      "correctIndex": 1,
+      "id": "bb7gQfc4dIF1ohy1HtfI"
+    },
+    {
+      "reasoning": "Raking is a fast, lower-skill attack that manipulates many pins at once. SPP (Single Pin Picking) targets one pin at a time for high-security or difficult locks.",
+      "options": [
+        "Raking is random/fast; SPP manipulates one pin at a time",
+        "Raking uses a drill; SPP uses a hammer",
+        "SPP is only for cars",
+        "There is no difference"
+      ],
+      "text": "What is the primary difference between 'Raking' and 'Single Pin Picking' (SPP)?",
+      "correctIndex": 0,
+      "id": "bwy6tE9cvN78oH0rhxgC"
+    },
+    {
+      "reasoning": "A Control Key operates the retaining lug of an Interchangeable Core (IC), allowing the entire core to be removed and replaced without disassembling the lock hardware.",
+      "options": [
+        "Unlock the door",
+        "Remove the Interchangeable Core (IC) from the housing",
+        "Start the vehicle",
+        "Pick the lock"
+      ],
+      "text": "You are servicing a 'Best' brand lock with an SFIC core. You insert a key that retracts the lug, allowing you to pull the core out. What key is this?",
+      "correctIndex": 1,
+      "id": "dcn34latXdQZ7hagxOL9"
+    },
+    {
+      "reasoning": "The two standard backsets (distance from door edge to center of bore hole) for residential locks are 2-3/8\" and 2-3/4\". Most deadbolts are adjustable between these two.",
+      "options": [
+        "1 inch or 2 inches",
+        "2-3/8 inch or 2-3/4 inch",
+        "3 inches or 4 inches",
+        "5 inches or 6 inches"
+      ],
+      "text": "You are drilling a fresh hole for a deadbolt. What are the two standard 'backset' measurements you must choose between?",
+      "correctIndex": 1,
+      "id": "hAhryh6nbWAiDX8MRUYE"
+    },
+    {
+      "reasoning": "When moving a lock from a thin door to a thick door (or vice versa), the tailpiece connecting the cylinder to the latch may need to be changed or cut to reach properly.",
+      "options": [
+        "Re-pinning",
+        "Tailpiece conversion/adjustment",
+        "Code cutting",
+        "Master keying"
+      ],
+      "text": "You are moving a deadbolt from a standard 1-3/8\" door to a thick 2\" door, but the bolt won't turn. What adjustment typically needs to be made to the cylinder hardware?",
+      "correctIndex": 1,
+      "id": "k6hbCHyODzIlPmtIdJjs"
+    },
+    {
+      "reasoning": "Hollow metal (steel) doors require abrasive tools like angle grinders or hole saws to modify. Standard wood chisels will be ruined.",
+      "options": [
+        "Wood chisel",
+        "Angle grinder or Die grinder",
+        "Hand plane",
+        "Utility knife"
+      ],
+      "text": "You need to enlarge the strike opening on a commercial steel door frame. Which tool is appropriate for this task?",
+      "correctIndex": 1,
+      "id": "lO5WLLJLpgrnv87n8uaI"
+    },
+    {
+      "reasoning": "Code cutting uses a specialized machine to cut a key to the exact factory specifications based on a code number, rather than tracing a worn duplicate.",
+      "options": [
+        "Duplicating a key",
+        "Originating a key to factory specs using a code",
+        "Picking a lock",
+        "Drilling a lock"
+      ],
+      "text": "A customer lost their keys but has the key code stamped on the face of the lock. You use a machine to cut a fresh key based on this number. What is this process called?",
+      "correctIndex": 1,
+      "id": "npPBElwiNzFjLiVf8hsA"
+    },
+    {
+      "reasoning": "Padlocks with spring-loaded locking dogs can often be bypassed by sliding a thin piece of metal (shim) down the shackle to depress the catch.",
+      "options": [
+        "Deadbolts",
+        "Spring-latch padlocks",
+        "High security cylinders",
+        "Magnetic locks"
+      ],
+      "text": "You slide a thin piece of metal down the shackle of a cheap padlock to release the latch without picking. What is this bypass attack called?",
+      "correctIndex": 1,
+      "id": "npZv7IFhc1T754wrBHwG"
+    },
+    {
+      "reasoning": "A pick gun snaps a needle upward, transferring kinetic energy to the bottom pins. This energy transfers to the top pins (driver pins), causing them to jump up past the shear line (similar to a billiard ball strike or Newton's Cradle).",
+      "options": [
+        "Rotating the plug",
+        "Transferring kinetic energy to jump driver pins",
+        "Drilling the pins",
+        "Melting the springs"
+      ],
+      "text": "How does a manual or electric 'Pick Gun' function to open a lock?",
+      "correctIndex": 1,
+      "id": "qaz5YmIj424CphM37877"
+    },
+    {
+      "reasoning": "SFIC stands for Small Format Interchangeable Core. It is a specific industry standard (originally Best) shaped like a figure-8.",
+      "options": [
+        "Small Format Interchangeable Core",
+        "Standard Format Interchangeable Core",
+        "Secure Fit Internal Core",
+        "Safe Fire Integrated Control"
+      ],
+      "text": "You see a figure-8 shaped core that can be removed with a control key. What does the industry acronym 'SFIC' stand for?",
+      "correctIndex": 0,
+      "id": "qbWHi13RkVvXBQVOYhF7"
+    },
+    {
+      "reasoning": "Skeleton keys are designed to bypass the internal wards (obstructions) of antique warded locks. They do not work on pin tumbler locks.",
+      "options": [
+        "Modern deadbolts",
+        "Antique warded locks",
+        "Biometric locks",
+        "Maglocks"
+      ],
+      "text": "A customer brings in an antique cabinet with a simple keyhole and asks for a 'skeleton key'. What type of lock mechanism does this key typically operate?",
+      "correctIndex": 1,
+      "id": "qieZHXB2VP3Pfe8xYhRg"
+    },
+    {
+      "reasoning": "A bump key is cut to the deepest depth (999). When struck, it transfers energy to the pins (kinetic attack), causing them to jump momentarily to the shear line.",
+      "options": [
+        "Rekeying",
+        "Bumping (Kinetic attack)",
+        "Impressioning",
+        "Decoding"
+      ],
+      "text": "You find a key cut to the lowest possible depth in all positions (999) near a burglary scene. What attack method was likely used?",
+      "correctIndex": 1,
+      "id": "r9qhC40rirRL8o0eqjmP"
+    },
+    {
+      "reasoning": "A mortise lock body slides into a pocket (mortise) cut into the edge of the door, unlike a cylindrical lock which fits into a round bored hole.",
+      "options": [
+        "It is surface mounted",
+        "It is installed in a pocket cut into the door edge",
+        "It uses a padlock",
+        "It is magnetic"
+      ],
+      "text": "How is a 'Mortise Lock' installed differently from a standard cylindrical lock?",
+      "correctIndex": 1,
+      "id": "rF91FP8Jpg80SGRNtOcm"
+    },
+    {
+      "reasoning": "The shear line is the gap between the rotating plug and the stationary housing. For the lock to turn, all pin breaks must align with this line.",
+      "options": [
+        "The gap between the plug and the housing",
+        "The keyway",
+        "The back of the lock",
+        "The pin chamber"
+      ],
+      "text": "In a pin tumbler lock, what is the 'Shear Line'?",
+      "correctIndex": 0,
+      "id": "rejS5DpxnRyowsklTtJb"
+    },
+    {
+      "reasoning": "The drill point is usually at the shear line (where the pins meet) or slightly above/below depending on the lock, to chew through the pins allowing the plug to turn.",
+      "options": [
+        "The shear line (pins)",
+        "The center of the keyway",
+        "The rim",
+        "The tailpiece"
+      ],
+      "text": "If a lock malfunctions and must be drilled open, where is the most effective target point to destroy the locking pins?",
+      "correctIndex": 0,
+      "id": "slYfrSy2NoBytAfQd4PI"
+    },
+    {
+      "reasoning": "WD-40 is a solvent/oil that dries sticky. It attracts dust and eventually gums up the precision pins of a lock. Dry lubes (Teflon/Graphite) are preferred.",
+      "options": [
+        "Graphite",
+        "WD-40 (Oil-based)",
+        "Teflon spray",
+        "Tri-Flow"
+      ],
+      "text": "Which common household lubricant should you NEVER put in a lock because it eventually gums up the mechanism?",
+      "correctIndex": 1,
+      "id": "tVLn0I3tpmsGJB7j611X"
+    },
+    {
+      "reasoning": "Panic bars (exit devices) allow doors to be opened by simply pushing against the bar, ensuring crowds can exit quickly without turning knobs or levers during an emergency.",
+      "options": [
+        "Residential bathrooms",
+        "Commercial emergency exit doors",
+        "Closet doors",
+        "Bedroom doors"
+      ],
+      "text": "You are servicing a door at a movie theater. It has a horizontal bar across the width of the door. What is this device called?",
+      "correctIndex": 1,
+      "id": "wfYpHGIHOqLC6cz35Vry"
+    },
+    {
+      "reasoning": "MACS (Maximum Adjacent Cut Specification) dictates that deep cuts cannot be next to shallow cuts (e.g., a 1 next to a 9) because the slope would be too steep for the pin to glide, causing the key to stick or break.",
+      "options": [
+        "Maximum Adjacent Cut Specification",
+        "Master Access Control System",
+        "Mechanical Access Code Standard",
+        "Minimum Angle Cut Size"
+      ],
+      "text": "You try to cut a key with a #9 depth next to a #1 depth, but the machine warns you this violates the manufacturer's MACS. What does MACS stand for?",
+      "correctIndex": 0,
+      "id": "ytqpC1yMyRBuJqCb3OMx"
+    },
+    {
+      "reasoning": "Transponder keys have a microchip in the head that sends a signal to the car's immobilizer. If the signal isn't received, the car won't start (or will shut off immediately).",
+      "options": [
+        "A battery only",
+        "A microchip",
+        "A magnet",
+        "A GPS tracker"
+      ],
+      "text": "A customer copies their car key at a hardware store. The new key turns the ignition, but the car starts and immediately dies. What did the new key lack?",
+      "correctIndex": 1,
+      "id": "zvHvdBAelsSEFWov7cOE"
+    },
+    {
+      "id": "q_055",
+      "text": "You are adjusting a door closer. The door slams shut violently into the frame. Which valve should you adjust to slow the door's speed just before it latches?",
+      "options": [
+        "Sweep Speed",
+        "Latch Speed",
+        "Backcheck",
+        "Spring Tension"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Latch Speed valve controls the closing speed for the final few inches of travel. The Sweep Speed controls the main swing."
+    },
+    {
+      "id": "q_056",
+      "text": "To be ADA (Americans with Disabilities Act) compliant, a door handle must be operable with:",
+      "options": [
+        "Two hands",
+        "Tight grasping and twisting",
+        "No tight grasping, pinching, or twisting of the wrist",
+        "A special key"
+      ],
+      "correctIndex": 2,
+      "reasoning": "ADA requires levers or panic bars that can be operated with a closed fist (no twisting or pinching). Knobs are generally not compliant."
+    },
+    {
+      "id": "q_057",
+      "text": "When picking a high-security Medeco lock, you must not only lift the pins to the correct height but also:",
+      "options": [
+        "Push them down",
+        "Rotate them to the correct angle",
+        "Magnetize them",
+        "Drill them"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Medeco pins have chisel tips that must be rotated to specific angles to allow a sidebar to drop into the pin slots."
+    },
+    {
+      "id": "q_058",
+      "text": "You are decoding an automotive lock using a Lishi tool. The tool allows you to:",
+      "options": [
+        "Force the lock open",
+        "Pick the lock and read the depth of each wafer",
+        "Clone the transponder",
+        "Drill the ignition"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lishi tools are 2-in-1 tools that allow the locksmith to pick the lock and then read the graduation marks to determine the key code (decoding)."
+    },
+    {
+      "id": "q_059",
+      "text": "What is a 'Ghost Key' or 'Incidental Master' in a master key system?",
+      "options": [
+        "A key that opens a door it was not intended to open",
+        "A key made of plastic",
+        "A key that disappears",
+        "A master key that opens nothing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ghost keys are unintended working keys created by cross-keying (maison keying) or poor system design, where multiple shear lines align accidentally."
+    },
+    {
+      "id": "q_060",
+      "text": "A safe's 'Relocker' is a security device designed to fire (lock the boltwork) when:",
+      "options": [
+        "The correct combination is dialed",
+        "The safe is attacked (drilled or punched)",
+        "The battery dies",
+        "The door is closed"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Relockers are spring-loaded pins held back by a cable or glass plate. If a burglar punches the lock or drills the glass, the relocker snaps forward to jam the boltwork."
+    },
+    {
+      "id": "q_061",
+      "text": "In access control, what is the standard data protocol used by most card readers to communicate with the controller (3 wires: Data 0, Data 1, Ground)?",
+      "options": [
+        "Bluetooth",
+        "Wiegand",
+        "WiFi",
+        "NFC"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wiegand is the industry standard wired protocol for card readers, though it is slowly being replaced by OSDP (encrypted)."
+    },
+    {
+      "id": "q_062",
+      "text": "You are installing a deadbolt. The bolt extends freely when the door is open, but drags or won't extend fully when the door is closed. What is the most likely issue?",
+      "options": [
+        "The lock is broken",
+        "The strike plate is misaligned",
+        "The key is worn",
+        "The door is too heavy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Alignment issues between the bolt and the strike plate hole are the most common cause of binding. The strike likely needs to be filed or moved."
+    },
+    {
+      "id": "q_063",
+      "text": "When duplicating a key, 'deburring' is the process of:",
+      "options": [
+        "Lubricating the key",
+        "Removing small metal shavings left by the cutting wheel",
+        "Polishing the bow",
+        "Stamping the code"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cutting a key leaves rough metal burrs. If not removed with a wire brush (deburring), the key will be difficult to insert or may jam the lock."
+    },
+    {
+      "id": "q_064",
+      "text": "What tool is used to hold the top pins and springs inside the cylinder shell (bible) while you remove the plug?",
+      "options": [
+        "Plug Spinner",
+        "Follower",
+        "Tension Wrench",
+        "Pick Gun"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A follower is a tube with the same diameter as the plug. You push it through the housing as you remove the plug to keep the top pins trapped in their chambers."
+    },
+    {
+      "id": "q_065",
+      "text": "A 'Disc Detainer' lock (like Abloy) uses what mechanism instead of pins?",
+      "options": [
+        "Rotating slotted discs",
+        "Levers",
+        "Wafers",
+        "Magnets"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Disc detainer locks use rotating discs that must be turned to the correct angle to allow a sidebar to drop. They are very pick-resistant and do not use springs."
+    },
+    {
+      "id": "q_066",
+      "text": "What is the primary vulnerability of a 'Group 2' mechanical safe lock that allows manipulation (cracking)?",
+      "options": [
+        "The dial is loose",
+        "Mechanical tolerances allow contact points to be felt or heard",
+        "It has a default code",
+        "It uses batteries"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Group 2 locks have slight manufacturing tolerances. A skilled manipulator can feel the contact points on the drive cam to deduce the combination."
+    },
+    {
+      "id": "q_067",
+      "text": "You are servicing a sagging door that rubs the top of the jamb. To fix this without removing the door, what hardware can be installed behind the top hinge?",
+      "options": [
+        "Hinge Shim",
+        "Longer screws",
+        "Door closer",
+        "Strike plate"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A hinge shim pushes the hinge leaf out, which pulls the top of the door away from the jamb (and lifts the latch side), correcting the sag."
+    },
+    {
+      "id": "q_068",
+      "text": "In a master key system, 'Parity' refers to the progression of cuts. If you use a 2-step progression (e.g., cuts 1, 3, 5, 7), you are maintaining:",
+      "options": [
+        "Two-step progression (Parity)",
+        "Random progression",
+        "Total Position Progression",
+        "Rotating Constant"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Parity ensures that adjacent cuts don't violate MACS. Standard progression usually skips a number (1, 3, 5) to ensure distinct shear lines."
+    },
+    {
+      "id": "q_069",
+      "text": "According to NFPA 80, what is the maximum diameter hole you can drill in a fire-rated door for a Lockset without voiding the label?",
+      "options": [
+        "Any size",
+        "1 inch",
+        "Specified by the hardware manufacturer (usually up to 1-1/4 inch)",
+        "You cannot drill a fire door"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Modifications to fire doors are strictly limited. You can drill round holes for cylinders/spindles, but cutting new large pockets typically voids the fire rating unless done by a certified shop."
+    },
+    {
+      "id": "q_070",
+      "text": "A 'Vertical Rod' exit device latches the door at which points?",
+      "options": [
+        "The side only",
+        "The top and bottom of the door",
+        "The hinge side",
+        "The center"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Vertical rod panic bars latch into the floor and the top frame. This provides high security and prevents the door from warping during a fire."
+    },
+    {
+      "id": "q_071",
+      "text": "When powering a DC electric strike, if you accidentally supply AC power, what usually happens?",
+      "options": [
+        "It works perfectly",
+        "The solenoid buzzes loudly and may overheat",
+        "The door opens permanently",
+        "The voltage increases"
+      ],
+      "correctIndex": 1,
+      "reasoning": "AC power causes the solenoid plunger to vibrate at 60Hz, creating a loud buzz. DC strikes are silent. Continuous AC to a DC coil will burn it out."
+    },
+    {
+      "id": "q_072",
+      "text": "The 'VATS' system found in older GM vehicles relies on what component in the key?",
+      "options": [
+        "A resistor pellet with a specific ohm value",
+        "A microchip",
+        "A magnet",
+        "A battery"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Vehicle Anti-Theft System (VATS) keys have a black resistor pellet in the blade. The car reads the resistance (1 of 15 values) to enable the starter."
+    },
+    {
+      "id": "q_073",
+      "text": "Modern vehicles use 'CAN Bus' to communicate. When programming a key, the OBDII programmer connects to:",
+      "options": [
+        "The battery",
+        "The car's computer network (ECU/Bcm)",
+        "The radio",
+        "The door lock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The programmer speaks to the Body Control Module (BCM) or Immobilizer via the CAN (Controller Area Network) bus to add the new key ID."
+    },
+    {
+      "id": "q_074",
+      "text": "Which lock function allows the outside lever to be locked/unlocked by a key, but the inside lever is always free for immediate exit?",
+      "options": [
+        "Storeroom Function",
+        "Classroom Function",
+        "Privacy Function",
+        "Passage Function"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Classroom function prevents accidental lockouts (key locks/unlocks outside lever). Storeroom function is *always* locked outside (key retracts latch, but lever stays rigid)."
+    },
+    {
+      "id": "q_075",
+      "text": "What is the primary security feature of a 'Boron Alloy' padlock shackle?",
+      "options": [
+        "It is magnetic",
+        "It is extremely hard and resistant to bolt cutters",
+        "It is flexible",
+        "It glows in the dark"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Boron alloy is significantly harder than hardened steel, making it nearly impossible to cut with manual bolt cutters."
+    },
+    {
+      "id": "q_076",
+      "text": "In a 'Storeroom Function' lock, the outside lever is:",
+      "options": [
+        "Always locked (rigid)",
+        "Always unlocked",
+        "Locked by a button",
+        "Locked by a thumbturn"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Storeroom locks are designed for closets/maintenance rooms. The outside lever never unlocks; you must use the key every time to retract the latch. Inside is always free."
+    },
+    {
+      "id": "q_077",
+      "text": "What is 'Coining' on a key blank?",
+      "options": [
+        "The metal value",
+        "The sharp edge",
+        "The stamped manufacturer logo or text on the bow",
+        "The keyway shape"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Coining is the process of stamping the brand, keyway (e.g., 'Do Not Duplicate'), or logo onto the key head (bow)."
+    },
+    {
+      "id": "q_078",
+      "text": "You are installing a 'Continuous Hinge' (Piano Hinge) on an aluminum storefront door. Why is this better than pivot hinges?",
+      "options": [
+        "It looks better",
+        "It distributes the door weight along the entire frame, fixing sagging issues",
+        "It is cheaper",
+        "It requires no screws"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Storefront doors often sag as pivot hinges wear. A continuous hinge (geared hinge) runs the full height, distributing weight and permanently fixing sag."
+    },
+    {
+      "id": "q_079",
+      "text": "A 'Construction Key' system allows builders to use a key during construction. When the homeowner uses their permanent key, what happens?",
+      "options": [
+        "Both keys work forever",
+        "Small ball bearings in the pin chambers are pushed into a trap, disabling the construction key",
+        "The lock breaks",
+        "The alarm sounds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Construction keying uses split pins or ball bearings. The homeowner's key is cut deeper or differently to push these spacers into a capture hole, changing the combination permanently."
+    },
+    {
+      "id": "q_080",
+      "text": "What is 'Residual Magnetism' in a maglock system?",
+      "options": [
+        "The power bill",
+        "The door remaining stuck shut even after power is cut due to magnetic buildup",
+        "The attraction of the key",
+        "The alarm sensor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Iron cores can retain magnetism. Maglocks use a 'kick-off' button or electronic circuit to reverse polarity momentarily to release the door cleanly."
+    },
+    {
+      "id": "q_081",
+      "text": "You are dialing a standard 3-number safe combination (Left-Right-Left). How many turns do you typically make for the first number?",
+      "options": [
+        "1 time",
+        "2 times",
+        "3 times",
+        "4 times"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Standard procedure: Turn Left 4 times to the first number, Right 3 times to the second, Left 2 times to the third, Right to stop."
+    },
+    {
+      "id": "q_082",
+      "text": "Why is 'Nickel Silver' preferred over brass for high-security keys?",
+      "options": [
+        "It is cheaper",
+        "It is stronger and wears down less efficiently, preserving the cylinder tolerance",
+        "It is magnetic",
+        "It is softer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High-security locks have tight tolerances. Brass keys wear down too fast. Nickel Silver is harder and maintains the precise bitting longer."
+    },
+    {
+      "id": "q_083",
+      "text": "An 'Astragal' is a strip of hardware used to:",
+      "options": [
+        "Cover the gap between double doors",
+        "Hold the glass",
+        "Lock the door",
+        "Hold the door open"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Astragals cover the gap between paired doors to prevent prying, latch manipulation, or smoke/weather infiltration."
+    },
+    {
+      "id": "q_084",
+      "text": "What does 'TL-15' stamped on a safe label mean?",
+      "options": [
+        "Total Lockout 15 minutes",
+        "Tool Resistant for 15 minutes",
+        "Tested Load 15 lbs",
+        "Time Left 15 seconds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "TL-15 means the safe door resisted a physical attack by expert tool users for 15 net working minutes."
+    },
+    {
+      "id": "q_085",
+      "text": "When picking a 'Lever Tumbler' lock (common in safe deposit boxes), you must lift the levers to align the:",
+      "options": [
+        "Shear line",
+        "Gates (to allow the fence to pass)",
+        "Wafers",
+        "Pins"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lever locks have 'gates' (slots) in the levers. A 'fence' (bar) on the bolt must pass through these gates to retract."
+    },
+    {
+      "id": "q_086",
+      "text": "A 'Privacy Function' lock is typically used on bathroom doors. How is it unlocked from the outside in an emergency?",
+      "options": [
+        "It cannot be unlocked",
+        "Using a coin or flat screwdriver in the slot",
+        "Breaking the door",
+        "Using a master key"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Privacy locks have a safety release (hole or slot) on the outside to allow access if someone falls or a child locks themselves in."
+    },
+    {
+      "id": "q_087",
+      "text": "What is the purpose of 'Shim Stock' when disassembling a lock without a key?",
+      "options": [
+        "To pick the lock",
+        "To slide between the plug and shell to hold pins at the shear line",
+        "To drill the lock",
+        "To lubricate the lock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Curved shim stock is slid from the back of the lock between the plug and hull. As you pick/lift a pin, the shim slides forward, trapping the pin at the shear line."
+    },
+    {
+      "id": "q_088",
+      "text": "Smart locks using Z-Wave or Zigbee technology require what component to connect to the internet?",
+      "options": [
+        "A Hub or Gateway",
+        "Direct WiFi",
+        "A SIM card",
+        "A satellite dish"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Z-Wave and Zigbee are short-range mesh protocols. They need a Hub (like SmartThings) to bridge the connection to the Wi-Fi/Internet."
+    },
+    {
+      "id": "q_089",
+      "text": "On a keypad lock, why should users change their code frequently?",
+      "options": [
+        "To use more battery",
+        "To prevent 'Wear Patterns' on specific buttons from revealing the code",
+        "It is the law",
+        "To confuse the lock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Over time, the buttons used in the code get dirty or worn, allowing an attacker to guess the numbers involved."
+    },
+    {
+      "id": "q_090",
+      "text": "A 'Communicating' lock function (Double Cylinder with no latch) is used for:",
+      "options": [
+        "Bathrooms",
+        "Connecting two hotel rooms (locks from both sides)",
+        "Front doors",
+        "Closets"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Communicating doors between hotel rooms have a deadbolt that must be unlocked from *both* sides to open, ensuring privacy for both rooms."
+    },
+    {
+      "id": "q_091",
+      "text": "What is 'Effective Plug Diameter' (EPD) used for in master keying?",
+      "options": [
+        "Measuring the keyway",
+        "Calculating pin stack heights to ensure they fit in the chamber",
+        "Drilling holes",
+        "Pricing the job"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the total stack height (bottom pin + master wafer + driver) is too tall, it will compress the spring or protrude from the chamber. EPD is the limit."
+    },
+    {
+      "id": "q_092",
+      "text": "Heel and Toe locking on a padlock refers to:",
+      "options": [
+        "The shape of the key",
+        "Ball bearings locking both sides of the shackle leg",
+        "A foot pedal",
+        "The brand name"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High-security padlocks lock the shackle at both the heel (pivot side) and the toe (open side), requiring the shackle to be cut twice to remove it."
+    },
+    {
+      "id": "q_093",
+      "text": "You are servicing a safe. What is the 'Change Key' used for?",
+      "options": [
+        "Opening the safe",
+        "Changing the combination on the wheel pack",
+        "Locking the safe",
+        "Drilling the safe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The change key is inserted into the back of the wheel pack to unlock the wheels, allowing them to be reset to a new combination."
+    },
+    {
+      "id": "q_094",
+      "text": "When installing an electric strike on a fire door, it must usually be 'Fail Secure'. Why?",
+      "options": [
+        "To save electricity",
+        "Because fire doors must remain latched (positive latching) to prevent fire spread",
+        "It is cheaper",
+        "Fire doors don't need locks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fire doors must stay latched to stop smoke/fire. A fail-safe strike would leave the door unlatched (movable) during a power outage. The handle allows exit, so the strike stays rigid."
+    },
+    {
+      "id": "q_095",
+      "text": "What is the 'Bible' of a cylinder?",
+      "options": [
+        "The instruction manual",
+        "The upper part of the housing that holds the springs and driver pins",
+        "The keyway",
+        "The tailpiece"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The bible is the chimney-like stack on top of the cylinder shell where the driver pins and springs reside."
+    },
+    {
+      "id": "q_096",
+      "text": "Which tool is best for decoding a Wafer lock (like a filing cabinet)?",
+      "options": [
+        "Drill",
+        "Wafer readers / Try-out keys",
+        "Crowbar",
+        "Screwdriver"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wafer locks have low tolerances. Try-out keys (jigglers) or wafer readers can quickly determine the cuts."
+    },
+    {
+      "id": "q_097",
+      "text": "A 'Maison Key' system in an apartment complex means:",
+      "options": [
+        "Every tenant key opens the common front door",
+        "Only the master key opens the front door",
+        "The door is always unlocked",
+        "Keys are made of gold"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Maison (House) keying involves stacking many master wafers in the front door cylinder so that every tenant's unique key can operate it. It significantly reduces security."
+    },
+    {
+      "id": "q_098",
+      "text": "Before unlocking a car for a customer, what is the most important first step?",
+      "options": [
+        "Get payment",
+        "Verify ID and ownership of the vehicle",
+        "Pick the lock",
+        "Disconnect the battery"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Liability and law require locksmiths to verify they are not helping a thief steal a car. Checking ID and registration is mandatory."
+    },
+    {
+      "id": "q_099",
+      "text": "What is a 'Lazy Cam' in a deadbolt?",
+      "options": [
+        "A broken cam",
+        "A mechanism that allows the key to be removed while the bolt stays locked/unlocked",
+        "A slow lock",
+        "A manufacturing defect"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lazy cams allow the tailpiece to rotate partially without moving the bolt, or allow the key to return to vertical for removal without retracting the bolt."
+    },
+    {
+      "id": "q_100",
+      "text": "In a 'Total Position Progression' master key system, if you have 5 chambers and 4 depths per chamber, how many theoretical keys are possible?",
+      "options": [
+        "20",
+        "1024 (4 to the power of 5)",
+        "500",
+        "Unlimited"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The formula is (Number of Depths)^(Number of Chambers). 4^5 = 1024 theoretical changes."
+    }
+  ]
+}

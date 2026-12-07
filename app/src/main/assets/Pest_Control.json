@@ -1,0 +1,1208 @@
+{
+  "icon": "bug_report",
+  "title": "Pest Control",
+  "desc": "Insects & Safety",
+  "id": "pest_control",
+  "questions": [
+    {
+      "id": "0ZrtfURbcrotLvssDq4W",
+      "text": "A customer reports rodents digging under the foundation slab of their home. You trap a specimen that has a blunt nose, small ears, and a tail that is shorter than its head and body combined. What species have you identified?",
+      "options": [
+        "Roof Rat",
+        "Norway Rat",
+        "House Mouse",
+        "Deer Mouse"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Norway Rat (Rattus norvegicus) is a burrower with a heavy body, blunt nose, and a tail shorter than its body. Roof Rats are climbers with tails longer than their bodies. House mice are significantly smaller."
+    },
+    {
+      "id": "26iJd1gdlltTxUTBcqv5",
+      "text": "You identify Pharaoh ants trailing in a commercial kitchen. Why should you avoid using a residual liquid repellent spray on these ants?",
+      "options": [
+        "It will stain the floors",
+        "It will cause the colony to 'bud' or split into multiple new colonies",
+        "It is illegal in kitchens",
+        "Pharaoh ants are immune to all liquids"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spraying Pharaoh ants with repellents causes stress, leading the colony to fracture ('budding'), creating multiple new satellite colonies and worsening the infestation. Baits are the correct control method."
+    },
+    {
+      "id": "2Bjmn9NHkuNH199kBZ8T",
+      "text": "A restaurant manager complains of small, fuzzy flies hovering near the floor drains in the dish pit. Chemical sprays kill the adults, but they keep returning. What is the root cause?",
+      "options": [
+        "The organic slime buildup inside the drain pipes",
+        "Rotting fruit on the counter",
+        "Open windows in the dining area",
+        "Dead animals in the ceiling"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Drain flies (Moth flies) breed in the gelatinous organic scum inside drains. Control is impossible without physically cleaning or bio-enzymatically removing this breeding source."
+    },
+    {
+      "id": "2DA5ZNNskMOFupmKv6ED",
+      "text": "While inspecting a warehouse, you notice dark, greasy smudges along the baseboards and around a pipe entry point. What do these 'rub marks' indicate?",
+      "options": [
+        "Mold growth from water damage",
+        "Termite mud tubes",
+        "Active rodent runways caused by oils in their fur",
+        "Cockroach fecal spotting"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Rub marks are caused by the oil and dirt on rodent fur rubbing against surfaces as they travel along established runways. They indicate active or recent rodent traffic."
+    },
+    {
+      "id": "5HICuJO5Zn8Txd6vleQs",
+      "text": "A structure is heavily infested with Drywood Termites throughout the wall voids and attic. Which treatment method ensures the gas penetrates every pore of the wood?",
+      "options": [
+        "Localized spot treatment",
+        "Structural Fumigation (Tenting)",
+        "Heat treatment only",
+        "Perimeter liquid barrier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fumigation (often using Vikane gas) involves tenting the structure. The gas penetrates all wood members to kill the termites within. Liquid barriers only work for Subterranean termites coming from the soil."
+    },
+    {
+      "id": "5TBUvoI0pX6C18Rwfioq",
+      "text": "Local health officials report an outbreak of West Nile Virus. Which pest management strategy should be prioritized to reduce the vector population?",
+      "options": [
+        "Trapping rodents",
+        "Eliminating standing water to control Mosquitoes",
+        "Spraying for ticks",
+        "Baiting for roaches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "West Nile Virus is transmitted by Mosquitoes. The most effective control is source reduction—eliminating the standing water where larvae breed."
+    },
+    {
+      "id": "5yn30GTGyac1xY6mFkhe",
+      "text": "A homeowner finds a spider in a dark closet. It is tan/brown with six eyes arranged in pairs and a distinct dark violin shape on its cephalothorax. What spider is this?",
+      "options": [
+        "Brown Recluse",
+        "Wolf Spider",
+        "Cellar Spider",
+        "Black Widow"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Brown Recluse is identified by the dark violin (fiddle) pattern on its dorsal cephalothorax and its unique eye pattern (3 pairs). Wolf spiders are hairy and lack the violin."
+    },
+    {
+      "id": "7j97cUe9LARwkJB3bKGT",
+      "text": "A tenant complains of waking up with bites. Where is the most critical area to inspect first for evidence of Bed Bugs?",
+      "options": [
+        "Inside the bathroom drains",
+        "Kitchen cabinets",
+        "The mattress seams, box spring, and bed frame",
+        "The attic insulation"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Bed bugs congregate closest to their host. The mattress piping, box spring plastic corners, and headboard crevices are the primary harborage sites."
+    },
+    {
+      "id": "8Pp8fzB6SNWqWOAAbKWY",
+      "text": "A librarian reports damage to old book bindings and wallpaper. You find a silver, tear-drop shaped insect with three long tail-like appendages. What is the pest?",
+      "options": [
+        "Carpet Beetle",
+        "Silverfish",
+        "Earwig",
+        "German Cockroach"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Silverfish feed on carbohydrates, particularly starch found in book glue, wallpaper paste, and paper sizing. They are identified by their metallic color and three 'tails' (cerci and filament)."
+    },
+    {
+      "id": "8VwNVdmHVjHjinqEZ18F",
+      "text": "You are treating a home with noises in the attic. You spot a rodent traveling along a power line to the roof. It has a sleek body and a tail longer than its head and body. What is it?",
+      "options": [
+        "Norway Rat",
+        "Roof Rat",
+        "Vole",
+        "House Mouse"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roof Rats (Rattus rattus) are aerial nesters, excellent climbers, and distinct from Norway rats due to their longer tails and sleeker build."
+    },
+    {
+      "id": "93p9dOtYXCi163qe8ZEW",
+      "text": "You are placing bait stations for a House Mouse infestation. Considering their limited foraging range, how far apart should stations be placed?",
+      "options": [
+        "50 to 100 feet",
+        "8 to 12 feet",
+        "30 to 50 feet",
+        "One per room"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mice are curious but have a small home range (typically 10-30 feet). Bait/traps must be placed frequently (every 8-12 feet) to ensure they encounter them. Rats forage much further."
+    },
+    {
+      "id": "9c5EXc4O2101dK35smSH",
+      "text": "A client has a mosquito problem. You find larvae (wrigglers) in a clogged gutter. What does this confirm about the mosquito life cycle?",
+      "options": [
+        "They breed in dry grass",
+        "They require stagnant water for the larval and pupal stages",
+        "They breed in sandy soil",
+        "They breed inside rotting wood"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mosquitoes are semi-aquatic. The female lays eggs on or near water, and the larvae/pupae must live in stagnant water to develop into flying adults."
+    },
+    {
+      "id": "AFbA56a7ZSWs9s7YtFpE",
+      "text": "According to EPA regulations, what is a mandatory requirement for exterior rodent bait stations placed within reach of children or non-target animals?",
+      "options": [
+        "They must be made of cardboard",
+        "They must be clear to see the bait",
+        "They must be tamper-resistant and anchored",
+        "They must be placed 6 feet high"
+      ],
+      "correctIndex": 2,
+      "reasoning": "To prevent accidental poisoning of children, pets, or wildlife, bait stations must be tamper-resistant (requires a key/tool to open) and anchored so they cannot be shaken or moved."
+    },
+    {
+      "id": "BdO3obPHHLxno03vFWNB",
+      "text": "You are inspecting a swarm of winged insects on a windowsill. To distinguish if they are Ants or Termites, you check the waist. What are you looking for?",
+      "options": [
+        "Ants have a pinched (wasp-like) waist; Termites have a broad waist",
+        "Ants have a broad waist; Termites have a pinched waist",
+        "Both have pinched waists",
+        "Both have broad waists"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The easiest visual difference is the waist. Ants have a distinct constriction (pedicel) between the thorax and abdomen. Termites have a broad connection with no waist."
+    },
+    {
+      "id": "DyriJw2Z0ebhT18CfbxK",
+      "text": "The Norway Rat, Roof Rat, and House Mouse are classified as 'commensal' rodents. What does this term mean?",
+      "options": [
+        "They are strictly aquatic",
+        "They live in close association with humans, depending on us for food/shelter",
+        "They only live in the wild",
+        "They prey on other mammals"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Commensal means 'sharing the table.' These rodents have evolved to live alongside humans, thriving on our waste and structures, rather than in wild environments."
+    },
+    {
+      "id": "FXEDtHAIohw6LRwxSq3D",
+      "text": "Termites cause structural damage because they contain protozoa in their gut that allow them to digest:",
+      "options": [
+        "Keratin",
+        "Synthetic plastics",
+        "Cellulose",
+        "Proteins"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Cellulose is the structural component of wood and plant material. Termites are among the few organisms that can digest cellulose (with the help of gut symbionts)."
+    },
+    {
+      "id": "Fj433qqxGfwhwRcx0Ms6",
+      "text": "You find a dead owl that appears to have bled internally. You suspect it ate a rat that had consumed an anticoagulant rodenticide. What is this event called?",
+      "options": [
+        "Primary poisoning",
+        "Secondary poisoning",
+        "Acute toxicity",
+        "Bio-accumulation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Primary poisoning is the rat eating the bait. Secondary poisoning occurs when a predator (owl, cat, dog) eats the poisoned pest and absorbs the toxin."
+    },
+    {
+      "id": "G8F5T3f6moXzT4cIxHI8",
+      "text": "You are applying a synthetic insecticide modeled after the natural extract of the chrysanthemum flower. What class of chemical is this?",
+      "options": [
+        "Organophosphate",
+        "Carbamate",
+        "Pyrethroid",
+        "Neonicotinoid"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Pyrethrum is the natural botanical from chrysanthemums. Pyrethroids (e.g., Bifenthrin, Cypermethrin) are the synthetic, more stable versions used widely in pest control."
+    },
+    {
+      "id": "HBjj5OX7uDoaOt0pjfR9",
+      "text": "You are treating a wall void with a Desiccant Dust like Diatomaceous Earth or Silica Gel. How does this mode of action kill the insect?",
+      "options": [
+        "It acts as a neurotoxin",
+        "It absorbs the waxy outer layer of the exoskeleton, causing dehydration",
+        "It acts as a stomach poison",
+        "It prevents reproduction"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Desiccants are physical poisons. They scratch or absorb the lipid (waxy) layer of the insect's cuticle, causing their body water to evaporate until they die of dehydration."
+    },
+    {
+      "id": "HS1I7TH9Bvtjx1dFD8p4",
+      "text": "After applying a liquid pesticide spray indoors, the customer asks when they can return. Where must you find the legal 'Re-entry Interval' (REI)?",
+      "options": [
+        "On the product label",
+        "On the service ticket",
+        "On the company website",
+        "By guessing based on smell"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Label is the Law. You must refer to the specific product label to determine the REI (often 'after spray has dried' or a specific hour count)."
+    },
+    {
+      "id": "Hd96eI8TsWc9cHvBTMIK",
+      "text": "When performing a 'Trench and Rod' treatment for Subterranean Termites, where is the chemical barrier applied?",
+      "options": [
+        "On the roof shingles",
+        "Into the soil directly against the foundation walls",
+        "On the interior carpets",
+        "In the attic insulation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Subterranean termites come from the soil. Trenching and rodding places a continuous chemical barrier in the soil against the foundation to prevent them from entering the structure."
+    },
+    {
+      "id": "Id26zVN70ylRN71BJzHf",
+      "text": "You are treating a heavy flea infestation. In addition to an adulticide, you add an Insect Growth Regulator (IGR). What is the function of the IGR?",
+      "options": [
+        "It kills adults instantly",
+        "It prevents larvae/pupae from developing into reproducing adults",
+        "It repels fleas from the house",
+        "It cleans the carpet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "IGRs mimic insect hormones to disrupt the life cycle. They don't kill adults, but they stop eggs and larvae from maturing, effectively acting as birth control for the population."
+    },
+    {
+      "id": "KURfnGxcYSIDaxFl2rHD",
+      "text": "While inspecting a wood beam, you see an insect that looks like a termite. To confirm, you check the antennae. Termite antennae are:",
+      "options": [
+        "Straight and bead-like",
+        "Elbowed (bent like an arm)",
+        "Clubbed at the end",
+        "Feathered"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Termites have straight, beaded antennae. Ants have elbowed (geniculate) antennae. This is a primary identification feature."
+    },
+    {
+      "id": "OTN7wbbuPQwk9T6Gqspx",
+      "text": "A homeowner finds white worms crawling up the kitchen walls and small moths flying near the pantry. This is likely an infestation of Indian Meal Moths. What is their primary food source?",
+      "options": [
+        "Wool clothing",
+        "Damp wood",
+        "Stored grain products (cereal, flour, nuts)",
+        "Blood"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Indian Meal Moths are stored product pests. The larvae infest and spin webs in dried goods like flour, cereal, bird seed, and dried fruit."
+    },
+    {
+      "id": "OnmGb4ugh9e7GHZdESZH",
+      "text": "You are cleaning up a shed infested with Deer Mice. You must wear a respirator and wet down droppings with disinfectant before removal to prevent inhaling which pathogen?",
+      "options": [
+        "Salmonella",
+        "Hantavirus",
+        "Lyme Disease",
+        "Zika Virus"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Deer mice are the primary vector for Hantavirus Pulmonary Syndrome. The virus is airborne when dry droppings or urine are disturbed (swept/vacuumed). Wetting them down prevents dust."
+    },
+    {
+      "id": "PsIkqwzLxBP1u7DHS4p2",
+      "text": "In a sensitive environment like a hospital, you use a 'Crack and Crevice' treatment. What does this entail?",
+      "options": [
+        "Fogging the entire room",
+        "Applying small amounts of chemical directly into hiding spots",
+        "Spraying baseboards until wet",
+        "Broadcasting granules on the floor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Crack and Crevice treatment places insecticide only where pests hide (voids, cracks), minimizing exposure to people and surfaces. It is the standard for sensitive accounts."
+    },
+    {
+      "id": "Qk283VVxSr5WfEFQJgKA",
+      "text": "A customer reports a large swarm of Honeybees clustered on a tree branch. What is the responsible course of action?",
+      "options": [
+        "Kill them immediately with aerosol",
+        "Contact a local beekeeper for live removal/relocation",
+        "Spray them with a garden hose",
+        "Light a fire under them"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Honeybees are vital pollinators and often protected. A swarm on a branch is resting. A beekeeper can easily collect and relocate them. Extermination is a last resort only if they pose an immediate threat."
+    },
+    {
+      "id": "UtOFCEIzhc8g3npUsywl",
+      "text": "A technician is stinging by a Yellow Jacket while treating a ground nest. Unlike a Honeybee, why is a Yellow Jacket able to sting multiple times?",
+      "options": [
+        "It has two stingers",
+        "Its stinger is not barbed and does not pull out",
+        "It is actually biting, not stinging",
+        "It regenerates its stinger"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Honeybee stingers are barbed and rip out (killing the bee). Yellow Jacket (and wasp) stingers are smooth (lancet-like) and can retract, allowing them to sting repeatedly."
+    },
+    {
+      "id": "Y0TJfruXMyRVqJ1Dke40",
+      "text": "You need to treat a warehouse for flying insects using a space spray that produces fine droplets (5-30 microns) to float in the air. What equipment is used?",
+      "options": [
+        "Compressed Air Sprayer",
+        "ULV (Ultra Low Volume) Fogger",
+        "Granule Spreader",
+        "Duster"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ULV equipment generates an aerosol fog/mist. These tiny droplets stay suspended in the air to contact flying insects, unlike coarse sprays that fall to the ground."
+    },
+    {
+      "id": "ZT4UnLsFp1hFSDuD8ear",
+      "text": "A customer in the Northeast finds a tick on themselves and later develops a 'bullseye' rash. Which tick is the vector for Lyme Disease?",
+      "options": [
+        "American Dog Tick",
+        "Black-legged (Deer) Tick",
+        "Brown Dog Tick",
+        "Lone Star Tick"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Black-legged Tick (Ixodes scapularis), commonly called the Deer Tick, is the primary vector for Lyme Disease."
+    },
+    {
+      "id": "a1RqklnQ26uz199jqop1",
+      "text": "You find a large (1.5 inch), reddish-brown cockroach in a commercial basement floor drain. It has a yellow band around the pronotum. What species is it?",
+      "options": [
+        "German Cockroach",
+        "Brown-Banded Cockroach",
+        "American Cockroach",
+        "Oriental Cockroach"
+      ],
+      "correctIndex": 2,
+      "reasoning": "American Cockroaches are the largest common pest roach. They prefer sewer/drain environments and are identified by their size, reddish-brown color, and yellow pronotum markings."
+    },
+    {
+      "id": "abT1j9OCHuPu6nkFbHcA",
+      "text": "During an inspection, you find a pencil-width tube made of soil running from the ground up the foundation wall. Breaking it open reveals small white insects. What is this?",
+      "options": [
+        "Mud Dauber nest",
+        "Subterranean Termite shelter tube",
+        "Carpenter Ant gallery",
+        "Earwig tunnel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Subterranean termites require moisture. They build mud tubes to travel from the soil to the wood structure while staying protected from drying air and predators."
+    },
+    {
+      "id": "ajHiBzsQuZufNsnvJQnG",
+      "text": "The pesticide label states 'Harmful if absorbed through skin.' Which piece of PPE is most critical when mixing this chemical?",
+      "options": [
+        "Ear plugs",
+        "Chemical-resistant gloves",
+        "Safety glasses",
+        "Dust mask"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the hazard is skin absorption, chemical-resistant gloves (neoprene, nitrile, etc.) are the primary defense. Leather or cotton gloves would soak up the chemical and hold it against the skin."
+    },
+    {
+      "id": "cA0JHcjuOTvXAr98OzCw",
+      "text": "A client complains of painful bites on their feet after stepping on a mound in the lawn. The bites turned into white, fluid-filled pustules the next day. This indicates:",
+      "options": [
+        "Mosquito bites",
+        "Red Imported Fire Ants",
+        "Tick bites",
+        "Flea bites"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fire ants bite to hold on, then sting. The venom causes an intense burning sensation and characteristically forms a sterile white pustule within 24 hours."
+    },
+    {
+      "id": "cC9YlW297FC0WS59es1y",
+      "text": "You have been baiting a German Cockroach population with the same gel bait for a year. The population is rebounding, and roaches are ignoring the bait. What has likely happened?",
+      "options": [
+        "The bait has expired",
+        "Behavioral resistance (Bait Aversion)",
+        "The roaches are full",
+        "The roaches are blind"
+      ],
+      "correctIndex": 1,
+      "reasoning": "German roaches reproduce so quickly that they can develop 'bait aversion,' a genetic resistance where they no longer recognize the glucose in the bait as food. You must rotate bait matrices."
+    },
+    {
+      "id": "cSXQAcXQentyGTVvaXpX",
+      "text": "In a restaurant kitchen, you find small light-brown roaches carrying egg cases. They have two distinct dark longitudinal stripes on their pronotum (head shield). Identification?",
+      "options": [
+        "German Cockroach",
+        "American Cockroach",
+        "Oriental Cockroach",
+        "Smoky Brown Cockroach"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The German Cockroach is the most common indoor roach. The two dark 'racing stripes' on the pronotum are its key identifier. They are small and reproduce rapidly."
+    },
+    {
+      "id": "dK2I1uIm4wzTOxQAtwVO",
+      "text": "A home has a patio slab poured directly against the foundation. To treat the soil beneath this slab for termites, you must use which method?",
+      "options": [
+        "Trenching only",
+        "Drill and Treat (Vertical Drilling)",
+        "Topical spray",
+        "Fogging"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot trench concrete. You must drill holes through the slab at regular intervals and inject the termiticide into the soil below to create a continuous barrier."
+    },
+    {
+      "id": "hYQojhHwZ9MlpgowwEUP",
+      "text": "When comparing two pesticides, Product A has an LD50 of 50 mg/kg. Product B has an LD50 of 5,000 mg/kg. Which product is more toxic?",
+      "options": [
+        "Product A",
+        "Product B",
+        "They are equal",
+        "LD50 measures effectiveness, not toxicity"
+      ],
+      "correctIndex": 0,
+      "reasoning": "LD50 is the Lethal Dose to kill 50% of the test population. A *lower* number means it takes *less* chemical to kill, making it MORE toxic. Product A is significantly more dangerous."
+    },
+    {
+      "id": "k7LucaR4OyJcaoUABRZ9",
+      "text": "A homeowner treated their dog for fleas but still sees them in the house. Why must the carpet and bedding also be treated?",
+      "options": [
+        "Fleas eat carpet",
+        "Only 5% of fleas are on the pet; eggs, larvae, and pupae are in the environment",
+        "To make the room smell better",
+        "Fleas fly from the dog to the carpet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Adult fleas stay on the host, but eggs roll off. Larvae develop in carpet/bedding. Treating only the pet leaves 95% of the population (immature stages) alive in the home."
+    },
+    {
+      "id": "lLC8FIkHZt1nAAPBOLIE",
+      "text": "You find piles of what looks like sand or sawdust on a windowsill. Upon magnification, the particles are hard, hexagonal (6-sided) pellets. This indicates:",
+      "options": [
+        "Carpenter Ants",
+        "Drywood Termites",
+        "Subterranean Termites",
+        "Powder Post Beetles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Drywood Termites live inside the wood and push fecal pellets (frass) out through 'kickout holes.' The frass is hard, dry, and distinctly hexagonal in shape."
+    },
+    {
+      "id": "ljv1RT5u3x8gr4mSBO8F",
+      "text": "IPM is the industry standard for pest control. It emphasizes:",
+      "options": [
+        "Using the strongest chemical first",
+        "Spraying on a calendar schedule regardless of pests",
+        "Integrated Pest Management (Inspection, ID, Sanitation, Exclusion, Chemical as last resort)",
+        "Instant Pest Management"
+      ],
+      "correctIndex": 2,
+      "reasoning": "IPM is a decision-making process that combines multiple tactics (biological, cultural, physical, and chemical) to minimize risk and maximize effectiveness."
+    },
+    {
+      "id": "mbwglgWj7ZFGE0180SeT",
+      "text": "You catch several mice in a home, but new ones keep appearing. What is the most effective long-term control method?",
+      "options": [
+        "Adding more traps",
+        "Using stronger poison",
+        "Exclusion (sealing entry points like gaps and holes)",
+        "Getting a cat"
+      ],
+      "correctIndex": 2,
+      "reasoning": "You cannot trap your way out of a problem if the door is open. Exclusion (pest-proofing the structure) stops the influx of new pests, providing permanent control."
+    },
+    {
+      "id": "qENJ2WcPgCKQZX8lMNs9",
+      "text": "You find a small, purse-shaped capsule protruding from the abdomen of a German Cockroach. What is this structure?",
+      "options": [
+        "Ootheca (Egg Case)",
+        "Fecal pellet",
+        "Stinger",
+        "Digestive tract"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Ootheca is the egg capsule. Female German roaches carry it until just before hatching to protect it. It contains 30-40 eggs."
+    },
+    {
+      "id": "sO0QfEOss5Noxuyom0Zg",
+      "text": "Unlike Drywood Termites, Subterranean Termites generally require contact with what to survive?",
+      "options": [
+        "Sunlight",
+        "Soil moisture",
+        "Living trees",
+        "Fabric"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Subterranean termites have soft bodies that desiccate easily. They nest in the ground to maintain moisture and build mud tubes to reach wood above ground."
+    },
+    {
+      "id": "uEoPro1DwcCBa0Mo3yeF",
+      "text": "A customer has holes in their wool rugs and silk drapes. You find small, hairy larvae. What pest is responsible?",
+      "options": [
+        "Silverfish",
+        "Clothes Moths or Carpet Beetles",
+        "Termites",
+        "Fleas"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fabric pests like Carpet Beetles (larvae) and Clothes Moths digest keratin, a protein found in animal fibers (wool, silk, fur, feathers). They do not eat synthetic fabrics or cotton."
+    },
+    {
+      "id": "wfsaTZjubEQtyaVypsGL",
+      "text": "You see sawdust (frass) containing insect parts near a hollowed-out log. The damage inside the wood is smooth and clean. This suggests Carpenter Ants, not termites, because:",
+      "options": [
+        "Carpenter Ants eat the wood",
+        "Carpenter Ants do not eat wood; they only excavate it for nesting",
+        "Carpenter Ants leave mud behind",
+        "Termites leave sawdust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Termites eat the wood (no sawdust left behind). Carpenter ants chew the wood to make space for a nest and kick the shavings (frass) out. Their galleries are smooth like sandpaper."
+    },
+    {
+      "id": "wzbMfFX1WfGASg5b8u5L",
+      "text": "A nursing home resident has an intense rash and itching under the skin. The doctor diagnoses Scabies. As a pest control technician, can you treat the room for this?",
+      "options": [
+        "Yes, fog the room",
+        "Yes, treat the bed",
+        "No, Scabies is a medical issue caused by mites living under the skin",
+        "Yes, spray the patient"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Scabies mites live *inside* the human skin, not on furniture. This is a medical condition requiring a doctor's prescription for the patient. Environmental treatment is rarely effective or required."
+    },
+    {
+      "id": "zSyl5dzZhN7fbyt9ZAsW",
+      "text": "You are identifying a spider found in a woodpile. It is shiny black with a red hourglass marking on the underside of the abdomen. What is it?",
+      "options": [
+        "Black Widow",
+        "Brown Recluse",
+        "Hobo Spider",
+        "Jumping Spider"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The red hourglass on the ventral (belly) side of a shiny black abdomen is the diagnostic marking for the Black Widow spider (Latrodectus)."
+    },
+    {
+      "id": "zdlMzVgvVDjXz54KPomT",
+      "text": "You open a kitchen cabinet hinge and see what looks like black pepper or ground coffee. This is likely:",
+      "options": [
+        "Mouse droppings",
+        "Cockroach feces",
+        "Termite pellets",
+        "Ant bait"
+      ],
+      "correctIndex": 1,
+      "reasoning": "German cockroach droppings (frass) look like black pepper or coffee grounds. Mouse droppings are larger (rice size). Termite pellets are hard/hexagonal."
+    },
+    {
+      "id": "zzVDPjhT8tKHh80VyyXv",
+      "text": "You are installing an Insect Light Trap (ILT) in a warehouse. Why should it NOT be placed directly facing a large open window?",
+      "options": [
+        "It will overheat",
+        "The sunlight (UV) will outshine the trap and render it invisible to flies",
+        "It will catch too many bugs",
+        "Flies prefer the dark"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ILTs use UV light to attract flies. The sun is a massive source of UV. If the trap competes with sunlight, the flies will ignore the trap. Place traps in darker areas away from competing light sources."
+    },
+    {
+      "id": "q_051",
+      "text": "The signal word 'DANGER' on a pesticide label indicates which toxicity category?",
+      "options": [
+        "Category I (Highly Toxic)",
+        "Category II (Moderately Toxic)",
+        "Category III (Slightly Toxic)",
+        "Category IV (Practically Non-Toxic)"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Signal words indicate acute toxicity. 'DANGER' is Category I (highest hazard). 'WARNING' is Category II. 'CAUTION' is Category III/IV."
+    },
+    {
+      "id": "q_052",
+      "text": "When calibrating a hand sprayer, you notice the pattern is uneven and heavy in the center. What is the most likely issue?",
+      "options": [
+        "The tank is too full",
+        "The nozzle tip is worn or damaged",
+        "The hose is too long",
+        "The temperature is too hot"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brass or plastic nozzle tips wear out over time, distorting the spray pattern. An uneven pattern leads to over-application or missed spots. The tip should be replaced."
+    },
+    {
+      "id": "q_053",
+      "text": "Powder Post Beetles leave distinct 'shot holes' in wood. How can you determine if the infestation is active?",
+      "options": [
+        "The holes are painted over",
+        "The frass (sawdust) flowing from the holes is fresh and bright",
+        "The holes are dark and weathered",
+        "You hear them chewing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Old damage looks dark or painted. Active infestations will have fresh, light-colored powder (frass) sifting out of the exit holes where adults have recently emerged."
+    },
+    {
+      "id": "q_054",
+      "text": "In a commercial kitchen, sanitation is the most important control for roaches. Specifically, what material must be cleaned from grout lines and equipment legs?",
+      "options": [
+        "Water",
+        "Grease/Oil",
+        "Dust",
+        "Paper"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roaches thrive on grease buildup. Grease provides high caloric energy and protects them from some desiccant chemicals. Removing grease eliminates their primary food source."
+    },
+    {
+      "id": "q_055",
+      "text": "Your compressed air sprayer is not holding pressure; air leaks out of the pump handle when you stop pumping. Which part needs to be replaced?",
+      "options": [
+        "The nozzle",
+        "The check valve at the bottom of the pump cylinder",
+        "The trigger",
+        "The hose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The check valve acts as a one-way gate, allowing air into the tank but stopping liquid/air from shooting back up the pump. If it fails, the pump handle will rise or leak air."
+    },
+    {
+      "id": "q_056",
+      "text": "You find Confused Flour Beetles in a pantry. You throw away the infested flour, but weeks later they return. Where might the source be hiding?",
+      "options": [
+        "In the drains",
+        "In a forgotten box of crackers or spill in the back of the cabinet",
+        "In the refrigerator",
+        "In the houseplants"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stored product pests often persist because the 'source' (a forgotten bag of pet food, old pasta, or spills in cracks) was overlooked during the initial cleanout."
+    },
+    {
+      "id": "q_057",
+      "text": "Second-generation anticoagulant rodenticides (like Bromadiolone) are single-feed poisons. How do they kill the rodent?",
+      "options": [
+        "They cause kidney failure",
+        "They paralyze the nervous system",
+        "They stop blood clotting, leading to internal hemorrhage",
+        "They freeze the rodent"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Anticoagulants interfere with Vitamin K recycling, preventing blood from clotting. The rodent eventually dies from internal bleeding after a few days."
+    },
+    {
+      "id": "q_058",
+      "text": "What is the recommended method for removing a tick attached to skin?",
+      "options": [
+        "Burn it with a match",
+        "Smother it with nail polish",
+        "Grasp near the head with tweezers and pull straight up",
+        "Twist it clockwise"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Folk remedies (matches, vaseline) cause the tick to regurgitate pathogens into the host. Mechanical removal with tweezers, gripping the mouthparts, is the only safe method."
+    },
+    {
+      "id": "q_059",
+      "text": "Which cockroach species is known for lacking wings (females) or having very short wings (males) and prefers cool, damp areas like water meters and crawlspaces?",
+      "options": [
+        "German Cockroach",
+        "Oriental Cockroach",
+        "American Cockroach",
+        "Brown-Banded Cockroach"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Oriental Cockroach (often called a 'water bug') is dark black/brown. Males have short wings covering 75% of the body; females are wingless. They need high moisture."
+    },
+    {
+      "id": "q_060",
+      "text": "To prevent pesticide drift during an exterior power spray, you should strictly avoid spraying when wind speeds exceed:",
+      "options": [
+        "1 mph",
+        "10 mph",
+        "25 mph",
+        "50 mph"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Most labels and state regulations prohibit spraying when wind exceeds 10 mph (sometimes less), as the risk of the chemical drifting onto non-target properties is too high."
+    },
+    {
+      "id": "q_061",
+      "text": "You are treating a void for yellow jackets. Why is it dangerous to plug the entry hole immediately after dusting?",
+      "options": [
+        "The dust needs air to work",
+        "The wasps will chew through the interior drywall into the house to escape",
+        "It is illegal",
+        "The wasps will suffocate too fast"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you block their only exit, agitated wasps will seek an alternative route, often chewing through the softer drywall and entering the living space of the home."
+    },
+    {
+      "id": "q_062",
+      "text": "What is the function of a 'synergist' (like Piperonyl Butoxide) added to a pesticide formulation?",
+      "options": [
+        "It makes the smell better",
+        "It acts as a dye",
+        "It inhibits the insect's ability to break down the toxin, making the poison more effective",
+        "It makes the liquid foam"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Synergists are not toxic by themselves but block the enzymes insects use to detoxify chemicals. Adding PBO makes pyrethrins much more lethal."
+    },
+    {
+      "id": "q_063",
+      "text": "Which of these is a 'stored product pest' that specifically bores into whole grains (like kernels of corn or wheat)?",
+      "options": [
+        "Indian Meal Moth",
+        "Rice Weevil",
+        "Fruit Fly",
+        "House Fly"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Weevils have a snout used to bore into whole grains to lay eggs inside. Moths and flour beetles typically feed on broken grains or processed flour (secondary pests)."
+    },
+    {
+      "id": "q_064",
+      "text": "You inspect a hotel room and find small blood spots on the sheets and sweet, musty odor. You don't see any bugs. What do you suspect?",
+      "options": [
+        "Fleas",
+        "Bed Bugs",
+        "Mosquitoes",
+        "Ants"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bed bugs leave fecal spots (digested blood) on sheets. Heavy infestations produce a distinct sweet/musty pheromone smell (often described as rotting raspberries)."
+    },
+    {
+      "id": "q_065",
+      "text": "Why is 'fogging' (total release aerosols) generally ineffective against German Cockroaches?",
+      "options": [
+        "The gas is not toxic enough",
+        "It repels them deeper into wall voids where the fog doesn't reach",
+        "It makes them reproduce faster",
+        "It only kills males"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Foggers only treat exposed surfaces. They do not penetrate cracks. The irritation causes roaches to retreat deeper into walls, spreading the infestation."
+    },
+    {
+      "id": "q_066",
+      "text": "Which type of sprayer nozzle is best for injecting chemical into a wall void or crack?",
+      "options": [
+        "Fan nozzle",
+        "Cone nozzle",
+        "Pin stream (Crack and Crevice) tip",
+        "Adjustable nozzle"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A pin stream tip creates a thin, focused jet of liquid designed to penetrate deep into cracks without splashing onto surrounding surfaces."
+    },
+    {
+      "id": "q_067",
+      "text": "The 'Material Safety Data Sheet' (MSDS) or 'Safety Data Sheet' (SDS) contains information on:",
+      "options": [
+        "Pricing",
+        "Marketing claims",
+        "Health hazards, spill cleanup, and first aid properties",
+        "Application rates"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The SDS is a document required by OSHA that lists physical data, toxicity, health effects, first aid, reactivity, storage, disposal, and spill handling procedures."
+    },
+    {
+      "id": "q_068",
+      "text": "What is the primary visual difference between a Centipede and a Millipede?",
+      "options": [
+        "Centipedes are red; Millipedes are blue",
+        "Centipedes have 1 pair of legs per segment; Millipedes have 2 pairs per segment",
+        "Millipedes have 1 pair of legs per segment; Centipedes have 2 pairs",
+        "Centipedes have no legs"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Centipedes ('100 legs') are predators with 1 pair of legs per segment. Millipedes ('1000 legs') are scavengers/herbivores with 2 pairs of legs per body segment."
+    },
+    {
+      "id": "q_069",
+      "text": "You need to treat an electrical outlet for ants. Which formulation is safest to avoid short circuits?",
+      "options": [
+        "Emulsifiable Concentrate (liquid)",
+        "Water-based aerosol",
+        "Dust or Bait",
+        "Wettable Powder (liquid)"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Water conducts electricity. Putting any liquid spray into an outlet is a fire/shock hazard. Dusts or gel baits applied carefully are non-conductive and safe."
+    },
+    {
+      "id": "q_070",
+      "text": "A client has small flies with red eyes hovering over ripe bananas. What are they?",
+      "options": [
+        "Fruit Flies",
+        "Phorid Flies",
+        "Drain Flies",
+        "Fungus Gnats"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Red-eyed fruit flies (Drosophila) breed in fermenting organic material like over-ripe fruit, empty beer cans, or dirty mop heads."
+    },
+    {
+      "id": "q_071",
+      "text": "Which rodent is most likely to trigger a trap but not get caught (trap shy) due to its cautious nature?",
+      "options": [
+        "House Mouse",
+        "Norway Rat",
+        "Roof Rat",
+        "Vole"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Rats (especially Roof Rats) are 'neophobic,' meaning they fear new objects. They may avoid traps for days. Mice are 'neophilic' (curious) and investigate traps quickly."
+    },
+    {
+      "id": "q_072",
+      "text": "What is the correct procedure for disposing of empty pesticide containers?",
+      "options": [
+        "Burn them",
+        "Reuse them for water bottles",
+        "Triple rinse, puncture so they can't be reused, and dispose in trash",
+        "Bury them in the customer's yard"
+      ],
+      "correctIndex": 2,
+      "reasoning": "EPA standards require triple rinsing (pouring rinsate into the tank), puncturing to prevent reuse, and disposing of as solid waste (unless the label says otherwise)."
+    },
+    {
+      "id": "q_073",
+      "text": "A 'general pest control' service typically covers crawling insects. Which pest almost always requires a specialized add-on service contract?",
+      "options": [
+        "Spiders",
+        "Ants",
+        "Termites",
+        "Crickets"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Termite control requires specialized licensing, insurance, equipment (drills, trenches), and expensive chemicals. It is structurally invasive and distinct from general pest control."
+    },
+    {
+      "id": "q_074",
+      "text": "Which beetle is a major pest of museums because it eats dried animal skins, taxidermy, and wool?",
+      "options": [
+        "Dermestid (Hide) Beetle",
+        "Flour Beetle",
+        "Sawtoothed Grain Beetle",
+        "Powder Post Beetle"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dermestid beetles (Skin beetles) feed on dried protein. They are used to clean skeletons but are destructive pests in museums or closets with leather/fur."
+    },
+    {
+      "id": "q_075",
+      "text": "You observe ants tending to aphids on a rose bush. Why are they doing this?",
+      "options": [
+        "To eat the aphids",
+        "To harvest the 'honeydew' (sweet excretion) produced by aphids",
+        "To kill the plant",
+        "To lay eggs in the aphids"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ants protect aphids from predators in exchange for honeydew, a sugary waste liquid the aphids produce. Controlling the aphids often solves the ant problem."
+    },
+    {
+      "id": "q_076",
+      "text": "How does an 'Emulsifiable Concentrate' (EC) appear when mixed with water?",
+      "options": [
+        "Clear like water",
+        "Milky white",
+        "Blue",
+        "Gritty with powder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ECs contain oil-soluble pesticide, a solvent, and an emulsifier. When mixed with water, the oil breaks into microscopic droplets, creating a milky white emulsion."
+    },
+    {
+      "id": "q_077",
+      "text": "Pigeons are roosting on a commercial ledge. What is a non-lethal mechanical exclusion device to stop this?",
+      "options": [
+        "Avitrol (poison corn)",
+        "Bird Spikes",
+        "Shotgun",
+        "Sticky glue"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bird spikes make it physically impossible for birds to land on a ledge without harming them. Glue traps are inhumane and often banned. Poison is chemical, not mechanical."
+    },
+    {
+      "id": "q_078",
+      "text": "What is the primary diet of a Cat Flea larva?",
+      "options": [
+        "Fresh blood from the dog",
+        "Dried blood (flea dirt) excreted by adult fleas",
+        "Skin flakes",
+        "Carpet fibers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Larvae cannot bite. They scavenge in the carpet for 'flea dirt'—dried blood excreted by the adults. This is why sanitation (vacuuming) helps reduce the food source."
+    },
+    {
+      "id": "q_079",
+      "text": "When inspecting for Bed Bugs, what does the presence of 'cast skins' indicate?",
+      "options": [
+        "The bugs have died",
+        "The bugs are molting and growing (active infestation)",
+        "The bugs have left",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bed bugs (nymphs) shed their exoskeleton (molt) to grow to the next stage. Finding cast skins proves the population is reproducing and growing."
+    },
+    {
+      "id": "q_080",
+      "text": "Which spray pattern is best for treating broad surfaces like baseboards or perimeter foundations?",
+      "options": [
+        "Pin stream",
+        "Flat Fan",
+        "Cone",
+        "Mist"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Flat Fan nozzle lays down a uniform band of chemical, ensuring even coverage on flat surfaces like baseboards or foundation walls."
+    },
+    {
+      "id": "q_081",
+      "text": "Identify the pest: It has large pincers (cerci) on the rear of its abdomen but is generally harmless to humans.",
+      "options": [
+        "Silverfish",
+        "Earwig",
+        "Centipede",
+        "Scorpion"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Earwigs have forceps-like pincers (cerci) on their tail. While they look scary, they rarely break skin and are mostly nuisance pests."
+    },
+    {
+      "id": "q_082",
+      "text": "A 'Wettable Powder' (WP) leaves a visible residue. What is a major advantage of using WPs on porous surfaces like brick?",
+      "options": [
+        "It disappears instantly",
+        "It soaks in deeply",
+        "The active ingredient sits on the surface, making it easier for insects to pick up",
+        "It is cheaper"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Liquids soak into porous brick/concrete, becoming unavailable to the insect. WPs dry into a powder that sits *on top* of the surface, ensuring the insect walks through it."
+    },
+    {
+      "id": "q_083",
+      "text": "Which ant species is known for destroying wood by hollowing out galleries to nest, creating 'frass' that looks like wood shavings?",
+      "options": [
+        "Carpenter Ant",
+        "Fire Ant",
+        "Pharaoh Ant",
+        "Odorous House Ant"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Carpenter Ants do not eat wood, but they damage it structurally by excavating smooth galleries for nesting. The debris (frass) is pushed out of the colony."
+    },
+    {
+      "id": "q_084",
+      "text": "You are treating a restaurant for Fruit Flies. You spray the air but do not clean the drains or remove the rotting produce. What will happen?",
+      "options": [
+        "The problem will be solved",
+        "The flies will return quickly because the breeding source remains",
+        "The flies will move next door",
+        "The spray will turn into bait"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Adulticides only kill the flies currently in the air. If the breeding source (larvae in decaying matter) is not removed, new adults will emerge within hours."
+    },
+    {
+      "id": "q_085",
+      "text": "What is the key identifier for an Odorous House Ant when crushed?",
+      "options": [
+        "Smells like rotten coconut",
+        "Smells like lemon",
+        "Smells like vinegar",
+        "No smell"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Odorous House Ants release a distinct foul odor, often described as rotten coconut or blue cheese, when crushed."
+    },
+    {
+      "id": "q_086",
+      "text": "A 'Tracking Powder' is a restricted-use rodenticide. How does it work?",
+      "options": [
+        "The rodent eats it like bait",
+        "The rodent walks through it, it sticks to fur, and they ingest it while grooming",
+        "It burns their feet",
+        "It makes them smell"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tracking powders are toxic dusts blown into wall voids. Rodents pick up the dust on their fur and ingest it during their daily grooming ritual."
+    },
+    {
+      "id": "q_087",
+      "text": "Which of these pests is a blood feeder?",
+      "options": [
+        "House Fly",
+        "Fruit Fly",
+        "Bed Bug",
+        "Cluster Fly"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Bed Bugs require blood meals to survive and reproduce. The flies listed feed on organic waste, fruit, or earthworms (cluster flies)."
+    },
+    {
+      "id": "q_088",
+      "text": "Why must you lower the pressure of your sprayer when treating indoors compared to outdoors?",
+      "options": [
+        "To save chemical",
+        "To prevent splash-back and airborne misting (drift)",
+        "To kill bugs slower",
+        "Indoor bugs are weaker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High pressure causes splashing and creates fine mists that can be inhaled or drift onto food surfaces. Low pressure (approx 20 psi) is safer for indoor crack/crevice work."
+    },
+    {
+      "id": "q_089",
+      "text": "The Hantavirus is most commonly associated with the droppings and urine of which rodent?",
+      "options": [
+        "Deer Mouse",
+        "Norway Rat",
+        "Roof Rat",
+        "Squirrel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Deer Mouse (Peromyscus maniculatus) is the primary reservoir for Hantavirus in North America."
+    },
+    {
+      "id": "q_090",
+      "text": "When treating a commercial kitchen, why are 'glue boards' useful besides catching pests?",
+      "options": [
+        "They poison the roaches",
+        "They serve as monitoring devices to tell you where the population is highest",
+        "They smell good",
+        "They block holes"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glue boards are vital monitoring tools. They tell a technician exactly where pest activity is concentrated and what species are present, guiding targeted treatment."
+    },
+    {
+      "id": "q_091",
+      "text": "Which insect is known for swarming in large numbers inside a home on a warm winter day, often clustering around windows?",
+      "options": [
+        "Cluster Flies",
+        "House Flies",
+        "Mosquitoes",
+        "Moths"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Cluster flies parasitize earthworms outdoors but overwinter in wall voids. On warm winter days, they wake up and enter the living space, clustering at windows seeking light."
+    },
+    {
+      "id": "q_092",
+      "text": "You find a trail of ants entering a home. Before spraying, you should:",
+      "options": [
+        "Spray the trail immediately",
+        "Follow the trail back to find the nest or entry point",
+        "Put out bait anywhere",
+        "Ignore it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spraying the visible trail only kills a few workers. Following the trail reveals the colony location or entry point, allowing for permanent control."
+    },
+    {
+      "id": "q_093",
+      "text": "What is the best non-chemical method to control fungus gnats in potted plants?",
+      "options": [
+        "Bleach",
+        "Allowing the soil to dry out completely between waterings",
+        "Repotting",
+        "Burning the plant"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fungus gnat larvae feed on fungi in wet soil. Letting the top inch of soil dry out kills the larvae and prevents fungi growth."
+    },
+    {
+      "id": "q_094",
+      "text": "Which chemical formulation consists of active ingredient mixed with clay or talc and is applied dry?",
+      "options": [
+        "Granule",
+        "Dust",
+        "Aerosol",
+        "Bait"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dusts are fine dry powders. They are excellent for injecting into wall voids where they float and coat surfaces, providing long-term residual control."
+    },
+    {
+      "id": "q_095",
+      "text": "You are treating a localized Drywood Termite colony in a piece of furniture. You inject a liquid into the kickout holes. What is this technique called?",
+      "options": [
+        "Drill and Treat",
+        "Trenching",
+        "Kickout injection",
+        "Spot treatment"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Treating a specific area or item rather than the whole structure is defined as a 'Spot Treatment.'"
+    },
+    {
+      "id": "q_096",
+      "text": "Which of these is considered a 'Wood Destroying Organism' (WDO) but is a fungus, not an insect?",
+      "options": [
+        "White Rot / Brown Rot",
+        "Carpenter Ant",
+        "Powder Post Beetle",
+        "Termite"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wood decay fungi (rot) destroy the cellulose in wood when moisture is high, causing structural failure similar to insect damage."
+    },
+    {
+      "id": "q_097",
+      "text": "Why should you never store pesticides in unlabeled food containers (like Gatorade bottles)?",
+      "options": [
+        "It looks unprofessional",
+        "The plastic might melt",
+        "It is a federal violation and poses a deadly risk of accidental ingestion",
+        "It ruins the flavor"
+      ],
+      "correctIndex": 2,
+      "reasoning": "This is a primary cause of accidental poisoning. A child or coworker may mistake the liquid for a drink. Pesticides must remain in original containers or properly labeled service bottles."
+    },
+    {
+      "id": "q_098",
+      "text": "Which cockroach female glues her egg case (ootheca) to surfaces in hidden areas rather than carrying it?",
+      "options": [
+        "German Cockroach",
+        "Brown-Banded Cockroach",
+        "American Cockroach",
+        "Oriental Cockroach"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brown-Banded cockroaches glue their egg cases to walls, behind pictures, and under furniture (often high up). German roaches carry theirs; American roaches drop them in bedding."
+    },
+    {
+      "id": "q_099",
+      "text": "A 'backflow preventer' or 'air gap' on your filling hose prevents:",
+      "options": [
+        "Water from spilling",
+        "Chemical from siphoning back into the municipal water supply",
+        "Air from entering the tank",
+        "The tank from exploding"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If water pressure drops, a hose submerged in a pesticide tank can act as a siphon, sucking poison back into the house or city water pipes. An air gap prevents this."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the primary visual difference between a Flying Ant and a Swarming Termite regarding wings?",
+      "options": [
+        "Ant wings are equal length; Termite wings are unequal",
+        "Ant front wings are longer than hind wings; Termite wings are all equal length",
+        "Ants have no wings",
+        "Termites have 2 wings; Ants have 4"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Termite swarmers have 4 wings of equal length and appearance. Flying ants have 4 wings, but the front pair is significantly larger/longer than the hind pair."
+    }
+  ]
+}

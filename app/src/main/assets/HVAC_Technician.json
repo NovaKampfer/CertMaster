@@ -1,0 +1,1208 @@
+{
+  "icon": "hvac",
+  "title": "HVAC Technician",
+  "desc": "2025 Standard",
+  "id": "hvac",
+  "questions": [
+    {
+      "id": "0EXr82Y4FOXCi3v3VIIs",
+      "text": "A homeowner in a hot climate asks you to recommend an AC unit that will provide the lowest operating cost over the summer season. Which efficiency rating is the primary indicator of this performance?",
+      "options": [
+        "SEER (Seasonal Energy Efficiency Ratio)",
+        "HSPF (Heating Seasonal Performance Factor)",
+        "COP (Coefficient of Performance)",
+        "BTU (British Thermal Unit)"
+      ],
+      "correctIndex": 0,
+      "reasoning": "SEER measures cooling efficiency over an entire season (Cooling Output / Electrical Input). Higher SEER means lower electrical costs. HSPF is for heating; COP is an instantaneous snapshot; BTU is capacity, not efficiency."
+    },
+    {
+      "id": "0PhaZR968A2Dz5S8PvX2",
+      "text": "You arrive at a site where a condenser has been off power for three days in 30°F weather. You see a crankcase heater installed. Why is it critical to let this heater run before starting the compressor?",
+      "options": [
+        "To warm the copper lines so they don't crack.",
+        "To boil off liquid refrigerant that has migrated into the oil, preventing oil washout and slugging.",
+        "To increase the amperage of the start winding.",
+        "To melt ice on the fan blades."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Refrigerant migrates to the coldest part of the system (the compressor crankcase) and mixes with the oil. Starting immediately causes the refrigerant to boil violently, foaming the oil and starving the bearings (oil washout)."
+    },
+    {
+      "id": "0gRhtfS3Ze59CyBpnlin",
+      "text": "When measuring the heat absorption in an evaporator coil, the refrigerant changes from liquid to vapor without changing temperature. What is this type of heat energy called?",
+      "options": [
+        "Sensible Heat",
+        "Latent Heat",
+        "Specific Heat",
+        "Superheat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Latent heat causes a change of state (liquid to gas) without a change in temperature. Sensible heat changes temperature. This phase change is where the majority of cooling capacity comes from."
+    },
+    {
+      "id": "1wwVDzbhVkP3y5fLGLPO",
+      "text": "You are charging a system with a fixed orifice metering device. To calculate the correct Target Superheat, which two temperature measurements must you take?",
+      "options": [
+        "Outdoor Wet Bulb and Indoor Dry Bulb",
+        "Outdoor Dry Bulb and Return Air Wet Bulb",
+        "Discharge Line Temp and Liquid Line Temp",
+        "Suction Line Temp and Head Pressure Saturation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Target Superheat charts require the Outdoor Dry Bulb (ambient load) and the Indoor Wet Bulb (total heat load, including humidity). These two factors determine what the superheat should be for a fixed orifice."
+    },
+    {
+      "id": "5og6werigErUnJsFVbvm",
+      "text": "After replacing a burned-out compressor, you are installing a new liquid line filter drier. What specific contaminants is this component designed to trap to protect the new compressor?",
+      "options": [
+        "Nitrogen and Oxygen",
+        "Moisture, Acid, and Particulates",
+        "Excess Oil and Refrigerant",
+        "Carbon Monoxide and Soot"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Filter driers contain desiccant to absorb moisture (which creates acid) and screens to trap physical debris. They do not remove non-condensable gases like nitrogen; those must be evacuated."
+    },
+    {
+      "id": "7tCQNw6SFw4B5ssJR3W0",
+      "text": "A customer complains of 'muggy' air despite the thermostat reading 72°F. You consult a chart plotting dry bulb, wet bulb, and dew point to analyze the air properties. What is this study called?",
+      "options": [
+        "Thermodynamics",
+        "Psychrometrics",
+        "Fluid Dynamics",
+        "Pneumatics"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Psychrometrics is the study of the thermodynamic properties of moist air. Using a psychrometric chart helps technicians understand the relationship between temperature and humidity."
+    },
+    {
+      "id": "8cL8Ab5NlxMz55CRw5rU",
+      "text": "You are repairing a leak on a 7/8\" copper suction line using a 15% silver-phosphorus rod. Which torch setup provides the necessary heat (approx 1200°F+) for this brazing application?",
+      "options": [
+        "Propane torch",
+        "Oxy-Acetylene torch",
+        "Heat gun",
+        "Butane micro-torch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brazing requires high temperatures (above 840°F, usually 1200°F+ for flow). Oxy-Acetylene provides the intense, concentrated heat needed for larger copper pipes. Propane is typically used for soldering, not brazing refrigerant lines."
+    },
+    {
+      "id": "8zH7LlDsug6srckIjuKB",
+      "text": "You are servicing an older unit with a piston metering device. What characteristic defines how this device operates compared to a TXV?",
+      "options": [
+        "It adjusts flow based on superheat.",
+        "It is a fixed bore size that does not modulate refrigerant flow.",
+        "It uses an electronic sensor to control subcooling.",
+        "It shuts off flow during the off-cycle."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A piston is a fixed orifice. It cannot adjust to changing load conditions (like a TXV does). Therefore, the system performance fluctuates more with ambient temperature changes."
+    },
+    {
+      "id": "9hmUdigvqBGzCAPShj2D",
+      "text": "You are troubleshooting a hunting TXV. You suspect the sensing bulb is installed incorrectly. Where should the bulb be positioned for accurate operation?",
+      "options": [
+        "On the liquid line, before the drier.",
+        "On the discharge line, near the compressor.",
+        "On the suction line, at the evaporator outlet, at the 10 or 2 o'clock position.",
+        "On the bottom of the suction line (6 o'clock position)."
+      ],
+      "correctIndex": 2,
+      "reasoning": "The bulb measures suction line temperature to control superheat. It must be on the suction line. Placing it at 10 or 2 o'clock prevents it from sensing oil sitting on the bottom of the pipe, ensuring it senses gas temperature only."
+    },
+    {
+      "id": "BtPyp7WWiks9UkvvRVSP",
+      "text": "You are grabbing a refrigerant cylinder from the truck for a modern residential AC install. The cylinder is colored Rose (Pink). Which refrigerant does it contain?",
+      "options": [
+        "R-22",
+        "R-404A",
+        "R-410A",
+        "R-134a"
+      ],
+      "correctIndex": 2,
+      "reasoning": "R-410A cylinders are Rose. R-22 is Green, R-404A is Orange, and R-134a is Light Blue. Using the wrong refrigerant can destroy a system."
+    },
+    {
+      "id": "BwGAhoDHMyJCyCsGK6tf",
+      "text": "On a service call, you find the head pressure is significantly higher than normal, and the subcooling is also high. The outdoor fan is running. What is the most likely cause?",
+      "options": [
+        "Low refrigerant charge.",
+        "Dirty condenser coil.",
+        "Bad compressor valves.",
+        "Oversized metering device."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A dirty condenser coil cannot reject heat effectively. This causes the refrigerant to stack up in the condenser, raising both the pressure (Head) and the amount of liquid (Subcooling)."
+    },
+    {
+      "id": "CDlIrn8DDTZtaAbVNtUG",
+      "text": "During a furnace inspection, you detect a crack in the heat exchanger. Why is this an immediate safety hazard requiring the unit to be shut down?",
+      "options": [
+        "It will cause the pilot light to blow out.",
+        "It allows Carbon Monoxide (CO) to mix with the supply air entering the home.",
+        "It reduces the efficiency of the blower motor.",
+        "It will cause the thermostat to lose power."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The heat exchanger separates combustion gases (flue gas) from the breathable house air. A crack allows pressure differences to push deadly CO from the firebox into the supply ducts."
+    },
+    {
+      "id": "CIEXxlNGoXeRj5zpGTOa",
+      "text": "You are recovering refrigerant into a recovery tank. To strictly adhere to safety regulations and prevent hydrostatic rupture, what is the maximum fill level allowed?",
+      "options": [
+        "60% of tank volume.",
+        "80% of tank volume.",
+        "95% of tank volume.",
+        "100% of tank volume."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tanks must leave 20% vapor space (ullage) for liquid expansion. If a tank is 100% full of liquid and the temperature rises, the liquid expands and can explode the tank."
+    },
+    {
+      "id": "DjJ4yGWCQfFEf1rmhagl",
+      "text": "A Thermostatic Expansion Valve (TXV) is modulating widely. What specific system variable is the TXV designed to maintain a constant value for?",
+      "options": [
+        "Head Pressure",
+        "Subcooling",
+        "Evaporator Superheat",
+        "Discharge Temperature"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The TXV opens and closes to maintain a set level of Superheat at the evaporator outlet. This ensures the evaporator is full of refrigerant but no liquid returns to the compressor."
+    },
+    {
+      "id": "HUlF3ZqLlyEkMw8Xusmq",
+      "text": "You measure the suction line temperature at 50°F. The saturation temperature (boiling point) at the gauge pressure is 40°F. What is the Superheat?",
+      "options": [
+        "10°F",
+        "40°F",
+        "50°F",
+        "90°F"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Superheat = Actual Line Temp - Saturation Temp. (50 - 40 = 10°F). It represents heat added to the vapor after it has fully boiled."
+    },
+    {
+      "id": "HbTf88kTgtkUtyBRdRnk",
+      "text": "A customer reports their heat pump is blowing hot air in the summer. You suspect the component responsible for switching flows between the indoor and outdoor coils has failed. Which component is this?",
+      "options": [
+        "Check valve",
+        "Reversing valve",
+        "Accumulator",
+        "Filter drier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The reversing valve (4-way valve) physically slides to redirect discharge gas to either the outdoor coil (cooling mode) or the indoor coil (heating mode)."
+    },
+    {
+      "id": "MAbLwKEBXaU4OEPkx2hX",
+      "text": "Why must you flow dry nitrogen through the refrigeration lines while brazing?",
+      "options": [
+        "To cool the pipe down.",
+        "To displace oxygen and prevent oxidation (scale) from forming inside the pipe.",
+        "To help the solder flow faster.",
+        "To verify the pipe is round."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Without nitrogen displacing the oxygen, the high heat of brazing creates black copper oxide flakes inside the pipe. These flakes will later clog the filter drier or metering device."
+    },
+    {
+      "id": "Nl8ghLQpc4JJbkun0Byy",
+      "text": "You are measuring airflow using a manometer. You place the probe in the supply plenum and the return plenum. The resulting measurement, typically measured in 'Inches of Water Column' (WC), is known as:",
+      "options": [
+        "Total External Static Pressure (TESP)",
+        "Velocity Pressure",
+        "Barometric Pressure",
+        "Refrigerant Pressure"
+      ],
+      "correctIndex": 0,
+      "reasoning": "TESP is the resistance the blower motor must overcome to move air. It is the sum of the supply static (+) and return static (-) pressures."
+    },
+    {
+      "id": "NqNeoZrbnGZnll87cSIh",
+      "text": "Before weighing in a new charge, you must evacuate the system to remove non-condensables and moisture. What is the industry standard vacuum level required?",
+      "options": [
+        "0 psig",
+        "500 microns",
+        "2000 microns",
+        "29 inches Hg"
+      ],
+      "correctIndex": 1,
+      "reasoning": "500 microns is the standard deep vacuum. It ensures that the system is tight and that moisture has boiled off at ambient temperatures. 29 inches Hg is not precise enough."
+    },
+    {
+      "id": "PozmG3UsL6Vfg1zwAhcO",
+      "text": "You notice a compressor turning on and off every 30 seconds. This 'short cycling' is dangerous to the equipment. Which of the following is NOT a likely cause?",
+      "options": [
+        "Low pressure switch cutting out due to low charge.",
+        "High pressure switch cutting out due to dirty coil.",
+        "Oversized equipment satisfying the thermostat too fast.",
+        "A dirty air filter causing high airflow."
+      ],
+      "correctIndex": 3,
+      "reasoning": "A dirty air filter causes LOW airflow, not high airflow. Low airflow might freeze a coil or trip a limit, but the distractor implies dirty filters increase flow, which is physically impossible."
+    },
+    {
+      "id": "R3VaT11EDvQdiGAUtQw0",
+      "text": "Why is a deep vacuum necessary for moisture removal in a refrigeration system?",
+      "options": [
+        "It sucks the liquid water out physically.",
+        "It lowers the pressure in the system, which lowers the boiling point of water below ambient temperature.",
+        "It heats the water up until it boils.",
+        "It freezes the water so it can be trapped."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A vacuum pump doesn't 'suck' liquid. It lowers pressure. At 500 microns, water boils at extremely low temperatures, turning into vapor which is then pumped out."
+    },
+    {
+      "id": "RiHKiEWRRC2hcIkwWcTe",
+      "text": "A gas furnace lights the burners but shuts down after 2 seconds. You suspect the flame sensor. How does a flame sensor actually detect the fire?",
+      "options": [
+        "It measures the heat of the flame via expansion.",
+        "It uses the flame to rectify AC voltage into a measurable DC microamp current.",
+        "It detects the light spectrum of the flame.",
+        "It senses the carbon dioxide level."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Flame rectification works because fire conducts electricity but acts as a diode. It allows current to flow in one direction, converting the control board's AC signal to DC microamps."
+    },
+    {
+      "id": "Te3XGfZaNekTPsWo9bNB",
+      "text": "To calculate Subcooling, you need the liquid line saturation temperature (from your gauges) and which other measurement?",
+      "options": [
+        "Discharge line temperature.",
+        "Liquid line actual temperature.",
+        "Suction line temperature.",
+        "Outdoor ambient temperature."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Subcooling = Liquid Saturation Temp - Actual Liquid Line Temp. It verifies that a solid column of liquid is reaching the metering device."
+    },
+    {
+      "id": "aet9xin4Xeh9E0NOJKdb",
+      "text": "You are replacing a dual run capacitor. The specs read '35/5 uF'. What unit of measurement is 'uF'?",
+      "options": [
+        "Milli-Ohms",
+        "Microfarads",
+        "Megavolts",
+        "Micro-Amps"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Capacitance is measured in Farads. HVAC capacitors are typically in the Microfarad (uF or MFD) range."
+    },
+    {
+      "id": "bpyouBIxBMe1VkBc7xzf",
+      "text": "The main blower motor on a gas furnace fails to run, but the burners ignite. Shortly after, the burners shut off abruptly. Which safety device likely opened?",
+      "options": [
+        "Flame Rollout Switch",
+        "High Limit Switch",
+        "Pressure Switch",
+        "Door Switch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Without the blower moving air, the heat exchanger overheats rapidly. The High Limit switch detects this excessive heat and cuts power to the gas valve to prevent a fire or cracked exchanger."
+    },
+    {
+      "id": "cf5NGnvwDG3tlpiiBLfv",
+      "text": "When you measure the temperature rise across a furnace (Supply Air Temp - Return Air Temp), what type of heat energy are you measuring?",
+      "options": [
+        "Sensible Heat",
+        "Latent Heat",
+        "Specific Heat",
+        "Total Heat"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sensible heat is heat that causes a change in temperature that can be sensed by a thermometer. The furnace is heating the air, not changing its state."
+    },
+    {
+      "id": "cvuHxTRTOKkfjFbgLbvB",
+      "text": "You are checking the performance of a residential AC. You measure the return air at 75°F. For a properly operating system with average humidity, what should the supply air temperature roughly be?",
+      "options": [
+        "45°F (30 degree split)",
+        "55°F (20 degree split)",
+        "65°F (10 degree split)",
+        "70°F (5 degree split)"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The standard 'Delta T' (Temperature Split) across an evaporator coil is typically 18°F to 22°F. If return is 75°F, supply should be roughly 55°F."
+    },
+    {
+      "id": "eE6HeXs8lA9mHuz0FpQd",
+      "text": "You test a compressor winding resistance with a multimeter and the screen displays 'OL'. What does this indicate?",
+      "options": [
+        "Over Load: The winding has too much power.",
+        "On Line: The winding is good.",
+        "Open Loop: The winding wire is broken (infinite resistance).",
+        "Operational Limit: The winding is hot."
+      ],
+      "correctIndex": 2,
+      "reasoning": "OL stands for Open Loop (or Over Limit) on digital meters. In resistance mode, it means there is no electrical path—the wire is broken (Open)."
+    },
+    {
+      "id": "gscsjFKP4AIBK7WWXHnl",
+      "text": "Why is a digital micron gauge preferred over a standard manifold gauge for measuring vacuum?",
+      "options": [
+        "It uses less battery power.",
+        "Manifold gauges are not accurate enough to measure the tiny pressure differences in deep vacuum (500 microns).",
+        "Micron gauges can sense nitrogen.",
+        "Manifold gauges cannot measure negative pressure."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A standard compound gauge measures inches of mercury (inHg). The difference between a good vacuum (500 microns) and a bad one (2000 microns) is visually undetectable on a standard analog dial."
+    },
+    {
+      "id": "hoQS92JpeqS4amx0hUlH",
+      "text": "A contactor coil is energized with 24V, but the compressor does not run. You measure 240V entering the contactor but 0V leaving it. What is the diagnosis?",
+      "options": [
+        "The capacitor is bad.",
+        "The contactor points are pitted or not closing, preventing voltage from passing through.",
+        "The compressor is seized.",
+        "The thermostat is broken."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The contactor acts as a switch. If the coil pulls the plunger in (energized) but voltage doesn't cross the contacts, the electrical connection inside the contactor has failed (pitted/carbon build-up)."
+    },
+    {
+      "id": "inuHcMrOLIDJ41c3D0vS",
+      "text": "Most hermetic compressors rely on the refrigerant flowing through them for cooling. Which state of refrigerant provides this motor cooling?",
+      "options": [
+        "High pressure liquid",
+        "High pressure gas",
+        "Cool suction gas",
+        "Subcooled liquid"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Suction gas returning from the evaporator is cool. This gas flows over the motor windings inside the compressor shell, keeping the motor from overheating before compression occurs."
+    },
+    {
+      "id": "jmXnQVGL6l7yWrQzYAUa",
+      "text": "In a heat pump operating in heating mode, the outdoor coil begins to frost over. The defrost board initiates a cycle. What happens to the reversing valve and outdoor fan?",
+      "options": [
+        "Reversing valve stays in heat; fan stays on.",
+        "Reversing valve shifts to cool (to heat outdoor coil); fan turns off (to build head pressure/heat).",
+        "Reversing valve shifts to cool; fan stays on.",
+        "Reversing valve stays in heat; fan turns off."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Defrost mode is essentially Air Conditioning mode. We switch to cool to send hot gas to the outdoor coil to melt ice. We turn off the outdoor fan to prevent that heat from being blown away, speeding up the melt."
+    },
+    {
+      "id": "lE3g2be09cQeS8Y3NJnZ",
+      "text": "Which component in the refrigeration cycle creates the pressure difference required to circulate the refrigerant?",
+      "options": [
+        "Condenser",
+        "Compressor",
+        "Metering Device",
+        "Evaporator"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The compressor is the pump. It lowers pressure on the suction side (pulling refrigerant) and raises pressure on the discharge side (pushing refrigerant), creating the flow."
+    },
+    {
+      "id": "lkF2nGxZ9asRhNL5PSWf",
+      "text": "You are troubleshooting a system with low suction pressure and low superheat. The coil is freezing up. What is the most likely culprit?",
+      "options": [
+        "Low refrigerant charge.",
+        "Bad compressor valves.",
+        "Restriction in the metering device.",
+        "Low airflow (Dirty filter or bad blower)."
+      ],
+      "correctIndex": 3,
+      "reasoning": "Low airflow means the refrigerant can't absorb heat. It stays liquid (Low Superheat) and the pressure drops (Low Suction). Note: Low charge would have HIGH superheat."
+    },
+    {
+      "id": "nYssXZqYsb3JAeoVmrNT",
+      "text": "On a commercial compressor with an oil pump, how is 'Net Oil Pressure' calculated?",
+      "options": [
+        "Oil Pump Outlet Pressure plus Suction Pressure",
+        "Oil Pump Outlet Pressure minus Suction (Crankcase) Pressure",
+        "Discharge Pressure minus Oil Pressure",
+        "Oil Pressure divided by Head Pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The oil pump must push against the pressure already in the crankcase (Suction). Net pressure is the actual force the pump adds. (Pump Outlet - Crankcase Pressure = Net Oil Pressure)."
+    },
+    {
+      "id": "pITagJUdexK0GO8Zi8iK",
+      "text": "A compressor attempts to start but hums and clicks off on thermal overload. The windings test okay. What component can be added to assist the compressor in starting against high head pressure?",
+      "options": [
+        "Low Ambient Kit",
+        "Hard Start Kit (Start Capacitor & Potential Relay)",
+        "Liquid Line Solenoid",
+        "Crankcase Heater"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A hard start kit provides a massive boost of torque (phase shift) to the start winding for a split second, helping a stiff or tight compressor get moving."
+    },
+    {
+      "id": "uIENX5xo5nGkO05lMYhp",
+      "text": "You see bubbles constantly flowing through the liquid line sight glass. What are the two most common causes?",
+      "options": [
+        "Overcharge or Dirty Condenser",
+        "Undercharge or Restriction in the liquid line (Drier)",
+        "Bad Compressor valves or High Load",
+        "Non-condensables or High Oil level"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bubbles mean vapor is in the liquid line. This happens if there isn't enough refrigerant (Undercharge) or if a restriction (plugged drier) causes a pressure drop that boils the liquid before the glass."
+    },
+    {
+      "id": "uoyC501undk1PuwX5osa",
+      "text": "When retrofitting an older R-22 system to a modern replacement refrigerant like R-407C, what crucial change must be made regarding the oil?",
+      "options": [
+        "No change is needed.",
+        "Mineral oil must be replaced with POE (Polyolester) oil.",
+        "Mineral oil must be mixed with PAG oil.",
+        "You must add acid."
+      ],
+      "correctIndex": 1,
+      "reasoning": "R-22 uses Mineral Oil. HFC refrigerants (like R-407C or R-410A) do not mix with Mineral Oil; they require synthetic POE oil for proper oil return to the compressor."
+    },
+    {
+      "id": "vfDBFERU0Yi4fsi9jXJ2",
+      "text": "Upon a call for heat, the first component to energize in a modern mid-efficiency gas furnace is the:",
+      "options": [
+        "Gas Valve",
+        "Draft Inducer Motor",
+        "Blower Motor",
+        "Igniter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The sequence of operation dictates safety first. The draft inducer runs to clear any leftover gas and prove that the venting is not blocked (via the pressure switch) before ignition can occur."
+    },
+    {
+      "id": "y9eSNECIa4cY5SYXTe8o",
+      "text": "A Scroll compressor is unique compared to a Reciprocating compressor because:",
+      "options": [
+        "It uses pistons and requires suction valves.",
+        "It can tolerate small amounts of liquid slugging and has fewer moving parts (no valves).",
+        "It spins backward to pump.",
+        "It creates a vacuum but no pressure."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Scrolls use two mating spirals. They are more efficient and durable because they separate liquid from gas radially (compliance) and do not have reed valves that can break."
+    },
+    {
+      "id": "z5UUuHt3dtieNV0imVS2",
+      "text": "You are setting the gas pressure on a furnace manifold. The data plate calls for 3.5\" WC. What tool do you use to measure this?",
+      "options": [
+        "Manometer",
+        "Micron Gauge",
+        "Anemometer",
+        "Psychrometer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gas pressure is measured in 'Inches of Water Column' (WC). A manometer is the specific tool designed to measure these low pressures accurately."
+    },
+    {
+      "id": "q_042",
+      "text": "A technician is checking a capacitor with a multimeter. The meter reads 0 uF. What is the condition of the capacitor?",
+      "options": [
+        "Short Circuit",
+        "Open Circuit",
+        "Good",
+        "Weak"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A capacitor works by storing charge between plates. If the connection breaks internally (Open), it cannot store charge, and the meter reads 0 or very low capacitance."
+    },
+    {
+      "id": "q_043",
+      "text": "Why is it illegal under EPA 608 to cut a refrigerant line to vent the gas?",
+      "options": [
+        "It creates a loud noise.",
+        "It releases Ozone Depleting Substances (ODS) and Greenhouse Gases into the atmosphere.",
+        "It ruins the copper pipe.",
+        "It freezes the technician's hands."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Clean Air Act prohibits venting CFCs, HCFCs, and HFCs. They damage the ozone layer or contribute to global warming. Violations carry massive fines."
+    },
+    {
+      "id": "q_044",
+      "text": "You measure 24V at the R and W terminals on the thermostat subbase, but the furnace does not start. You jump R to W with a wire, and the furnace fires. What is the problem?",
+      "options": [
+        "Bad Furnace Control Board",
+        "Bad Thermostat",
+        "Bad Transformer",
+        "Tripped Breaker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Jumping R to W simulates the switch closing. If the furnace runs when you manually jump it, the wiring and furnace are fine; the thermostat internal switch was failing to close."
+    },
+    {
+      "id": "q_045",
+      "text": "While inspecting a blower wheel, you notice the cup of the blades is filled with dust. What effect does this have on the system?",
+      "options": [
+        "It increases airflow.",
+        "It significantly reduces airflow and blower efficiency.",
+        "It cools the motor better.",
+        "It makes the motor spin faster."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The cupped shape of the fan blade is aerodynamic. If filled with dust, it loses its ability to 'scoop' air, drastically lowering CFM (Cubic Feet per Minute) and potentially freezing the coil."
+    },
+    {
+      "id": "q_046",
+      "text": "A customer has a gas furnace in a closet. You find them storing paint thinners and bleach next to the unit. Why must you advise them to move these chemicals?",
+      "options": [
+        "They might spill on the floor.",
+        "The fumes will be drawn into the combustion air, causing corrosion (acid) in the heat exchanger and burners.",
+        "The furnace will heat the chemicals.",
+        "It is a tripping hazard."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Combustion air containing chlorine or fluorine (from bleach/cleaners) turns into Hydrochloric or Hydrofluoric acid when burned. This rots out the heat exchanger from the inside."
+    },
+    {
+      "id": "q_047",
+      "text": "What is the primary purpose of the 'common' (C) wire in a modern digital thermostat hookup?",
+      "options": [
+        "To signal the compressor.",
+        "To provide a return path for 24V power, allowing the thermostat to be powered constantly without batteries.",
+        "To control the fan.",
+        "To act as a ground for safety."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Older mechanical stats didn't need power. WiFi stats need constant power. The R wire brings 24V, and the C wire completes the circuit back to the transformer."
+    },
+    {
+      "id": "q_048",
+      "text": "You measure the voltage drop across a closed pressure switch. The meter reads 24V. What does this indicate?",
+      "options": [
+        "The switch is closed and good.",
+        "The switch is open (or has high resistance points) and is not passing power.",
+        "The transformer is bad.",
+        "This is normal operation."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Voltage Drop rule: Across a CLOSED switch, you should read 0V (no potential difference). Across an OPEN switch, you read source voltage (24V). If you read 24V, the switch is stopping the electricity."
+    },
+    {
+      "id": "q_049",
+      "text": "Which tool is used to measure the current (Amps) drawn by a compressor motor?",
+      "options": [
+        "Voltmeter",
+        "Clamp-on Ammeter",
+        "Ohmmeter",
+        "Megohmmeter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To measure current in a running wire without disconnecting it, you use a clamp meter to sense the magnetic field generated by the flow of electrons."
+    },
+    {
+      "id": "q_050",
+      "text": "On a 3-phase compressor, you measure resistance between terminals T1-T2, T2-T3, and T3-T1. The readings are 2.5 ohms, 2.5 ohms, and 2.5 ohms. Is this compressor electrically sound?",
+      "options": [
+        "No, they should be different.",
+        "Yes, 3-phase windings should have equal resistance.",
+        "No, resistance should be zero.",
+        "No, resistance should be infinite."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Single phase motors have Start and Run windings with different resistances. 3-Phase motors have three identical windings, so resistance should be balanced across all terminals."
+    },
+    {
+      "id": "q_051",
+      "text": "What is the function of the Accumulator in a heat pump system?",
+      "options": [
+        "To store liquid refrigerant and prevent it from entering the compressor suction.",
+        "To store oil.",
+        "To hold high pressure liquid.",
+        "To heat the refrigerant."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Located on the suction line, the accumulator catches liquid refrigerant (common during defrost or low load) and boils it off slowly, ensuring only vapor returns to the compressor."
+    },
+    {
+      "id": "q_052",
+      "text": "You are installing a condensate drain trap. What is the main purpose of the water trap?",
+      "options": [
+        "To catch debris.",
+        "To prevent air from being pulled into the unit (negative pressure) or blown out, which would block drainage.",
+        "To look professional.",
+        "To filter the water."
+      ],
+      "correctIndex": 1,
+      "reasoning": "On a negative pressure coil (draw-through), without a trap, the fan sucks air UP the drain line, preventing water from draining out. This causes the pan to overflow."
+    },
+    {
+      "id": "q_053",
+      "text": "High voltage wire connections must be tight. What happens if a wire nut or terminal connection is loose?",
+      "options": [
+        "It saves electricity.",
+        "High resistance is created, generating heat that burns the wire and connector.",
+        "The voltage increases.",
+        "The motor runs cooler."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Loose connections reduce the contact area for electron flow. This resistance creates significant heat (I^2R loss), often melting the wire nut or terminal block."
+    },
+    {
+      "id": "q_054",
+      "text": "A concentric vent kit is used on high-efficiency furnaces to:",
+      "options": [
+        "Increase exhaust temperature.",
+        "Combine the intake and exhaust pipes into a single roof/wall penetration.",
+        "Filter the exhaust gas.",
+        "Reduce the noise of the blower."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Concentric vents look like one pipe but are actually a pipe-within-a-pipe. They allow a single hole in the building envelope for both fresh air intake and flue exhaust."
+    },
+    {
+      "id": "q_055",
+      "text": "If a technician uses an undersized wire gauge for a long circuit run (e.g., 14 gauge for a 20 amp load over 100 feet), what will result?",
+      "options": [
+        "Voltage Drop at the load.",
+        "Voltage Increase at the load.",
+        "Better amperage flow.",
+        "No effect."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wire has internal resistance. If the wire is too small for the load/distance, voltage is lost as heat along the run. The equipment receives less than rated voltage, causing motor overheating."
+    },
+    {
+      "id": "q_056",
+      "text": "When testing a Flame Rollout Switch with an ohmmeter (with wires disconnected), a good switch should read:",
+      "options": [
+        "OL (Open Loop)",
+        "0.0 Ohms (Continuity)",
+        "100 Ohms",
+        "50 Volts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Safety switches (Limits, Rollouts, Pressure) are 'Normally Closed' (NC). They should pass electricity (have continuity) unless a fault condition opens them."
+    },
+    {
+      "id": "q_057",
+      "text": "Which EPA certification type is required to work on Low Pressure appliances (like Centrifugal Chillers)?",
+      "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Universal"
+      ],
+      "correctIndex": 2,
+      "reasoning": "EPA 608 breakdown: Type I is Small Appliances. Type II is High Pressure (Resi/Commercial). Type III is Low Pressure (Chillers). Universal covers all three."
+    },
+    {
+      "id": "q_058",
+      "text": "You are measuring the capacitance of a compressor start capacitor. The rating is 150uF +/- 20%. The meter reads 110uF. Is this capacitor good?",
+      "options": [
+        "Yes, it's close enough.",
+        "No, it is below the acceptable range.",
+        "Yes, capacitors get stronger with age.",
+        "No, start capacitors must read exactly 150."
+      ],
+      "correctIndex": 1,
+      "reasoning": "20% of 150 is 30. The range is 120uF to 180uF. 110uF is outside tolerance and the capacitor is weak, likely causing hard starting."
+    },
+    {
+      "id": "q_059",
+      "text": "What is the danger of exposing R-410A to an open flame?",
+      "options": [
+        "It turns into liquid oxygen.",
+        "It decomposes into Phosgene gas, which is highly toxic.",
+        "It creates water.",
+        "It becomes R-22."
+      ],
+      "correctIndex": 1,
+      "reasoning": "While R-410A is HFC (no chlorine), the fluorine content decomposes under high heat into noxious and toxic fumes (including Hydrofluoric acid/Carbonyl Fluoride, similar to Phosgene)."
+    },
+    {
+      "id": "q_060",
+      "text": "In a hydronic boiler system, what is the purpose of the Expansion Tank?",
+      "options": [
+        "To store extra water for showers.",
+        "To absorb the increase in water volume as it heats up, preventing the relief valve from opening.",
+        "To filter the water.",
+        "To add air to the system."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water expands when heated. In a closed loop, this pressure must go somewhere. The expansion tank has an air cushion (diaphragm) that compresses to accept this extra volume."
+    },
+    {
+      "id": "q_061",
+      "text": "You encounter a 'standing pilot' furnace. The pilot light keeps going out. The thermocouple tip is glowing red hot. You check voltage on the thermocouple and read 2mV. What is the issue?",
+      "options": [
+        "The gas pressure is too high.",
+        "The thermocouple is bad (producing low voltage).",
+        "The pilot orifice is too big.",
+        "The gas valve is bad."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A healthy thermocouple should generate roughly 25-30 millivolts (mV) under load (or open circuit). 2mV is not enough to hold the solenoid magnet in the gas valve open."
+    },
+    {
+      "id": "q_062",
+      "text": "When sizing a liquid line, if the vertical lift (compressor below, indoor coil above) is excessive, what happens to the refrigerant?",
+      "options": [
+        "It boils into flash gas due to the pressure drop (static head loss), causing the metering device to malfunction.",
+        "It freezes.",
+        "It gains subcooling.",
+        "It turns to oil."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gravity works against the liquid going up. Pressure drops 0.5 psi per foot of lift. If pressure drops too much, the liquid boils (flashes) before the TXV, causing noise and poor cooling."
+    },
+    {
+      "id": "q_063",
+      "text": "The 'W' terminal on a heat pump thermostat usually energizes:",
+      "options": [
+        "The Compressor",
+        "The Reversing Valve",
+        "The Auxiliary / Emergency Electric Heat strips",
+        "The Outdoor Fan"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In Heat Pump applications, Y is compressor heating/cooling. W (or W2/Aux) controls the backup electric resistance heat for when it's too cold for the pump to keep up."
+    },
+    {
+      "id": "q_064",
+      "text": "A technician accidentally mixes R-22 and R-410A in a recovery tank. What must be done with this mixture?",
+      "options": [
+        "It can be separated by a filter drier.",
+        "It must be sent to a reclamation facility to be destroyed/incinerated.",
+        "It can be reused in R-22 machines.",
+        "It can be vented."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mixed refrigerants cannot be separated back into pure components easily. The entire batch is cross-contaminated and must be destroyed, often at significant cost."
+    },
+    {
+      "id": "q_065",
+      "text": "You check a UV light installed in a duct system. The customer asks what it does. You explain:",
+      "options": [
+        "It generates ozone to smell fresh.",
+        "It kills biological growth (mold/bacteria) on the coil and in the air.",
+        "It heats the air.",
+        "It removes dust particles."
+      ],
+      "correctIndex": 1,
+      "reasoning": "UV-C light damages the DNA of microorganisms, preventing mold from growing on the wet evaporator coil and sanitizing the air passing by."
+    },
+    {
+      "id": "q_066",
+      "text": "The measurement 'CFM' stands for:",
+      "options": [
+        "Cooling Factor Max",
+        "Cubic Feet per Minute",
+        "Compressor Flow Meter",
+        "Centrifugal Force Mass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "CFM is the standard unit of measurement for air volume flow rate in the HVAC industry."
+    },
+    {
+      "id": "q_067",
+      "text": "What is the purpose of the 'Dip Tube' inside a standard gas water heater?",
+      "options": [
+        "To let gas out.",
+        "To direct incoming cold water to the bottom of the tank to be heated.",
+        "To measure temperature.",
+        "To prevent rust."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hot water rises. If cold water entered at the top, it would mix with the hot water going to the shower. The dip tube forces cold water to the bottom near the burner."
+    },
+    {
+      "id": "q_068",
+      "text": "You are troubleshooting a 90%+ efficiency furnace. The intake and exhaust pipes are PVC. Why can PVC be used here but not on an 80% furnace?",
+      "options": [
+        "PVC is cheaper.",
+        "The flue gases in a high-efficiency furnace are cool enough (approx 100-120°F) to not melt plastic.",
+        "It looks better.",
+        "80% furnaces use fans that are too strong."
+      ],
+      "correctIndex": 1,
+      "reasoning": "High efficiency furnaces extract so much heat (via secondary heat exchangers) that the exhaust gas is cool and wet (condensing). Metal pipe would corrode; plastic is required."
+    },
+    {
+      "id": "q_069",
+      "text": "A 'wet switch' or float switch is typically installed in the secondary drain pan to:",
+      "options": [
+        "Turn on the water.",
+        "Shut off the AC unit if the pan fills with water, preventing ceiling damage.",
+        "Add humidity.",
+        "Measure water temperature."
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is a flood prevention device. If the primary drain clogs and water hits the secondary pan, the switch breaks the R (24V) signal, stopping the unit and water production."
+    },
+    {
+      "id": "q_070",
+      "text": "What does a 'Sequencer' do in an electric furnace?",
+      "options": [
+        "Turns all heaters on at once.",
+        "Staggers the turning on/off of heating elements to prevent massive amperage surges.",
+        "Controls the gas valve.",
+        "Changes the fan speed."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Electric heat strips draw huge amperage. Turning 20kW on instantly would dim the lights or trip the main breaker. A sequencer clicks them on one by one."
+    },
+    {
+      "id": "q_071",
+      "text": "A belt-driven blower motor is running, but the blower wheel is not turning. What is the most common cause?",
+      "options": [
+        "Broken shaft.",
+        "Broken or loose belt.",
+        "Bad capacitor.",
+        "Dirty filter."
+      ],
+      "correctIndex": 1,
+      "reasoning": "In belt-driven systems, the weak link is the rubber belt. If it snaps or falls off, the motor spins freely while the fan remains stationary."
+    },
+    {
+      "id": "q_072",
+      "text": "What tool is best for verifying proper airflow balance between different rooms?",
+      "options": [
+        "Thermometer",
+        "Flow Hood / Balometer",
+        "Manometer",
+        "Amperage probe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Flow Hood fits over the entire register and captures all the air coming out, giving a precise CFM reading for that specific vent."
+    },
+    {
+      "id": "q_073",
+      "text": "When installing a split system, why must the suction line be insulated?",
+      "options": [
+        "To keep the pipe warm.",
+        "To prevent condensation (sweating) from dripping and to keep the refrigerant cool returning to the compressor.",
+        "To identify the pipe.",
+        "To protect from physical damage."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The suction line is cold (approx 50°F). In a warm attic/crawlspace, humidity will condense on the bare copper, causing water damage. Insulation also prevents the refrigerant from picking up unnecessary heat."
+    },
+    {
+      "id": "q_074",
+      "text": "A customer complains of a 'rotten egg' smell. What do you suspect?",
+      "options": [
+        "Freon leak.",
+        "Natural Gas leak (Mercaptan).",
+        "Burning oil.",
+        "Mold."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Natural gas is odorless. Mercaptan is a sulfur-based chemical added to gas specifically to create this distinct warning smell."
+    },
+    {
+      "id": "q_075",
+      "text": "Which component is responsible for rejecting heat from the refrigerant into the outdoor air?",
+      "options": [
+        "Evaporator Coil",
+        "Condenser Coil",
+        "Compressor",
+        "Metering Device"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Condenser takes high pressure, high temperature gas and condenses it into a liquid by rejecting heat to the ambient air."
+    },
+    {
+      "id": "q_076",
+      "text": "You are leak checking a system with electronic detectors but cannot find the leak. The system is flat. What is the next step to find the leak?",
+      "options": [
+        "Just fill it up.",
+        "Pressurize with dry nitrogen and a trace amount of refrigerant, then use soap bubbles.",
+        "Use water.",
+        "Use compressed air."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Electronic sniffers struggle when pressure is zero. Pressurizing with Nitrogen (high pressure) forces gas out the leak. Soap bubbles are the ultimate visual confirmation."
+    },
+    {
+      "id": "q_077",
+      "text": "What happens to the pressure of a gas if you keep the volume constant but increase the temperature?",
+      "options": [
+        "Pressure decreases.",
+        "Pressure increases.",
+        "Pressure stays the same.",
+        "It turns to liquid."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gay-Lussac's Law: Pressure and Temperature are directly related. If you heat a gas in a sealed tank, pressure rises."
+    },
+    {
+      "id": "q_078",
+      "text": "Which type of copper tubing is typically used for HVAC refrigerant lines?",
+      "options": [
+        "Type M (Thin wall)",
+        "Type ACR (Air Conditioning & Refrigeration - cleaned and capped)",
+        "Type DWV (Drain Waste Vent)",
+        "PVC"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ACR copper is dehydrated, degreased, and capped at the factory to ensure it is clean for refrigerant use. Type M/L/K are for plumbing water."
+    },
+    {
+      "id": "q_079",
+      "text": "When checking the amperage of a 3-phase motor, you find L1 is 10A, L2 is 10A, and L3 is 18A. What is the likely problem?",
+      "options": [
+        "Normal operation.",
+        "Voltage unbalance or winding failure.",
+        "Low oil.",
+        "Bad thermostat."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Current unbalance causes excessive heat. If one leg is pulling significantly more amps, there is likely a voltage drop on that leg or a shorting winding."
+    },
+    {
+      "id": "q_080",
+      "text": "What does a Transformer do in an HVAC system?",
+      "options": [
+        "Converts AC to DC.",
+        "Steps down line voltage (120V/240V) to control voltage (24V).",
+        "Stores electricity.",
+        "Protects against surges."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Motors run on high voltage (120/240). Controls (thermostats/boards) run on safe low voltage (24V). The transformer steps the voltage down inductively."
+    },
+    {
+      "id": "q_081",
+      "text": "During a maintenance visit, you find the contactor contacts are pitted and blackened. Why should they be replaced?",
+      "options": [
+        "They look ugly.",
+        "The increased resistance causes voltage drop, damaging the compressor motor.",
+        "They will attract lightning.",
+        "It increases airflow."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pitted contacts create resistance. Resistance drops voltage. Lower voltage to the compressor causes amperage to rise (to do the same work), leading to overheating."
+    },
+    {
+      "id": "q_082",
+      "text": "You are replacing a fan blade. Why is it important to ensure the new blade has the same pitch and diameter?",
+      "options": [
+        "To match the color.",
+        "Because the motor horsepower is rated for a specific air load; changing pitch/size can overload the motor.",
+        "To fit through the door.",
+        "To make it quieter."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A steeper pitch or larger blade moves more air, which requires more horsepower. If the motor isn't rated for that load, it will burn out."
+    },
+    {
+      "id": "q_083",
+      "text": "In a gas furnace, what is the 'manifold pressure' typically set to for Natural Gas?",
+      "options": [
+        "10 inches WC",
+        "3.5 inches WC",
+        "0.5 inches WC",
+        "10 PSI"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard Natural Gas manifold pressure is 3.5\" WC. (LP/Propane is typically higher, around 10-11\" WC)."
+    },
+    {
+      "id": "q_084",
+      "text": "What is the proper position for a filter in an air handler?",
+      "options": [
+        "After the blower.",
+        "Before the blower and evaporator coil (Return side).",
+        "In the supply vent.",
+        "On the condenser."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The filter protects the equipment (blower motor and evaporator coil) from dust. It must be located in the return air stream before the air enters the unit."
+    },
+    {
+      "id": "q_085",
+      "text": "When setting up a Wi-Fi thermostat, the 'O/B' terminal controls:",
+      "options": [
+        "The Fan",
+        "The Reversing Valve",
+        "The Compressor",
+        "The Common"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In Heat Pump logic, O energizes the reversing valve in Cooling (mostly brands like Rheem/Ruud/Trane use B for Heating). It dictates the mode of the valve."
+    },
+    {
+      "id": "q_086",
+      "text": "You are testing a defrost sensor. It is a 'Close on Rise' or 'Open on Rise' switch. What physical property is it sensing?",
+      "options": [
+        "Pressure",
+        "Temperature of the coil",
+        "Time",
+        "Humidity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Defrost termination sensors monitor coil temperature. Once the coil gets warm (e.g., 50-60°F), the sensor tells the board the ice is gone and to end the defrost cycle."
+    },
+    {
+      "id": "q_087",
+      "text": "A schematic symbol shows a switch with a temperature line that has a 'zig-zag' or 'step' looking line above it. This represents:",
+      "options": [
+        "Pressure Switch",
+        "Thermostat (Temperature Actuated Switch)",
+        "Fuse",
+        "Transformer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard electrical diagrams use a bi-metal symbol (step line) to indicate a switch controlled by temperature."
+    },
+    {
+      "id": "q_088",
+      "text": "Why must a condensing unit be mounted on a level pad?",
+      "options": [
+        "So it looks nice.",
+        "To ensure proper oil lubrication inside the compressor.",
+        "To prevent rain from hitting it.",
+        "To allow air to flow under it."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Splash lubrication or oil pumps in compressors require the oil to be level in the sump. If tilted, the oil pick-up may suck vapor, seizing the bearings."
+    },
+    {
+      "id": "q_089",
+      "text": "Which refrigerant piping technique is used to ensure oil return up a vertical riser?",
+      "options": [
+        "An Oil Trap (P-trap) at the bottom of the riser.",
+        "Using larger pipe.",
+        "Using plastic pipe.",
+        "Installing a filter."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Oil does not climb against gravity easily. A trap allows oil to pool until it blocks the pipe, at which point the gas velocity shoots the slug of oil up the riser."
+    },
+    {
+      "id": "q_090",
+      "text": "You measure a temperature of 120°F on the discharge line of a compressor and 110°F on the liquid line. What happened to the heat?",
+      "options": [
+        "It was rejected in the condenser.",
+        "It was absorbed in the evaporator.",
+        "It disappeared.",
+        "It turned into pressure."
+      ],
+      "correctIndex": 0,
+      "reasoning": "The job of the condenser is to desuperheat, condense, and subcool the refrigerant. The drop in temperature/enthalpy represents heat rejected to the outdoors."
+    },
+    {
+      "id": "q_091",
+      "text": "When using a recovery machine, you notice the process is very slow. What can speed it up?",
+      "options": [
+        "Heating the recovery cylinder.",
+        "Cooling the recovery cylinder and removing Shrader cores.",
+        "Using longer hoses.",
+        "Recovery vapor only."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lowering the temp of the recovery tank lowers its pressure, creating a greater pressure differential to pull refrigerant in. Removing restrictive Shrader cores increases flow volume."
+    },
+    {
+      "id": "q_092",
+      "text": "A 'Fusible Link' in an electric furnace is a safety device that:",
+      "options": [
+        "Resets automatically.",
+        "Melts and opens the circuit permanently if temperatures get too high (fire protection).",
+        "Controls fan speed.",
+        "Acts as a fuse for the board."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A fusible link is a 'one-time' thermal fuse. If the electric heaters overheat dangerously (e.g., stuck relay), the link melts, cutting power to prevent a fire. It must be replaced."
+    },
+    {
+      "id": "q_093",
+      "text": "What is the primary byproduct of complete combustion of natural gas?",
+      "options": [
+        "Carbon Monoxide and Ash",
+        "Carbon Dioxide, Water Vapor, and Heat",
+        "Soot and Smoke",
+        "Propane"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ideal combustion (CH4 + O2) yields CO2, H2O, and Energy. If combustion is incomplete, you get CO and Soot."
+    },
+    {
+      "id": "q_094",
+      "text": "You check a furnace and find the burner flames lifting off the burner face (Liftoff). What is the cause?",
+      "options": [
+        "Gas pressure is too low.",
+        "Gas pressure/velocity is too high or lack of primary air.",
+        "Heat exchanger is cracked.",
+        "Vent is blocked."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Liftoff occurs when the velocity of the gas exiting the orifice is faster than the flame speed. It's dangerous because the flame can blow out."
+    },
+    {
+      "id": "q_095",
+      "text": "A customer has a zone system. When only one zone calls for cooling, the supply air is extremely loud. What component is likely missing or misadjusted?",
+      "options": [
+        "Compressor",
+        "Bypass Damper or Barometric Relief",
+        "Thermostat",
+        "Filter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If a unit moves 1200 CFM and only one zone damper (400 CFM) is open, the excess pressure creates noise. A bypass damper dumps the extra air back into the return to relieve pressure."
+    },
+    {
+      "id": "q_096",
+      "text": "Which of the following acts as the 'pump' for the refrigerant oil?",
+      "options": [
+        "The voltage.",
+        "The refrigerant vapor velocity.",
+        "Gravity.",
+        "The metering device."
+      ],
+      "correctIndex": 1,
+      "reasoning": "In most residential systems, oil is miscible in the refrigerant. High velocity suction gas is required to drag the oil droplets back to the compressor crankcase."
+    },
+    {
+      "id": "q_097",
+      "text": "What is the specific gravity of Natural Gas compared to Air?",
+      "options": [
+        "It is heavier (1.5).",
+        "It is lighter (0.60), so it rises.",
+        "It is the same.",
+        "It sinks."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Natural gas rises and dissipates. Propane (SG 1.5) is heavier than air and pools on the floor, which is why propane safety requires different sensors."
+    },
+    {
+      "id": "q_098",
+      "text": "On a call, you find a capacitor bulging at the top. This indicates:",
+      "options": [
+        "It is fully charged.",
+        "Internal failure/overheating (dielectric fluid expansion).",
+        "It is a high capacity type.",
+        "It is cold."
+      ],
+      "correctIndex": 1,
+      "reasoning": "When the dielectric inside fails/shorts, it generates gas pressure, popping the relief membrane at the top. A bulging capacitor is bad and must be replaced."
+    },
+    {
+      "id": "q_099",
+      "text": "You are measuring voltage at a disconnect. You read 120V from L1 to Ground and 120V from L2 to Ground. You read 0V from L1 to L2. What is the issue?",
+      "options": [
+        "Power is off.",
+        "Both legs are on the same phase (Double-tapped breaker issue).",
+        "Voltage is perfect.",
+        "The fuse is blown."
+      ],
+      "correctIndex": 1,
+      "reasoning": "240V requires two out-of-phase legs. If you have 120V on both but 0V between them, they are the SAME leg (same phase). There is no potential difference to drive the motor."
+    },
+    {
+      "id": "q_100",
+      "text": "When installing a TXV, the external equalizer line must be connected to:",
+      "options": [
+        "The Liquid Line",
+        "The Suction Line, downstream of the sensing bulb.",
+        "The Discharge Line",
+        "The Drier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The equalizer accounts for pressure drop across the evaporator coil. It must sense the pressure at the OUTLET of the coil (suction line) to balance the valve correctly."
+    }
+  ]
+}

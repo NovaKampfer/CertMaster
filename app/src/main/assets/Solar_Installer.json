@@ -1,0 +1,1244 @@
+{
+  "icon": "solar_power",
+  "title": "Solar Installer",
+  "desc": "PV Systems & Safety",
+  "id": "solar",
+  "questions": [
+    {
+      "id": "18JMCoIGoGKA29Pbssjj",
+      "text": "According to NEC 690.12, what is the primary purpose of installing a Rapid Shutdown device on a rooftop PV system?",
+      "options": [
+        "To reduce shock hazard for firefighters by lowering array voltage to <30V",
+        "To prevent the inverter from overheating",
+        "To allow the utility company to monitor usage",
+        "To turn off the homeowner's Wi-Fi during a storm"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Rapid Shutdown is a safety code requirement designed to de-energize DC conductors outside the array boundary (usually to below 30V within 30 seconds) to protect first responders from high-voltage shock."
+    },
+    {
+      "id": "1vEbFvQQu1PkLVjrzorg",
+      "text": "You are installing a battery bank in a location with limited ventilation and difficult access for maintenance. Which battery chemistry is most appropriate?",
+      "options": [
+        "Flooded Lead Acid",
+        "AGM (Absorbed Glass Mat)",
+        "Nickel Iron",
+        "Wet Cell"
+      ],
+      "correctIndex": 1,
+      "reasoning": "AGM batteries are sealed and maintenance-free. Unlike flooded lead-acid batteries, they do not release significant hydrogen gas (requiring ventilation) and do not require watering."
+    },
+    {
+      "id": "44Ju7MnH7EZhnGFykJpE",
+      "text": "An electrical inspector asks you to cite the specific NEC article that governs the installation of Solar Photovoltaic Systems. You direct them to:",
+      "options": [
+        "Article 250",
+        "Article 705",
+        "Article 690",
+        "Article 310"
+      ],
+      "correctIndex": 2,
+      "reasoning": "NEC Article 690 is dedicated specifically to Solar PV systems. Article 705 covers Interconnected Power Production, and 250 covers Grounding, but 690 is the primary solar article."
+    },
+    {
+      "id": "4SVQDT1398ke18K9NOl0",
+      "text": "You are sizing a string of panels for a cold climate. Understanding the temperature coefficient, what happens to the panel voltage on a freezing cold morning?",
+      "options": [
+        "Voltage drops to zero",
+        "Voltage decreases",
+        "Voltage remains unchanged",
+        "Voltage increases significanty"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Solar panels have a negative temperature coefficient for voltage. This means as temperature goes DOWN, voltage goes UP. Systems must be designed so this rise doesn't exceed the inverter's max input voltage."
+    },
+    {
+      "id": "5dNBLuctGyHjhGAlGmhv",
+      "text": "You are testing a solar module with a multimeter before connecting it. You place the leads on the positive and negative connectors without a load. What reading are you taking?",
+      "options": [
+        "Voc (Open Circuit Voltage)",
+        "Isc (Short Circuit Current)",
+        "Vmp (Voltage at Max Power)",
+        "Imp (Current at Max Power)"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Voc (Voltage Open Circuit) is the maximum voltage reading when no current is flowing (no load). It is used to verify the panel is working and to calculate string sizing."
+    },
+    {
+      "id": "7hCWrUnbBxilwL0COJM4",
+      "text": "When installing roof flashing for a mount, you slide the upper edge of the flashing under the existing shingle course. This utilizes the principle of:",
+      "options": [
+        "Caulk reliance",
+        "Gravity water-shedding (Shingling)",
+        "Compression sealing",
+        "Friction fitting"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Proper flashing relies on gravity. Water runs down the roof, over the upper shingle, onto the flashing, and over the lower shingle. Relying on caulk alone is a failure point."
+    },
+    {
+      "id": "8ITm3hraPU86q07ab1BX",
+      "text": "You connect 10 solar panels in a series string. Each panel is rated at 40 Volts and 10 Amps. What is the total output of the string?",
+      "options": [
+        "40 Volts, 100 Amps",
+        "40 Volts, 10 Amps",
+        "400 Volts, 10 Amps",
+        "400 Volts, 100 Amps"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In a series circuit, Voltage adds up, while Amperage stays the same. 10 panels x 40V = 400V. The current remains at 10A."
+    },
+    {
+      "id": "9txccYMncMP7apWIKJpD",
+      "text": "A client wants to optimize their off-grid system specifically for winter production when days are short. How should the tilt angle typically be adjusted?",
+      "options": [
+        "Latitude minus 15 degrees (flatter)",
+        "Horizontal (0 degrees)",
+        "Vertical (90 degrees)",
+        "Latitude plus 15 degrees (steeper)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "In winter, the sun is lower in the sky. To catch the most direct rays, panels should be tilted steeper than the local latitude (typically Latitude + 15 degrees)."
+    },
+    {
+      "id": "A8ZOkrkofMHFZcqLVDRq",
+      "text": "When connecting two pieces of aluminum rail together with a splice, what must be installed to ensure electrical safety and code compliance?",
+      "options": [
+        "A bonding jumper or WEEB to ensure ground continuity",
+        "PVC tape",
+        "Silicone sealant",
+        "A plastic spacer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Rail splices can break the electrical ground path. A bonding jumper (ground strap) or specialized bonding splice plate is required to ensure the entire array is grounded."
+    },
+    {
+      "id": "AHUkgcZv1MvD8OFAMby2",
+      "text": "A customer wants a system that sells power to the grid to lower their bill but also provides backup power during a blackout. What type of inverter system is required?",
+      "options": [
+        "Grid-tied string inverter",
+        "Hybrid inverter (Grid-interactive with battery)",
+        "Off-grid inverter",
+        "Microinverter only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Hybrid inverter can synchronize with the grid for net metering AND create its own micro-grid using batteries to power the home when the utility grid goes down."
+    },
+    {
+      "id": "AX3VHkf9TrJsGjUx9cYY",
+      "text": "During a site survey, you record the 'Azimuth' of the roof planes. What does this measurement represent?",
+      "options": [
+        "The slope of the roof",
+        "The height of the roof",
+        "The compass direction the roof faces (0-360 degrees)",
+        "The shading percentage"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Azimuth is the compass direction. North is 0/360, East 90, South 180, West 270. Ideally, in the northern hemisphere, solar faces South (180)."
+    },
+    {
+      "id": "BPVAW0VsDhrrjadV6F3z",
+      "text": "A solar panel data sheet lists 'Module Efficiency' as 20%. What does this number indicate?",
+      "options": [
+        "It converts 20% of the available sunlight energy into electricity",
+        "It works 20% of the day",
+        "It is 20% cheaper than other panels",
+        "It reflects 20% of the light"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Efficiency measures how much of the solar irradiance hitting the surface is successfully converted into electrical power. Standard modern panels are 18-22% efficient."
+    },
+    {
+      "id": "DNVk6k59VmSMiMm5RLoa",
+      "text": "Solar irradiance (the power of the sun hitting a specific area) is typically measured in which unit?",
+      "options": [
+        "Volts",
+        "Watts per square meter (W/m2)",
+        "Amp-hours",
+        "Kilowatt-hours"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Irradiance is instantaneous power density. Standard Test Conditions (STC) assume an irradiance of 1000 W/m2."
+    },
+    {
+      "id": "EW4eOvCmiaj1yNtp5Snf",
+      "text": "What type of electrical current is natively produced by a photovoltaic solar cell?",
+      "options": [
+        "Alternating Current (AC)",
+        "Radio Frequency (RF)",
+        "Direct Current (DC)",
+        "Magnetic Current"
+      ],
+      "correctIndex": 2,
+      "reasoning": "PV cells allow electrons to flow in one direction, creating Direct Current (DC). This must be converted to AC by an inverter for home use."
+    },
+    {
+      "id": "FhyaWK0hcZeOsXMZbc2m",
+      "text": "When running EMT conduit across a roof, why must you support/strap it at least every 3 feet (according to general PV best practices and code)?",
+      "options": [
+        "To ground it",
+        "To make it look straight",
+        "To look expensive",
+        "To protect it from physical damage and sagging due to heat/snow load"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Roof environments are harsh. Frequent supports prevent the conduit from sagging on the hot roof surface or being damaged by snow loads and wind."
+    },
+    {
+      "id": "HYKkfIjTySsQWBy5LbgP",
+      "text": "During a grid power outage, a standard grid-tied inverter without batteries automatically shuts down. This feature is called 'Anti-Islanding'. Why is it necessary?",
+      "options": [
+        "To protect the solar panels from surges",
+        "To protect utility linemen working on the wires from being electrocuted",
+        "To save the homeowner money",
+        "To reset the wifi"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Anti-islanding ensures that the solar system does not send power (backfeed) onto dead utility lines, which could kill a lineman repairing the outage."
+    },
+    {
+      "id": "IIVAp6Z9aWnQiGt8Y28h",
+      "text": "When installing rails, you must adhere to the manufacturer's 'Cantilever' limit. What does this refer to?",
+      "options": [
+        "The maximum length of rail extending past the last roof attachment",
+        "The weight of the rail",
+        "The type of screw used",
+        "The color of the rail"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Cantilever is the overhang. If the rail extends too far past the last mount, snow or wind load can bend the rail or leverage the mount out of the roof."
+    },
+    {
+      "id": "IKHzLoIkZV1Pbqhw7QtI",
+      "text": "You are installing a long run (over 100ft) of PVC conduit on a rooftop. Why must you install an expansion coupling?",
+      "options": [
+        "To fix a broken pipe",
+        "To allow for thermal expansion and contraction without breaking the pipe",
+        "To make the wire pull easier",
+        "To change pipe size"
+      ],
+      "correctIndex": 1,
+      "reasoning": "PVC expands and contracts significantly with temperature changes. Without an expansion joint, the pipe will bow, buckle, or pull apart at the fittings."
+    },
+    {
+      "id": "ILa11sEEl7fNT3pHXva9",
+      "text": "When performing a supply-side connection (load side tap) in a main panel, why is the solar breaker typically placed at the opposite end of the busbar from the main breaker?",
+      "options": [
+        "It is easier to reach",
+        "To allow for higher current capacity by distributing the heat/load across the busbar",
+        "To keep the wires short",
+        "Code requires it to be at the top"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Placing the feed at the opposite end allows the busbar to handle more current (120% rule) because the load is distributed, preventing hot spots."
+    },
+    {
+      "id": "JMvOhJYNcv74ogMbxDcO",
+      "text": "A DC Optimizer is a component installed under each panel. What is its primary function?",
+      "options": [
+        "To store energy",
+        "To convert DC to AC",
+        "To track Maximum Power Point (MPPT) per module and mitigate shading issues",
+        "To cool the panel"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Optimizers allow each panel to operate independently. If one panel is shaded, it doesn't drag down the performance of the entire string."
+    },
+    {
+      "id": "Kcb36PE5MTmuBSTE6Dk1",
+      "text": "Which system architecture connects all panels in a series circuit to a single central inversion point?",
+      "options": [
+        "Microinverter system",
+        "String Inverter system",
+        "AC Module system",
+        "Battery system"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A string inverter treats a series of panels as one high-voltage DC source. Microinverters convert power at each individual panel."
+    },
+    {
+      "id": "MN0Rnj7eO1sXOQs8ynZd",
+      "text": "A customer notices their production graph is 'flat-lining' at the top of the curve on very sunny days. What is this phenomenon called?",
+      "options": [
+        "Shading",
+        "Clipping",
+        "Ground Fault",
+        "Soiling"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Clipping occurs when the DC power from the panels exceeds the AC power rating of the inverter. The inverter limits (clips) the output to its maximum capacity."
+    },
+    {
+      "id": "MrHYoGnwWckQ0MwQaqfU",
+      "text": "Which battery chemistry is currently the industry standard for residential solar storage due to its safety and long cycle life?",
+      "options": [
+        "Nickel Cadmium",
+        "Flooded Lead Acid",
+        "Lithium Iron Phosphate (LFP / LiFePO4)",
+        "Alkaline"
+      ],
+      "correctIndex": 2,
+      "reasoning": "LFP batteries are thermally stable (low fire risk), non-toxic, and offer thousands of cycles, making them the preferred choice over NMC or Lead Acid."
+    },
+    {
+      "id": "NvenW4BLewgr9CvTUXNE",
+      "text": "You arrive at a job site to troubleshoot an inverter fault. Before opening any enclosures, what is the most important safety step?",
+      "options": [
+        "Put on gloves",
+        "Turn off the Wi-Fi",
+        "Perform Lockout/Tagout (LOTO) and verify zero energy",
+        "Call the manufacturer"
+      ],
+      "correctIndex": 2,
+      "reasoning": "LOTO ensures that circuits cannot be accidentally energized while you are working. Verifying zero voltage is critical for personal safety."
+    },
+    {
+      "id": "OoU9Vr42qNWAOUdqCuzm",
+      "text": "For a standard residential PV system, NEC Article 690 limits the maximum DC voltage of a string to:",
+      "options": [
+        "120 Volts",
+        "240 Volts",
+        "600 Volts",
+        "1000 Volts"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In one- and two-family dwellings, the maximum PV system voltage is limited to 600V DC. Commercial systems can go up to 1000V or 1500V."
+    },
+    {
+      "id": "R3sK9Iysp1rfPLZQqEPU",
+      "text": "What is the fundamental function of a Solar Inverter?",
+      "options": [
+        "To generate electricity from heat",
+        "To convert Direct Current (DC) from panels into Alternating Current (AC) for the grid",
+        "To store electricity in capacitors",
+        "To increase the voltage of the panels"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The grid and home appliances use AC. Panels produce DC. The inverter bridges this gap by converting DC to synchronized AC."
+    },
+    {
+      "id": "RjOXT8FdeUClzNyDdRU9",
+      "text": "When the main service panel busbar is too small to handle the solar backfeed current, what connection method is often used to bypass the busbar?",
+      "options": [
+        "Supply Side Tap (Line Side Tap)",
+        "Subpanel feed",
+        "Load Side breaker",
+        "Extension cord"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Supply Side Tap connects the solar system to the service entrance conductors *between* the meter and the main breaker, bypassing the panel's busbar rating limitations."
+    },
+    {
+      "id": "SlpGzlKe5UjTyrpPvWWP",
+      "text": "In the solar industry, the acronym 'PV' stands for:",
+      "options": [
+        "Power Voltage",
+        "Photovoltaic",
+        "Photo-Variable",
+        "Pressure Valve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Photovoltaic literally means 'light-electricity'. It is the scientific process of converting photons into voltage."
+    },
+    {
+      "id": "U0C6u24X2WBFQRSs5DMA",
+      "text": "You are grounding an aluminum rail system. Why must you use a specific WEEB washer or grounding lug designed for this purpose?",
+      "options": [
+        "To look professional",
+        "To penetrate the anodized coating on the aluminum and establish electrical bond",
+        "To add weight",
+        "To prevent rust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum rails are anodized (coated) for corrosion resistance. This coating is an insulator. Bonding washers have teeth that bite through the coating to ensure a ground connection."
+    },
+    {
+      "id": "X2v1wJopDf2uoOLUAKuS",
+      "text": "What component inside a solar module junction box allows current to flow around shaded or damaged cells to prevent hotspots?",
+      "options": [
+        "Bypass Diode",
+        "Resistor",
+        "Capacitor",
+        "Fuse"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Bypass diodes provide an alternate path for current when a cell increases resistance due to shade. Without them, the shaded cell would heat up and potentially burn."
+    },
+    {
+      "id": "ZOxSEdOvxlvKhN0uYrmS",
+      "text": "Most utilities require a visible-blade AC Disconnect. Where is this typically located?",
+      "options": [
+        "In the attic",
+        "Under the solar panels",
+        "Inside the house",
+        "Within sight of the utility meter"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Utilities need accessible, lockable disconnects located near the meter so emergency crews can visually confirm the system is off without entering the building."
+    },
+    {
+      "id": "aOjuRUsuFCC7IcwtGkV8",
+      "text": "The '120% Rule' (NEC 705.12) relates to:",
+      "options": [
+        "The roof weight limit",
+        "The sizing of the main panel busbar relative to the main breaker and solar breaker",
+        "The efficiency of the panels",
+        "The battery capacity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The rule states: (Main Breaker + Solar Breaker) cannot exceed 120% of the Busbar Rating. This prevents overloading the busbar from two power sources."
+    },
+    {
+      "id": "aTxtRMoZCwEEa1f0CTmx",
+      "text": "When installing Microinverters, they are mounted:",
+      "options": [
+        "On the rail or racking underneath each individual module",
+        "Inside the garage",
+        "At the main service panel",
+        "On the roof ridge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Microinverters attach directly to the racking behind each panel, converting DC to AC immediately at the source."
+    },
+    {
+      "id": "b88YoMgA2u7XQSXPzTA3",
+      "text": "During a site assessment, you use a 'Solar Pathfinder' or similar tool. What is its purpose?",
+      "options": [
+        "To find North",
+        "To measure roof slope",
+        "To analyze potential shading from trees/buildings throughout the year",
+        "To test soil"
+      ],
+      "correctIndex": 2,
+      "reasoning": "These tools reflect the sky onto a dome grid, allowing the installer to calculate exactly when and how much shade will hit the array during different months."
+    },
+    {
+      "id": "bBYQBwbRD8a9aRqme3VJ",
+      "text": "In battery terminology, DoD stands for 'Depth of Discharge'. If a battery has a 10kWh capacity and 80% recommended DoD, how much usable energy does it have?",
+      "options": [
+        "10 kWh",
+        "8 kWh",
+        "2 kWh",
+        "5 kWh"
+      ],
+      "correctIndex": 1,
+      "reasoning": "80% of 10kWh is 8kWh. Using more than the recommended DoD can shorten the battery's lifespan."
+    },
+    {
+      "id": "bIUUD9fzIcd2gqZ2mXCp",
+      "text": "What is the standard color code for an Equipment Grounding Conductor (EGC) in the US?",
+      "options": [
+        "Black",
+        "White",
+        "Red",
+        "Green or Bare Copper"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Ground wires must be Green, Green with yellow stripes, or Bare. White is Neutral. Black/Red are Hot."
+    },
+    {
+      "id": "c3HNRPvmADKb0coiKOYZ",
+      "text": "Net Metering is a billing mechanism that allows solar customers to:",
+      "options": [
+        "Get free internet",
+        "Receive credit for excess electricity sent to the grid to offset future consumption",
+        "Disconnect from the grid entirely",
+        "Charge neighbors for power"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Net metering spins the meter backwards (or credits the account) when the system produces more than the home consumes, banking energy for night use."
+    },
+    {
+      "id": "chdWSPm9EtSN4awHjFAG",
+      "text": "Batteries are often rated in 'Amp-Hours' (Ah). To convert this to Energy (Watt-Hours), what formula do you use?",
+      "options": [
+        "Ah x Volts = Watt-Hours",
+        "Ah / Volts = Watt-Hours",
+        "Ah + Volts = Watt-Hours",
+        "Ah x Amps = Watt-Hours"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Power (Watts) = Volts x Amps. Therefore, Energy (Wh) = Volts x Amp-Hours."
+    },
+    {
+      "id": "erzohow0MavjRtOgMZ9y",
+      "text": "When running multiple current-carrying conductors in conduit on a roof, you must apply a 'Temperature Derating' factor. Why?",
+      "options": [
+        "To save wire",
+        "Because heat increases resistance, reducing the wire's ampacity safety limit",
+        "To increase voltage",
+        "Because cold makes wires brittle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High heat (sun exposure + rooftop reflection) reduces a wire's ability to dissipate heat generated by current. You must use larger wire (derate) to compensate."
+    },
+    {
+      "id": "fY7BEfFCtFH5r4YOygYe",
+      "text": "What is the difference between 'Grounding' and 'Bonding'?",
+      "options": [
+        "They are exactly the same",
+        "Grounding connects the system to earth; Bonding connects metal parts together to ensure continuity",
+        "Bonding is for water pipes only",
+        "Grounding is optional"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bonding joins all metallic parts (rails, frames, boxes) to create a path for fault current. Grounding connects that path to the earth (ground rod) to stabilize voltage."
+    },
+    {
+      "id": "i5Ly98sABOkIzDmR8YGZ",
+      "text": "When selecting wire for a roof-mounted array, why is 'PV Wire' preferred over standard THHN?",
+      "options": [
+        "It is cheaper",
+        "It is rated for sunlight resistance, moisture, and extreme temperatures",
+        "It is thinner",
+        "It comes in more colors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "PV Wire has extra-thick insulation designed to withstand decades of direct UV exposure, heat, and moisture on a roof. THHN is for conduit only."
+    },
+    {
+      "id": "jLwLatUFdbqckflH1fVm",
+      "text": "In the Northern Hemisphere, what is the ideal azimuth orientation for maximum annual solar production?",
+      "options": [
+        "True North",
+        "True East",
+        "True South",
+        "True West"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The sun is always in the southern part of the sky in the Northern Hemisphere. South (180 degrees) provides the best exposure window."
+    },
+    {
+      "id": "jZt4zKZEWHgRwrkpYOfF",
+      "text": "When driving a lag screw into a roof rafter, why is a pilot hole recommended?",
+      "options": [
+        "To prevent the wood rafter from splitting",
+        "To make the screw loose",
+        "To let water in",
+        "To find the stud"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Large lag screws displace a lot of wood. Without a pilot hole, the pressure can split the rafter, severely weakening the structural attachment."
+    },
+    {
+      "id": "kuIpNH6DLRhvImfGsN0O",
+      "text": "On a solar panel spec sheet, 'Isc' refers to:",
+      "options": [
+        "Internal Solar Current",
+        "Initial System Check",
+        "Short Circuit Current",
+        "Inverter Source Code"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Short Circuit Current (Isc) is the max current the panel produces when the positive and negative leads are touched together. It is used for sizing fuses and wires."
+    },
+    {
+      "id": "qTTHCYSKwlFU4TccVx8A",
+      "text": "What is the standard connector type used for module-to-module DC connections?",
+      "options": [
+        "RJ45",
+        "MC4",
+        "USB",
+        "XLR"
+      ],
+      "correctIndex": 1,
+      "reasoning": "MC4 (Multi-Contact, 4mm) is the global standard for locking, weatherproof DC solar connectors."
+    },
+    {
+      "id": "sgbpQPJ3ogmoTaaSSyIc",
+      "text": "You are troubleshooting a string inverter system. The display shows 'Ground Fault'. This usually indicates:",
+      "options": [
+        "The system is working perfectly",
+        "The grid is down",
+        "Current is leaking from a DC conductor to the ground (damaged wire insulation)",
+        "The panels are dirty"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A ground fault means the isolation between the current-carrying wires and the ground has been compromised (e.g., a wire chafing against a rail or a wet junction box)."
+    },
+    {
+      "id": "vB1ENVKD7eRP08Qg5O7D",
+      "text": "Solar panels are rated at STC (Standard Test Conditions). What irradiance level corresponds to STC?",
+      "options": [
+        "500 Watts/m2",
+        "800 Watts/m2",
+        "1200 Watts/m2",
+        "1000 Watts/m2"
+      ],
+      "correctIndex": 3,
+      "reasoning": "STC is the laboratory standard: 1000 W/m2 irradiance, 25°C cell temp, and 1.5 Air Mass. This allows for apple-to-apple comparisons of panel wattage."
+    },
+    {
+      "id": "we3XdqFDYY1Cxye3OhKh",
+      "text": "Connecting solar panels in 'Parallel' results in:",
+      "options": [
+        "Adding the Amperage (Current) while Voltage stays the same",
+        "Adding the Voltage while Amperage stays the same",
+        "Reducing the power",
+        "Creating AC power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Parallel connections sum the current (Amps). Series connections sum the Voltage. (Parallel = Amps Add)."
+    },
+    {
+      "id": "xISJ29U7pnn312GEcwpf",
+      "text": "Why must you calculate the maximum string size based on the coldest historical temperature at the site?",
+      "options": [
+        "Because cold temperatures raise voltage, potentially exceeding the inverter's limit",
+        "Because cold temperatures lower voltage",
+        "Because panels freeze",
+        "Because wires shrink"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Since voltage rises as temp drops, a string that is safe at 25°C might exceed 600V at -10°C, destroying equipment or violating code."
+    },
+    {
+      "id": "y22JQNHAtMeyaclCecrn",
+      "text": "After tightening a terminal bolt to spec, you apply a line of colored paint across the bolt and surface. What is this called?",
+      "options": [
+        "Graffiti",
+        "Torque Mark (Torque Seal)",
+        "Rust proofing",
+        "Color coding"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Torque marks provide visual verification that the bolt was tightened to spec and has not vibrated loose over time (if the line is broken)."
+    },
+    {
+      "id": "q_048",
+      "text": "When using a click-style torque wrench to tighten racking bolts, what is the correct practice?",
+      "options": [
+        "Tighten until it stops moving",
+        "Tighten until you hear/feel the 'click', then stop immediately",
+        "Click it multiple times to be sure",
+        "Use a cheater bar"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Torque wrenches are precision instruments. Once the 'click' is felt, the target torque is reached. Continuing to pull over-tightens the bolt."
+    },
+    {
+      "id": "q_049",
+      "text": "You are locating rafters on a roof with asphalt shingles. You tap the roof with a hammer and hear a solid 'thud' rather than a hollow sound. This usually indicates:",
+      "options": [
+        "You are between rafters",
+        "You are over a rafter or structural member",
+        "The roof is rotten",
+        "There is no insulation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sounding the roof helps locate rafters. A hollow/bouncy sound indicates sheathing only; a solid, dull thud indicates a truss or rafter underneath."
+    },
+    {
+      "id": "q_050",
+      "text": "If you install a PVC conduit run on a roof without an expansion joint, what is likely to happen in the summer?",
+      "options": [
+        "The wire will melt",
+        "The PVC will sag or snake (bow) due to thermal expansion",
+        "The PVC will shrink",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "PVC has a high coefficient of expansion. Heat makes it grow longer. If confined, it will bow outwards or break straps."
+    },
+    {
+      "id": "q_051",
+      "text": "A 'Placard' or 'Directory' is required at the main service panel to indicate:",
+      "options": [
+        "The installer's phone number",
+        "The location of the solar disconnect and the presence of dual power sources",
+        "The price of the system",
+        "The Wi-Fi password"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Safety code requires a permanent map/directory telling emergency personnel that there is a second power source (solar) and where to shut it off."
+    },
+    {
+      "id": "q_052",
+      "text": "What is the NEC working clearance width required in front of electrical equipment like an inverter or disconnect?",
+      "options": [
+        "10 inches",
+        "24 inches",
+        "30 inches (or width of equipment, whichever is greater)",
+        "12 inches"
+      ],
+      "correctIndex": 2,
+      "reasoning": "NEC 110.26 requires a working space 30 inches wide (and 36 inches deep) to allow safe access for maintenance."
+    },
+    {
+      "id": "q_053",
+      "text": "You measure the insulation resistance of a PV wire using a Megohmmeter (Megger). A reading of 0 Ohms indicates:",
+      "options": [
+        "Perfect insulation",
+        "A direct short (Dead short) to ground",
+        "Open circuit",
+        "High resistance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Zero ohms means there is no resistance—the electricity is flowing freely to ground (a short). Good insulation should read in the Megohms (millions of ohms)."
+    },
+    {
+      "id": "q_054",
+      "text": "What does MPPT stand for in inverter technology?",
+      "options": [
+        "Maximum Power Point Tracking",
+        "Main Panel Power Test",
+        "Module Phase Power Timing",
+        "Minimum Power Potential Time"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MPPT is the algorithm inverters use to constantly adjust voltage and amperage to extract the maximum possible watts from the array as sun conditions change."
+    },
+    {
+      "id": "q_055",
+      "text": "When designing row spacing for tilted panels on a flat roof, why is inter-row spacing critical?",
+      "options": [
+        "To allow walking space",
+        "To prevent the front row from casting a shadow on the back row (Self-shading)",
+        "To use more wire",
+        "To look symmetrical"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In winter, shadows get long. If rows are too close, the front row shades the back row, killing production. Spacing is calculated based on sun angle."
+    },
+    {
+      "id": "q_056",
+      "text": "What is the purpose of a 'Service Loop' in the PV wire at the end of a rail?",
+      "options": [
+        "To look messy",
+        "To provide slack for future maintenance or re-termination",
+        "To act as an antenna",
+        "To increase resistance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Leaving a small loop of extra wire ensures that if a connector burns out or needs replacing, there is enough slack to cut it off and crimp a new one."
+    },
+    {
+      "id": "q_057",
+      "text": "Why should you never kneel directly on the glass surface of a solar panel?",
+      "options": [
+        "It will leave knee prints",
+        "It causes micro-cracks in the silicon cells, reducing performance over time",
+        "The glass will shatter instantly",
+        "It is too hot"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While the glass is strong, the silicon cells underneath are brittle like eggshells. Pressure causes invisible micro-cracks that degrade power output."
+    },
+    {
+      "id": "q_058",
+      "text": "When setting up an extension ladder, the base should be placed 1 foot out for every ___ feet of height.",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "10"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The 4:1 rule ensures the ladder is at a safe 75-degree angle. Too steep and it tips back; too shallow and the feet slide out."
+    },
+    {
+      "id": "q_059",
+      "text": "Before using a Personal Fall Arrest System (PFAS), you must inspect the harness and lanyard for:",
+      "options": [
+        "Color matching",
+        "Brand logo",
+        "Tears, fraying, UV damage, or deployed shock absorbers",
+        "Dirt"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fall protection gear is life-saving equipment. Any sign of wear or previous deployment means it must be removed from service immediately."
+    },
+    {
+      "id": "q_060",
+      "text": "Dead Load refers to:",
+      "options": [
+        "The weight of the installation crew",
+        "The weight of the solar equipment and racking permanently attached to the roof",
+        "Wind pressure",
+        "Snow load"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dead load is the static weight of the materials. Live loads are temporary (people, snow, wind)."
+    },
+    {
+      "id": "q_061",
+      "text": "In high wind zones, how might the mounting requirements change?",
+      "options": [
+        "Fewer attachments are needed",
+        "Use glue only",
+        "More frequent attachment points (shorter spans) and specific pressure zones",
+        "Use plastic rails"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Corners and edges of roofs experience higher wind uplift. High wind zones require more anchors (shorter spans) to keep the array attached."
+    },
+    {
+      "id": "q_062",
+      "text": "When installing Current Transformers (CTs) for consumption monitoring, the arrow on the CT must point:",
+      "options": [
+        "Towards the Utility Meter (Grid)",
+        "Towards the Loads (Breakers)",
+        "Up",
+        "Down"
+      ],
+      "correctIndex": 0,
+      "reasoning": "CT direction is critical. For consumption monitoring, arrows typically point away from the grid/source or toward the loads depending on brand, but incorrect orientation results in negative readings."
+    },
+    {
+      "id": "q_063",
+      "text": "You are driving a ground rod. The NEC requires the rod to be in contact with the earth for at least:",
+      "options": [
+        "2 feet",
+        "4 feet",
+        "8 feet",
+        "10 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard ground rods are 8 feet long and must be driven fully into the earth to establish an effective low-resistance ground connection."
+    },
+    {
+      "id": "q_064",
+      "text": "What is an AC Combiner Panel used for?",
+      "options": [
+        "Combining DC strings",
+        "Combining outputs from multiple string inverters or microinverter branch circuits",
+        "Storing batteries",
+        "Monitoring weather"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Large systems often have multiple inverters. An AC combiner panel aggregates these AC outputs into a single feed to go to the main disconnect."
+    },
+    {
+      "id": "q_065",
+      "text": "Where is the only place the Neutral and Ground wires should be bonded in a main service system?",
+      "options": [
+        "At every subpanel",
+        "At the inverter",
+        "At the Main Service Disconnect / Main Panel",
+        "Nowhere"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The N-G bond establishes the reference point. Bonding them elsewhere creates parallel paths for return current (objectionable current) on the ground wire."
+    },
+    {
+      "id": "q_066",
+      "text": "When penetrating a fire-rated wall with conduit, what must you apply around the conduit?",
+      "options": [
+        "Duct tape",
+        "Fire-stop sealant / Intumescent caulk",
+        "Spray paint",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To maintain the fire rating of the wall, penetrations must be sealed with approved fire-stop material that expands to block smoke/flames."
+    },
+    {
+      "id": "q_067",
+      "text": "A wire ferrule is used to:",
+      "options": [
+        "Extend a wire",
+        "Insulate a wire",
+        "Keep stranded wire strands together for a clean terminal connection",
+        "Mark the wire color"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fine stranded wire can splay out when tightened in a screw terminal. A ferrule crimps the strands into a solid pin for a secure connection."
+    },
+    {
+      "id": "q_068",
+      "text": "Why do lead-acid battery enclosures require venting to the outdoors?",
+      "options": [
+        "To keep them cool",
+        "To release explosive Hydrogen gas generated during charging",
+        "To let pests out",
+        "To let oxygen in"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Charging lead-acid batteries produces hydrogen. Without venting, this gas can accumulate and cause an explosion."
+    },
+    {
+      "id": "q_069",
+      "text": "What occurs at 'Solar Noon'?",
+      "options": [
+        "The sun sets",
+        "The sun is directly overhead (or at its highest point) relative to your longitude",
+        "It is 12:00 PM on the clock",
+        "Production stops"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Solar noon is when the sun is due south (in northern hemisphere) and highest. It rarely aligns exactly with 12:00 clock time due to time zones/DST."
+    },
+    {
+      "id": "q_070",
+      "text": "Magnetic Declination refers to:",
+      "options": [
+        "The difference between Magnetic North (compass) and True North (map)",
+        "The strength of the magnet",
+        "The voltage drop",
+        "The inverter settings"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Solar orientation relies on True South. A compass points to Magnetic South. You must adjust for the declination in your area to align panels correctly."
+    },
+    {
+      "id": "q_071",
+      "text": "When crimping an MC4 connector, you must ensuring the metal pin is:",
+      "options": [
+        "Loose",
+        "Soldered only",
+        "Crimped with a calibrated tool until it clicks/locks",
+        "Tape wrapped"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A bad crimp causes high resistance and heat (fires). Calibrated ratchet crimpers ensure the correct pressure is applied every time."
+    },
+    {
+      "id": "q_072",
+      "text": "What is the primary benefit of AC Coupling a battery system?",
+      "options": [
+        "It is more efficient",
+        "It allows you to retrofit batteries to an existing solar system without changing the original inverter",
+        "It is DC only",
+        "It uses smaller wires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "AC Coupling connects to the AC side of the house. This makes it universal for retrofits, as it doesn't mess with the existing DC solar strings."
+    },
+    {
+      "id": "q_073",
+      "text": "What is a 'Drip Loop' in wire management?",
+      "options": [
+        "A loop of wire entering a box from below so water drips off the bottom curve instead of running into the connector",
+        "A mistake",
+        "A knot",
+        "A service loop"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water travels along wires. A U-shaped drip loop forces water to drip off the bottom of the curve rather than flowing into the junction box."
+    },
+    {
+      "id": "q_074",
+      "text": "What is the purpose of 'Conduit Fill' calculations?",
+      "options": [
+        "To save pipe",
+        "To ensure wires don't overheat and can be pulled without damage",
+        "To calculate weight",
+        "To measure length"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Overfilled conduit traps heat (fire risk) and makes pulling wires impossible without damaging insulation. Code limits fill percentage (e.g., 40%)."
+    },
+    {
+      "id": "q_075",
+      "text": "What is the function of the 'Grounding Electrode Conductor' (GEC)?",
+      "options": [
+        "It carries power to the grid",
+        "It connects the system's grounded parts to the ground rod (Earth)",
+        "It carries data",
+        "It shades the panels"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The GEC is the big wire that connects the main panel's ground bar to the actual ground rod driven into the earth."
+    },
+    {
+      "id": "q_076",
+      "text": "When inspecting a rooftop system, you verify the 'Setbacks'. These are:",
+      "options": [
+        "Pathways required by fire code for firefighter access along the ridges and eaves",
+        "Shadows",
+        "Inverter settings",
+        "Production losses"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fire code (IFC) requires clear pathways (usually 18-36 inches) on the roof so firefighters can walk and ventilate the roof in an emergency."
+    },
+    {
+      "id": "q_077",
+      "text": "Which material combination causes Galvanic Corrosion?",
+      "options": [
+        "Aluminum and Stainless Steel",
+        "Copper and Aluminum in direct contact in a wet environment",
+        "Plastic and Steel",
+        "Glass and Aluminum"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dissimilar metals (like Copper and Aluminum) react chemically when wet, causing the aluminum to corrode rapidly. They must be separated."
+    },
+    {
+      "id": "q_078",
+      "text": "A 'Combiner Box' on a DC string system typically contains:",
+      "options": [
+        "Batteries",
+        "Fuses for each string and a transition to larger conduit",
+        "The utility meter",
+        "Water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Combiner boxes take multiple positive/negative string wires, run them through fuses, and combine them into one larger set of output wires."
+    },
+    {
+      "id": "q_079",
+      "text": "What does 'Inverter Clipping' look like on a daily production graph?",
+      "options": [
+        "A perfect bell curve",
+        "A flat horizontal line at the peak of the day",
+        "A jagged line",
+        "Zero production"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Instead of a rounded peak, the top of the curve is chopped flat because the panels are producing more power than the inverter can process."
+    },
+    {
+      "id": "q_080",
+      "text": "The 'IV Curve' trace test is used to:",
+      "options": [
+        "Test the internet connection",
+        "Measure the health of the panel by plotting Current (I) vs Voltage (V)",
+        "Measure the inverter weight",
+        "Test the battery acid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An IV curve tracer stresses the panel across its full voltage range. Deviations in the curve shape reveal hidden damage like cracks or degradation."
+    },
+    {
+      "id": "q_081",
+      "text": "When bending conduit, the 'Take-up' refers to:",
+      "options": [
+        "The amount of pipe used to form the bend",
+        "The waste material",
+        "The cost of the pipe",
+        "The weight of the pipe"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Take-up is the amount you must subtract from your measurement mark to account for the height of the bend (e.g., 5 inches for 1/2 EMT)."
+    },
+    {
+      "id": "q_082",
+      "text": "What is a 'Critical Loads Panel'?",
+      "options": [
+        "A subpanel containing only the essential circuits (fridge, lights) to be backed up by a battery",
+        "The main breaker panel",
+        "A broken panel",
+        "A panel for the AC unit only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Batteries rarely power the whole house. A critical loads panel isolates the essentials so the battery isn't drained by the AC or hot tub."
+    },
+    {
+      "id": "q_083",
+      "text": "When installing flashing on a composite shingle roof, the flashing plate must be located:",
+      "options": [
+        "On top of the shingles",
+        "Under the 3rd course of shingles",
+        "Under the course of shingles immediately above the penetration",
+        "It doesn't matter"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The top edge of the flashing must slide UP under the shingle course above the penetration to ensure water runs over it, not under it."
+    },
+    {
+      "id": "q_084",
+      "text": "If a solar system is 'DC Coupled', the battery is charged by:",
+      "options": [
+        "AC power from the house",
+        "DC power directly from the panels before it is inverted to AC",
+        "A diesel generator",
+        "Wind only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "DC coupling is more efficient because it avoids the DC->AC->DC conversion loss. The panels charge the battery directly via a charge controller."
+    },
+    {
+      "id": "q_085",
+      "text": "What is the primary purpose of 'Wire Management' clips?",
+      "options": [
+        "To look nice",
+        "To keep wires off the roof surface to prevent abrasion and water damage",
+        "To ground the rails",
+        "To act as a fuse"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wires touching the roof will rub through their insulation due to wind movement and abrasive granules (ground fault risk). Clips hold them up."
+    },
+    {
+      "id": "q_086",
+      "text": "Why is 'Thermal Derating' a concern for inverters installed in direct sunlight?",
+      "options": [
+        "The paint fades",
+        "The inverter throttles down power output to protect itself from overheating",
+        "The inverter turns off completely",
+        "It voids the warranty"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Electronics hate heat. If an inverter gets too hot, it intentionally lowers its power output (derating) to cool down, losing production."
+    },
+    {
+      "id": "q_087",
+      "text": "The NEC '1.56 Rule' for circuit sizing refers to:",
+      "options": [
+        "Wire length",
+        "125% for Continuous Load x 125% for Irradiance Safety factor (1.25 x 1.25 = 1.56)",
+        "Battery size",
+        "Panel tilt"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Solar circuits are continuous loads (1.25) AND irradiance can exceed STC (1.25). Wires/fuses must be sized for 1.56 times the short circuit current."
+    },
+    {
+      "id": "q_088",
+      "text": "A 'Bi-facial' solar module collects light from:",
+      "options": [
+        "The front side only",
+        "The front and the back (reflected light/albedo)",
+        "The edges",
+        "The moon"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bi-facial modules have solar cells on both sides. They pick up light reflected off the roof surface (albedo) to boost production."
+    },
+    {
+      "id": "q_089",
+      "text": "When commissioning a system, what is the 'Permission to Operate' (PTO)?",
+      "options": [
+        "The installer's permission",
+        "The official approval letter from the Utility company allowing the system to energize the grid",
+        "The city permit",
+        "The HOA letter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot turn the system on (leave it on) until the utility grants PTO, confirming the net meter is installed and the grid is safe."
+    },
+    {
+      "id": "q_090",
+      "text": "What is the purpose of 'Fire Setbacks' on a roof?",
+      "options": [
+        "To allow smoke to escape",
+        "To provide walking pathways for firefighters to access the ridge and eaves",
+        "To look symmetrical",
+        "To prevent shading"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Firefighters need to cut holes in the roof to vent smoke. Setbacks ensure they have safe pathways to walk without stepping on glass panels."
+    },
+    {
+      "id": "q_091",
+      "text": "In a 'Ballasted' roof mount system, what holds the panels down?",
+      "options": [
+        "Penetrating lag bolts",
+        "Concrete blocks (weight) rather than penetrations",
+        "Glue",
+        "Magnets"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ballasted systems use weight (concrete pavers) to resist wind uplift. They are used on flat commercial roofs to avoid poking holes in the membrane."
+    },
+    {
+      "id": "q_092",
+      "text": "What is the 'Minimum Bend Radius' for wire?",
+      "options": [
+        "The sharpest curve you can bend a wire without damaging the insulation or conductor",
+        "90 degrees",
+        "360 degrees",
+        "1 inch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Bending wire too sharply crushes the insulation and stresses the metal. NEC specifies a radius (e.g., 5x diameter) that must be respected."
+    },
+    {
+      "id": "q_093",
+      "text": "Why must conduit penetrations into a building be sealed with 'Duct Seal' (putty)?",
+      "options": [
+        "To stop bugs",
+        "To prevent moisture condensation and warm air from migrating between temperature zones",
+        "To hold the wire",
+        "To look finished"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Airflow through the conduit causes condensation when warm air meets cold air (e.g., roof to garage). Sealing the ends prevents moisture buildup inside the pipe."
+    },
+    {
+      "id": "q_094",
+      "text": "A 'Line-Side Tap' connector pierces the insulation of the service wire. Why must you torque it correctly?",
+      "options": [
+        "To crush the wire",
+        "To ensure a gas-tight connection without cutting the strands",
+        "To make it look nice",
+        "It doesn't need torque"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Insulation-piercing connectors rely on specific torque to bite through insulation and grab the conductor. Under-torque causes heat/arcing; over-torque cuts the wire."
+    },
+    {
+      "id": "q_095",
+      "text": "What is the primary safety risk of disconnecting a DC connector (MC4) under load?",
+      "options": [
+        "It will get cold",
+        "It will draw an electrical arc (fire hazard)",
+        "It will stop the Wi-Fi",
+        "It will reset the clock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "DC does not have a zero-crossing like AC. Breaking a connection under load pulls a continuous, hot plasma arc that melts the connector and causes fires."
+    },
+    {
+      "id": "q_096",
+      "text": "When assessing a roof, 'Truss Uplift' refers to:",
+      "options": [
+        "Adding new trusses",
+        "The upward force of wind trying to rip the panels off the roof",
+        "The weight of the panels",
+        "The slope of the roof"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wind blowing over a roof creates low pressure (suction). The mounting lag bolts must be strong enough to resist this withdrawal force."
+    },
+    {
+      "id": "q_097",
+      "text": "A 'Service Upgrade' (MPU) is required when:",
+      "options": [
+        "The house is old",
+        "The existing main panel busbar or service amperage is too small to handle the solar backfeed",
+        "The customer wants it",
+        "The wires are black"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the 120% rule cannot be met or the panel is unsafe (e.g., Zincsco/FPE), the entire main service panel must be upgraded to 200A or larger."
+    },
+    {
+      "id": "q_098",
+      "text": "Which component is essentially a 'Check Valve' for electricity, allowing flow in only one direction?",
+      "options": [
+        "Resistor",
+        "Diode",
+        "Capacitor",
+        "Inductor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Diodes allow current to flow forward but block it backward. They are used in bypass diodes and blocking diodes."
+    },
+    {
+      "id": "q_099",
+      "text": "What is the purpose of 'Solar Skirt'?",
+      "options": [
+        "To generate power",
+        "Aesthetic trim that hides the gap/rail under the front row of panels",
+        "To heat the panels",
+        "To hold snow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Solar skirts are purely cosmetic (and sometimes for critter guarding). They snap onto the front edge to give the array a finished look."
+    },
+    {
+      "id": "q_100",
+      "text": "The final step of an installation before leaving is 'Commissioning'. This typically involves:",
+      "options": [
+        "Turning it on and leaving",
+        "Configuring the inverter Wi-Fi, updating firmware, and verifying production",
+        "Washing the truck",
+        "Eating lunch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Modern systems are smart. Commissioning involves using an app to map the array, update software, and verify that the system is communicating and producing power."
+    }
+  ]
+}

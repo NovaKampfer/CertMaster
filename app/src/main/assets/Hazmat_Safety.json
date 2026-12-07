@@ -1,0 +1,1208 @@
+{
+  "icon": "warning",
+  "title": "Hazmat Safety",
+  "desc": "DOT & Chemicals",
+  "id": "hazmat",
+  "questions": [
+    {
+      "id": "HZ001",
+      "text": "A warehouse worker finds a damaged crate leaking a liquid that is smoking and burning through the wooden pallet. The shipping label indicates 'DOT Class 8'. What is the primary hazard?",
+      "options": [
+        "It is a flammable liquid",
+        "It is an explosive material",
+        "It is a corrosive material causing tissue/material destruction",
+        "It is a radioactive isotope"
+      ],
+      "correctIndex": 2,
+      "reasoning": "DOT Class 8 is Corrosive. These materials (acids/bases) destroy skin and materials like wood or metal upon contact. Class 3 is Flammable, Class 1 is Explosive, and Class 7 is Radioactive."
+    },
+    {
+      "id": "HZ002",
+      "text": "You are driving a transport vehicle and observe a diamond-shaped placard with a '3' at the bottom and a flame symbol. What type of load are you hauling?",
+      "options": [
+        "Flammable Solids",
+        "Flammable Liquids",
+        "Oxidizers",
+        "Compressed Gases"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class 3 designates Flammable Liquids (like gasoline). Class 4 is Flammable Solids, Class 5 is Oxidizers, and Class 2 is Gases."
+    },
+    {
+      "id": "HZ003",
+      "text": "During an emergency response, you need to identify a chemical using its 4-digit UN number found on the orange panel. Which section of the Emergency Response Guidebook (ERG) should you check first?",
+      "options": [
+        "The Yellow Section",
+        "The Blue Section",
+        "The Green Section",
+        "The Orange Section"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Yellow section is the numerical index (ID Number index). The Blue section is the alphabetical name index. The Orange section contains safety guides, and Green contains isolation distances."
+    },
+    {
+      "id": "HZ004",
+      "text": "A shipment of 'Ammonium Nitrate' arrives. The placard indicates Class 5.1. Why must this be stored away from fuel sources like gasoline or oil?",
+      "options": [
+        "It is an Oxidizer and will make fires burn more intensely",
+        "It will freeze the fuel",
+        "It is a gas that displaces oxygen",
+        "It is actually a Class 1 Explosive"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Class 5.1 are Oxidizers. They yield oxygen, which causes other materials (fuels) to burn much more rapidly and intensely. They do not freeze fuel or displace oxygen."
+    },
+    {
+      "id": "HZ005",
+      "text": "You are loading a truck. You have a pallet of Cyanides (Class 6.1) and a pallet of Acids (Class 8). Why must you check the segregation table before loading them together?",
+      "options": [
+        "To ensure the truck is balanced",
+        "To prevent them from mixing and creating deadly Hydrogen Cyanide gas",
+        "Because they require different placards",
+        "Because one is a liquid and one is a solid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Segregation is critical. Mixing cyanides (poison) with acids (corrosive) releases Hydrogen Cyanide gas, which is lethal. Load balancing is secondary to chemical reactivity safety."
+    },
+    {
+      "id": "HZ006",
+      "text": "A technician is entering a confined space. The atmospheric monitor reads 19.0% Oxygen. How should the technician proceed?",
+      "options": [
+        "Enter immediately; 19.0% is safe",
+        "Enter only if wearing a dust mask",
+        "Do not enter; the atmosphere is oxygen-deficient",
+        "Enter briefly to grab tools"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OSHA defines an oxygen-deficient atmosphere as anything below 19.5%. Normal air is 20.9%. Entering an oxygen-deficient space can cause rapid unconsciousness and death."
+    },
+    {
+      "id": "HZ007",
+      "text": "You are transporting a 'Table 1' material, such as 'Explosives 1.1'. What is the placarding requirement?",
+      "options": [
+        "Placard only if the weight exceeds 1,001 lbs",
+        "Placard only if the weight exceeds 5,000 lbs",
+        "Placard only if crossing state lines",
+        "Placard for any amount, regardless of weight"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Table 1 materials (Explosives 1.1, Poison Gas 2.3, Dangerous When Wet 4.3, Radioactive Yellow III, etc.) require placarding for *any* amount. The 1,001 lb rule applies to Table 2 materials."
+    },
+    {
+      "id": "HZ008",
+      "text": "While reviewing a Safety Data Sheet (SDS) for a solvent, you see it has a flash point of 50°F (10°C). What does this indicate about the risk?",
+      "options": [
+        "It is a combustible liquid and safe at room temperature",
+        "It is a flammable liquid that can ignite at room temperature",
+        "It will not burn unless heated to boiling",
+        "It is an explosive solid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A flash point of 50°F is well below room temperature (approx 70°F). This means the liquid releases enough vapor to ignite simply sitting on a shelf. Combustible liquids have flash points above 100°F."
+    },
+    {
+      "id": "HZ009",
+      "text": "A chemical spill occurs in a river. The chemical has a Specific Gravity of 1.3. Where should response teams look for the contaminant?",
+      "options": [
+        "It will sink to the bottom of the river",
+        "It will float on top of the water",
+        "It will evaporate immediately",
+        "It will turn into ice"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Specific Gravity compares density to water (1.0). If the SG is greater than 1.0 (e.g., 1.3), the substance is heavier than water and will sink. If less than 1.0, it floats (like gasoline)."
+    },
+    {
+      "id": "HZ010",
+      "text": "A hazmat package is labeled 'Packing Group I'. What does this indicate about the danger level?",
+      "options": [
+        "Low Danger",
+        "Medium Danger",
+        "Great Danger",
+        "No Danger"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Packing Groups indicate the degree of danger. PG I is Great Danger, PG II is Medium Danger, and PG III is Minor Danger."
+    },
+    {
+      "id": "HZ011",
+      "text": "You observe a Propane tank leak. Propane has a Vapor Density of 1.5. Why is this dangerous in a basement or low-lying area?",
+      "options": [
+        "The gas is lighter than air and will float away",
+        "The gas is heavier than air and will collect in low spots, creating an explosion hazard",
+        "The gas is neutral and will disperse evenly",
+        "The gas turns into a liquid immediately"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Vapor Density compares gas to air (1.0). Propane (1.5) is heavier than air. It sinks and pools in basements/trenches, creating a suffocation or explosion hazard. Natural Gas (Methane) is lighter than air."
+    },
+    {
+      "id": "HZ012",
+      "text": "Which DOT Class includes 'Spontaneously Combustible' materials that can ignite without an external ignition source?",
+      "options": [
+        "Class 4",
+        "Class 3",
+        "Class 2",
+        "Class 9"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Class 4 covers Flammable Solids. specifically Class 4.2 is Spontaneously Combustible. Class 3 is Liquids, Class 2 is Gases, Class 9 is Miscellaneous."
+    },
+    {
+      "id": "HZ013",
+      "text": "A driver is stopped by DOT. Where must the hazardous materials shipping papers be located to pass inspection?",
+      "options": [
+        "In the glove box, locked away",
+        "In the trailer with the load",
+        "Within immediate reach of the driver while restrained by the seat belt (e.g., door pouch)",
+        "In the sleeper berth"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In an accident, emergency responders must be able to find the papers immediately. They must be within the driver's reach or in the door pouch, and visible upon entering the cab."
+    },
+    {
+      "id": "HZ014",
+      "text": "You are handling a box marked with a 'Biohazard' symbol and Class 6.2 label. What does this contain?",
+      "options": [
+        "Radioactive waste",
+        "Infectious substances (medical waste, virus samples)",
+        "Toxic gas",
+        "Corrosive acid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class 6 is Poison. Division 6.2 specifically covers Infectious Substances (Biohazards). Class 7 is Radioactive. Class 2.3 is Poison Gas."
+    },
+    {
+      "id": "HZ015",
+      "text": "A container of Lithium Ion Batteries is damaged. Which DOT Hazard Class label should you expect to see?",
+      "options": [
+        "Class 1",
+        "Class 3",
+        "Class 5",
+        "Class 9"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Lithium batteries are classified as DOT Class 9 (Miscellaneous Hazardous Materials) because they present a fire hazard that doesn't fit strictly into the other definitions."
+    },
+    {
+      "id": "HZ016",
+      "text": "When fighting a fire involving a 'Class 4.3 Dangerous When Wet' material (like Magnesium or Sodium), why must you NOT use water?",
+      "options": [
+        "Water makes the fire too cold",
+        "Water reacts chemically, producing flammable hydrogen gas and intensifying the fire",
+        "Water will dissolve the material",
+        "Water is too expensive"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class 4.3 materials react violently with water to produce flammable gases (often hydrogen). Using water acts like pouring gasoline on the fire."
+    },
+    {
+      "id": "HZ017",
+      "text": "You need to find the First Aid instructions for a specific chemical accident. Which section of the Safety Data Sheet (SDS) do you consult?",
+      "options": [
+        "Section 1",
+        "Section 4",
+        "Section 9",
+        "Section 14"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Section 4 of the SDS is 'First-Aid Measures'. Section 1 is ID, Section 9 is Physical Properties, and Section 14 is Transport Information."
+    },
+    {
+      "id": "HZ018",
+      "text": "What is the primary function of secondary containment (bunding) under a bulk storage tank?",
+      "options": [
+        "To support the weight of the tank",
+        "To catch leaks or spills from the primary tank to prevent environmental contamination",
+        "To keep the tank warm",
+        "To look decorative"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Secondary containment is a backup system designed to hold the entire volume of the primary tank (plus precipitation) if the main tank ruptures or leaks."
+    },
+    {
+      "id": "HZ019",
+      "text": "A firefighter sees an NFPA 704 diamond on a building. The Blue quadrant shows a '4'. What does this tell the responder?",
+      "options": [
+        "Severe Fire Hazard",
+        "Severe Health Hazard (Lethal)",
+        "Severe Reactivity Hazard",
+        "Use Water Only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NFPA Blue is Health. A '4' indicates the highest danger level—short exposure could cause death or major residual injury. Red is Fire, Yellow is Reactivity."
+    },
+    {
+      "id": "HZ020",
+      "text": "A shipment of 2,000 lbs of Paint (Class 3) and 500 lbs of Acid (Class 8) is loaded. Is a 'DANGEROUS' placard permitted?",
+      "options": [
+        "No, you must placard specifically for Class 3 and Class 8",
+        "Yes, because there are two or more Table 2 materials and the aggregate weight exceeds 1,001 lbs",
+        "No, Dangerous placards are illegal",
+        "Yes, but only for the Paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'Dangerous' placard can be used for mixed loads of Table 2 materials (like Class 3 and 8) if the total weight is over 1,001 lbs, instead of placarding each hazard individually (though specific placarding is allowed)."
+    },
+    {
+      "id": "HZ021",
+      "text": "What is the meaning of the term 'BLEVE' in a firefighting context involving a propane tank?",
+      "options": [
+        "Boiling Liquid Expanding Vapor Explosion",
+        "Burn Level Extreme Vapor Escape",
+        "Basic Liquid Energy Volume Estimate",
+        "Blast Level Emergency Venting Equipment"
+      ],
+      "correctIndex": 0,
+      "reasoning": "BLEVE stands for Boiling Liquid Expanding Vapor Explosion. It occurs when a vessel containing pressurized liquid is heated (usually by fire), causing the metal to fail and the liquid to instantly flash to vapor and explode."
+    },
+    {
+      "id": "HZ022",
+      "text": "A monitoring device indicates a 'TWA' (Time Weighted Average) exposure of 50 ppm. What time period is this average usually calculated over?",
+      "options": [
+        "15 Minutes",
+        "8 Hours (standard workday)",
+        "24 Hours",
+        "1 Week"
+      ],
+      "correctIndex": 1,
+      "reasoning": "TWA (Time Weighted Average) is the average exposure to a contaminant over a standard 8-hour work shift."
+    },
+    {
+      "id": "HZ023",
+      "text": "When transferring flammable liquids between metal containers, why do you attach a copper wire between them?",
+      "options": [
+        "To hold them together physically",
+        "To create Bonding, which equalizes electrical potential and prevents static sparks",
+        "To conduct heat",
+        "To ground them to the earth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This process is 'Bonding'. It connects the two containers electrically so static electricity cannot discharge (spark) between them. 'Grounding' connects the container to the earth."
+    },
+    {
+      "id": "HZ024",
+      "text": "A worker spills a chemical labeled pH 13 on the floor. Is this acidic or basic (caustic)?",
+      "options": [
+        "It is a Strong Acid",
+        "It is Neutral",
+        "It is a Strong Base (Caustic)",
+        "It is purely water"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The pH scale ranges from 0 to 14. 7 is neutral. Below 7 is Acidic. Above 7 is Basic (Caustic). A pH of 13 is a very strong Base (like Lye/Drain Cleaner)."
+    },
+    {
+      "id": "HZ025",
+      "text": "You see a GHS pictogram showing a test tube pouring liquid onto a hand and a piece of metal, damaging both. What hazard does this represent?",
+      "options": [
+        "Flammable",
+        "Corrosive",
+        "Carcinogen",
+        "Explosive"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is the international GHS symbol for Corrosives (Class 8). It depicts destruction of living tissue (hand) and non-living materials (metal)."
+    },
+    {
+      "id": "HZ026",
+      "text": "A 'Hot Work Permit' is typically required for which activity near hazardous materials?",
+      "options": [
+        "Sweeping the floor",
+        "Welding, grinding, or using open flames",
+        "Driving a forklift",
+        "Taking inventory"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hot Work Permits ensure safety measures are in place before introducing ignition sources (sparks/flames) into an area where flammable vapors or combustibles might exist."
+    },
+    {
+      "id": "HZ027",
+      "text": "In the ERG, what is the purpose of the 'Green Section'?",
+      "options": [
+        "It lists all safe chemicals",
+        "It defines Initial Isolation and Protective Action Distances for Toxic Inhalation Hazards (TIH)",
+        "It lists emergency phone numbers",
+        "It explains how to fight fires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Green section is for Toxic Inhalation Hazards (TIH). It tells responders how far to keep people away (Isolation Zone) and downwind (Protective Action Zone) based on spill size and time of day."
+    },
+    {
+      "id": "HZ028",
+      "text": "A 'Reportable Quantity' (RQ) spill has occurred. Who must generally be notified?",
+      "options": [
+        "The local news station",
+        "No one if you clean it up",
+        "National Response Center (NRC) / EPA",
+        "The customer only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "If a spill exceeds the Reportable Quantity (RQ) defined by the EPA, federal law requires immediate notification to the National Response Center."
+    },
+    {
+      "id": "HZ029",
+      "text": "You are shipping 'Dry Ice'. Which Hazard Class does this fall under?",
+      "options": [
+        "Class 2.2 (Non-flammable Gas)",
+        "Class 3 (Flammable Liquid)",
+        "Class 9 (Miscellaneous)",
+        "Class 4 (Solid)"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dry Ice (Carbon Dioxide, solid) is Class 9 (UN1845) because it sublimates into gas, which can displace oxygen in aircraft holds or confined spaces, creating a suffocation hazard."
+    },
+    {
+      "id": "HZ030",
+      "text": "Why must you never reuse a plastic container that held pesticides to store drinking water?",
+      "options": [
+        "The plastic is too thin",
+        "Plastic absorbs chemicals (permeation) and can leach toxins back into the water",
+        "It is bad luck",
+        "The lid won't fit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plastic is porous on a molecular level. It absorbs pesticides/chemicals (permeation). Even if washed, the chemical can leach back out into the water, poisoning the drinker."
+    },
+    {
+      "id": "HZ031",
+      "text": "A package label reads 'Limited Quantity' (or has the white square with black corners). What does this imply?",
+      "options": [
+        "It contains high-level radioactive waste",
+        "It contains small amounts of hazmat that pose a lower risk and are exempt from full placarding",
+        "It is empty",
+        "It contains food only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Limited Quantity (formerly ORM-D) indicates small inner packagings (like consumer commodities) that present a limited hazard during transport."
+    },
+    {
+      "id": "HZ032",
+      "text": "Which exposure route is the most common cause of occupational poisoning in the workplace?",
+      "options": [
+        "Injection",
+        "Ingestion (Eating)",
+        "Inhalation (Breathing vapors/dust)",
+        "Absorption through eyes"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Inhalation is the most common and rapid route of exposure in industry due to dusts, mists, fumes, and vapors in the air."
+    },
+    {
+      "id": "HZ033",
+      "text": "When performing Lockout/Tagout (LOTO) on a chemical pump, who keeps the key to the lock?",
+      "options": [
+        "The shift supervisor",
+        "The authorized employee performing the service",
+        "The plant manager",
+        "It is left in the lock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The authorized person performing the maintenance must have exclusive control of the key to ensure no one else can re-energize the equipment while they are working on it."
+    },
+    {
+      "id": "HZ034",
+      "text": "A placard designated 'Class 2.3' is on a tank truck. This indicates:",
+      "options": [
+        "Flammable Gas",
+        "Non-Flammable Gas",
+        "Poison Gas (Toxic)",
+        "Oxygen"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Class 2 is Gases. 2.1 is Flammable, 2.2 is Non-Flammable, and 2.3 is Poison Gas (Toxic). 2.3 is a Table 1 material requiring placarding for any amount."
+    },
+    {
+      "id": "HZ035",
+      "text": "SDS Section 10 'Stability and Reactivity' warns against 'incompatible materials'. What does this mean?",
+      "options": [
+        "Materials that are expensive",
+        "Materials that will cause a dangerous chemical reaction if mixed with this product",
+        "Materials that are heavy",
+        "Materials that are different colors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Incompatible materials (like Ammonia and Bleach) react dangerously when mixed, creating toxic gases, heat, or explosions. Section 10 lists these to prevent accidental mixing."
+    },
+    {
+      "id": "HZ036",
+      "text": "A 'Carcinogen' is a substance defined as:",
+      "options": [
+        "Causing immediate burns",
+        "Causing hallucinations",
+        "Causing or promoting cancer",
+        "Causing drowsiness"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Carcinogens are chronic health hazards known or suspected to cause cancer in humans or animals (e.g., Benzene, Asbestos)."
+    },
+    {
+      "id": "HZ037",
+      "text": "What is the lower threshold for 'Bulk Packaging' for liquids (e.g., a tanker vs. a drum)?",
+      "options": [
+        "119 Gallons",
+        "55 Gallons",
+        "1000 Gallons",
+        "8 Gallons"
+      ],
+      "correctIndex": 0,
+      "reasoning": "According to DOT, liquid packaging with a capacity greater than 119 gallons is considered 'Bulk'. This changes placarding and marking requirements."
+    },
+    {
+      "id": "HZ038",
+      "text": "You are using a fire extinguisher on a pallet of burning cardboard. Which Class of extinguisher is appropriate?",
+      "options": [
+        "Class A",
+        "Class B",
+        "Class C",
+        "Class D"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Class A is for Ordinary Combustibles (Ash producing) like wood and paper. Class B is Liquids. Class C is Electrical. Class D is Metals."
+    },
+    {
+      "id": "HZ039",
+      "text": "A gas detector reads 'LC50'. What does this term quantify?",
+      "options": [
+        "The Lethal Concentration in air that kills 50% of test animals",
+        "The Lethal Contact on skin",
+        "The Low Cost of the chemical",
+        "The Level of Carbon"
+      ],
+      "correctIndex": 0,
+      "reasoning": "LC50 (Lethal Concentration 50%) measures the toxicity of a substance via inhalation. LD50 (Lethal Dose) measures toxicity via ingestion or skin absorption."
+    },
+    {
+      "id": "HZ040",
+      "text": "When loading a trailer, 'Class 1.1' Explosives must NOT be loaded next to:",
+      "options": [
+        "Class 1.1 Explosives",
+        "Class 3 Flammable Liquids",
+        "Inert freight",
+        "Empty pallets"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Explosives (Class 1) must be segregated from Flammable Liquids (Class 3). If the liquid leaks and ignites, it will detonate the explosives."
+    },
+    {
+      "id": "HZ041",
+      "text": "GHS Pictogram: A silhouette of a human with a white starburst on the chest. What does this represent?",
+      "options": [
+        "Radioactive Hazard",
+        "Health Hazard (Carcinogen, Mutagen, Aspiration)",
+        "Environmental Hazard",
+        "Explosive Hazard"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'Health Hazard' pictogram (person with star) represents chronic or serious health risks like cancer (carcinogenicity), reproductive toxicity, or respiratory sensitization."
+    },
+    {
+      "id": "HZ042",
+      "text": "The 'Flash Point' is the lowest temperature at which:",
+      "options": [
+        "A liquid freezes",
+        "A liquid boils",
+        "A liquid gives off enough vapor to ignite in the presence of an ignition source",
+        "A liquid spontaneously catches fire"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Flash point measures the ease of ignition. It is the temp where vapors are sufficient to flash, but not necessarily sustain fire (Fire Point)."
+    },
+    {
+      "id": "HZ043",
+      "text": "A 'bulk' container (tanker) usually requires the UN number to be displayed:",
+      "options": [
+        "On the shipping papers only",
+        "On all four sides of the vehicle (placards or orange panels)",
+        "On the front bumper only",
+        "On the driver's door"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bulk packaging requires the ID number (UN number) to be displayed on all four sides, either on the placard itself or on an adjacent orange panel."
+    },
+    {
+      "id": "HZ044",
+      "text": "You are cleaning a spill of 'Organic Peroxides'. Why must you avoid using metal tools or sweeping it into a pile with dirt?",
+      "options": [
+        "They are harmless",
+        "They are thermally unstable and friction/contamination can cause explosion",
+        "They will stain the floor",
+        "They are just like water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Organic Peroxides (Class 5.2) are extremely unstable. Friction, heat, or contamination (like dirt or rust) can trigger a self-accelerating decomposition (explosion)."
+    },
+    {
+      "id": "HZ045",
+      "text": "Which agency sets the 'Permissible Exposure Limits' (PELs) for chemicals in the workplace?",
+      "options": [
+        "DOT",
+        "EPA",
+        "OSHA",
+        "FDA"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OSHA (Occupational Safety and Health Administration) sets legally enforceable PELs to protect workers. DOT regulates transport. EPA regulates environment."
+    },
+    {
+      "id": "HZ046",
+      "text": "A drum is labeled 'Residue: Last Contained Gasoline'. Does this require placarding/labeling?",
+      "options": [
+        "No, it is empty",
+        "Yes, empty packagings containing residue must be marked/placarded as if full",
+        "Only if it smells",
+        "Only if the lid is open"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Vapors in an 'empty' drum are often more explosive than the liquid itself. Regulations require empty containers to be treated as full until cleaned/purged."
+    },
+    {
+      "id": "HZ047",
+      "text": "You are working in a trench 5 feet deep. What is required for safety regarding hazardous atmosphere?",
+      "options": [
+        "Nothing, it is outside",
+        "Atmospheric testing and a protective system (shoring/sloping)",
+        "A ladder only",
+        "A rain coat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Trenches over 4-5 feet are treated as confined spaces regarding atmosphere (heavy gases sink) and require cave-in protection (shoring)."
+    },
+    {
+      "id": "HZ048",
+      "text": "What is the primary route of entry for 'Bloodborne Pathogens' like Hepatitis B or HIV in a waste handling environment?",
+      "options": [
+        "Inhalation of dust",
+        "Accidental puncture (needlestick) or contact with broken skin/mucous membranes",
+        "Eating lunch",
+        "Touching intact skin"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bloodborne pathogens are transmitted via blood-to-blood contact, commonly through sharps injuries (needles/glass) or splashes to eyes/mouth."
+    },
+    {
+      "id": "HZ049",
+      "text": "You are about to wear a negative-pressure respirator. What personal check must you perform every time you put it on?",
+      "options": [
+        "A seal check (positive and negative pressure)",
+        "A fit test (quantitative)",
+        "Wash it with bleach",
+        "Check the expiration date only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A 'Fit Test' is an annual certification. A 'Seal Check' is the daily user test (covering valves and breathing) to ensure the mask is seated correctly on the face."
+    },
+    {
+      "id": "HZ050",
+      "text": "Hazardous Waste manifests differ from standard Bills of Lading because:",
+      "options": [
+        "They are cheaper",
+        "They track the waste from 'Cradle to Grave' (Generator to Disposal)",
+        "They are optional",
+        "They are green"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The EPA Hazardous Waste Manifest system tracks waste from the moment it is created (Cradle) until it is finally disposed of (Grave) to prevent illegal dumping."
+    },
+    {
+      "id": "HZ051",
+      "text": "What does the abbreviation 'HMR' stand for in the context of transportation?",
+      "options": [
+        "Heavy Metal Rock",
+        "Hazardous Materials Regulations (49 CFR)",
+        "High Mileage Rate",
+        "Hazard Management Rule"
+      ],
+      "correctIndex": 1,
+      "reasoning": "HMR refers to the Hazardous Materials Regulations found in Title 49 of the Code of Federal Regulations (CFR)."
+    },
+    {
+      "id": "HZ052",
+      "text": "A placard showing a 'Exploding Bomb' symbol typically indicates:",
+      "options": [
+        "Class 1 Explosive",
+        "Class 3 Flammable",
+        "Class 8 Corrosive",
+        "Class 2 Gas"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The exploding bomb is the universal symbol for Class 1 Explosives."
+    },
+    {
+      "id": "HZ053",
+      "text": "While checking a shipment of 'Radioactive II' material, you see the 'Transport Index' (TI) box. What does this number indicate?",
+      "options": [
+        "The cost of shipping",
+        "The radiation level at 1 meter from the package (handling safety)",
+        "The weight of the package",
+        "The expiration date"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Transport Index (TI) indicates the radiation dose rate measured 1 meter from the surface. It is used to determine stowage distances from people/film."
+    },
+    {
+      "id": "HZ054",
+      "text": "If a chemical has a 'High Vapor Pressure', it means:",
+      "options": [
+        "It evaporates slowly",
+        "It evaporates quickly (volatile) and creates fumes",
+        "It is a solid",
+        "It is very heavy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High vapor pressure means the liquid wants to become a gas easily. These chemicals (like acetone/gasoline) release significant vapors, increasing inhalation and fire risks."
+    },
+    {
+      "id": "HZ055",
+      "text": "GHS Pictogram: A flame over a circle (O). What does this signify?",
+      "options": [
+        "Flammable",
+        "Oxidizer",
+        "Explosive",
+        "Radioactive"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'Flame over Circle' distinguishes Oxidizers from regular Flammables (just a Flame). The 'O' stands for Oxygen."
+    },
+    {
+      "id": "HZ056",
+      "text": "What is the primary hazard of 'Cryogenic Liquids' (like Liquid Nitrogen)?",
+      "options": [
+        "Extreme Heat",
+        "Extreme Cold (frostbite) and high expansion ratio (pressure)",
+        "Corrosion",
+        "Radioactivity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cryogens are super-cooled gases. They cause immediate severe frostbite and expand roughly 700:1 when turning to gas, creating massive pressure hazards."
+    },
+    {
+      "id": "HZ057",
+      "text": "A 'Safety Relief Valve' on a tank is designed to:",
+      "options": [
+        "Add pressure to the tank",
+        "Vent pressure automatically if it gets too high to prevent rupture",
+        "Drain the liquid",
+        "Filter the gas"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pressure relief valves (PRVs) prevent catastrophic tank failure by venting excess pressure caused by heating or overfilling."
+    },
+    {
+      "id": "HZ058",
+      "text": "Which chemical is commonly associated with 'Rotten Egg' smell and is an olfactory fatigue hazard (deadens sense of smell)?",
+      "options": [
+        "Hydrogen Sulfide (H2S)",
+        "Carbon Monoxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctIndex": 0,
+      "reasoning": "H2S smells like rotten eggs at low concentrations, but at lethal levels, it paralyzes the olfactory nerve, making it odorless. You cannot rely on smell for safety."
+    },
+    {
+      "id": "HZ059",
+      "text": "A 'Combustible Liquid' differs from a 'Flammable Liquid' because:",
+      "options": [
+        "Combustibles have a higher flash point (>100°F) and are harder to ignite",
+        "Combustibles explode",
+        "Flammables don't burn",
+        "Combustibles are solids"
+      ],
+      "correctIndex": 0,
+      "reasoning": "DOT classifies liquids with Flash Points < 100°F as Flammable (more dangerous). Liquids with Flash Points between 100°F and 200°F are Combustible (Diesel, Oil)."
+    },
+    {
+      "id": "HZ060",
+      "text": "The 'NFPA 704' system is primarily designed for:",
+      "options": [
+        "Transportation (Trucks)",
+        "Fixed facilities (Buildings/Tanks) for emergency responders",
+        "Consumer labeling",
+        "International shipping"
+      ],
+      "correctIndex": 1,
+      "reasoning": "DOT placards are for transport. NFPA 704 diamonds are for fixed storage facilities to alert firefighters to hazards inside a building or tank."
+    },
+    {
+      "id": "HZ061",
+      "text": "An 'SDS' must be available to employees:",
+      "options": [
+        "Only upon written request",
+        "Readily accessible during their work shift",
+        "Only to management",
+        "Only in English"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA HazCom standard requires that Safety Data Sheets be readily accessible to workers during their shift without barriers."
+    },
+    {
+      "id": "HZ062",
+      "text": "You are cleaning up a mercury spill. Why should you NOT use a standard vacuum cleaner?",
+      "options": [
+        "It will clog the vacuum",
+        "It vaporizes the mercury and blows toxic fumes into the air",
+        "Mercury is too heavy",
+        "It is too loud"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A standard vacuum heats the mercury and disperses it as a fine aerosol/vapor through the exhaust, drastically increasing inhalation toxicity."
+    },
+    {
+      "id": "HZ063",
+      "text": "When placard tables refer to '1001 lbs', what weight is being measured?",
+      "options": [
+        "The weight of the truck",
+        "The gross weight of the hazardous material and its packaging",
+        "The volume of liquid",
+        "The net weight of the chemical only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 1,001 lb rule usually refers to the aggregate gross weight of the hazmat and its packaging."
+    },
+    {
+      "id": "HZ064",
+      "text": "What is the meaning of 'UEL' (Upper Explosive Limit)?",
+      "options": [
+        "The concentration of gas above which the mix is too rich to burn",
+        "The concentration below which it is too lean",
+        "The ideal burning point",
+        "The temperature of explosion"
+      ],
+      "correctIndex": 0,
+      "reasoning": "UEL is the maximum concentration of gas in air that will burn. Above this, there is too much fuel and not enough oxygen ('Too Rich')."
+    },
+    {
+      "id": "HZ065",
+      "text": "If you see a 'Skull and Crossbones' GHS pictogram, the hazard is:",
+      "options": [
+        "Acute Toxicity (Fatal or Toxic)",
+        "Chronic Health Hazard",
+        "Environmental Hazard",
+        "Skeleton inside"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Skull and Crossbones indicates Acute Toxicity—exposure can be fatal or toxic immediately (short term), as opposed to the 'Star Man' which is chronic/long term."
+    },
+    {
+      "id": "HZ066",
+      "text": "A 'Class 7' Radioactive label has 3 levels: White-I, Yellow-II, and Yellow-III. Which is the highest radiation level?",
+      "options": [
+        "White-I",
+        "Yellow-II",
+        "Yellow-III",
+        "They are all equal"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Yellow-III indicates the highest surface radiation and transport index permitted for standard transport. White-I is the lowest."
+    },
+    {
+      "id": "HZ067",
+      "text": "Why are 'Baffles' used inside liquid cargo tanks?",
+      "options": [
+        "To filter the liquid",
+        "To reduce 'surge' (liquid sloshing) front-to-back during braking",
+        "To keep the liquid cold",
+        "To separate different chemicals"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Baffles are internal walls with holes that reduce the violent movement (surge) of liquid when a truck stops, preventing the truck from being pushed into an intersection."
+    },
+    {
+      "id": "HZ068",
+      "text": "Which of these is NOT a required element of a GHS Shipping Label?",
+      "options": [
+        "Signal Word (Danger/Warning)",
+        "Pictogram",
+        "Hazard Statement",
+        "Driver's Name"
+      ],
+      "correctIndex": 3,
+      "reasoning": "GHS labels require Product ID, Signal Word, Pictograms, Hazard Statements, Precautionary Statements, and Supplier Info. The driver's name is not on the bottle label."
+    },
+    {
+      "id": "HZ069",
+      "text": "A 'Spontaneously Combustible' material (Class 4.2) is dangerous because:",
+      "options": [
+        "It explodes upon impact",
+        "It can ignite upon contact with air (pyrophoric) or from self-heating",
+        "It is radioactive",
+        "It is very cold"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pyrophoric materials ignite within 5 minutes of contacting air. Self-heating materials generate heat reacting with air over longer periods."
+    },
+    {
+      "id": "HZ070",
+      "text": "What is 'Ullage' or 'Outage' in a tank?",
+      "options": [
+        "The wasted fuel",
+        "The leak rate",
+        "The vapor space left empty at the top of a tank to allow for liquid expansion",
+        "The weight of the tank"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Liquids expand when they get warm. Ullage is the required empty space left at the top of the tank so it doesn't overflow or burst when the temperature rises."
+    },
+    {
+      "id": "HZ071",
+      "text": "Under GHS, which Signal Word indicates the more severe hazard?",
+      "options": [
+        "Warning",
+        "Danger",
+        "Caution",
+        "Stop"
+      ],
+      "correctIndex": 1,
+      "reasoning": "'Danger' is used for more severe hazards. 'Warning' is used for less severe hazards. 'Caution' is no longer a GHS signal word."
+    },
+    {
+      "id": "HZ072",
+      "text": "When carrying 'Division 1.1' Explosives, can you leave the vehicle unattended?",
+      "options": [
+        "Yes, if locked",
+        "Yes, for lunch",
+        "No, it must be attended at all times",
+        "Yes, at night"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Division 1.1, 1.2, and 1.3 explosives generally require the vehicle to be attended at all times by a qualified person to prevent theft or accident."
+    },
+    {
+      "id": "HZ073",
+      "text": "What is the correct placard for 'Fuel Oil' or 'Diesel'?",
+      "options": [
+        "Class 3 (Combustible/Flammable)",
+        "Class 8",
+        "Class 2",
+        "Class 1"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fuel Oil and Diesel are liquid fuels. While often Combustible (flash point >100F), they fall under Class 3 (Flammable/Combustible Liquids)."
+    },
+    {
+      "id": "HZ074",
+      "text": "An 'Overpack' is:",
+      "options": [
+        "Packing too much in a box",
+        "An enclosure used to consolidate one or more packages for easier handling (e.g., shrink-wrapped pallet)",
+        "A backpack",
+        "A heavy box"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An Overpack is a container (like a crate or shrink-wrapped pallet) used to combine smaller packages. It must be marked 'OVERPACK' if the inner labels aren't visible."
+    },
+    {
+      "id": "HZ075",
+      "text": "What is the 'Emergency Response Guidebook' (ERG) primarily used for?",
+      "options": [
+        "Long term remediation",
+        "The first 30 minutes of an emergency response (Initial Phase)",
+        "Medical surgery guides",
+        "Repairing the truck"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The ERG is designed for first responders to use during the initial phase (first 15-30 mins) of a hazmat incident to identify hazards and protect the public."
+    },
+    {
+      "id": "HZ076",
+      "text": "Which class of materials emits ionizing radiation?",
+      "options": [
+        "Class 9",
+        "Class 5",
+        "Class 7",
+        "Class 8"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Class 7 covers Radioactive materials (Uranium, medical isotopes, density gauges)."
+    },
+    {
+      "id": "HZ077",
+      "text": "A 'sensitizer' is a chemical that:",
+      "options": [
+        "Causes an allergic reaction after repeated exposure",
+        "Makes you see better",
+        "Numbs the skin",
+        "Is flammable"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sensitizers (like isocyanates or epoxy resins) cause the immune system to overreact. A worker may be fine initially, but develop severe asthma or rashes upon future exposures."
+    },
+    {
+      "id": "HZ078",
+      "text": "Proper 'Ergonomics' when lifting a heavy drum involves:",
+      "options": [
+        "Bending at the waist",
+        "Twisting while lifting",
+        "Keeping the load close to the body and lifting with legs",
+        "Jerking the weight up"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Keeping the load close reduces leverage on the spine. Lifting with legs uses the strongest muscles. Twisting and bending are primary causes of injury."
+    },
+    {
+      "id": "HZ079",
+      "text": "Why is 'Carbon Monoxide' (CO) called the Silent Killer?",
+      "options": [
+        "It screams loudly",
+        "It is Colorless, Odorless, and Tasteless",
+        "It is visible smoke",
+        "It smells like almonds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "CO cannot be detected by human senses. It binds to hemoglobin in the blood, preventing oxygen transport, leading to sleepiness and death."
+    },
+    {
+      "id": "HZ080",
+      "text": "What does a 'Marine Pollutant' mark (dead fish and tree) indicate?",
+      "options": [
+        "The material is safe for oceans",
+        "The material is toxic to aquatic life",
+        "The material is seafood",
+        "The material is water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Marine Pollutant mark warns that a spill into waterways will cause severe damage to the aquatic ecosystem."
+    },
+    {
+      "id": "HZ081",
+      "text": "The 'Subsidiary Hazard' is:",
+      "options": [
+        "The primary danger",
+        "A secondary hazard (e.g., a material is Corrosive AND Poisonous)",
+        "The cost of the hazard",
+        "The driver's helper"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Many materials have more than one hazard. The main one is Primary (determines Class), the others are Subsidiary (e.g., Class 8 with Sub Risk 6.1)."
+    },
+    {
+      "id": "HZ082",
+      "text": "When transporting a 'Class 2.1 Flammable Gas' (like Propane), you must NOT smoke within:",
+      "options": [
+        "5 feet",
+        "10 feet",
+        "25 feet",
+        "1 mile"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard regulations and safety practices dictate no smoking within 25 feet of flammable gas loading/unloading operations."
+    },
+    {
+      "id": "HZ083",
+      "text": "A 'Teratogen' is a substance that:",
+      "options": [
+        "Causes birth defects",
+        "Explodes",
+        "Causes skin rash",
+        "Rusts metal"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Teratogens interfere with the development of the fetus, causing birth defects (e.g., Thalidomide)."
+    },
+    {
+      "id": "HZ084",
+      "text": "If a material is 'Water Reactive', where is this noted in the ERG?",
+      "options": [
+        "It is highlighted in Blue in the Yellow/Blue sections",
+        "It is written in Red",
+        "It is crossed out",
+        "It is not in the ERG"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Materials that produce toxic gas when wet (Water Reactive) are highlighted in Blue in the index sections to alert the user to look at the Green Section."
+    },
+    {
+      "id": "HZ085",
+      "text": "What is a 'confined space'?",
+      "options": [
+        "A small box",
+        "An area large enough to enter, with limited entry/exit, not designed for continuous occupancy",
+        "A bathroom",
+        "A truck cab"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA definition: Large enough to enter, limited means of entry/exit (tanks, silos, manholes), and not designed for humans to live/work in continuously."
+    },
+    {
+      "id": "HZ086",
+      "text": "Class 5.2 'Organic Peroxides' require temperature control because:",
+      "options": [
+        "They melt",
+        "They are self-reactive and can detonate if they get too warm (SADT)",
+        "They freeze",
+        "They evaporate"
+      ],
+      "correctIndex": 1,
+      "reasoning": "They have a 'Self-Accelerating Decomposition Temperature' (SADT). If they exceed this, the reaction runs away and explodes. Refrigeration is often required."
+    },
+    {
+      "id": "HZ087",
+      "text": "The 'Zone of Danger' or 'Hot Zone' is:",
+      "options": [
+        "The area immediately surrounding the spill/incident",
+        "The decontamination area",
+        "The safe support area",
+        "The hospital"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hazmat zones are: Hot (Exclusion/Contamination), Warm (Decon), and Cold (Support). The Hot Zone is where the immediate hazard exists."
+    },
+    {
+      "id": "HZ088",
+      "text": "What is the purpose of 'dunnage' in hazmat shipping?",
+      "options": [
+        "To fuel the truck",
+        "To pay the driver",
+        "Material used to brace and secure packages so they don't shift",
+        "The label itself"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dunnage (wood blocks, air bags, mats) prevents cargo from shifting, falling, or crushing other packages during transport."
+    },
+    {
+      "id": "HZ089",
+      "text": "Before entering a Permit-Required Confined Space, you must:",
+      "options": [
+        "Hold your breath",
+        "Run in fast",
+        "Test the air, ventilate, and complete the entry permit",
+        "Take a flashlight only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Safety procedure requires identifying hazards (atmospheric testing), mitigating them (ventilation), and documenting compliance (permit) before entry."
+    },
+    {
+      "id": "HZ090",
+      "text": "A 'Safety Can' for flammables must have:",
+      "options": [
+        "A spring-loaded lid (self-closing) and flame arrester",
+        "An open top",
+        "A plastic straw",
+        "A glass body"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Approved safety cans have a spring lid (to close if dropped/released) and a wire mesh flame arrester (to prevent fire from flashing back into the can)."
+    },
+    {
+      "id": "HZ091",
+      "text": "If you are exposed to a chemical splash in the eyes, you should flush them for at least:",
+      "options": [
+        "1 minute",
+        "5 minutes",
+        "15 minutes",
+        "1 hour"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard emergency response for chemical eye contact is a minimum of 15 minutes of continuous flushing to dilute and remove the chemical."
+    },
+    {
+      "id": "HZ092",
+      "text": "What does the 'W' with a line through it in the NFPA White section mean?",
+      "options": [
+        "Use Water",
+        "Reacts with Water (Do NOT use water)",
+        "Waste only",
+        "Windy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The struck-through W warns firefighters that the material reacts dangerously with water."
+    },
+    {
+      "id": "HZ093",
+      "text": "Which of these is considered 'Universal Waste'?",
+      "options": [
+        "Radioactive rods",
+        "Cyanide",
+        "Batteries, Pesticides, Mercury Equipment, and Lamps (Bulbs)",
+        "Explosives"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Universal Waste is a category of common hazardous waste (batteries, bulbs) that has streamlined regulations to encourage recycling."
+    },
+    {
+      "id": "HZ094",
+      "text": "If a truck carrying hazmat has an accident and the driver is incapacitated, where should responders look for the papers?",
+      "options": [
+        "Under the seat",
+        "In the door pouch",
+        "In the glove box",
+        "In the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Regulations strictly place the papers in the door pouch (or on the seat) so they are instantly visible to anyone opening the driver's door."
+    },
+    {
+      "id": "HZ095",
+      "text": "What is the difference between 'Acute' and 'Chronic' exposure?",
+      "options": [
+        "Acute is safe, Chronic is dangerous",
+        "Acute is long-term, Chronic is short-term",
+        "Acute is short-term/high dose, Chronic is long-term/low dose",
+        "They are the same"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Acute = immediate impact from single dose (e.g., burn). Chronic = impact over years of repeated exposure (e.g., cancer, asbestosis)."
+    },
+    {
+      "id": "HZ096",
+      "text": "A 'Gas Cylinder' should always be stored:",
+      "options": [
+        "Lying down",
+        "Upright and secured (chained) to prevent falling",
+        "Floating in water",
+        "Upside down"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If a cylinder falls and the valve shears off, it becomes a missile. Upright storage with chains prevents this."
+    },
+    {
+      "id": "HZ097",
+      "text": "If a material has a 'Specific Gravity' of 0.7, and you spill it on a lake:",
+      "options": [
+        "It will float",
+        "It will sink",
+        "It will dissolve instantly",
+        "It will explode"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water is 1.0. Any SG less than 1.0 (like 0.7) will float on top (e.g., Oil/Gasoline)."
+    },
+    {
+      "id": "HZ098",
+      "text": "You are transporting 'Elevated Temperature Material' (Hot Asphalt). What marking is required?",
+      "options": [
+        "A 'HOT' marking or the word 'Molten'",
+        "A snowflake",
+        "A blue placard",
+        "No marking"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Materials transported at high heat pose a thermal burn hazard. They must be marked 'HOT' to warn responders."
+    },
+    {
+      "id": "HZ099",
+      "text": "A 'Fume Hood' in a lab is used to:",
+      "options": [
+        "Store lunch",
+        "Capture and exhaust toxic vapors away from the user",
+        "Heat the room",
+        "Light the room"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Engineering controls like fume hoods pull air away from the worker's breathing zone to prevent inhalation of hazardous vapors."
+    },
+    {
+      "id": "HZ100",
+      "text": "Which of these is a Class 9 Miscellaneous Hazard?",
+      "options": [
+        "Dynamite",
+        "Gasoline",
+        "Asbestos",
+        "Propane"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Asbestos (Blue or Brown) is Class 9. It is a health hazard (carcinogen) during transport if fibers are released, but fits best in Miscellaneous."
+    }
+  ]
+}

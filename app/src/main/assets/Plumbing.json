@@ -1,0 +1,1220 @@
+{
+  "icon": "water",
+  "title": "Plumbing",
+  "desc": "IPC Codes & Pipes",
+  "id": "plumber",
+  "questions": [
+    {
+      "id": "0auYcez9ak9lTPIf46B4",
+      "text": "You are installing an exterior hose bibb. Why does the IPC require the installation of a vacuum breaker or backflow preventer on this fixture?",
+      "options": [
+        "To increase water pressure at the nozzle",
+        "To prevent contaminated water from being siphoned back into the potable supply",
+        "To filter out sediment from the garden hose",
+        "To prevent the hose from freezing in winter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Backflow preventers stop backsiphonage. If a hose is left in a puddle of dirty water and system pressure drops, that dirty water could be sucked into the house's drinking water."
+    },
+    {
+      "id": "0yIa0Uyx4m8qF2dM7iub",
+      "text": "You need to quickly determine if a main shutoff ball valve is open or closed just by looking at it. How do you tell?",
+      "options": [
+        "The handle is perpendicular to the pipe",
+        "The handle is removed",
+        "The handle is parallel to the pipe",
+        "The handle is at a 45-degree angle"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Ball valves are 'quarter-turn' valves. When the handle aligns with the pipe (parallel), flow is open. When it cuts across the pipe (perpendicular), flow is closed."
+    },
+    {
+      "id": "28DLQSxvxabLzmBcEjaV",
+      "text": "A homeowner complains that their shower temperature fluctuates dangerously when a toilet is flushed. What device should be installed or adjusted to prevent scalding?",
+      "options": [
+        "Pressure Reducing Valve (PRV)",
+        "Thermostatic Mixing Valve",
+        "Expansion Tank",
+        "Gate Valve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A mixing valve blends hot and cold water to a set safe temperature, compensating for pressure or temperature fluctuations to prevent scalding."
+    },
+    {
+      "id": "2VRNxL7Mh5Vrc89ePyRO",
+      "text": "A customer reports a foul sewer gas smell in a guest bathroom that hasn't been used in months. You find no leaks. What is the most likely cause?",
+      "options": [
+        "The sewer main is clogged",
+        "The toilet wax ring has failed",
+        "The P-trap seal has evaporated",
+        "The vent stack is blocked"
+      ],
+      "correctIndex": 2,
+      "reasoning": "P-traps rely on a water seal to block sewer gas. In unused fixtures, this water evaporates, allowing gas to enter the room. Running water restores the seal."
+    },
+    {
+      "id": "2jpNLmO9v2O6AHpyH6dc",
+      "text": "You are running a 4-inch building sewer line to the street. According to code, what is the maximum distance allowed between cleanouts on horizontal runs?",
+      "options": [
+        "50 feet",
+        "150 feet",
+        "75 feet",
+        "100 feet"
+      ],
+      "correctIndex": 3,
+      "reasoning": "IPC typically mandates cleanouts every 100 feet on horizontal runs to ensure a standard sewer snake can reach obstructions."
+    },
+    {
+      "id": "376lVQrv7hFqj5dr3hLL",
+      "text": "Every time the washing machine solenoid valve closes, a loud bang is heard in the pipes. What phenomenon is this, and how do you fix it?",
+      "options": [
+        "Thermal Expansion; install an expansion tank",
+        "Water Hammer; install a hammer arrestor",
+        "High Pressure; adjust the PRV",
+        "Cavitation; increase pipe size"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water hammer is a pressure surge caused by a fluid in motion being forced to stop or change direction suddenly (fast-closing valves). Arrestors absorb this shock."
+    },
+    {
+      "id": "5gr5f9Vl8Yk1YD1Zbe7Y",
+      "text": "You are installing a toilet and need to secure the bowl to the floor flange. Which component serves this purpose?",
+      "options": [
+        "Closet bolts (Johnny bolts)",
+        "Tank-to-bowl bolts",
+        "Toggle bolts",
+        "Lag screws"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Closet bolts (often T-shaped) slide into the slots of the closet flange and secure the toilet base to the floor."
+    },
+    {
+      "id": "AvlNpTbaCg1jftLFjzqD",
+      "text": "When piping gas to a furnace, you install a tee with a capped nipple pointing down (drip leg) before the appliance connector. What is its function?",
+      "options": [
+        "To measure gas pressure",
+        "To catch sediment, debris, and moisture",
+        "To allow for future expansion",
+        "To mix air with gas"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A sediment trap (drip leg) allows heavy debris and moisture in the gas line to drop out of the flow before entering the sensitive gas valve of the appliance."
+    },
+    {
+      "id": "BRMXrHbOZaUln8dLNJc5",
+      "text": "You are pressure testing a new gas line. Why must you NEVER use oxygen for this test?",
+      "options": [
+        "Oxygen is too expensive",
+        "Oxygen reacts violently with oil/grease and can cause an explosion",
+        "Oxygen will rust the black iron pipes",
+        "Oxygen is not detectable by leak solution"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pure oxygen creates an extreme fire/explosion hazard when in contact with hydrocarbons (oils, pipe dope, grease). Use inert gas (nitrogen) or air."
+    },
+    {
+      "id": "CDmZsc50EiKvMM8ByT68",
+      "text": "You encounter a flexible, yellow-jacketed stainless steel gas pipe in an attic. What is the trade acronym for this material?",
+      "options": [
+        "PEX-AL-PEX",
+        "HDPE",
+        "CSST",
+        "ABS"
+      ],
+      "correctIndex": 2,
+      "reasoning": "CSST stands for Corrugated Stainless Steel Tubing. It is widely used for gas piping due to flexibility but requires specific bonding/grounding."
+    },
+    {
+      "id": "DSuO4mvEuZCjNDmS3juG",
+      "text": "During a gas inspection, the inspector asks you to verify the line pressure using a U-tube or digital gauge capable of measuring inches of water column. What is this tool called?",
+      "options": [
+        "Manometer",
+        "Multimeter",
+        "Hygrometer",
+        "Barometer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A manometer measures low pressure, typically in 'Inches of Water Column' (WC), which is standard for natural gas and propane systems."
+    },
+    {
+      "id": "DbSpEgEw3zh8gahsX7kH",
+      "text": "You find a saddle valve piercing a copper pipe to feed a refrigerator ice maker. Why do most modern codes prohibit or discourage these valves?",
+      "options": [
+        "They are too expensive",
+        "They are prone to leaking and can clog easily",
+        "They reduce the water pressure too much",
+        "They are made of lead"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Saddle valves rely on a rubber gasket and a pinhole puncture. They often fail, leak, or the pinhole calcifies shut. A proper tee and stop valve is required."
+    },
+    {
+      "id": "GvoQ8PzGEo3cmcVfHWXm",
+      "text": "A water heater's T&P valve is dripping intermittently. You confirm the temperature is normal, but pressure spikes when no water is being used. What component is likely missing or failed?",
+      "options": [
+        "Dip tube",
+        "Recirculation pump",
+        "Thermal expansion tank",
+        "Anode rod"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In a closed system (with a check valve/PRV), heated water expands. Without an expansion tank to absorb this volume, pressure rises until the relief valve opens."
+    },
+    {
+      "id": "HOF0WcKKy0BEVjP0K4UY",
+      "text": "When connecting a horizontal branch drain to a horizontal stack, why is a Wye fitting preferred over a Sanitary Tee?",
+      "options": [
+        "It is cheaper",
+        "It provides a smoother 45-degree flow transition",
+        "It is easier to glue",
+        "Sanitary Tees are for venting only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Wye (often with a 45) guides flow downstream gently. A Sanitary Tee in a horizontal position creates a 'dam' effect and turbulence, leading to clogs."
+    },
+    {
+      "id": "Hx8n2k3sKvPYay9LFqOE",
+      "text": "You are working on the 'rough-in' phase of a new construction project. What tasks are you performing?",
+      "options": [
+        "Installing the toilet and sink faucets",
+        "Installing piping inside walls and floors before they are closed up",
+        "Digging the exterior sewer trench",
+        "Caulking the bathtub"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rough-in is the installation of the drain, waste, vent, and supply lines that will be concealed behind walls or under floors."
+    },
+    {
+      "id": "JTUOl4SbcgCXWFdOPrj4",
+      "text": "You are installing a basket strainer in a stainless steel sink. Where do you apply the plumber's putty?",
+      "options": [
+        "On the threads of the tailpiece",
+        "Under the rim of the strainer flange",
+        "On the rubber gasket below the sink",
+        "Inside the P-trap slip joint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Putty creates a water-tight seal between the strainer flange and the sink basin surface. (Note: Silicone is used for marble/granite to prevent staining)."
+    },
+    {
+      "id": "JiJ9P6iro2IRkF368qvH",
+      "text": "When sizing drain pipes, you calculate the load based on 'DFU'. What does this acronym stand for?",
+      "options": [
+        "Drainage Fixture Unit",
+        "Direct Flow Utilization",
+        "Drain Flow Usage",
+        "Diameter For Utility"
+      ],
+      "correctIndex": 0,
+      "reasoning": "DFU (Drainage Fixture Unit) is a measure of the probable discharge of wastewater from a fixture. For example, a residential toilet is typically 3 or 4 DFUs."
+    },
+    {
+      "id": "M4WnTThYPStwiFKYxUCn",
+      "text": "According to the IPC, what is the minimum required slope for a horizontal drainage pipe that is 3 inches or larger in diameter?",
+      "options": [
+        "1/4 inch per foot",
+        "1/8 inch per foot",
+        "1/2 inch per foot",
+        "1 inch per foot"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pipes 2.5\" or smaller need 1/4\" slope. Pipes 3\" to 6\" allow for a minimum of 1/8\" per foot because the larger volume maintains scouring velocity."
+    },
+    {
+      "id": "MfRi0GOlGdbwItcxgMH2",
+      "text": "Which type of solder is legally required for joining copper pipes in a potable water system?",
+      "options": [
+        "50/50 Lead-Tin",
+        "60/40 Tin-Lead",
+        "Lead-Free (95/5 Tin-Antimony)",
+        "Acid Core Solder"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Lead solder was banned for potable water in the 1980s. Lead-free solder (often 95% Tin / 5% Antimony) is required. Acid core is for metalwork, not plumbing."
+    },
+    {
+      "id": "OhU1JJiKb6VEsoT84AeX",
+      "text": "You are creating a flare connection for a soft copper gas line. What is the standard angle for the flaring tool?",
+      "options": [
+        "37 degrees",
+        "45 degrees",
+        "90 degrees",
+        "15 degrees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The plumbing and HVAC standard for flaring copper is 45 degrees. (37 degrees is typically for automotive/hydraulic AN fittings)."
+    },
+    {
+      "id": "PTpBXx34KMSX2Q6AqWUY",
+      "text": "You need to purchase rigid copper pipe for a residential water main. You see pipes marked with Red, Blue, and Green stripes. Which one is Type M (thinnest wall)?",
+      "options": [
+        "Green",
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Color codes: Green = Type K (Thickest/Underground), Blue = Type L (Medium/Standard), Red = Type M (Thin/Heating or low pressure)."
+    },
+    {
+      "id": "Pu4Z8js173QyYyqYHSIv",
+      "text": "Which piping material is most commonly used for radiant floor heating due to its flexibility and heat resistance?",
+      "options": [
+        "Galvanized Steel",
+        "PVC",
+        "PEX (Cross-linked Polyethylene)",
+        "Cast Iron"
+      ],
+      "correctIndex": 2,
+      "reasoning": "PEX is the standard for radiant heating. It is flexible, durable, resists scale buildup, and can handle the thermal expansion/contraction."
+    },
+    {
+      "id": "Q9sfJ2bip5NppF7yPJJ9",
+      "text": "You are installing a kitchen island sink where a traditional through-roof vent is impossible. What device can you install to handle the venting?",
+      "options": [
+        "AAV (Air Admittance Valve)",
+        "Check Valve",
+        "Backwater Valve",
+        "Gate Valve"
+      ],
+      "correctIndex": 0,
+      "reasoning": "An AAV (or Studor vent) allows air to enter the drain system to break a vacuum but closes via gravity/spring to prevent sewer gas from escaping into the room."
+    },
+    {
+      "id": "QX2wuH1fUWk3tMht4an9",
+      "text": "After cutting a copper pipe with a tubing cutter, why is it critical to ream the inside of the cut end?",
+      "options": [
+        "To make the pipe longer",
+        "To remove the burr that causes turbulence and pitting corrosion",
+        "To allow the solder to stick better",
+        "To make the pipe fit into the fitting"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The ridge (burr) left by cutting creates turbulence in the water flow. This turbulence can erode the pipe wall (erosion corrosion) and cause pinhole leaks."
+    },
+    {
+      "id": "QaqUPghsotj3gcHhkVIS",
+      "text": "A floor drain in a commercial mechanical room keeps drying out, releasing sewer gas. What device automatically replenishes the water seal?",
+      "options": [
+        "Sump pump",
+        "Trap primer",
+        "Backflow preventer",
+        "Expansion tank"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A trap primer intercepts a small amount of water from a nearby supply line (e.g., when a toilet flushes) and directs it to the floor drain trap to keep it wet."
+    },
+    {
+      "id": "WEtbJrUqeJ0IV6f46wLT",
+      "text": "You are performing a DWV inspection. What specific fitting allows you to insert an inflatable test ball to block the stack for a water test?",
+      "options": [
+        "Sanitary Tee",
+        "Test Tee",
+        "Cleanout Adapter",
+        "P-Trap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Test Tee is designed with a specialized shape in the cleanout opening to allow a pneumatic test ball to be inserted and inflated to block flow."
+    },
+    {
+      "id": "WMcuCsG4RkybmKNKMsPR",
+      "text": "An inspector fails your PVC installation because the joints are clear. What step did you miss?",
+      "options": [
+        "Sanding the pipe",
+        "Applying Purple Primer",
+        "Using enough glue",
+        "Chamfering the edge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Purple primer is a code requirement in many jurisdictions. It cleans and softens the PVC surface for solvent welding. The purple dye proves it was applied."
+    },
+    {
+      "id": "ZkrjAMfKBaPibdyFVgR2",
+      "text": "You are connecting a new copper hot water line to an existing galvanized steel pipe. What fitting must be used to prevent corrosion?",
+      "options": [
+        "Standard coupling",
+        "Dielectric union",
+        "Brass nipple",
+        "Rubber hose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Connecting dissimilar metals (Copper + Steel) causes galvanic corrosion (electrolysis). A dielectric union uses a plastic washer/sleeve to electrically separate them."
+    },
+    {
+      "id": "ZmTK69q1nyvjahKojWv7",
+      "text": "You are installing a 1/4 turn stop valve under a sink on a copper stub-out. The valve uses a nut and a brass ring to seal. What is this connection type?",
+      "options": [
+        "Flare fitting",
+        "Compression fitting",
+        "Sweat fitting",
+        "NPT fitting"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A compression fitting uses a nut to compress a ferrule (olive/ring) against the pipe and the valve body, creating a watertight seal without heat."
+    },
+    {
+      "id": "d1sjr1OgLZUI1G9OYKho",
+      "text": "Water is pooling around the base of a toilet. The porcelain is intact. What is the most likely failure point?",
+      "options": [
+        "The tank bolts",
+        "The fill valve",
+        "The wax ring seal",
+        "The stop valve"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The wax ring seals the toilet horn to the floor flange. If the toilet rocks or the ring was compressed improperly, flush water will leak out at the base."
+    },
+    {
+      "id": "dhAkbWp2c54tOGrhBmwY",
+      "text": "You are designing a water recycling system. Which source is classified as 'Gray Water'?",
+      "options": [
+        "Toilet discharge",
+        "Kitchen sink with food waste",
+        "Urinal discharge",
+        "Bathroom sink and shower drain"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Gray water is wastewater from baths, showers, and bathroom sinks. Toilets and urinals are Black Water. Kitchen sinks are often classified as Black/Dark Gray due to organics."
+    },
+    {
+      "id": "erjsMpjPLLNwMhKWGAlg",
+      "text": "Before applying solder to a copper joint, you brush on flux. What is the primary purpose of flux?",
+      "options": [
+        "To fill the gap",
+        "To cool the pipe",
+        "To prevent oxidation and promote capillary action",
+        "To act as a glue"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Heating copper causes oxidation, which repels solder. Flux removes oxides and draws the molten solder into the joint via capillary action."
+    },
+    {
+      "id": "gYYV5dJ2AFAhigPPic51",
+      "text": "To connect a commercial food prep sink to the sewer, code requires an 'Air Gap'. What does this mean?",
+      "options": [
+        "A vent in the pipe",
+        "A physical vertical separation between the sink drain pipe and the floor receptor",
+        "A vacuum breaker",
+        "A loop in the hose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An air gap is the only failsafe against backflow. Even if the sewer backs up to the rim of the floor drain, it cannot jump the air gap to contaminate the sink."
+    },
+    {
+      "id": "lAsA1iZwIv0Gx7hJB6p2",
+      "text": "Water discharging from toilets and urinals contains fecal matter and pathogens. How is this wastewater classified?",
+      "options": [
+        "Potable water",
+        "Gray water",
+        "Black water",
+        "Rainwater"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Black water is wastewater containing fecal matter or urine. It requires different handling/treatment than gray water."
+    },
+    {
+      "id": "li4KDmi13nHtxIjN5p4R",
+      "text": "According to general code requirements, what is the minimum diameter for a vent serving a water closet (toilet)?",
+      "options": [
+        "1.25 inches",
+        "1.5 inches",
+        "2 inches",
+        "3 inches"
+      ],
+      "correctIndex": 2,
+      "reasoning": "While discharge is 3 or 4 inches, the vent for a toilet must be a minimum of 2 inches to allow sufficient air volume to prevent trap siphonage."
+    },
+    {
+      "id": "pmHcGwtYPHEwh8Fd0dkR",
+      "text": "A client complains of a 'rotten egg' smell from their hot water only. What component in the water heater is likely deteriorating?",
+      "options": [
+        "The dip tube",
+        "The gas control valve",
+        "The sacrificial anode rod",
+        "The heating element"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The magnesium or aluminum anode rod corrodes to protect the steel tank. Bacteria can react with the rod material to produce hydrogen sulfide gas (rotten egg smell)."
+    },
+    {
+      "id": "rm3i7CQCRwYVNB4x2rTO",
+      "text": "When applying Teflon tape to male threads, in which direction should you wrap it?",
+      "options": [
+        "Clockwise (with the threads)",
+        "Counter-clockwise (against the threads)",
+        "It doesn't matter",
+        "Lengthwise along the pipe"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wrap clockwise (when looking at the open end of the pipe). If wrapped backwards, the tape will uncoil and ball up when you screw the fitting on."
+    },
+    {
+      "id": "sdWeWrKjSzwqLdhDR94w",
+      "text": "The construction project has moved to the 'finish' or 'trim-out' phase. What are you doing?",
+      "options": [
+        "Installing pipe inside open walls",
+        "Setting toilets, sinks, and installing trim plates",
+        "Testing the gas lines",
+        "Digging trenches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Finish plumbing happens after walls are painted and floors are down. It involves installing the visible fixtures (faucets, toilets, shower trims)."
+    },
+    {
+      "id": "txQ7LlWK3shRwn3tzGOI",
+      "text": "To prevent the growth of Legionella bacteria in a water heater tank, what is the generally recommended minimum storage temperature?",
+      "options": [
+        "100°F",
+        "120°F",
+        "140°F",
+        "180°F"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Legionella thrives at 95-115°F. Storing water at 140°F kills the bacteria. A mixing valve is then used to lower the temp at the tap to prevent scalding."
+    },
+    {
+      "id": "uVfbFAwittexC7taIEKG",
+      "text": "You are roughing in a drain for a standard toilet. How far from the finished wall should the center of the flange be?",
+      "options": [
+        "10 inches",
+        "12 inches",
+        "14 inches",
+        "15 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The standard rough-in distance for toilets is 12 inches from the finished wall (not including baseboard) to the center of the drain."
+    },
+    {
+      "id": "vGOchYcxxk8vsTuQTc9k",
+      "text": "Where is it permissible to use a Sanitary Tee fitting in a drainage system?",
+      "options": [
+        "Transitioning from Horizontal to Vertical flow",
+        "Transitioning from Vertical to Horizontal flow",
+        "Back-to-back horizontal usage",
+        "As a main shutoff"
+      ],
+      "correctIndex": 0,
+      "reasoning": "San Tees have a sharp turn. They are allowed for Horizontal to Vertical (drainage enters stack). They are BANNED for Vertical to Horizontal (creates a splash dam/clog)."
+    },
+    {
+      "id": "vMoWRFsDVNfUhFrJpHhl",
+      "text": "You need to connect a PVC drain line to an old Cast Iron pipe. What fitting is best suited for this transition?",
+      "options": [
+        "Saddle valve",
+        "Shielded elastomeric coupling (Fernco)",
+        "PVC Glue",
+        "Solder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A shielded coupling (commonly called a Fernco ProFlex) uses a rubber sleeve and steel band to seal pipes of different outside diameters and materials."
+    },
+    {
+      "id": "veoEE3I1ttbCdyA578lo",
+      "text": "A customer has no water in winter. You suspect the service line froze. What code violation likely caused this?",
+      "options": [
+        "Pipe was not buried below the frost line",
+        "Pipe was too large",
+        "Pipe was copper",
+        "Pressure was too high"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water lines must be buried below the local frost line (depth where ground freezes) to prevent freezing and bursting."
+    },
+    {
+      "id": "wYUSm32F0AN3V5ElL2vn",
+      "text": "When burying non-metallic water lines (like PEX or PVC), why must you install a tracer wire?",
+      "options": [
+        "To ground the system electrically",
+        "To allow future locators to find the pipe with a metal detector",
+        "To keep the pipe warm",
+        "To reinforce the pipe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plastic does not conduct electricity or magnetism. A copper tracer wire is buried alongside so utility locators can hook up a signal generator and find the pipe later."
+    },
+    {
+      "id": "wfFAkkq6ZESyYYLtj592",
+      "text": "Before the inspector arrives, you pump air into the rough gas piping. What is the typical test pressure required for a standard low-pressure residential system?",
+      "options": [
+        "5 psi",
+        "15-20 psi",
+        "100 psi",
+        "500 psi"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While working pressure is low (0.25 psi), codes typically require testing at 10-20 psi (depending on jurisdiction) to prove the system holds tight."
+    },
+    {
+      "id": "wmxs1FN1fkB3waV5EPhP",
+      "text": "You need a 90-degree turn that fits directly into another fitting without a pipe nipple in between. What fitting do you select?",
+      "options": [
+        "Standard Elbow",
+        "Street Elbow",
+        "Coupling",
+        "Union"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Street Elbow (Street Ell) has one female end and one male end, allowing it to screw directly into a fitting."
+    },
+    {
+      "id": "yUcNN0g8TpugjPASbnv6",
+      "text": "A kitchen sink gurgles loudly when draining, and the trap sometimes empties. What is the system lacking?",
+      "options": [
+        "Proper Venting",
+        "A P-trap",
+        "Water pressure",
+        "A garbage disposal"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gurgling indicates a lack of air behind the water (siphonage). Proper venting introduces air to break the vacuum, allowing smooth flow and protecting the trap seal."
+    },
+    {
+      "id": "zM5i7W0ZSP4kHSTWdPRD",
+      "text": "A pipe is labeled 'Non-Potable'. What does this imply?",
+      "options": [
+        "The water is hot",
+        "The water is safe for drinking",
+        "The water is NOT safe for human consumption",
+        "The pipe is made of plastic"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Potable means drinkable. Non-potable water (gray water, rainwater, etc.) is unsafe for ingestion and must be strictly separated from potable lines."
+    },
+    {
+      "id": "zTuaHzAdYdzw5OigXdIX",
+      "text": "When a dispute arises regarding pipe sizing on a job site, which document is the ultimate authority?",
+      "options": [
+        "The architectural drawings",
+        "The foreman's opinion",
+        "The adopted Plumbing Code (IPC/UPC)",
+        "The homeowner's request"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The adopted code (International Plumbing Code or Uniform Plumbing Code) is the law. Even drawings cannot violate code."
+    },
+    {
+      "id": "zkY1lqk8SjDBHDaFWvaH",
+      "text": "Which valve type offers the least resistance to flow when fully open, making it ideal for main shutoffs where pressure drop matters?",
+      "options": [
+        "Globe Valve",
+        "Gate Valve",
+        "Needle Valve",
+        "Check Valve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Gate Valve lifts the gate completely out of the water path, offering a full-bore opening with almost zero friction loss. Globe valves force water to change direction."
+    },
+    {
+      "id": "q_050",
+      "text": "You are installing a trap arm for a sink. The distance from the trap weir to the vent is critical. What is the general rule for the maximum distance?",
+      "options": [
+        "Unlimited distance",
+        "2 times the pipe diameter",
+        "Distance is based on pipe diameter and slope (e.g., 6 ft for 1.5 inch)",
+        "Always 10 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Code dictates maximum trap arm lengths to prevent 'S-trapping'. For a 1.5-inch pipe, IPC typically allows up to 6 feet; for 2-inch, 8 feet."
+    },
+    {
+      "id": "q_051",
+      "text": "What is 'Wet Venting' in a bathroom group?",
+      "options": [
+        "Venting with water pipes",
+        "Using the drain of one fixture to serve as the vent for another",
+        "A vent that leaks",
+        "Venting outdoors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wet venting uses a larger drain pipe to transport both water (from a lavatory, usually) and air (venting a toilet/tub) simultaneously."
+    },
+    {
+      "id": "q_052",
+      "text": "The discharge pipe from a water heater's Temperature & Pressure (T&P) relief valve must meet which requirement?",
+      "options": [
+        "It must be threaded at the bottom to accept a cap",
+        "It must terminate 6 inches above the floor",
+        "It must go up through the roof",
+        "It must be smaller than the valve outlet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The discharge pipe must terminate (usually 6 inches above floor) to prevent splashing but allow visible detection. It CANNOT be threaded or capped (explosion hazard)."
+    },
+    {
+      "id": "q_053",
+      "text": "You are running a long straight PEX hot water line. Why should you leave slack or install an expansion loop?",
+      "options": [
+        "To save pipe",
+        "PEX expands significantly when heated and will sag or stress fittings",
+        "To look professional",
+        "To increase water pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "PEX expands/contracts with temperature much more than copper. Installing it tight will cause it to pull out of fittings or snake/damage supports when hot water flows."
+    },
+    {
+      "id": "q_054",
+      "text": "When running pipe through wood studs, when is a steel nail plate required?",
+      "options": [
+        "Always",
+        "When the pipe is within 1.25 inches of the stud face",
+        "Only for gas lines",
+        "Only for cast iron"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Nail plates protect the pipe from drywall screws/nails. If the hole is closer than 1.25 inches to the edge, a plate is mandatory."
+    },
+    {
+      "id": "q_055",
+      "text": "Which tool is best suited for cutting Cast Iron soil pipe in a tight trench?",
+      "options": [
+        "Hacksaw",
+        "Snap Cutters (Soil Pipe Cutters)",
+        "Torch",
+        "Sledgehammer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Snap cutters use a chain with cutting wheels to squeeze and 'snap' the brittle cast iron cleanly without sparks or needing 360-degree rotation."
+    },
+    {
+      "id": "q_056",
+      "text": "When joining Hubless Cast Iron pipe, what tool must be used to tighten the stainless steel band clamps?",
+      "options": [
+        "Impact driver",
+        "Torque wrench (preset to 60 or 80 in-lbs)",
+        "Standard flathead screwdriver",
+        "Pliers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hubless bands must be tightened to specific torque (usually 60 in-lbs) to ensure a seal without stripping the band or crushing the gasket. Guessing is not allowed."
+    },
+    {
+      "id": "q_057",
+      "text": "Why is it prohibited to reduce the pipe size in the direction of flow for drainage piping?",
+      "options": [
+        "It increases speed too much",
+        "It looks bad",
+        "It creates an obstruction/ledge that catches solids",
+        "It is allowed"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Drainage must maintain or increase in size downstream. Reducing size creates a lip that catches waste, leading to inevitable blockages (except for WC flanges)."
+    },
+    {
+      "id": "q_058",
+      "text": "Why are 'S-Traps' generally prohibited in new plumbing installations?",
+      "options": [
+        "They are too expensive",
+        "They are prone to self-siphonage",
+        "They take up too much space",
+        "They rust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An S-Trap creates a siphon that can suck the water seal out of the trap, allowing sewer gas to enter. P-Traps with proper venting prevent this."
+    },
+    {
+      "id": "q_059",
+      "text": "A 'crown vent' connects to the top of the trap arm. Why does code require it to be a certain distance from the trap weir?",
+      "options": [
+        "To allow room for the glue",
+        "To prevent waste water from splashing up and clogging the vent",
+        "To save pipe",
+        "To look better"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If a vent is too close to the trap (crown venting), the wastewater surge can splash into the vent, eventually clogging it with grease/debris."
+    },
+    {
+      "id": "q_060",
+      "text": "Commercial kitchens discharging grease-laden waste must install which device?",
+      "options": [
+        "Grease Interceptor (Grease Trap)",
+        "Sump Pump",
+        "Backwater Valve",
+        "Sand Separator"
+      ],
+      "correctIndex": 0,
+      "reasoning": "FOG (Fats, Oils, Grease) solidifies in sewer lines, causing massive clogs. Interceptors cool the water and allow grease to float for manual removal."
+    },
+    {
+      "id": "q_061",
+      "text": "When installing a dishwasher drain hose, why must it be looped up high under the counter or connected to an air gap?",
+      "options": [
+        "To use up excess hose",
+        "To prevent sink dirty water from backflowing into the dishwasher",
+        "To increase drain speed",
+        "To cool the water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A high loop or air gap prevents dirty water from the sink (if clogged) from draining backward into the clean dishwasher."
+    },
+    {
+      "id": "q_062",
+      "text": "You installed a new garbage disposal, but the dishwasher connected to it won't drain. What did you likely forget?",
+      "options": [
+        "To plug it in",
+        "To remove the knockout plug inside the disposal inlet",
+        "To turn on the water",
+        "To install the trap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "New disposals have a plastic plug in the dishwasher inlet port. If not knocked out, the dishwasher water hits a solid wall."
+    },
+    {
+      "id": "q_063",
+      "text": "What is the primary purpose of a hot water recirculation pump?",
+      "options": [
+        "To increase pressure",
+        "To filter the water",
+        "To provide instant hot water at fixtures by circulating it back to the heater",
+        "To cool the water"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Recirculation pumps move cooling water back to the heater, ensuring hot water is immediately available at the tap, reducing water waste."
+    },
+    {
+      "id": "q_064",
+      "text": "Tankless water heaters require periodic maintenance involving pumping vinegar through the system. What does this remove?",
+      "options": [
+        "Rust",
+        "Scale (Calcium/Mineral buildup)",
+        "Bacteria",
+        "Old water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Scale buildup on the heat exchanger reduces efficiency and can cause overheating. Flushing with a mild acid (vinegar) dissolves the scale."
+    },
+    {
+      "id": "q_065",
+      "text": "When joining threaded gas pipes, why should you avoid putting pipe dope on the first two threads?",
+      "options": [
+        "To save money",
+        "To prevent dope from being pushed inside the pipe and clogging valves",
+        "To make it thread easier",
+        "To allow for expansion"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Excess dope or tape on the leading threads can shear off and enter the gas stream, potentially clogging the orifice of the gas appliance."
+    },
+    {
+      "id": "q_066",
+      "text": "You encounter a fitting with left-hand threads on a gas system. What does this usually indicate?",
+      "options": [
+        "It is broken",
+        "It is a flammable gas bottle connection (like Propane/Acetylene)",
+        "It is a water line",
+        "It is imported"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fuel gas cylinder connections often use left-hand threads (notched nut) to prevent accidental connection to non-compatible lines (like Oxygen)."
+    },
+    {
+      "id": "q_067",
+      "text": "A 'Cross-Connection' in plumbing is defined as:",
+      "options": [
+        "A connection between hot and cold water",
+        "A connection between a potable water source and a non-potable source",
+        "A cross-shaped fitting",
+        "A vent connection"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cross-connections are dangerous links where contaminants could enter drinking water (e.g., a submerged hose or boiler feed). Backflow protection is required."
+    },
+    {
+      "id": "q_068",
+      "text": "What is the function of a check valve in a sump pump discharge line?",
+      "options": [
+        "To vent air",
+        "To stop water from flowing back into the pit when the pump turns off",
+        "To measure pressure",
+        "To filter debris"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Without a check valve, all the water in the vertical pipe would drain back into the sump pit after every cycle, causing the pump to run unnecessarily (short cycling)."
+    },
+    {
+      "id": "q_069",
+      "text": "Why do sewage ejector pumps typically require a separate vent pipe compared to standard plumbing fixtures?",
+      "options": [
+        "They smell worse",
+        "They generate pressure",
+        "To allow displaced air to escape quickly when the sealed tank fills",
+        "They don't need a vent"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Ejector basins are sealed gas-tight. As wastewater rushes in, air must escape. A dedicated vent prevents pressure buildup that would stop flow."
+    },
+    {
+      "id": "q_070",
+      "text": "In a septic system, what is the purpose of the 'leach field' (drain field)?",
+      "options": [
+        "To store solids",
+        "To disperse treated liquid effluent into the soil for final filtration",
+        "To vent gas",
+        "To collect rainwater"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The septic tank settles solids. The liquid effluent flows to the leach field, where it percolates through the soil, which naturally treats pathogens."
+    },
+    {
+      "id": "q_071",
+      "text": "Before installing a septic system, a 'Perc Test' is performed. What does it measure?",
+      "options": [
+        "The acidity of the soil",
+        "The absorption rate (percolation) of the soil",
+        "The depth of the water table",
+        "The hardness of the rock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A percolation test determines how fast water drains through the soil. This dictates the size of the leach field required."
+    },
+    {
+      "id": "q_072",
+      "text": "To be ADA compliant, a toilet seat height must generally be between:",
+      "options": [
+        "14-15 inches",
+        "17-19 inches",
+        "20-22 inches",
+        "12-14 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard height is ~15 inches. ADA (Comfort Height) requires 17-19 inches to assist users in sitting down and standing up."
+    },
+    {
+      "id": "q_073",
+      "text": "You suspect a toilet is leaking but can't see water on the floor. You put dye tablets in the tank. If the bowl water turns blue without flushing, what is failed?",
+      "options": [
+        "The fill valve",
+        "The flapper valve",
+        "The wax ring",
+        "The shutoff valve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dye moving from tank to bowl without flushing proves the flapper is not sealing, allowing water to leak into the bowl constantly."
+    },
+    {
+      "id": "q_074",
+      "text": "What is a 'Peppermint Test' used for in plumbing?",
+      "options": [
+        "Testing water taste",
+        "Detecting vent leaks by smell",
+        "Cleaning pipes",
+        "Testing for lead"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Oil of peppermint is poured down a stack, and hot water is added. A person inside smells for mint, indicating a leak in the drain/vent system."
+    },
+    {
+      "id": "q_075",
+      "text": "If a home has very high water pressure (above 80 psi), what device is installed on the main line to protect fixtures?",
+      "options": [
+        "PRV (Pressure Reducing Valve)",
+        "Check Valve",
+        "Ball Valve",
+        "Expansion Tank"
+      ],
+      "correctIndex": 0,
+      "reasoning": "High pressure damages appliances and causes leaks. A PRV reduces the incoming municipal pressure to a safe level (usually 50-60 psi)."
+    },
+    {
+      "id": "q_076",
+      "text": "The utility valve located underground at the street connection (requiring a specialized key) is called the:",
+      "options": [
+        "Corporation Stop",
+        "Curb Stop",
+        "Meter Stop",
+        "Main Stop"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Curb Stop is the utility's shutoff valve located near the curb. The Corporation Stop is the connection at the main itself."
+    },
+    {
+      "id": "q_077",
+      "text": "When trenching deeper than 5 feet, OSHA requires what safety measure?",
+      "options": [
+        "Ladder only",
+        "Protective system (Shoring, shielding, or sloping)",
+        "Water pump",
+        "Warning tape"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Trenches >5ft are a cave-in hazard. You must slope the walls, use a trench box (shield), or shore the walls."
+    },
+    {
+      "id": "q_078",
+      "text": "You are soldering copper. You accidentally touch your face. Why is this dangerous even with lead-free solder?",
+      "options": [
+        "Copper is toxic",
+        "Flux is acidic and can burn skin/eyes",
+        "The pipe is hot",
+        "Solder fumes"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Flux contains strong acids (like zinc chloride) that cause chemical burns to eyes and skin."
+    },
+    {
+      "id": "q_079",
+      "text": "What is the primary visual difference between a 'Combustion Air' vent and a 'Flue' vent for a gas water heater?",
+      "options": [
+        "Combustion air brings fresh air IN; Flue takes exhaust OUT",
+        "They are the same",
+        "Combustion air is plastic; Flue is metal",
+        "Flue is for water"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fuel burning requires oxygen. Combustion air ducts supply fresh air to the burner. The flue (chimney) carries dangerous combustion gases (CO) outside."
+    },
+    {
+      "id": "q_080",
+      "text": "Which class of fire extinguisher should be on hand when soldering (soldering involves combustible materials nearby)?",
+      "options": [
+        "Class A",
+        "Class B",
+        "ABC",
+        "Class K"
+      ],
+      "correctIndex": 2,
+      "reasoning": "An ABC extinguisher covers ordinary combustibles (wood/paper), flammable liquids, and electrical fires, covering all risks on a typical job site."
+    },
+    {
+      "id": "q_081",
+      "text": "Why is 'CPVC' distinct from standard 'PVC'?",
+      "options": [
+        "It is clear",
+        "It is chlorinated, allowing it to handle hot water",
+        "It is weaker",
+        "It is only for drains"
+      ],
+      "correctIndex": 1,
+      "reasoning": "CPVC (Cream/Tan) is chlorinated, increasing its temperature rating. Standard PVC (White) cannot handle hot water pressure and is for cold water or drainage only."
+    },
+    {
+      "id": "q_082",
+      "text": "What is the purpose of a 'closet auger'?",
+      "options": [
+        "To drill holes for closets",
+        "To clear clogs in a toilet trapway without scratching the porcelain",
+        "To install closet bolts",
+        "To cut pipe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A closet auger has a protective sheath to guide the cable around the toilet trap bend without marking the visible bowl surface."
+    },
+    {
+      "id": "q_083",
+      "text": "When installing a new bathtub, what is the 'ledger board' used for?",
+      "options": [
+        "Decoration",
+        "To support the back edge of the tub against the wall studs",
+        "To hold the faucet",
+        "To sit on"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The ledger board is screwed to the studs to support the weight of the tub (and water/bather) along the wall side."
+    },
+    {
+      "id": "q_084",
+      "text": "A 'Direct Vent' water heater differs from a standard atmospheric heater because:",
+      "options": [
+        "It has no vent",
+        "It uses a sealed combustion chamber and draws air directly from outside",
+        "It vents into the attic",
+        "It is electric"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Direct vent units do not use indoor air for combustion. They have a sealed pipe-in-pipe system (concentric) for intake and exhaust."
+    },
+    {
+      "id": "q_085",
+      "text": "What is 'Polybutylene' pipe known for?",
+      "options": [
+        "Being the best pipe ever made",
+        "High failure rates and class-action lawsuits (Gray pipe)",
+        "Being made of steel",
+        "High heat resistance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Polybutylene (PB) was used in the 80s/90s but degrades with chlorine contact, causing leaks. It is no longer installed."
+    },
+    {
+      "id": "q_086",
+      "text": "When soldering, if the solder balls up and rolls off the pipe instead of flowing, what is the cause?",
+      "options": [
+        "Pipe is too hot",
+        "Pipe is dirty or lacks flux",
+        "Pipe is too cold",
+        "Wrong solder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Solder cannot bond to oxidized or dirty copper. The pipe must be sanded bright and fluxed. 'Balling up' is the classic sign of a dirty joint."
+    },
+    {
+      "id": "q_087",
+      "text": "What is the purpose of the 'weep holes' in a shower drain assembly?",
+      "options": [
+        "To let water drain from the shower pan liner into the drain",
+        "To weep for joy",
+        "To let air in",
+        "To overflow"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Any water that penetrates the grout/tile hits the waterproof pan liner. Weep holes in the drain allow this sub-surface water to exit down the drain."
+    },
+    {
+      "id": "q_088",
+      "text": "Which gas is heavier than air and will pool in low spots (basements/pits)?",
+      "options": [
+        "Natural Gas (Methane)",
+        "Propane (LPG)",
+        "Carbon Monoxide",
+        "Hydrogen"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Natural gas is lighter than air and rises. Propane is heavier than air and sinks, creating an explosion hazard in basements."
+    },
+    {
+      "id": "q_089",
+      "text": "What is the minimum size drain allowed for a laundry standpipe?",
+      "options": [
+        "1.5 inches",
+        "2 inches",
+        "3 inches",
+        "4 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Modern washers discharge rapidly. Code requires a minimum 2-inch drain to handle the pump volume without backing up."
+    },
+    {
+      "id": "q_090",
+      "text": "You are installing a relief valve on a boiler. It is rated in 'BTU/hr'. What does this rating ensure?",
+      "options": [
+        "It heats the water",
+        "It can release pressure faster than the burner can generate it",
+        "It measures gas usage",
+        "It saves energy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The relief valve capacity must exceed the boiler's BTU input. If the boiler goes runaway, the valve must vent steam fast enough to prevent explosion."
+    },
+    {
+      "id": "q_091",
+      "text": "What is a 'Globe Valve' best used for?",
+      "options": [
+        "On/Off service only",
+        "Throttling or regulating flow",
+        "Backflow prevention",
+        "Main shutoff"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Because of its internal S-shape design, a Globe valve is excellent for regulating flow (throttling) but adds resistance."
+    },
+    {
+      "id": "q_092",
+      "text": "In a bathroom group, the distance between the center of the toilet and the side of the vanity must be at least:",
+      "options": [
+        "10 inches",
+        "12 inches",
+        "15 inches",
+        "21 inches"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Code requires 15 inches of clearance from the toilet centerline to the nearest side obstruction (wall or vanity)."
+    },
+    {
+      "id": "q_093",
+      "text": "What is the function of an 'Interceptor' in a garage floor drain?",
+      "options": [
+        "To catch rats",
+        "To separate oil and sand from the water before it enters the sewer",
+        "To heat the water",
+        "To pump the water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Oil/Sand interceptors prevent hazardous automotive fluids and solids from entering the municipal wastewater system."
+    },
+    {
+      "id": "q_094",
+      "text": "A 'hose bibb' is commonly known to homeowners as:",
+      "options": [
+        "The toilet valve",
+        "The outdoor faucet/spigot",
+        "The shower head",
+        "The drain"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hose bibb (or sill cock) is the technical term for the outdoor threaded faucet used for garden hoses."
+    },
+    {
+      "id": "q_095",
+      "text": "Why must you remove the aerator from a new faucet before turning the water on for the first time?",
+      "options": [
+        "To check the threads",
+        "To flush out construction debris/chips that would clog the screen",
+        "To make it louder",
+        "To verify pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Installation dislodges debris/solder/tape in the lines. If the aerator is left on, this debris hits the fine screen and clogs the faucet immediately."
+    },
+    {
+      "id": "q_096",
+      "text": "A 'riser' in plumbing refers to:",
+      "options": [
+        "The price",
+        "A vertical water supply pipe extending upward through floors",
+        "A horizontal drain",
+        "A toilet seat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Risers carry water vertically to fixtures on upper floors. (Also refers to the small supply tubes from the stop valve to the faucet)."
+    },
+    {
+      "id": "q_097",
+      "text": "Which condition causes 'backsiphonage'?",
+      "options": [
+        "High pressure in the building",
+        "Negative pressure (vacuum) in the supply piping",
+        "Clogged drains",
+        "Running the shower"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Backsiphonage occurs when a drop in supply pressure (e.g., a water main break) creates a vacuum that sucks non-potable water backward into the pipes."
+    },
+    {
+      "id": "q_098",
+      "text": "What is the primary danger of using Galvanized Steel pipe for water lines today?",
+      "options": [
+        "It is too strong",
+        "Internal corrosion restricts flow and releases rust",
+        "It melts",
+        "It is too slippery"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Galvanized pipes rust from the inside out. Over decades, the diameter chokes down with rust scale, reducing pressure and causing leaks."
+    },
+    {
+      "id": "q_099",
+      "text": "When installing gas piping, what is the 'sediment trap' rule regarding its location?",
+      "options": [
+        "It must be after the appliance gas valve",
+        "It must be downstream of the equipment shutoff valve and as close to the appliance inlet as practical",
+        "It must be at the meter",
+        "It is not required"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Code requires the trap downstream of the shutoff (so it can be cleaned) and before the appliance (to protect the appliance)."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the main advantage of a 'Quarter-Turn' stop valve over a multi-turn compression stop?",
+      "options": [
+        "It is cheaper",
+        "It is easier to turn off quickly and less prone to seizing/washer failure",
+        "It allows fine flow control",
+        "It uses a rubber washer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Quarter-turn valves use a ball mechanism. They don't have washers that rot, and they can be closed instantly in an emergency."
+    }
+  ]
+}

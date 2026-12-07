@@ -1,0 +1,1208 @@
+{
+  "icon": "window",
+  "title": "Glazier",
+  "desc": "Glass & Curtain Walls",
+  "id": "glazier",
+  "questions": [
+    {
+      "id": "GZ001",
+      "text": "You are preparing to install a large Insulated Glass Unit (IGU) into an aluminum storefront frame. Where must the setting blocks be positioned to ensure proper weight distribution and preventing bowing?",
+      "options": [
+        "At the quarter points (1/4 of the width in from each edge)",
+        "Directly in the center of the sill",
+        "At the extreme corners of the glass",
+        "Every 6 inches along the entire sill"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Setting blocks should be placed at the quarter points to support the glass evenly and minimize deflection. Placing them at the corners can cause stress cracks, and placing them in the center creates a fulcrum that bows the glass."
+    },
+    {
+      "id": "GZ002",
+      "text": "A glazier is asked to cut a hole for a dryer vent in an existing window. Upon inspection, the glazier notices a 'tempered' bug stamp in the corner. What is the correct procedure?",
+      "options": [
+        "Score the glass deeply and tap gently from the center",
+        "Inform the client the glass cannot be cut and a new unit must be ordered to size",
+        "Use a diamond-tipped wet saw to cut the hole slowly",
+        "Apply masking tape to both sides before cutting to prevent shattering"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tempered glass cannot be cut, drilled, or edgeworked after the tempering process. Any attempt to penetrate the surface compression layer will cause the entire lite to shatter into small cubes."
+    },
+    {
+      "id": "GZ003",
+      "text": "You are installing a curtain wall system and applying the perimeter weatherseal. What is the primary purpose of using a backer rod behind the sealant?",
+      "options": [
+        "To provide extra insulation value to the joint",
+        "To prevent the sealant from adhering to the back of the joint (3-sided adhesion)",
+        "To control the depth of the sealant and create an hourglass profile",
+        "To save money by using less silicone sealant"
+      ],
+      "correctIndex": 2,
+      "reasoning": "While it does prevent 3-sided adhesion, the *primary* geometric purpose is to control sealant depth and shape the bead into an hourglass profile, allowing maximum stretch and compression without failure."
+    },
+    {
+      "id": "GZ004",
+      "text": "A customer reports that a newly installed Low-E window looks 'hazy' or has a 'bluish' tint when viewed from an angle outdoors. There is no condensation between the panes. What is the likely cause?",
+      "options": [
+        "The seal has failed and moisture has entered",
+        "The glass was installed backward",
+        "The manufacturer used the wrong thickness of glass",
+        "This is a normal characteristic of the Low-E coating"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Low-E (Low Emissivity) coatings can sometimes exhibit a slight haze or color shift (iridescence) under specific lighting angles. If there is no condensation inside the unit, the seal is intact."
+    },
+    {
+      "id": "GZ005",
+      "text": "You are determining the 'bite' for a glazing system. What does this measurement refer to?",
+      "options": [
+        "The dimension of the glass covered by the stop or frame",
+        "The thickness of the glazing tape used",
+        "The gap between the edge of the glass and the frame",
+        "The depth of the rabbet minus the glass thickness"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The 'bite' is the overlap distance where the structural frame or stop covers the edge of the glass. Adequate bite is essential for structural integrity and water resistance."
+    },
+    {
+      "id": "GZ006",
+      "text": "When handling a crate of glass plates, you notice the glass sheets are sticking together. What phenomenon is likely occurring and how should you separate them?",
+      "options": [
+        "Static cling; slide them apart quickly",
+        "Capillary action (water stain); peel them apart carefully to avoid breakage",
+        "Thermal bonding; heat the glass to separate",
+        "Chemical fusion; the glass is ruined"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glass sheets stored with moisture between them can adhere via capillary action (often causing permanent staining/etching). They must be separated carefully, often by introducing air or a wedge, to prevent breakage."
+    },
+    {
+      "id": "GZ007",
+      "text": "You are installing mirrors in a commercial gym. Why must you use mastic specifically formulated for mirrors?",
+      "options": [
+        "Standard construction adhesive is too weak to hold the weight",
+        "Standard adhesives may eat through the mirror backing (silvering)",
+        "Mirror mastic dries instantly, preventing slippage",
+        "Mirror mastic creates a perfectly flat surface automatically"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The backing of a mirror (the silvering) is delicate. Standard solvents or acids in regular construction adhesives can dissolve the backing, causing black spots or 'ghosting' on the mirror face."
+    },
+    {
+      "id": "GZ008",
+      "text": "A glazier is replacing a broken storefront lite. The opening is out of square. How should the new glass be measured?",
+      "options": [
+        "Measure the daylight opening and add 1 inch",
+        "Measure the tightest width and height and subtract clearances",
+        "Measure the diagonals to determine the exact shape",
+        "Order a slightly larger square piece and trim it on site"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You must measure the 'tight' dimension (the smallest width and height available in the opening) and subtract the required installation tolerance/clearance. If you measure the wide spots, the glass won't fit."
+    },
+    {
+      "id": "GZ009",
+      "text": "During a shower enclosure installation, the door hinges are slipping despite being tightened. What is the most likely missing component?",
+      "options": [
+        "Gaskets or vinyl spacers between the metal hinge and glass",
+        "Loctite on the screws",
+        "A second hinge in the middle",
+        "Silicone sealant inside the hinge plate"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Metal should never touch glass directly. Gaskets (usually clear vinyl) provide the necessary friction grip and protection. Without them, metal slides against the smooth glass surface."
+    },
+    {
+      "id": "GZ010",
+      "text": "You are applying wet seal (silicone) to an exterior window perimeter. The temperature is 35°F (1.6°C) and dropping. What is the primary concern?",
+      "options": [
+        "The silicone will freeze in the tube",
+        "Frost or condensation on the substrate will prevent adhesion",
+        "The silicone will cure too fast",
+        "The caulk gun will jam due to thermal contraction"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While some silicones can be applied in cold weather, the substrate must be dry. At low temperatures, invisible frost or condensation often forms on aluminum and masonry, causing immediate adhesion failure."
+    },
+    {
+      "id": "GZ011",
+      "text": "Which type of glass is required by code for a 'hazardous location' such as a sliding patio door?",
+      "options": [
+        "Wire glass",
+        "Annealed glass",
+        "Safety glass (Tempered or Laminated)",
+        "Low-Iron glass"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Building codes (like IBC) mandate safety glazing in walking areas to prevent injury. Tempered glass shatters into cubes, and laminated glass holds together; annealed glass creates dangerous shards."
+    },
+    {
+      "id": "GZ012",
+      "text": "When installing a structural silicone glazed (SSG) system, why is the 'two-cloth' cleaning method required for the metal frames?",
+      "options": [
+        "One cloth applies soap, the other rinses with water",
+        "One cloth applies solvent, the second wipes it off before it evaporates",
+        "One cloth is for dust, the other is for polishing",
+        "One cloth is abrasive, the other is soft"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The two-cloth method ensures contaminants are actually removed. The first cloth dissolves the dirt/grease with solvent; the second dry cloth lifts the suspended contaminants off. Letting the solvent evaporate just redeposits the dirt."
+    },
+    {
+      "id": "GZ013",
+      "text": "A blueprint calls for 'Spandrel Glass' between floors of a high-rise. What is the primary function of this glass type?",
+      "options": [
+        "To maximize visible light transmission to the interior",
+        "To provide a fire escape route",
+        "To act as a structural load-bearing wall",
+        "To hide structural elements like floor slabs and HVAC equipment"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Spandrel glass is opaque (opacified). Its purpose is aesthetic: to conceal construction elements (plumbing, wires, concrete slabs) between floors that would otherwise be visible from the exterior."
+    },
+    {
+      "id": "GZ014",
+      "text": "You are cutting laminated glass. After scoring the glass on both sides, how do you sever the PVB interlayer?",
+      "options": [
+        "Snap it quickly to break the plastic",
+        "Apply heat to melt the interlayer or carefully slice with a razor blade",
+        "Use a glass grinder to grind through the center",
+        "Soak the cut line in acetone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The PVB (Polyvinyl Butyral) interlayer is tough. After running the score on both glass plies, the interlayer must be softened with heat or cut mechanically with a blade to separate the pieces."
+    },
+    {
+      "id": "GZ015",
+      "text": "What is the phenomenon called when the center of an insulating glass unit bows inward during cold weather, potentially touching the other pane?",
+      "options": [
+        "Thermal Stress",
+        "Collapsed Glass",
+        "Dishing or Deflection",
+        "Solar Gain"
+      ],
+      "correctIndex": 2,
+      "reasoning": "As the air/gas inside the IGU cools, it contracts, creating a vacuum effect that pulls the glass lites inward (dishing). If they touch, the insulating value is lost and conduction occurs."
+    },
+    {
+      "id": "GZ016",
+      "text": "You are installing a frameless glass entry door. Which type of fitting is typically used to pivot the door from the floor?",
+      "options": [
+        "Butt hinge",
+        "Continuous gear hinge",
+        "Floor closer or pivot patch",
+        "Butterfly hinge"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Frameless glass doors usually utilize patch fittings. The bottom patch connects to a floor closer (which controls speed) or a free-swinging floor pivot."
+    },
+    {
+      "id": "GZ017",
+      "text": "A glazier is applying glazing tape to a sash. Why should the tape not be stretched during application?",
+      "options": [
+        "It will return to its original length, creating gaps at the corners",
+        "It will become too thin to seal",
+        "It changes the color of the tape",
+        "It creates static electricity"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Glazing tape has 'memory'. If stretched during installation, it will eventually shrink back to its original length, pulling away from the corners and creating water leak paths."
+    },
+    {
+      "id": "GZ018",
+      "text": "In a curtain wall system, what is the function of the 'weep hole'?",
+      "options": [
+        "To allow air into the building",
+        "To allow accumulated water to drain out of the glazing pocket",
+        "To bolt the pressure plate to the mullion",
+        "To inject insulation foam"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glazing systems are designed to manage water, not just repel it. Water that penetrates the exterior gaskets enters the glazing pocket and must be directed out via weep holes to prevent rotting or interior leaks."
+    },
+    {
+      "id": "GZ019",
+      "text": "You are replacing a storefront glass unit. You find hard, dry chunks of material holding the old glass. What is this material likely to be?",
+      "options": [
+        "Silicone",
+        "Polyurethane",
+        "Face putty or glazing compound",
+        "EPDM Gasket"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Older windows or traditional installations often used glazing putty or compound, which hardens over time. Modern systems typically use rubber gaskets or silicone which remain flexible."
+    },
+    {
+      "id": "GZ020",
+      "text": "When using a suction cup (vacuum lifter) to move heavy glass, what is the critical safety check before lifting?",
+      "options": [
+        "Wet the cup with water",
+        "Check the vacuum indicator (red line) and ensure cup surface is clean",
+        "Apply grease to the cup rim",
+        "Heat the cup to expand it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The vacuum indicator (often a red line on the plunger) shows if a safe vacuum is established. The cup and glass must also be clean; dust can cause a slow leak, resulting in the glass dropping."
+    },
+    {
+      "id": "GZ021",
+      "text": "What is the purpose of 'edge deletion' on Low-E glass used in structural glazing?",
+      "options": [
+        "To make the edge of the glass sharp",
+        "To remove the coating so sealant adheres directly to the glass",
+        "To change the color of the edge",
+        "To allow the glass to fit in the frame"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Structural silicone generally adheres poorly to Low-E coatings, or the coating itself may delaminate from the glass under load. The coating is removed (edge deletion) so the sealant bonds to the raw glass surface."
+    },
+    {
+      "id": "GZ022",
+      "text": "A client requests a 'butt-glazed' corner window. What characterizes this installation?",
+      "options": [
+        "A heavy aluminum post in the corner",
+        "A wood frame surrounding the corner",
+        "Two pieces of glass meeting at the corner with only silicone sealant (no vertical mullion)",
+        "A metal corner bracket bolted through the glass"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Butt-glazing involves joining two pieces of glass (usually with silicone) without a vertical structural member, creating an uninterrupted view."
+    },
+    {
+      "id": "GZ023",
+      "text": "You are installing a heavy glass mall front. What are 'anti-walk' blocks used for?",
+      "options": [
+        "To prevent pedestrians from walking into the glass",
+        "To prevent the glass from shifting laterally (sideways) in the frame",
+        "To stop the glass from sliding down",
+        "To lock the door mechanism"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While setting blocks support weight, anti-walk (or edge) blocks are placed in the vertical deep pockets to prevent the glass from shifting left or right within the frame due to building movement or vibration."
+    },
+    {
+      "id": "GZ024",
+      "text": "Which tool is best suited for smoothing the edge of a freshly cut piece of glass to prevent cuts during handling?",
+      "options": [
+        "A file",
+        "A glass cutter",
+        "A sanding belt or diamond hand pad",
+        "A chipping hammer"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A diamond hand pad, sanding belt, or seaming tool is used to 'seam' or 'arris' the sharp edges. A metal file creates vibration that can crack the glass."
+    },
+    {
+      "id": "GZ025",
+      "text": "What is the definition of a 'lite' in the glazing trade?",
+      "options": [
+        "The weight of the window",
+        "A single piece of glass",
+        "The sunlight entering the room",
+        "The color of the tint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In the glass industry, a 'lite' refers to a single pane or piece of glass. A double-pane window consists of two lites."
+    },
+    {
+      "id": "GZ026",
+      "text": "A glazier is installing a mirror on a wall that is not plumb. What should be done to ensure the reflection is not distorted?",
+      "options": [
+        "Force the mirror flat against the wall with screws",
+        "Apply extra mastic to the high spots only",
+        "Shim the low spots to create a flat plane before adhering",
+        "Bend the mirror to match the wall"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Mirrors are flexible. If adhered to a wavy or non-plumb wall, the mirror will conform to the shape, creating a 'fun-house' distortion. Shimming creates a flat substrate."
+    },
+    {
+      "id": "GZ027",
+      "text": "Which gasket material is known for excellent resistance to UV and ozone, making it the standard for exterior commercial glazing?",
+      "options": [
+        "Natural Rubber",
+        "EPDM (Ethylene Propylene Diene Monomer)",
+        "Plastic",
+        "Cork"
+      ],
+      "correctIndex": 1,
+      "reasoning": "EPDM is the industry standard for exterior gaskets because it does not dry out, crack, or degrade rapidly under UV exposure and weather extremes."
+    },
+    {
+      "id": "GZ028",
+      "text": "Why must the edges of wired glass be covered or framed?",
+      "options": [
+        "To hide the messy cut of the wire",
+        "To prevent the wire from rusting",
+        "To keep the glass from falling out",
+        "To conduct electricity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The wire mesh inside the glass is usually mild steel. If exposed to moisture at the edges, it will rust, expand, and eventually crack the glass (rust jacking)."
+    },
+    {
+      "id": "GZ029",
+      "text": "When checking a specialized glass shipment, you see the code 'PVB'. What does this indicate?",
+      "options": [
+        "Polyvinyl Butyral - it is Laminated Glass",
+        "Polyvinyl Base - it is Plastic",
+        "Painted Varnish Back - it is Spandrel",
+        "Polished Vertical Bevel - it has edgework"
+      ],
+      "correctIndex": 0,
+      "reasoning": "PVB is the most common interlayer material used to bond plies of glass together in laminated safety glass."
+    },
+    {
+      "id": "GZ030",
+      "text": "What is the main advantage of using Argon gas inside an IGU compared to normal air?",
+      "options": [
+        "It makes the glass stronger against impact",
+        "It prevents the glass from getting dirty",
+        "It increases the thermal insulation (R-value)",
+        "It tints the window automatically"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Argon is denser than air and moves slower. This reduces convection currents inside the unit, thereby reducing thermal transfer (heat loss/gain)."
+    },
+    {
+      "id": "GZ031",
+      "text": "You are inspecting a glass delivery and notice 'clamshell' chips along the edge of a tempered lite. What is the risk?",
+      "options": [
+        "It is purely cosmetic and can be hidden",
+        "It increases the risk of spontaneous breakage later",
+        "It makes the glass harder to install",
+        "It will leak air immediately"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Edge damage on tempered glass is critical. The edge is the most vulnerable point. Even a small chip penetrates the compression layer, which can lead to delayed spontaneous failure."
+    },
+    {
+      "id": "GZ032",
+      "text": "What is the primary purpose of 'setting blocks'?",
+      "options": [
+        "To seal water out",
+        "To cushion the glass and isolate it from the frame's metal",
+        "To look decorative",
+        "To clean the glass edge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Setting blocks (usually neoprene or silicone) cushion the glass, prevent glass-to-metal contact (which causes breakage), and allow for water drainage under the glass."
+    },
+    {
+      "id": "GZ033",
+      "text": "In a 'wet seal' application, why must the sealant be tooled immediately after application?",
+      "options": [
+        "To push the sealant into the joint and ensure adhesion",
+        "To make it dry faster",
+        "To remove excess material only",
+        "To change the color"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tooling isn't just for looks. It forces the sealant against the substrate to wet-out the surface for adhesion and eliminates air pockets within the bead."
+    },
+    {
+      "id": "GZ034",
+      "text": "You are replacing glass in a fire-rated door. What must you look for on the new glass to ensure compliance?",
+      "options": [
+        "A permanent etched label certification (ul/wh)",
+        "A removal sticker",
+        "A blue tint",
+        "A specific thickness only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fire-rated glass must have a permanent etched label (bug) certifying its rating (e.g., 20 min, 90 min) and impact safety standard to pass inspection."
+    },
+    {
+      "id": "GZ035",
+      "text": "A glazier is using a 'suction cup' to pull a piece of glass. The glass is textured/patterned. What is the likely result?",
+      "options": [
+        "The cup will hold better due to friction",
+        "The cup will fail to hold a vacuum",
+        "The texture will be smoothed out",
+        "The glass will crack immediately"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard suction cups require a smooth, flat surface to create a vacuum seal. On textured or patterned glass, air leaks in, breaking the seal."
+    },
+    {
+      "id": "GZ036",
+      "text": "When installing a mirror, you leave a gap between the mirror back and the wall (globs of mastic) rather than pressing it flat. What does this provide?",
+      "options": [
+        "Air circulation to keep the silvering dry",
+        "Space for bugs",
+        "Less mastic usage",
+        "Better reflection"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Air flow behind the mirror prevents condensation buildup. Moisture trapped against the backing is the primary cause of 'black edge' or silver desilvering."
+    },
+    {
+      "id": "GZ037",
+      "text": "What is the specific danger of cutting old glass that might be 'plate' glass?",
+      "options": [
+        "It is too hard to cut",
+        "It breaks into large, razor-sharp shards (guillotine effect)",
+        "It contains lead",
+        "It will explode like tempered glass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Old plate glass (annealed) breaks into large, heavy, jagged daggers. Unlike modern tempered (cubes) or laminated (held together), plate glass creates severe laceration hazards."
+    },
+    {
+      "id": "GZ038",
+      "text": "You are installing 'insulated' glass. Which side of the unit typically faces the exterior?",
+      "options": [
+        "The side with the manufacturer's label stating 'Exterior' or surface #1",
+        "Any side; they are identical",
+        "The side with the shortest height",
+        "The side that feels colder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "IGUs often have performance coatings (Low-E) on specific surfaces. Installing them backward reverses the energy efficiency (keeping heat in vs. out) and can cause color issues."
+    },
+    {
+      "id": "GZ039",
+      "text": "What is a 'spider fitting' system?",
+      "options": [
+        "A system for catching bugs",
+        "A cracked window",
+        "A point-supported glazing system using stainless steel arms",
+        "A type of webbing tape"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Spider fittings are multi-legged stainless steel brackets that support glass at specific points (usually corners) in frameless curtain walls or canopies."
+    },
+    {
+      "id": "GZ040",
+      "text": "When applying structural glazing tape, what must be avoided to ensure full adhesion?",
+      "options": [
+        "Touching the adhesive surface with fingers (oils)",
+        "Cutting it with scissors",
+        "Applying it to metal",
+        "Peeling the liner"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Finger oils contaminate the adhesive surface of high-bond structural tapes, significantly reducing their holding power."
+    },
+    {
+      "id": "GZ041",
+      "text": "Which cleaning agent should generally be avoided on silvered mirrors?",
+      "options": [
+        "Warm water",
+        "Alcohol-based cleaners",
+        "Ammonia-based cleaners",
+        "Microfiber cloths"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Ammonia is harsh on the edges of mirrors and can seep into the backing, causing the silver nitrate to oxidize and turn black (black edge)."
+    },
+    {
+      "id": "GZ042",
+      "text": "You are tasked with 'glazing' a historic wood sash. What material is traditionally used to seal the glass to the wood?",
+      "options": [
+        "Putty (Linseed oil based)",
+        "Structural Silicone",
+        "Hot glue",
+        "Double-sided tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Traditional wood sash glazing uses putty (often linseed oil and whiting) which hardens over weeks to form a paintable, weather-tight seal."
+    },
+    {
+      "id": "GZ043",
+      "text": "What is the purpose of 'interlayer' in laminated glass?",
+      "options": [
+        "To keep the glass clean",
+        "To hold the glass fragments together if broken",
+        "To separate the glass for insulation",
+        "To make the glass lighter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The PVB or SGP interlayer bonds the glass sheets. If the glass breaks, the shards adhere to the plastic layer rather than falling out, providing safety and security."
+    },
+    {
+      "id": "GZ044",
+      "text": "When measuring for a replacement IGU, you measure the total thickness. Why is this critical?",
+      "options": [
+        "To calculate the weight",
+        "To ensure the glass fits into the glazing pocket and the stop bead snaps in",
+        "To determine the R-value",
+        "To price the job"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the unit is too thick, the glazing stop (bead) will not snap back into the frame. If too thin, the gaskets won't compress, causing leaks."
+    },
+    {
+      "id": "GZ045",
+      "text": "What is 'heat-strengthened' glass?",
+      "options": [
+        "Glass that is melted",
+        "Glass twice as strong as annealed, but not safety glazing",
+        "Glass that is painted red",
+        "Another name for tempered glass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heat-strengthened glass is heat-treated but to a lesser degree than tempered. It resists thermal stress well but breaks into large shards, so it does NOT qualify as safety glazing."
+    },
+    {
+      "id": "GZ046",
+      "text": "A 'desiccant' is found inside the spacer bar of an IGU. What is its job?",
+      "options": [
+        "To add weight",
+        "To absorb moisture vapor inside the unit",
+        "To adhere the spacer to the glass",
+        "To insulate against sound"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The desiccant (molecular sieve or silica gel) absorbs any moisture trapped in the air space during manufacturing, preventing internal fogging."
+    },
+    {
+      "id": "GZ047",
+      "text": "You are installing a glass railing. The specs call for 'SGP' interlayer. Why?",
+      "options": [
+        "It is cheaper than PVB",
+        "It is stiffer and stays upright if the glass breaks",
+        "It comes in more colors",
+        "It is easier to cut"
+      ],
+      "correctIndex": 1,
+      "reasoning": "SGP (SentryGlas) is a structural interlayer that is much stiffer than PVB. If a railing lite breaks, SGP holds the glass upright, maintaining a barrier, whereas PVB might fold over like a wet blanket."
+    },
+    {
+      "id": "GZ048",
+      "text": "What is the minimum overlap usually required for a lap joint in a gasket?",
+      "options": [
+        "No overlap needed",
+        "1/16 inch",
+        "Gaskets should not be lapped; they should be mitered and glued",
+        "1 inch"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Exterior gaskets are typically cut slightly long to allow for shrinkage (crowding), but corners are mitered and sealed/vulcanized. Lapping creates a bump that breaks the water seal."
+    },
+    {
+      "id": "GZ049",
+      "text": "When installing glass overhead (skylights), which type of glass is mandatory for the inboard (bottom) lite?",
+      "options": [
+        "Annealed",
+        "Tempered",
+        "Laminated",
+        "Wired"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Building codes require laminated glass for overhead glazing. If it breaks, the glass stays in the opening rather than showering people below with heavy shards (even tempered cubes are dangerous from height)."
+    },
+    {
+      "id": "GZ050",
+      "text": "What does 'Low-Iron' glass look like compared to standard clear glass?",
+      "options": [
+        "It is darker",
+        "It is exceptionally clear and lacks the greenish tint",
+        "It has a mirror finish",
+        "It looks blue"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard glass has iron oxide which gives it a green tint (visible at the edge). Low-iron glass removes this, resulting in high clarity and true color transmission."
+    },
+    {
+      "id": "GZ051",
+      "text": "A 'monolithic' glass system refers to:",
+      "options": [
+        "A system using double pane glass",
+        "A system using single pane glass",
+        "A system made of stone",
+        "A system with plastic frames"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Monolithic means 'single stone'. In glazing, it refers to a single lite of glass, as opposed to an IGU (insulated unit) or Laminated unit."
+    },
+    {
+      "id": "GZ052",
+      "text": "You see a drawing symbol for glass that looks like two parallel lines with a squiggle in the middle. This typically represents:",
+      "options": [
+        "Break line (glass continues)",
+        "Insulated Glass",
+        "Wire Glass",
+        "Broken Glass"
+      ],
+      "correctIndex": 0,
+      "reasoning": "On architectural drawings, a break line indicates the object continues but is shortened for the drawing. However, specifically in section details, two lines usually mean a single pane, while 3-4 lines denote IGU/Laminated."
+    },
+    {
+      "id": "GZ053",
+      "text": "Why must you never use a carbon steel blade to scrape debris off a glass surface?",
+      "options": [
+        "It will rust",
+        "It is harder than glass and will scratch it",
+        "It creates static",
+        "It is too flexible"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glass is hard, but hardened steel or damaged razor blades can scratch it. Stainless steel blades or fresh carbon blades are used carefully, but damaged blades cause permanent scratches."
+    },
+    {
+      "id": "GZ054",
+      "text": "What is the 'daylight opening' (DLO)?",
+      "options": [
+        "The time the store opens",
+        "The visible area of the glass once installed",
+        "The size of the hole in the wall",
+        "The size of the glass to be cut"
+      ],
+      "correctIndex": 1,
+      "reasoning": "DLO is the measurement of the visible glass area between the frame members. It is smaller than the actual glass size."
+    },
+    {
+      "id": "GZ055",
+      "text": "If a glass door slams shut too fast, which valve on the floor closer needs adjustment?",
+      "options": [
+        "Backcheck",
+        "Latch Speed",
+        "Sweep Speed",
+        "Delayed Action"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'Latch Speed' valve controls the final few degrees of the closing cycle. If it's too loose, the door slams. 'Sweep' controls the main swing."
+    },
+    {
+      "id": "GZ056",
+      "text": "You are installing a mirror on a wall. What is the standard recommended ratio of mastic coverage?",
+      "options": [
+        "100% coverage (like tile thinset)",
+        "25-30% coverage (golf ball sized mounds)",
+        "1% coverage (one dot in center)",
+        "Only around the very edge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mirrors need ventilation behind them. Mounds (golf ball size) allow air flow. 100% coverage traps solvents which destroy the silvering. Ringing the edge traps air."
+    },
+    {
+      "id": "GZ057",
+      "text": "What is a 'pressure plate' in a curtain wall system?",
+      "options": [
+        "The glass itself",
+        "The external metal strip that bolts to the mullion, compressing the gaskets against the glass",
+        "The cosmetic cover cap",
+        "The interior trim"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The pressure plate is the structural component that is screwed into the mullion tongue. It squeezes the glass between the inner and outer gaskets."
+    },
+    {
+      "id": "GZ058",
+      "text": "When cutting thick glass (1/2 inch or more), what technique helps the break run true?",
+      "options": [
+        "Pressing as hard as possible",
+        "Tapping the underside of the score line to start the run",
+        "Heating the glass with a torch",
+        "Cutting it dry without oil"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Thick glass is difficult to snap by hand pressure alone. Tapping the underside of the score vibrationally initiates the fissure, helping the cut run deep through the glass thickness."
+    },
+    {
+      "id": "GZ059",
+      "text": "What is the primary cause of 'thermal stress breakage' in glass?",
+      "options": [
+        "Impact from a bird",
+        "Uneven heating of the glass surface (e.g., partial shading)",
+        "Wind load",
+        "Water leakage"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If half a window is in hot sun and the other half is shaded (cool), the expansion difference creates tensile stress. If this stress exceeds the glass strength, it cracks."
+    },
+    {
+      "id": "GZ060",
+      "text": "Which of these is a 'dry glaze' system component?",
+      "options": [
+        "Silicone Sealant",
+        "Glazing Compound",
+        "Wedge Gasket",
+        "Polyurethane Caulk"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dry glazing uses compression gaskets (wedge, bulb, dart) to seal the glass, rather than liquid sealants (wet glaze)."
+    },
+    {
+      "id": "GZ061",
+      "text": "You are verifying the orientation of a glass lite. You place a flame (lighter) near the glass and see two reflections. One is orange, the other is distinct blue/purple. What does this indicate?",
+      "options": [
+        "The glass is broken",
+        "The glass has a Low-E coating on the surface reflecting the color",
+        "The glass is dirty",
+        "The glass is tempered"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A lighter test helps identify coatings. The reflection from the coated surface will appear a different color (often blue, pink, or purple) compared to the standard flame color."
+    },
+    {
+      "id": "GZ062",
+      "text": "What is a 'mullion'?",
+      "options": [
+        "The horizontal framing member",
+        "The vertical framing member separating windows",
+        "The glass pane",
+        "The rubber gasket"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In window systems, the Mullion is the vertical structural member. The Transom is the horizontal member."
+    },
+    {
+      "id": "GZ063",
+      "text": "Why is 'compatible' tooling liquid necessary when smoothing silicone?",
+      "options": [
+        "To make it smell good",
+        "Because incompatible soaps can cause the sealant to discolor or lose adhesion",
+        "To melt the silicone",
+        "To harden the silicone instantly"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Using dish soap or spit can introduce contaminants that degrade the sealant or cause delamination. Manufacturers recommend specific solvents or tooling liquids."
+    },
+    {
+      "id": "GZ064",
+      "text": "A 'shear block' is used in storefront fabrication to:",
+      "options": [
+        "Connect the horizontal transom to the vertical mullion",
+        "Break the glass",
+        "Seal the corner",
+        "Hold the door open"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Shear blocks (or clips) are screwed to the vertical mullion, and the horizontal transom slides over or screws into them to form the frame grid."
+    },
+    {
+      "id": "GZ065",
+      "text": "When installing an all-glass door, what is the 'clearance' required at the floor?",
+      "options": [
+        "Flush with the floor",
+        "Typically 1/8 to 1/2 inch depending on the pivot type",
+        "3 inches",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The door must swing without dragging. Standard clearance is often around 3/8\" or 1/2\" to accommodate the floor closer spindle and cover plate."
+    },
+    {
+      "id": "GZ066",
+      "text": "What does the term 'field measure' imply?",
+      "options": [
+        "Measuring a grass field",
+        "Taking measurements at the jobsite after rough framing is complete",
+        "Using the architectural prints only",
+        "Guessing the size"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Field measuring ensures the glass fits the *actual* built opening, which often deviates from the architectural plans."
+    },
+    {
+      "id": "GZ067",
+      "text": "Which glass type is most prone to 'spontaneous breakage' due to Nickel Sulfide inclusions?",
+      "options": [
+        "Annealed Glass",
+        "Laminated Glass",
+        "Tempered Glass",
+        "Wired Glass"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Nickel Sulfide stones are microscopic impurities. During tempering, they become unstable and can expand later (sometimes years later), shattering the tempered glass spontaneously."
+    },
+    {
+      "id": "GZ068",
+      "text": "When installing a mirror in a public gym, you apply 'safety backing'. What is its purpose?",
+      "options": [
+        "To make the reflection better",
+        "To cushion the wall",
+        "To hold the shards in place if the mirror breaks",
+        "To prevent moisture damage"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Safety backing is an adhesive film applied to the back of the mirror. It acts like a laminate; if the mirror breaks, the shards stick to the film rather than falling on people."
+    },
+    {
+      "id": "GZ069",
+      "text": "What is 'storefront' glazing typically designed for?",
+      "options": [
+        "Skyscrapers above 40 stories",
+        "Ground floor applications with heights usually limited to 10-12 feet",
+        "Underwater windows",
+        "Roofing only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Storefront systems are designed for low-rise, ground-floor applications. They funnel water to the sill. Curtain walls are designed for high-rise applications and manage water at every horizontal."
+    },
+    {
+      "id": "GZ070",
+      "text": "You are using a 'glass dolly' or 'cart'. What is the most important rule for loading it?",
+      "options": [
+        "Load all glass on one side",
+        "Load glass evenly on both sides to prevent tipping",
+        "Lay the glass flat on top",
+        "Put the heavy glass on the very edges"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glass carts have a high center of gravity. Loading only one side makes them extremely unstable and prone to tipping over."
+    },
+    {
+      "id": "GZ071",
+      "text": "In a shower enclosure, what is a 'header'?",
+      "options": [
+        "The drain",
+        "The metal bar running across the top of the glass to provide structural support",
+        "The handle",
+        "The hinge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A header ties the fixed panels together at the top, preventing them from wobbling when the heavy door is opened."
+    },
+    {
+      "id": "GZ072",
+      "text": "What is the correct way to store glass lites on a rack?",
+      "options": [
+        "Leaning at a 5-7 degree angle against a sturdy upright",
+        "Perfectly vertical (90 degrees)",
+        "Flat on the ground",
+        "Leaning at 45 degrees"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Glass should be stored nearly vertical but with a slight lean (approx 5-7 degrees) so it stays on the rack but doesn't have excessive dead weight bearing down on the center of the lite."
+    },
+    {
+      "id": "GZ073",
+      "text": "A 'U-Value' measures what property of a window?",
+      "options": [
+        "Solar heat gain",
+        "Rate of heat transfer (insulation quality)",
+        "Visible light transmission",
+        "Wind resistance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "U-Value measures heat loss. A lower U-Value means better insulation. (It is the inverse of R-Value)."
+    },
+    {
+      "id": "GZ074",
+      "text": "When cutting glass, what sound indicates a 'good' score?",
+      "options": [
+        "A loud scratching/crunching sound",
+        "A silent score",
+        "A consistent, light sizzling or tearing sound",
+        "A squeaking sound"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A good score makes a smooth, continuous sound like tearing paper (sizzling). A crunchy sound means the surface is being gouged/flaked (too much pressure), which leads to a bad break."
+    },
+    {
+      "id": "GZ075",
+      "text": "What is a 'Unitized' curtain wall system?",
+      "options": [
+        "A system built piece-by-piece on the job site",
+        "A system assembled and glazed in the factory, then hung as panels on site",
+        "A system made of a single unit of glass",
+        "A residential window"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Unitized systems are pre-fabricated in a shop (controlled environment) and shipped as large panels. This speeds up on-site installation compared to 'stick' systems."
+    },
+    {
+      "id": "GZ076",
+      "text": "You are installing glass in a humid swimming pool area. Which spacer bar material is best to minimize condensation?",
+      "options": [
+        "Standard Aluminum",
+        "Warm-Edge Spacer (Composite/Stainless)",
+        "Steel",
+        "Wood"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum is highly conductive, making the glass edge cold and prone to condensation. Warm-edge spacers conduct less heat, keeping the glass edge warmer and drier."
+    },
+    {
+      "id": "GZ077",
+      "text": "Which PPE is essential when handling large broken glass shards?",
+      "options": [
+        "Latex gloves",
+        "Cotton gloves",
+        "Kevlar/Cut-resistant sleeves and gloves",
+        "Leather welding gloves"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard leather or cotton offers some protection, but Kevlar or specialized cut-resistant materials (ANSI cut level A4+) are required to prevent serious arterial lacerations from glass."
+    },
+    {
+      "id": "GZ078",
+      "text": "A 'transom' is located:",
+      "options": [
+        "At the bottom of the door",
+        "Above the door or window",
+        "On the side of the door (sidelite)",
+        "In the middle of the glass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A transom is the horizontal crosspiece over a door or window, or the window located above that crosspiece."
+    },
+    {
+      "id": "GZ079",
+      "text": "What is the purpose of 'glazing points' in wood sash glazing?",
+      "options": [
+        "To decorate the frame",
+        "To mechanically hold the glass in place while the putty hardens",
+        "To separate the glass panes",
+        "To drain water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Putty is soft when applied. Metal glazing points are driven into the wood to pin the glass tight against the rabbet until the putty cures."
+    },
+    {
+      "id": "GZ080",
+      "text": "When installing a heavy glass shower door, where should the hinges ideally be mounted?",
+      "options": [
+        "Into the drywall",
+        "Into structural blocking/studs behind the tile",
+        "Into the grout lines",
+        "Into the plastic shower surround"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heavy glass doors exert massive leverage. Drywall or tile alone cannot support the weight. Screws must penetrate into wood blocking or studs."
+    },
+    {
+      "id": "GZ081",
+      "text": "What does 'SHGC' stand for in energy efficient glazing?",
+      "options": [
+        "Solar Heat Gain Coefficient",
+        "Standard Heat Glass Coating",
+        "Safe Handling Glass Code",
+        "Structural Height Glass Calculation"
+      ],
+      "correctIndex": 0,
+      "reasoning": "SHGC measures how much solar radiation passes through the glass. A lower number blocks more heat from the sun."
+    },
+    {
+      "id": "GZ082",
+      "text": "How do you identify 'annealed' glass if it is not labeled?",
+      "options": [
+        "It is always green",
+        "Viewed through polarized lenses, it has no stress pattern",
+        "It cannot be scratched",
+        "It rings when tapped"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tempered glass shows a distinct 'leopard spot' stress pattern when viewed through polarized lenses. Annealed glass does not show this pattern."
+    },
+    {
+      "id": "GZ083",
+      "text": "You are applying a 'heel bead' of sealant. Where does this go?",
+      "options": [
+        "On the exterior face",
+        "On the interior face",
+        "At the junction of the glass edge and the glazing pocket (inside the frame)",
+        "On the floor"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A heel bead is applied to the edge of the glass inside the glazing pocket to prevent air/water infiltration before the face gasket/bead is installed."
+    },
+    {
+      "id": "GZ084",
+      "text": "What is the risk of placing a dark tint film on a standard annealed window?",
+      "options": [
+        "The view will be blurry",
+        "Thermal shock breakage",
+        "The film will peel immediately",
+        "The window will leak"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dark film absorbs solar heat, making the glass very hot. The edges (hidden in the frame) stay cool. This temperature differential can snap annealed glass."
+    },
+    {
+      "id": "GZ085",
+      "text": "Which of the following is a symptom of 'seal failure' in an IGU?",
+      "options": [
+        "Condensation or fog *between* the panes",
+        "Condensation on the room side surface",
+        "Condensation on the exterior surface",
+        "The glass feels cold"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Room-side or exterior condensation is normal depending on humidity. Fog *between* the panes means the hermetic seal has breached and moisture has saturated the desiccant."
+    },
+    {
+      "id": "GZ086",
+      "text": "What is the purpose of a 'snap-in' glazing bead (stop)?",
+      "options": [
+        "To look pretty",
+        "To hold the glass in the frame and allow for glass replacement",
+        "To act as a structural column",
+        "To filter light"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The stop holds the glass against the back leg of the frame. It is removable to allow for glass replacement."
+    },
+    {
+      "id": "GZ087",
+      "text": "When moving glass on a windy day, what is the primary danger?",
+      "options": [
+        "The glass will get dirty",
+        "The glass acts as a sail and can blow the glazier over or shatter",
+        "The wind cools the glass making it brittle",
+        "The wind dries out the suction cups"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A large sheet of glass has a huge surface area. A gust of wind can exert tremendous force (sail effect), knocking workers off balance or ripping the glass from their hands."
+    },
+    {
+      "id": "GZ088",
+      "text": "What is 'obscure' glass?",
+      "options": [
+        "Glass that is hard to find",
+        "Glass that transmits light but distorts or blocks vision (patterned/frosted)",
+        "Glass that is totally black",
+        "Glass that is invisible"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Obscure glass (like acid-etched, sandblasted, or patterned) allows light in for brightness but provides privacy."
+    },
+    {
+      "id": "GZ089",
+      "text": "You are installing a polycarbonate sheet (Lexan). Why must you leave more expansion room than for glass?",
+      "options": [
+        "It absorbs water",
+        "It has a much higher coefficient of thermal expansion than glass",
+        "It shrinks in the sun",
+        "It needs room to breathe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plastics (acrylic/polycarbonate) expand and contract significantly more than glass or metal. Without large gaps, they will bow or buckle in the heat."
+    },
+    {
+      "id": "GZ090",
+      "text": "What tool is used to remove a vinyl wedge gasket from a frame?",
+      "options": [
+        "A hammer",
+        "A torch",
+        "A hook tool or pick",
+        "A drill"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A hook tool is designed to dig into the rubber gasket and pull it out of the groove without damaging the aluminum frame."
+    },
+    {
+      "id": "GZ091",
+      "text": "In a 'stick' curtain wall system, which piece is typically installed first?",
+      "options": [
+        "The glass",
+        "The pressure plates",
+        "The vertical mullions",
+        "The horizontal transoms"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Verticals (mullions) are anchored to the floor slabs first. Horizontals are then installed between them, followed by glass and pressure plates."
+    },
+    {
+      "id": "GZ092",
+      "text": "Why is 'acid-etched' glass preferred over 'sandblasted' glass for high-touch areas?",
+      "options": [
+        "It is cheaper",
+        "It is stronger",
+        "Sandblasted glass holds fingerprints and oils; acid-etched is smoother and easier to clean",
+        "Acid-etched glass is transparent"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Sandblasting creates a microscopic rough surface that traps finger oils (appearing as dark smudges). Acid etching creates a smoother, satin finish that resists marking."
+    },
+    {
+      "id": "GZ093",
+      "text": "When drilling a hole in glass (using a diamond bit), what must be used to cool the bit?",
+      "options": [
+        "Air",
+        "Oil",
+        "Water",
+        "Sand"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Water acts as a coolant and lubricant. Without it, the friction creates immense heat which destroys the diamond bit and causes the glass to crack from thermal shock."
+    },
+    {
+      "id": "GZ094",
+      "text": "What is the function of a 'check block' in the vertical glazing pocket?",
+      "options": [
+        "To check the temperature",
+        "To prevent the glass from sliding up",
+        "To prevent the glass from shifting laterally",
+        "To seal the corner"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Similar to anti-walk blocks, check blocks are installed in the vertical channel to limit lateral movement."
+    },
+    {
+      "id": "GZ095",
+      "text": "Which glass defect involves a wave-like distortion caused by the rollers in the tempering furnace?",
+      "options": [
+        "Seeds and bubbles",
+        "Roller wave/distortion",
+        "Stones",
+        "Scratches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "As glass softens in the tempering furnace, it can slightly conform to the rollers transporting it, creating a repetitive wave distortion visible in the reflection."
+    },
+    {
+      "id": "GZ096",
+      "text": "You are applying structural silicone. What is the 'cure time' dependent on?",
+      "options": [
+        "Just time",
+        "Temperature and Humidity",
+        "Wind speed",
+        "The color of the silicone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Most one-part silicones are moisture-curing. They need humidity in the air to cure. Low humidity or low temperature slows the process significantly."
+    },
+    {
+      "id": "GZ097",
+      "text": "What is the correct definition of 'racking' in a door or window frame?",
+      "options": [
+        "When the frame is perfectly square",
+        "When the frame twists or leans, causing corners to be out of square",
+        "When the paint peels",
+        "When the lock breaks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Racking is the structural skewing of a frame (a parallelogram shape instead of a rectangle), usually causing the glass to not fit or the door to drag."
+    },
+    {
+      "id": "GZ098",
+      "text": "Why are 'beveled' edges often applied to mirrors and tabletops?",
+      "options": [
+        "To make them sharper",
+        "For aesthetic decoration and to remove sharp corners",
+        "To make the glass fit in a frame",
+        "To reduce weight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Beveling grinds the edge to a slant, creating a decorative prismatic frame effect and removing the sharp 90-degree edge."
+    },
+    {
+      "id": "GZ099",
+      "text": "A customer wants a glass floor. What is the most critical safety requirement?",
+      "options": [
+        "It must be clear",
+        "It must use a laminated makeup with a slip-resistant top surface",
+        "It must be tempered only",
+        "It must be cheap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glass floors must be laminated (to hold if broken) and possess a slip-resistant surface (frit or texture) to prevent falls when wet."
+    },
+    {
+      "id": "GZ100",
+      "text": "When caulking a joint, what is the 'bond breaker'?",
+      "options": [
+        "A chemical that cleans the glass",
+        "Tape or backer rod preventing adhesion at the bottom of the joint",
+        "A tool to remove old caulk",
+        "The primer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A bond breaker (like the curve of a backer rod or specialized tape) prevents the sealant from sticking to the back of the joint, ensuring it only sticks to the two sides (2-sided adhesion) for flexibility."
+    }
+  ]
+}

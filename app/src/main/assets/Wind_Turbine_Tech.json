@@ -1,0 +1,1208 @@
+{
+  "icon": "wind_power",
+  "title": "Wind Turbine Tech",
+  "desc": "High Voltage & Heights",
+  "id": "wind",
+  "questions": [
+    {
+      "id": "082hDZswaXapKRyn9hvl",
+      "text": "During a maintenance stop, you need to lock the rotor to prevent rotation while working in the hub. Which component is the primary mechanical parking brake applied to the high-speed shaft?",
+      "options": [
+        "Disc Brake (HSS Brake)",
+        "Aerodynamic Brake",
+        "Yaw Brake",
+        "Soft Starter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The mechanical disc brake on the high-speed shaft is used as a parking brake for maintenance and an emergency brake. It stops the remaining rotation after aerodynamic braking slows the rotor."
+    },
+    {
+      "id": "18yRcr5ZHYIGBVNoX2Rx",
+      "text": "A technician reports burn marks near the blade tip after a storm. What system is designed to conduct the massive current from a strike safely from the tip to the ground?",
+      "options": [
+        "Lightning Protection System (LPS)",
+        "Blade Heating System",
+        "Pitch System",
+        "SCADA System"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The LPS uses receptors (metal discs) on the blade surface connected to an internal down-conductor cable to channel lightning energy safely through the hub, nacelle, and tower to the earth grounding system."
+    },
+    {
+      "id": "2f569wGtTniLwwa1ZvHF",
+      "text": "In cold climates, what is the primary safety hazard for personnel and vehicles near a turbine during startup after a freezing event?",
+      "options": [
+        "Ice Throw / Ice Shedding",
+        "Oil leaks",
+        "Tower vibration",
+        "Overheating"
+      ],
+      "correctIndex": 0,
+      "reasoning": "As blades flex or warm up, accumulated ice sheets can detach and be thrown hundreds of meters at high velocity. Safety zones must be established."
+    },
+    {
+      "id": "5LscOSIqdZxOpdiel44d",
+      "text": "A turbine reaches 'Rated Speed' (e.g., 12 m/s wind). What happens to the power output if wind speed continues to increase beyond this point?",
+      "options": [
+        "Power remains constant at nameplate capacity (pitched out)",
+        "Power continues to increase infinitely",
+        "Power drops to zero",
+        "The generator disconnects"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Once rated speed is reached, the pitch system actively feathers the blades to spill excess wind energy, maintaining a flat power curve (rated power) to prevent overloading the generator."
+    },
+    {
+      "id": "5paqolMc0bjQPfDpiimv",
+      "text": "You find a pool of fluid in the nacelle near the pitch cylinders and brake caliper. This fluid is likely from which system?",
+      "options": [
+        "Hydraulic System",
+        "Cooling System",
+        "Transformer",
+        "Gearbox"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hydraulics are commonly used for high-force applications like pitching blades and applying the mechanical brake. Leaks in these lines are a common maintenance issue."
+    },
+    {
+      "id": "B3aT31VDrnQtsP6Jziq4",
+      "text": "Wind speeds exceed 25 m/s (55 mph). The SCADA system triggers a shut down to protect the structure. What is this threshold called?",
+      "options": [
+        "Cut-out wind speed",
+        "Cut-in wind speed",
+        "Rated wind speed",
+        "Tip speed ratio"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Cut-out speed is the safety limit where the turbine stops generating and feathers blades to survival mode to prevent structural failure from excessive loads."
+    },
+    {
+      "id": "BmLBa9XQbJgvGPlPtG2v",
+      "text": "You are tracing the power path. The generator produces 690V, but the grid connection is 34.5kV. Where is the step-up transformer typically located?",
+      "options": [
+        "In the hub",
+        "In the nacelle or at the tower base",
+        "Underground only",
+        "On the blades"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Transformers are located either up-tower (in the nacelle) for newer units or down-tower (base) to step up the low voltage generation to medium voltage collection levels."
+    },
+    {
+      "id": "Dz1MsmnJ5qaZ3QP97Bxp",
+      "text": "Why does a wind turbine produce more power at the same wind speed in winter (-10°C) compared to summer (30°C)?",
+      "options": [
+        "Cold air is denser",
+        "Cold air moves faster",
+        "Blades are stiffer",
+        "Grid demand is lower"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Air density increases as temperature drops. Denser air exerts more force on the blades for the same velocity, resulting in higher power output (Power = 0.5 * Density * Area * Velocity^3)."
+    },
+    {
+      "id": "E6zjUUITMbN2ws65iHOq",
+      "text": "When climbing the ladder inside the tower, you attach your chest D-ring to a cable grab or rail slider. What is this device called?",
+      "options": [
+        "Lad-Saf (Cable Safety Sleeve)",
+        "Lanyard",
+        "Carabiner",
+        "SRL"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Lad-Saf (or similar cable grab) travels freely up/down but locks instantly onto the vertical cable in the event of a fall, arresting the climber."
+    },
+    {
+      "id": "F4V5dlLuDCPNWSYCqLCU",
+      "text": "The turbine is idling. Wind speed increases to 3.5 m/s, and the system begins to generate power. This specific speed is known as:",
+      "options": [
+        "Cut-in wind speed",
+        "Rated speed",
+        "Stall speed",
+        "Survival speed"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Cut-in speed is the minimum wind velocity required to overcome friction and start generating usable electricity."
+    },
+    {
+      "id": "G5xUZw8hwQdONKGyaDBY",
+      "text": "A blade bearing is seized. Which system will fail to operate, potentially leading to a rotor overspeed?",
+      "options": [
+        "Pitch System",
+        "Yaw System",
+        "Cooling System",
+        "Converter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The pitch system rotates the blades to control aerodynamic lift. If a bearing seizes, the blade cannot feather to stop the rotor, risking catastrophic overspeed."
+    },
+    {
+      "id": "GmzKlTOpR7Ae6O1WXzJZ",
+      "text": "To reduce technician fatigue during a 300ft climb, a motorized pulley system pulls on the harness loop. What is this system called?",
+      "options": [
+        "Service Lift",
+        "Climb Assist",
+        "Crane",
+        "Block and Tackle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Climb assist takes a percentage of the climber's weight (e.g., 80 lbs) off their legs, making the ladder climb easier, but the technician must still climb."
+    },
+    {
+      "id": "GzHcnEyIdJaVEE5njs8w",
+      "text": "Older turbines use 'Stall Regulation' instead of active pitch. How do they limit power in high winds?",
+      "options": [
+        "The blade geometry creates turbulence (stall) naturally as wind speed increases",
+        "The brakes apply constantly",
+        "The generator turns off",
+        "The tower tilts"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Stall-regulated blades are twisted such that at high wind speeds, the airflow separates from the blade surface (stalls), passively destroying lift and limiting power."
+    },
+    {
+      "id": "Id9NZuQOJQ0dWkJXUD9R",
+      "text": "The CMS system detects increasing vibration frequencies on the High Speed Stage of the gearbox. What failure mode is likely developing?",
+      "options": [
+        "Bearing or Gear tooth damage",
+        "Blade ice",
+        "Loose tower bolts",
+        "Software error"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Condition Monitoring Systems (CMS) use accelerometers to detect specific vibration signatures associated with bearing spalling or gear tooth cracks."
+    },
+    {
+      "id": "KWkt4WJ5OIxOq0HFWb55",
+      "text": "Why is the Cut-out speed critical for turbine survival?",
+      "options": [
+        "It prevents mechanical loads from exceeding design limits",
+        "It saves electricity",
+        "It cools the gearbox",
+        "It prevents noise"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Above 25 m/s, the physical force of the wind on the rotor and tower becomes destructive. Stopping rotation reduces the stress load significantly."
+    },
+    {
+      "id": "KbBXSqcsRBrJrzZlOsek",
+      "text": "When siting turbines in a farm, why must they be spaced far apart in the direction of the prevailing wind?",
+      "options": [
+        "To minimize Wake Effect (turbulence and lower wind speed)",
+        "To allow cranes to fit",
+        "To look nice",
+        "To reduce noise cancellation"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Upwind turbines extract energy and create turbulence (wake). Downwind turbines in this wake see lower wind speeds and higher fatigue loads."
+    },
+    {
+      "id": "LzpGJOL5uD8YZSi6zG1i",
+      "text": "On an offshore turbine, you see a steel cylinder driven deep into the seabed supporting the tower. What type of foundation is this?",
+      "options": [
+        "Gravity Base",
+        "Floating",
+        "Monopile",
+        "Tripod"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A Monopile is a single large-diameter steel tube driven into the seabed. Gravity bases sit on top; Floating bases are anchored with cables."
+    },
+    {
+      "id": "MH65T8rT3sbT4dMIPYce",
+      "text": "Leading edge erosion on a blade can significantly reduce Annual Energy Production (AEP). How is this typically repaired?",
+      "options": [
+        "Rope access technicians apply filler and leading edge protection tape/paint",
+        "Replacing the whole blade",
+        "Increasing rotor speed",
+        "Ignoring it"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Erosion ruins the airfoil shape. Technicians hang from ropes (or use platforms) to sand, fill, and apply protective coatings to restore aerodynamic efficiency."
+    },
+    {
+      "id": "MRfwJoZTXpjRjdrgk2Z0",
+      "text": "The main housing at the top of the tower that contains the drivetrain, generator, and controls is called the:",
+      "options": [
+        "Hub",
+        "Spinner",
+        "Nacelle",
+        "Platform"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The Nacelle acts as the engine room of the turbine, protecting the critical electromechanical components from the weather."
+    },
+    {
+      "id": "PgNrJupaIM70OAWc0RE0",
+      "text": "Before entering the Hub to check the pitch batteries, what critical safety step must be performed on the rotor?",
+      "options": [
+        "Apply the rotor lock (pin) to mechanically prevent rotation",
+        "Just use the emergency stop",
+        "Wait for the wind to die down",
+        "Put a sign on the door"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hydraulic brakes can slip. A mechanical Rotor Lock (pins inserted into the rotor disk) physically prevents the rotor from turning while personnel are inside the hub."
+    },
+    {
+      "id": "RwweB3NSnNjZ34wAjGBm",
+      "text": "You are inside the hub. Why is it a 'Confined Space' hazard?",
+      "options": [
+        "Limited entry/exit and potential for difficult rescue",
+        "It is dark",
+        "It is loud",
+        "There is no wifi"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The hub has restricted access points. If a tech is injured inside, extraction is complex. Atmospheric hazards (though rare) or fire also make it dangerous."
+    },
+    {
+      "id": "S33CIRLSvluw46fQtGvI",
+      "text": "If you double the blade length, the Swept Area (and potential energy capture) increases by factor of:",
+      "options": [
+        "4 (Squared relationship)",
+        "2 (Linear)",
+        "3",
+        "8"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Swept Area = Pi * r^2. Doubling the radius (blade length) quadruples the area (2^2 = 4). This is why turbines are getting massive."
+    },
+    {
+      "id": "Szrr5zWVNAqEXGO9cFgT",
+      "text": "A turbine produces 30% of its total potential output over a year due to wind variability. This percentage is called:",
+      "options": [
+        "Capacity Factor",
+        "Availability",
+        "Efficiency",
+        "Reliability"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Capacity Factor = Actual Energy Produced / (Nameplate Power * Hours in Year). It measures how fully the asset is utilized based on wind resource."
+    },
+    {
+      "id": "V13VAi6G8c6iw4Dk0i5O",
+      "text": "Which generator type uses a partial-scale converter to control the rotor current, allowing variable speed operation?",
+      "options": [
+        "DFIG (Doubly Fed Induction Generator)",
+        "Squirrel Cage Induction",
+        "Direct Drive PMG",
+        "DC Motor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "DFIG is the most common topology for older/onshore turbines. It controls the rotor field to synchronize with the grid while the stator connects directly, allowing +/- 30% speed variation."
+    },
+    {
+      "id": "WD8FDFjvoGAsOO4AoiKo",
+      "text": "A 'Full Converter' system converts all generated AC to DC, then back to AC. What is the primary benefit?",
+      "options": [
+        "Total decoupling of generator frequency from grid frequency",
+        "It is cheaper",
+        "It uses no electronics",
+        "It requires no cooling"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Full converters allow the generator to run at ANY speed (optimized for wind) while the converter synthesizes a perfect 50/60Hz output for the grid."
+    },
+    {
+      "id": "WezrZ5Xed0sFpgfFTRnq",
+      "text": "If a turbine is 'Yawing', what is it doing?",
+      "options": [
+        "Rotating the nacelle on top of the tower to face the wind",
+        "Changing blade angle",
+        "Braking",
+        "Starting up"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Yaw is the rotation around the vertical axis of the tower. The active yaw system keeps the rotor perpendicular to the wind direction."
+    },
+    {
+      "id": "Wy5B2mCW8q50m8EL24H1",
+      "text": "The wind direction changes 180 degrees. Which system is responsible for realigning the turbine?",
+      "options": [
+        "Yaw System",
+        "Pitch System",
+        "Brake System",
+        "Cooling System"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The wind vane detects the error in alignment, and the yaw motors drive the yaw ring gear to rotate the nacelle 180 degrees."
+    },
+    {
+      "id": "XeDcdyX27vCv6xcJSQNb",
+      "text": "Why do wind turbines need a 'Cable Twist Counter' in the yaw software?",
+      "options": [
+        "To untwist the tower cables so they don't snap",
+        "To count RPM",
+        "To measure power",
+        "To track time"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Power cables hang from the nacelle down the tower. If the turbine yaws in the same direction too many times (e.g., 3 turns), the cables twist. The system must yaw back to unwind them."
+    },
+    {
+      "id": "ZtRtQREm4WMFxd8eYllO",
+      "text": "The Anemometer on the nacelle roof fails and reports 0 m/s wind when it is actually windy. What does the turbine do?",
+      "options": [
+        "It stays stopped (thinks there is no wind)",
+        "It runs normally",
+        "It overspeeds",
+        "It yaws continuously"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The controller relies on the anemometer to know when to wake up. If it reads zero, the turbine assumes calm conditions and will not start."
+    },
+    {
+      "id": "aDyG4xQxi2683HOea5jb",
+      "text": "Typically, at what wind speed does a modern utility-scale turbine reach full rated power?",
+      "options": [
+        "3-4 m/s",
+        "11-13 m/s",
+        "25 m/s",
+        "50 m/s"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rated power is usually reached around 11-13 m/s. Below this, power increases with wind speed. Above this, power is capped by pitching."
+    },
+    {
+      "id": "b5cDs7UAvqjCQersflLk",
+      "text": "Steel tower sections are connected using large flanges. What critical maintenance task involves these connections?",
+      "options": [
+        "Bolt Tensioning / Torque checks",
+        "Welding",
+        "Painting",
+        "Greasing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tower bolts are under immense fatigue load. Regular campaigns to check torque or re-tension bolts are required to prevent flange separation or bolt fatigue failure."
+    },
+    {
+      "id": "hMWSeAUTawwkUevtAjF9",
+      "text": "You take a sample of gearbox oil and find high levels of iron and copper particles. What does this indicate?",
+      "options": [
+        "Internal wear of gears (Iron) and cages/bearings (Copper)",
+        "The oil is new",
+        "Water contamination",
+        "External dust"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Spectrographic oil analysis reveals internal component health. Iron comes from steel gears; copper/brass comes from bearing cages. High counts mean failure is imminent."
+    },
+    {
+      "id": "iz0PULXjivuBGsjscXal",
+      "text": "Sonic Anemometers are replacing cup anemometers. Why?",
+      "options": [
+        "They have no moving parts to freeze or wear out",
+        "They are cheaper",
+        "They look better",
+        "They use less power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ultrasonic anemometers measure wind speed using sound waves. Without moving cups/bearings, they are more reliable in icing conditions and require less maintenance."
+    },
+    {
+      "id": "jWkgBPdwEFz2d4tYjp24",
+      "text": "The wind vane detects that the wind is 15 degrees off-axis from the nacelle. How does the controller respond?",
+      "options": [
+        "Activates Yaw motors to align nacelle",
+        "Pitches blades to feather",
+        "Stops the turbine",
+        "Increases generator torque"
+      ],
+      "correctIndex": 0,
+      "reasoning": "To maximize energy and reduce structural load, the controller activates the yaw drive to reduce the yaw error to zero degrees."
+    },
+    {
+      "id": "mN7iVsZxgXJwyJNew0q8",
+      "text": "When performing a 'Rescue' drill from the nacelle, what device is used to lower an incapacitated casualty?",
+      "options": [
+        "Automatic Descender (Rescue Hub/Device)",
+        "Standard Rope",
+        "The service lift",
+        "A ladder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Rescue devices (like the Tractel or Milan) are pre-rigged with a centrifugal brake to lower a person at a controlled speed (e.g., 1 m/s) automatically."
+    },
+    {
+      "id": "mURaDBKijjwiej2d0xeN",
+      "text": "A 'Direct Drive' turbine lacks which major component?",
+      "options": [
+        "Gearbox",
+        "Generator",
+        "Blades",
+        "Transformer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Direct drive connects the hub directly to a massive, low-speed multi-pole ring generator, eliminating the high-maintenance gearbox."
+    },
+    {
+      "id": "p3DjVOt2YrpOrGcJiM7w",
+      "text": "The primary purpose of the Gearbox in a wind turbine is to:",
+      "options": [
+        "Convert slow high-torque rotation from the rotor to fast low-torque rotation for the generator",
+        "Brake the rotor",
+        "Change the direction of rotation",
+        "Cool the oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The rotor turns slowly (e.g., 15 RPM). A standard generator needs high speed (e.g., 1500 RPM). The gearbox steps up the speed by a factor of roughly 100."
+    },
+    {
+      "id": "p9ayTzZ9zTQIDJWx2B7w",
+      "text": "If the rotor spins at 15 RPM and the generator requires 1500 RPM, what is the approximate gearbox ratio?",
+      "options": [
+        "1:100",
+        "1:10",
+        "1:1000",
+        "1:50"
+      ],
+      "correctIndex": 0,
+      "reasoning": "15 RPM * 100 = 1500 RPM. The ratio is 1:100 (speed multiplier)."
+    },
+    {
+      "id": "pqIoKKFuFS2THEDMf0kh",
+      "text": "SCADA allows operators to:",
+      "options": [
+        "Remote monitor, reset faults, and analyze performance data",
+        "Physically fix bolts",
+        "Transport parts",
+        "Climb the tower"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Supervisory Control And Data Acquisition is the software interface that connects the remote control center to the individual turbines."
+    },
+    {
+      "id": "rLwys5T6ZU1FTOxtDBcu",
+      "text": "'Shadow Flicker' is a concern during planning. What is it?",
+      "options": [
+        "The strobing shadow effect caused by rotating blades passing between the sun and a home",
+        "Ghosting on the radar",
+        "Blade paint peeling",
+        "Nighttime lights"
+      ],
+      "correctIndex": 0,
+      "reasoning": "At low sun angles (morning/evening), the spinning blades cast moving shadows. If these fall on a residence, the flickering light is extremely annoying."
+    },
+    {
+      "id": "s2waio0fjp8euzgSZrGi",
+      "text": "Before touching any electrical terminals in the converter cabinet, you perform LOTO and then 'Verify Dead'. What does this mean?",
+      "options": [
+        "Use a multimeter to confirm 0 Volts on all phases",
+        "Assume it's off because the switch is open",
+        "Touch it quickly",
+        "Ask a coworker"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Trust but verify. Even with LOTO, capacitors or backfeed could present voltage. Testing with a meter (Live-Dead-Live) is the only way to be sure."
+    },
+    {
+      "id": "s4CaMNWBhDpB31Kk9uwo",
+      "text": "A 'Pad-Mount' transformer is typically located:",
+      "options": [
+        "On the ground next to the tower base",
+        "In the nacelle",
+        "On the pole",
+        "In the substation"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Pad-mount transformers are green metal boxes sitting on concrete pads at the base of the tower, stepping up voltage for the collection system."
+    },
+    {
+      "id": "sF0yoPC06KSXzLo7xEre",
+      "text": "Bolt 'Tensioning' differs from 'Torquing' because:",
+      "options": [
+        "Tensioning stretches the stud using hydraulic pressure before tightening the nut",
+        "Torquing is more accurate",
+        "Tensioning uses a hammer",
+        "Torquing stretches the stud"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Torque uses friction to turn a nut (inaccurate). Tensioning pulls the bolt axially to a specific load, then the nut is spun down hand tight, retaining pure clamp load."
+    },
+    {
+      "id": "sQrZhNvkl8pDfWjxQgz4",
+      "text": "When switching high voltage switchgear (34.5kV), what PPE is critical?",
+      "options": [
+        "Arc Flash Suit (Cal-rated)",
+        "Rain coat",
+        "Sunscreen",
+        "Dust mask"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Switching can cause an Arc Flash explosion. A suit rated for the potential incident energy (Cal/cm2) protects the worker from burns."
+    },
+    {
+      "id": "sy40AmLjv7n3kQfpfhWI",
+      "text": "A 'Soft Starter' is used on older induction generators to:",
+      "options": [
+        "Limit the inrush current when connecting to the grid to prevent voltage dips",
+        "Start the wind",
+        "Brake the rotor",
+        "Warm up the oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Connecting a large induction motor directly to the grid causes a massive current spike. Soft starters use thyristors to ramp up voltage gently."
+    },
+    {
+      "id": "tfBsJCn7q7IyJxpUVOvW",
+      "text": "The Service Lift (elevator) has a safety device called a 'Block Stop' or 'Overspeed Safety'. What does it do?",
+      "options": [
+        "Locks onto the safety wire if the lift descends too fast",
+        "Stops at every floor",
+        "Prevents the door from opening",
+        "Stops the turbine"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the main hoist fails or the lift falls, the secondary safety device (Block Stop) senses the overspeed and clamps onto the safety wire."
+    },
+    {
+      "id": "w18OvcL9yEovraWSL9jX",
+      "text": "According to the Betz Limit, what is the theoretical maximum percentage of kinetic wind energy a turbine can capture?",
+      "options": [
+        "59.3%",
+        "100%",
+        "33%",
+        "80%"
+      ],
+      "correctIndex": 0,
+      "reasoning": "You cannot capture 100% because the wind must have energy left to leave the rotor area. Physics dictates the max efficiency is 16/27, or 59.3%."
+    },
+    {
+      "id": "wqHrDXzErI0AC8oj488K",
+      "text": "When the turbine is 'Feathered', the blade pitch angle is approximately:",
+      "options": [
+        "90 degrees (edge into the wind)",
+        "0 degrees (flat to the wind)",
+        "45 degrees",
+        "10 degrees"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Feathering turns the leading edge into the wind (90 deg). This eliminates aerodynamic lift and creates drag, stopping the rotor."
+    },
+    {
+      "id": "zV059w4i55xVAc3PSQJ5",
+      "text": "Wind turbine blades are primarily made of which composite material?",
+      "options": [
+        "Fiberglass reinforced polymer (GRP) with balsa/foam core",
+        "Solid Steel",
+        "Aluminum",
+        "Concrete"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fiberglass (and Carbon Fiber) offers the high strength-to-weight ratio needed for massive blades. Balsa or foam cores provide stiffness."
+    },
+    {
+      "id": "ztTF9Px0SoQRiOVB1UJp",
+      "text": "The Yaw Drive consists of motors, gearboxes, and a large ring gear. Where is the ring gear typically located?",
+      "options": [
+        "At the top of the tower / base of the nacelle",
+        "On the rotor hub",
+        "Inside the blade",
+        "At the tower bottom"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The yaw bearing connects the tower to the nacelle. The ring gear is usually part of this bearing, allowing the motors to drive the nacelle around."
+    },
+    {
+      "id": "q_051",
+      "text": "What is the primary function of the 'Slip Ring' in the generator?",
+      "options": [
+        "To transfer current to/from the rotating rotor windings (DFIG)",
+        "To brake the rotor",
+        "To measure speed",
+        "To cool the generator"
+      ],
+      "correctIndex": 0,
+      "reasoning": "In a DFIG, the rotor windings are electrical. Brushes pressing against rotating slip rings allow the converter to inject/extract rotor current."
+    },
+    {
+      "id": "q_052",
+      "text": "If a turbine has a 'Tip Speed Ratio' (TSR) of 7, what does this mean?",
+      "options": [
+        "The blade tips are moving 7 times faster than the wind speed",
+        "The turbine has 7 blades",
+        "The tower is 7 times higher than the blade",
+        "The gearbox ratio is 7"
+      ],
+      "correctIndex": 0,
+      "reasoning": "TSR is the ratio of the speed of the blade tip to the speed of the wind. Optimal TSR for 3-blade turbines is usually 6-8."
+    },
+    {
+      "id": "q_053",
+      "text": "When torquing bolts, you use a 'Torque Multiplier'. How does this tool assist?",
+      "options": [
+        "It uses a planetary gearset to multiply input force, allowing high torque with low manual effort",
+        "It speeds up the turning",
+        "It measures tension",
+        "It heats the bolt"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Large bolts require thousands of ft-lbs. A multiplier allows a tech to apply 100 ft-lbs and output 1000 ft-lbs (ratio dependant)."
+    },
+    {
+      "id": "q_054",
+      "text": "The 'Hub' connects which two major components?",
+      "options": [
+        "The Blades and the Main Shaft",
+        "The Tower and the Nacelle",
+        "The Generator and the Grid",
+        "The Gearbox and the Brake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Hub is the nose cone structure. The blades bolt to the hub, and the hub bolts to the main shaft."
+    },
+    {
+      "id": "q_055",
+      "text": "Why do blades have a 'Twist' from root to tip?",
+      "options": [
+        "To account for the fact that the tip moves much faster than the root, keeping the angle of attack optimal",
+        "To look stylish",
+        "To shed ice",
+        "To fit on the truck"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The apparent wind angle changes along the blade because speed increases with radius. Twisting the blade keeps the aerodynamics efficient along the whole length."
+    },
+    {
+      "id": "q_056",
+      "text": "What is 'Grid Curtailment'?",
+      "options": [
+        "The grid operator orders the wind farm to reduce output due to oversupply or congestion",
+        "The grid shuts down",
+        "The turbine breaks",
+        "The cables are cut"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sometimes there is too much wind energy for the transmission lines to handle. Operators command farms to curtail (lower) production."
+    },
+    {
+      "id": "q_057",
+      "text": "A 'Vortex Generator' (VG) on a blade surface is used to:",
+      "options": [
+        "Delay airflow separation (stall) and improve lift",
+        "Generate electricity",
+        "Measure wind",
+        "Stop lightning"
+      ],
+      "correctIndex": 0,
+      "reasoning": "VGs are small fins glued to the blade. They create micro-turbulence that keeps the air attached to the blade surface, improving efficiency."
+    },
+    {
+      "id": "q_058",
+      "text": "What is the function of the 'Yaw Brake'?",
+      "options": [
+        "To hold the nacelle in position once it is aligned with the wind",
+        "To stop the rotor",
+        "To slow the generator",
+        "To lock the blades"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Active yaw drives move the nacelle. Hydraulic yaw brakes clamp the yaw bearing to stabilize the nacelle and prevent wear on the gear teeth during operation."
+    },
+    {
+      "id": "q_059",
+      "text": "The 'Main Bearing' supports:",
+      "options": [
+        "The weight of the rotor (Hub + Blades) and transfers it to the bedplate",
+        "The generator shaft",
+        "The yaw drive",
+        "The tower"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The main bearing carries the immense thrust and weight loads of the rotor, protecting the gearbox from these forces."
+    },
+    {
+      "id": "q_060",
+      "text": "Why are wind turbine towers typically conical (wider at bottom)?",
+      "options": [
+        "To handle the large bending moment at the base caused by wind thrust",
+        "To look taller",
+        "To fit the door",
+        "To save steel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The tower acts like a cantilever beam. The leverage force (moment) is highest at the base, requiring a wider diameter for stability."
+    },
+    {
+      "id": "q_061",
+      "text": "What is 'Conditioning' power?",
+      "options": [
+        "Cleaning the frequency and voltage to match grid standards",
+        "Cooling the air",
+        "Filtering oil",
+        "Training staff"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The grid requires clean 50/60Hz sine waves. Power electronics (converters) condition the raw variable frequency from the generator to match this."
+    },
+    {
+      "id": "q_062",
+      "text": "A 'Serrated Trailing Edge' (Dino Tails) is installed on blades to:",
+      "options": [
+        "Reduce aerodynamic noise (noise mitigation)",
+        "Increase speed",
+        "Look scary",
+        "Cut birds"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Serrations break up the turbulent air leaving the back edge of the blade, significantly reducing the 'swish' noise."
+    },
+    {
+      "id": "q_063",
+      "text": "The 'Bedplate' (Main Frame) is:",
+      "options": [
+        "The heavy steel structure in the nacelle that supports the drivetrain",
+        "The foundation",
+        "The sleeping area",
+        "The computer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The bedplate is the chassis. The main bearing, gearbox, and generator mount to it, and it mounts to the yaw bearing."
+    },
+    {
+      "id": "q_064",
+      "text": "What is the danger of 'Hydraulic Injection'?",
+      "options": [
+        "High pressure fluid piercing the skin",
+        "Filling the tank too fast",
+        "Mixing oil types",
+        "Injecting fuel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Pinhole leaks in 3000psi hydraulic lines can inject fluid deep into flesh, causing necrosis and amputation risks. Never check for leaks with hands."
+    },
+    {
+      "id": "q_065",
+      "text": "Why is 'Aligning' the generator and gearbox shafts critical?",
+      "options": [
+        "Misalignment causes vibration and premature coupling/bearing failure",
+        "It looks better",
+        "It increases wind speed",
+        "It saves oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Laser alignment ensures the shafts are concentric. Even microscopic misalignment destroys the high-speed flexible coupling."
+    },
+    {
+      "id": "q_066",
+      "text": "What is a 'Met Mast'?",
+      "options": [
+        "A meteorological tower used to measure wind resource before building a farm",
+        "A metal mast",
+        "A meeting place",
+        "A crane"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Developers install met masts for 1-2 years to log wind data and justify the investment."
+    },
+    {
+      "id": "q_067",
+      "text": "What is the function of the 'Cooling Radiator' on top of the nacelle?",
+      "options": [
+        "To dissipate heat from the gearbox oil and generator water jacket",
+        "To catch rain",
+        "To signal aircraft",
+        "To heat the blades"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Efficiency losses manifest as heat. Liquid cooling loops transfer this heat to top-mounted radiators to dump it into the atmosphere."
+    },
+    {
+      "id": "q_068",
+      "text": "A 'Pitch Accumulator' is:",
+      "options": [
+        "A hydraulic pressure storage tank to allow pitching even if the pump fails",
+        "A battery",
+        "A trash can",
+        "A data logger"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Safety critical: If power is lost, the pressurized accumulators provide the energy to pitch the blades to feather and stop the turbine."
+    },
+    {
+      "id": "q_069",
+      "text": "When tightening large bolts, what is 'Relaxation'?",
+      "options": [
+        "The slight loss of tension shortly after tightening as surfaces settle",
+        "Taking a break",
+        "The bolt breaking",
+        "Loosening the bolt"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Joints settle. This is why a '10% check' (retorquing 10% of bolts) is done after installation to ensure clamp load is maintained."
+    },
+    {
+      "id": "q_070",
+      "text": "What is ' LIDAR' used for in modern turbines?",
+      "options": [
+        "Laser detection of wind conditions *ahead* of the turbine to adjust pitch proactively",
+        "Light detection for planes",
+        "Security",
+        "Blade inspection"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Nacelle-mounted LIDAR 'sees' gusts coming seconds before they hit, allowing the controller to pitch blades early and reduce load."
+    },
+    {
+      "id": "q_071",
+      "text": "Why are offshore turbines usually painted light grey/white?",
+      "options": [
+        "To blend with the sky/horizon and minimize visual impact",
+        "To reflect radar",
+        "It is the cheapest paint",
+        "To attract birds"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Aesthetics and marine visibility regulations dictate color. Light grey (RAL 7035) is standard."
+    },
+    {
+      "id": "q_072",
+      "text": "What is the 'Swept Area' of a rotor with a 100m diameter?",
+      "options": [
+        "7,850 m2 (Pi * 50^2)",
+        "100 m2",
+        "314 m2",
+        "5,000 m2"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Area = Pi * r^2. Radius is 50m. 3.14 * 2500 = 7,850 square meters."
+    },
+    {
+      "id": "q_073",
+      "text": "Which component acts as the 'fuse' between the gearbox and generator to protect the gearbox from grid short-circuit torque?",
+      "options": [
+        "The Slip Clutch (Torque Limiter) in the coupling",
+        "The main bearing",
+        "The brake",
+        "The yaw motor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the generator locks up (short circuit), the coupling slips to prevent that massive torque shock from snapping gearbox teeth."
+    },
+    {
+      "id": "q_074",
+      "text": "What is a 'Safety Chain' in the control system?",
+      "options": [
+        "A hard-wired series circuit of safety switches (E-stop, Overspeed, Vibration) that trips the main breaker if opened",
+        "A chain for the ladder",
+        "A software code",
+        "A fence"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The safety chain is independent of the computer. If ANY switch opens (chain breaks), the turbine performs an emergency stop immediately."
+    },
+    {
+      "id": "q_075",
+      "text": "What is 'Cable Looping' in the tower?",
+      "options": [
+        "Hanging power cables in a loop at the bottom to allow the nacelle to twist",
+        "Tying knots",
+        "Faulty wiring",
+        "Storing extra cable"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The 'drip loop' or cable loop allows the tower cables to twist +/- 720 degrees as the nacelle yaws without snapping connections."
+    },
+    {
+      "id": "q_076",
+      "text": "Why do technicians carry a 'Descent Device' (Escape kit) on their harness?",
+      "options": [
+        "For emergency evacuation if the tower is blocked (fire)",
+        "For fun",
+        "To lower tools",
+        "To sleep in"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If a fire occurs in the nacelle or tower base, the ladder is blocked. The tech attaches the rope to an anchor point and abseils out the back of the nacelle."
+    },
+    {
+      "id": "q_077",
+      "text": "What is the 'Encoder' used for?",
+      "options": [
+        "Measuring rotational speed and position (RPM/Angle)",
+        "Sending emails",
+        "Locking the door",
+        "Cooling"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Encoders on the generator and pitch motors tell the controller exactly how fast the shaft is turning and where the blades are positioned."
+    },
+    {
+      "id": "q_078",
+      "text": "In a hydraulic system, what is the 'Proportional Valve'?",
+      "options": [
+        "A valve that controls flow/pressure smoothly (variable), not just On/Off",
+        "A shutoff valve",
+        "A check valve",
+        "A drain"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Proportional valves allow precise control of pitch speed. Instead of slamming the blade, it feathers it gently to reduce structural loads."
+    },
+    {
+      "id": "q_079",
+      "text": "What is 'Pitch Asymmetry'?",
+      "options": [
+        "When blades are at different angles, causing rotor imbalance",
+        "Perfect alignment",
+        "A type of blade",
+        "Yawing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If one blade is pitched 5 degrees different from the others, it creates uneven lift, causing massive vibration and wear on the main bearing."
+    },
+    {
+      "id": "q_080",
+      "text": "Why must you discharge capacitors in the converter cabinet before working?",
+      "options": [
+        "They hold lethal voltage (DC Link) even after power is off",
+        "To save energy",
+        "To clean them",
+        "It is not necessary"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Large DC link capacitors store energy. They can kill you minutes after LOTO. You must wait for discharge time and test before touching."
+    },
+    {
+      "id": "q_081",
+      "text": "What is 'Leading Edge Protection' (LEP)?",
+      "options": [
+        "Tape or coating applied to the blade edge to resist rain erosion",
+        "A bumper",
+        "A sensor",
+        "A heating element"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Rain droplets hitting a blade tip at 200 mph act like bullets. LEP prevents the fiberglass from eroding away."
+    },
+    {
+      "id": "q_082",
+      "text": "What is the function of the 'Breather' on a gearbox?",
+      "options": [
+        "To allow air expansion/contraction without building pressure or sucking in moisture (desiccant)",
+        "To check oil level",
+        "To fill oil",
+        "To drain oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "As the gearbox heats up, air expands. The desiccant breather filters moisture out of the air entering the box to prevent oil contamination."
+    },
+    {
+      "id": "q_083",
+      "text": "A 'Soft-Pin' or 'Shear Pin' in the yaw drive is designed to:",
+      "options": [
+        "Break under extreme load to protect the gearbox teeth",
+        "Hold the nacelle",
+        "Conduct electricity",
+        "Lubricate"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sacrificial part. If a gust slams the nacelle, the pin snaps instead of stripping the expensive ring gear."
+    },
+    {
+      "id": "q_084",
+      "text": "What is 'Reactive Power' (VARs)?",
+      "options": [
+        "Power used to maintain magnetic fields, helpful for grid voltage support",
+        "Useless power",
+        "Heat",
+        "Mechanical power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wind farms can inject or absorb reactive power to help the utility stabilize grid voltage levels."
+    },
+    {
+      "id": "q_085",
+      "text": "What is a 'Bird/Bat Curtailment' strategy?",
+      "options": [
+        "Stopping the turbine during migration seasons or low wind speeds to prevent wildlife kills",
+        "Shooting birds",
+        "Feeding birds",
+        "Speeding up"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Bats fly in low wind. Stopping the rotor (feathering) at low wind speeds significantly reduces bat mortality."
+    },
+    {
+      "id": "q_086",
+      "text": "The 'High Speed Shaft' connects:",
+      "options": [
+        "The Gearbox output to the Generator",
+        "The Hub to the Gearbox",
+        "The Yaw motor to the ring",
+        "The Blade to the Hub"
+      ],
+      "correctIndex": 0,
+      "reasoning": "This is the fast-spinning shaft (1500 RPM) exiting the gearbox. It usually carries the mechanical brake disc."
+    },
+    {
+      "id": "q_087",
+      "text": "What is 'Availability'?",
+      "options": [
+        "The percentage of time the turbine is ready to run (not faulted/maintenance)",
+        "Wind speed",
+        "Power output",
+        "Grid status"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Availability is a key contractual metric (e.g., 97%). If the turbine is broken, availability drops."
+    },
+    {
+      "id": "q_088",
+      "text": "Why are blades transported in 'Clamshell' frames?",
+      "options": [
+        "To protect the trailing edge and structure from damage during transit",
+        "To look cool",
+        "To float",
+        "To stack them higher"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Blades are fragile. Clamshells clamp the root and a mid-point to prevent the thin trailing edges from crushing."
+    },
+    {
+      "id": "q_089",
+      "text": "What is the 'Harmonic Filter' in the converter?",
+      "options": [
+        "It cleans up the electrical noise ('dirty power') created by switching electronics",
+        "It filters oil",
+        "It filters air",
+        "It silences sound"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Converters create electrical harmonics. Filters smooth the wave back to a clean sine wave to meet grid codes."
+    },
+    {
+      "id": "q_090",
+      "text": "If a turbine is 'Grid Friendly', it can:",
+      "options": [
+        "Ride Through faults (LVRT) and support frequency/voltage",
+        "Make friends",
+        "Disconnect immediately",
+        "Use no power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Modern turbines stay connected during grid dips (Low Voltage Ride Through) to help the grid recover, rather than tripping off and making the blackout worse."
+    },
+    {
+      "id": "q_091",
+      "text": "What is 'Main Component Exchange' (MCE)?",
+      "options": [
+        "Using a large crane to replace a Blade, Gearbox, or Generator",
+        "Changing oil",
+        "Replacing a fuse",
+        "Swapping crews"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MCE is heavy corrective maintenance requiring external cranes, often costing hundreds of thousands of dollars."
+    },
+    {
+      "id": "q_092",
+      "text": "Why do offshore turbines use 'Submarine Cables'?",
+      "options": [
+        "To transmit power along the seabed to the substation",
+        "To communicate with submarines",
+        "To anchor the ship",
+        "To fish"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Armored, waterproof medium voltage cables (array cables) daisy-chain the turbines together underwater."
+    },
+    {
+      "id": "q_093",
+      "text": "What is 'Blade Pitch Angle'?",
+      "options": [
+        "The angle of the blade relative to the rotor plane",
+        "The tilt of the tower",
+        "The yaw direction",
+        "The speed"
+      ],
+      "correctIndex": 0,
+      "reasoning": "0 degrees is power (broadside). 90 degrees is feather (knife edge). The angle is constantly adjusted to capture optimal wind."
+    },
+    {
+      "id": "q_094",
+      "text": "The 'Hub Controller' communicates with the Nacelle Controller via:",
+      "options": [
+        "Slip Ring (Data path)",
+        "Wi-Fi",
+        "Yelling",
+        "Mechanical rods"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The slip ring transfers not just power for the pitch motors, but fiber optic or copper data signals to tell the hub what to do."
+    },
+    {
+      "id": "q_095",
+      "text": "What is 'Cold Climate Package' (CCP)?",
+      "options": [
+        "Heaters for gearbox, sensors, and sometimes blades to operate in -30C",
+        "A jacket for the tech",
+        "Snow tires",
+        "Anti-freeze"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard turbines freeze up. CCP adds heating elements to keep oil fluid and sensors ice-free."
+    },
+    {
+      "id": "q_096",
+      "text": "A 'Drivetrain' includes:",
+      "options": [
+        "Main shaft, Gearbox, Coupling, Generator",
+        "Tower and Foundation",
+        "Blades and Hub",
+        "Computer and Sensors"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The drivetrain is the mechanical power path from the rotor to the electricity generation."
+    },
+    {
+      "id": "q_097",
+      "text": "What is 'End of Warranty' inspection?",
+      "options": [
+        "A thorough independent check to find all defects before the manufacturer's liability ends",
+        "A party",
+        "Selling the turbine",
+        "Stopping the turbine"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Owners hire 3rd parties to find leaks, rust, or cracks so the manufacturer pays for the fix before the 2-5 year warranty expires."
+    },
+    {
+      "id": "q_098",
+      "text": "What is the 'Stator'?",
+      "options": [
+        "The stationary part of the generator containing copper windings",
+        "The rotating part",
+        "The gearbox housing",
+        "The brake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The rotor spins inside the stator. Magnetic fields induce current in the stationary stator windings, which goes to the grid."
+    },
+    {
+      "id": "q_099",
+      "text": "Why is 'Cable Management' inside the nacelle important?",
+      "options": [
+        "To prevent cables from rubbing/chafing due to vibration, causing shorts or fires",
+        "To look nice",
+        "To save weight",
+        "To improve airflow"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Vibration is constant. Loose cables eventually wear through their insulation against steel beams, causing arc flashes."
+    },
+    {
+      "id": "q_100",
+      "text": "What is 'Repowering'?",
+      "options": [
+        "Replacing old turbines (or components) with newer, more efficient technology",
+        "Charging the battery",
+        "Turning it off and on",
+        "Cleaning the blades"
+      ],
+      "correctIndex": 0,
+      "reasoning": "After 20 years, sites are repowered—often keeping the tower/foundation but swapping the nacelle/rotor for a larger MW machine."
+    }
+  ]
+}

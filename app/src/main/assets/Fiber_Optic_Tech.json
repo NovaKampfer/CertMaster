@@ -1,0 +1,1052 @@
+{
+  "icon": "router",
+  "title": "Fiber Optic Tech",
+  "desc": "Splicing & OTDR",
+  "id": "fiber",
+  "questions": [
+    {
+      "text": "You are identifying an aqua-colored patch cord labeled 'OM3' for a short-range data center link. What is the core diameter of this multimode fiber?",
+      "options": [
+        "50 microns",
+        "9 microns",
+        "62.5 microns",
+        "125 microns"
+      ],
+      "correctIndex": 0,
+      "reasoning": "OM3 and OM4 multimode fibers have a 50-micron core. OM1 (legacy) was 62.5 microns. Single-mode is approx 9 microns. All standard telecom fibers share a 125-micron cladding. ",
+      "id": "0QfrRHS6aexCOh4K6Cxl"
+    },
+    {
+      "text": "You are prepping a yellow jacketed cable for fusion splicing. This is standard OS2 single-mode fiber. What is the approximate core diameter you are aligning?",
+      "options": [
+        "50 microns",
+        "9 microns",
+        "100 microns",
+        "62.5 microns"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Single-mode fiber (OS1/OS2) has a very small core, typically 8 to 9 microns, allowing only one mode of light to propagate, which reduces dispersion over long distances.",
+      "id": "TfCQv9novHvgYBI06M96"
+    },
+    {
+      "text": "Regardless of whether you are using Single-mode or Multimode fiber, what is the standard diameter of the *cladding* (the glass layer surrounding the core)?",
+      "options": [
+        "9 microns",
+        "250 microns",
+        "125 microns",
+        "900 microns"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The industry standard cladding diameter is 125 microns. This consistency allows the same tools (strippers, cleavers, and ferrules) to be used on both fiber types. 250 microns is the buffer coating.",
+      "id": "ZIEDhwnBpuGOUg1y3TcE"
+    },
+    {
+      "text": "You are stripping a fiber strand. After removing the colored coating, you are left with the 125-micron glass cladding. What is the diameter of the primary buffer coating you just removed?",
+      "options": [
+        "9 microns",
+        "125 microns",
+        "900 microns",
+        "250 microns"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The primary acrylic coating (buffer) applied during manufacturing brings the total diameter to 250 microns. This protects the glass from moisture and scratches.",
+      "id": "6LdrTRKUMAcla5DSTKAa"
+    },
+    {
+      "text": "You are testing a legacy Multimode network using LED sources and then a modern OM4 network using VCSELs. Which two wavelengths are standard for Multimode transmission testing?",
+      "options": [
+        "850nm / 1300nm",
+        "1310nm / 1550nm",
+        "1625nm / 1490nm",
+        "650nm / 850nm"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Multimode fiber is tested at 850nm (Short Wave) and 1300nm (Long Wave). 1310/1550nm are used for Single-mode.",
+      "id": "2EQbaZYGYZ32C4BudvcM"
+    },
+    {
+      "text": "You are testing a long-haul Single-mode span. Which wavelengths should you select on your Light Source and Power Meter (LSPM)?",
+      "options": [
+        "850nm / 1300nm",
+        "1310nm / 1550nm",
+        "650nm / 850nm",
+        "1490nm / 1625nm"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Single-mode systems operate in the infrared range at 1310nm and 1550nm. 1550nm has lower attenuation but is more sensitive to bending losses.",
+      "id": "7BAoWpOyoJ50yYyQShRE"
+    },
+    {
+      "text": "You encounter a patch panel with green connector housings. You need to connect a patch cord. Why must you use a green (APC) connector instead of a blue (UPC) one?",
+      "options": [
+        "APC connectors have a distinct chemical coating",
+        "Blue connectors are for Multimode only",
+        "Mating an 8-degree angled endface (APC) with a flat/domed one (UPC) cracks the glass",
+        "Green connectors are larger"
+      ],
+      "correctIndex": 2,
+      "reasoning": "APC (Angled Physical Contact) connectors have an 8-degree angle to reduce back reflection. Mating them with a non-angled UPC connector causes an air gap, high loss, and physical damage to the fiber end faces. ",
+      "id": "3Vj6BLFox5G87w930YCz"
+    },
+    {
+      "text": "What does the term 'dark fiber' refer to in a lease agreement?",
+      "options": [
+        "Fiber that is broken or cut",
+        "Fiber that causes high attenuation",
+        "Fiber coated in black jacketing",
+        "Unlit fiber infrastructure leased without electronics"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Dark fiber refers to optical cables that have been laid but are not currently being used (lit) by active electronics. Companies lease these to provide their own bandwidth.",
+      "id": "ZWHOXkmEmi74iBzLuDqG"
+    },
+    {
+      "text": "You are measuring signal strength. If a signal drops by 3 dB, approximately how much power has been lost?",
+      "options": [
+        "50% (Half the power)",
+        "100% (No power)",
+        "10% of the power",
+        "3% of the power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Decibels are logarithmic. A loss of 3 dB represents a cutting of the power in half. A gain of 3 dB doubles the power.",
+      "id": "4RvbfcfoEBWbNdgZzhgD"
+    },
+    {
+      "text": "You are using a Visual Fault Locator (VFL) to find a break in a patch cord. What type of light does this tool emit?",
+      "options": [
+        "Infrared (Invisible)",
+        "Visible Red Laser (650nm)",
+        "Ultraviolet",
+        "Blue LED"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A VFL emits a bright red laser (usually 650nm) that is visible to the human eye, allowing technicians to see 'bleeding' light at breaks or tight bends in the fiber.",
+      "id": "5SAOV8K7wm2iZ1S3qKDW"
+    },
+    {
+      "text": "You are operating a fusion splicer. What mechanism does the machine use to actually fuse the two silica glass ends together?",
+      "options": [
+        "Ultraviolet Glue",
+        "Mechanical Crimp",
+        "High-voltage Electric Arc",
+        "Laser welding"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fusion splicers use electrodes to generate a high-voltage electric arc that melts the glass at over 1,600°C, fusing the two ends into a single strand.",
+      "id": "6U3jRzLtSQVw9T8Reo8W"
+    },
+    {
+      "text": "You need to strip the outer jacket off a 48-strand outdoor cable. What is the specific string or yarn under the jacket designed to slice through the sheath called?",
+      "options": [
+        "Strength member",
+        "Binder group",
+        "Kevlar",
+        "Rip cord"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The rip cord is a strong thread placed under the cable jacket. When pulled with pliers, it slices the jacket longitudinally, allowing easy access to the buffer tubes.",
+      "id": "6omozCJOmZotUnJa8dGe"
+    },
+    {
+      "text": "You are running an OTDR trace but cannot see the first connector's loss clearly. The measurement line is messy and saturated immediately after the launch. What is this phenomenon called?",
+      "options": [
+        "Dead Zone",
+        "Ghosting",
+        "Gain",
+        "Noise Floor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Dead Zone is the distance where the OTDR receiver is blinded (saturated) by the strong reflection of the launch pulse. No measurements can be made in this zone. ",
+      "id": "7Jhs1PtOfD2iYLen2dZZ"
+    },
+    {
+      "text": "You are working on a GPON network delivering internet to a neighborhood. What architecture does 'FTTh' stand for?",
+      "options": [
+        "Fiber to the Hub",
+        "Fiber to the Home",
+        "Fiber to the Headend",
+        "Frequency to the Hertz"
+      ],
+      "correctIndex": 1,
+      "reasoning": "FTTh stands for Fiber to the Home, where the fiber optic cable terminates directly at the subscriber's residence (ONT).",
+      "id": "xQBTHl0FaXNXt1YDn4D3"
+    },
+    {
+      "text": "You encounter a high-density connector in a data center that terminates 12 or 24 fibers in a single rectangular ferrule. What is this connector type?",
+      "options": [
+        "LC",
+        "SC",
+        "MPO/MTP",
+        "ST"
+      ],
+      "correctIndex": 2,
+      "reasoning": "MPO (Multi-fiber Push On) connectors allow for high-density connections, carrying 12, 24, or even more fibers in one plug. They are common in 40G and 100G Ethernet backbones.",
+      "id": "843LtMbtJBlZhPzG2OiA"
+    },
+    {
+      "text": "You need to certify the loss of the very first connector on a span using an OTDR. What equipment must be placed between the OTDR port and the patch panel?",
+      "options": [
+        "Attenuator",
+        "Visual Fault Locator",
+        "Termination Load",
+        "Launch Cable (Pulse Suppressor)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "A Launch Cable (or pulse suppressor box) provides a length of fiber long enough to let the OTDR recover from the initial launch pulse dead zone, allowing the first connector to be measured accurately.",
+      "id": "8UtznAlF2noZxb9AchmV"
+    },
+    {
+      "text": "A client requests 'Tier 1 Certification' for a new link. Which tools must you use?",
+      "options": [
+        "Power Meter and Light Source (LSPM)",
+        "OTDR only",
+        "VFL only",
+        "Microscope only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tier 1 certification requires measuring the total insertion loss and length/polarity. This is best achieved with an Optical Loss Test Set (Power Meter + Light Source). OTDR is Tier 2.",
+      "id": "8aPTox71ZH51qnY1k48o"
+    },
+    {
+      "text": "When performing a fusion splice, what is the industry-standard acceptable loss for a high-quality splice?",
+      "options": [
+        "0.50 dB",
+        "0.01 - 0.05 dB",
+        "3.0 dB",
+        "1.0 dB"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A good fusion splice is nearly transparent. Typical losses are between 0.01 dB and 0.05 dB. Anything above 0.10 dB is usually rejected in modern standards.",
+      "id": "9Wpr90yqnr95JSiCgvhl"
+    },
+    {
+      "text": "You are installing fiber directly to a desktop computer. Which cable construction is preferred because the fibers have a thicker 900-micron coating that protects them during termination?",
+      "options": [
+        "Loose Tube",
+        "Ribbon",
+        "Tight Buffer",
+        "Armored"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Tight Buffer cables have a 900-micron coating directly over the 250-micron fiber. This makes them robust for indoor distribution and direct connector termination. Loose tube is for outdoors.",
+      "id": "Au7v9EFwwlNcy0AaKvdU"
+    },
+    {
+      "text": "You are preparing to splice. You strip the coating and clean the fiber. What is the next step to ensure a perfectly flat, perpendicular end-face before placing it in the fusion splicer?",
+      "options": [
+        "Cut with scissors",
+        "Sand with sandpaper",
+        "Heat with a lighter",
+        "Score and snap with a Cleaver"
+      ],
+      "correctIndex": 3,
+      "reasoning": "A Cleaver uses a diamond or carbide blade to scratch (score) the fiber under tension, causing it to snap flat. This perpendicular face is critical for a low-loss splice.",
+      "id": "CpzroH5wsaZnJARbTtiN"
+    },
+    {
+      "text": "Light travels down a fiber core by bouncing off the boundary between the core and the cladding. What is the physics principle that keeps the light trapped in the core?",
+      "options": [
+        "Total Internal Reflection",
+        "Refraction",
+        "Absorption",
+        "Diffraction"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Because the cladding has a lower index of refraction than the core, light hitting the boundary at a shallow angle is reflected back into the core rather than passing through.",
+      "id": "WcbqgaOpihB0SsCxBq6Z"
+    },
+    {
+      "text": "You need to terminate a 144-count loose tube cable into a patch panel. Instead of putting connectors on bare fiber, you splice factory-made connectors with short fiber stubs onto the cable. What are these stubs called?",
+      "options": [
+        "Patch cords",
+        "Pigtails",
+        "Jumpers",
+        "Breakouts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A pigtail is a short length of fiber with a connector on only one end. It is spliced onto the field cable to provide a factory-polished termination.",
+      "id": "Eq978ifErxiA5s7QDeRO"
+    },
+    {
+      "text": "Before plugging a fiber connector into a port, what is the single most important maintenance step to prevent permanent damage to the transceiver?",
+      "options": [
+        "Test with VFL",
+        "Check continuity",
+        "Inspect and Clean the end-face",
+        "Measure length"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dust or oil on a connector can carry high power density, potentially burning the contaminant into the glass or physically scratching the soft transceiver surface. Always inspect and clean.",
+      "id": "H0o7B07sAi74XHA0J0lH"
+    },
+    {
+      "text": "On an OTDR trace, you see a repetitive event at exactly twice the distance of the actual end of the cable. The event shows reflection but no loss. What is this?",
+      "options": [
+        "A real break",
+        "A splice",
+        "A microbend",
+        "A Ghost Reflection"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Ghost reflections (echoes) occur when a strong signal bounces between two highly reflective connectors. They appear at multiples of the actual distance and usually have no associated loss drop.",
+      "id": "HDXU5zIMSnlAhgj5waRb"
+    },
+    {
+      "text": "When performing an insertion loss test (Tier 1), you first connect the Light Source to the Power Meter using a single jumper and press a button to set the baseline to 0.00 dB. What is this process called?",
+      "options": [
+        "Referencing (Zeroing)",
+        "Calibrating",
+        "Normalizing",
+        "Biasing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Referencing (or setting the reference) cancels out the loss of the test jumpers so that the meter measures ONLY the loss of the installed link.",
+      "id": "HIbFhiJprFQRGIBrmgzB"
+    },
+    {
+      "text": "In a Passive Optical Network (PON), a single fiber from the central office feeds 32 homes. What component is used to divide the optical signal?",
+      "options": [
+        "Switch",
+        "Optical Splitter",
+        "Router",
+        "Repeater"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Passive splitters use prisms or fused glass to divide the light signal 1:N (e.g., 1 input to 32 outputs) without requiring electricity.",
+      "id": "JHDBbwR2A0DT6WmB03g9"
+    },
+    {
+      "text": "You are testing a link and measure a signal loss caused by the glass absorbing and scattering light over distance. What is the technical term for this loss, measured in dB/km?",
+      "options": [
+        "Dispersion",
+        "Refraction",
+        "Attenuation",
+        "Gain"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Attenuation is the reduction in signal power as it travels through the fiber, caused primarily by scattering (Rayleigh) and absorption.",
+      "id": "Jy83so0lPHzGXAJBXuz3"
+    },
+    {
+      "text": "Which cleaning method is recommended for removing stubborn oils or gels from a fiber end-face?",
+      "options": [
+        "Dry wipe only",
+        "Blowing on it",
+        "Wiping on a shirt",
+        "Wet-to-Dry cleaning (Solvent + Wipe)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Wet-to-Dry cleaning uses a solvent (like specialized fiber cleaner or >99% IPA) to dissolve oils, followed immediately by a dry wipe to remove the solvent residue.",
+      "id": "KZlPFVNR8ABefGptQXH4"
+    },
+    {
+      "text": "Over long distances, light pulses in fiber spread out, causing bits to overlap and limiting bandwidth. What is this phenomenon called?",
+      "options": [
+        "Dispersion",
+        "Attenuation",
+        "Refraction",
+        "Scattering"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dispersion (Chromatic or Modal) is the spreading of light pulses as they travel. If they spread too much, the receiver cannot distinguish between 1s and 0s (Inter-Symbol Interference).",
+      "id": "KiqAEcwS2CzIqer9F9KC"
+    },
+    {
+      "text": "You are installing a direct-burial cable in an area known for gophers. What feature must the cable have to protect the fiber?",
+      "options": [
+        "Thicker jacket",
+        "Corrugated Steel Armor",
+        "Gel filling",
+        "Higher voltage"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rodents love to chew cables. Steel tape armor provides a physical barrier that rodents cannot bite through to reach the glass fibers.",
+      "id": "L62xlvZJkUfmdBspMTdJ"
+    },
+    {
+      "text": "You need to perform a temporary emergency repair on a cut fiber cable and don't have a fusion splicer. What device can you use that aligns fibers with V-grooves and index-matching gel?",
+      "options": [
+        "Fusion Splice",
+        "Electrical Tape",
+        "Mechanical Splice",
+        "Wire Nut"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Mechanical splices hold fiber ends together mechanically. They have higher loss and reflection than fusion splices and are typically used for temporary restoration.",
+      "id": "LevuAevrsIlcICTXmav2"
+    },
+    {
+      "text": "The 'Index of Refraction' (IoR) is a number that describes how light behaves in a material. What does it measure?",
+      "options": [
+        "The density of the glass",
+        "The clarity of the glass",
+        "The color of the glass",
+        "The speed of light in the material compared to a vacuum"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The Index of Refraction (n) is the ratio of the speed of light in a vacuum (c) to the speed of light in the medium (v). n = c/v. This determines how much light bends.",
+      "id": "MR5tX1CVpfnlWruFmfmY"
+    },
+    {
+      "text": "You are cleaning a connector that is already plugged into a patch panel adapter (bulkhead). What tool is designed to clean the ferrule end-face without removing the connector from the back of the panel?",
+      "options": [
+        "Push-to-Click Cleaner (Pen)",
+        "Cassette Cleaner",
+        "Alcohol Swab",
+        "Compressed Air"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Click cleaners (or pen cleaners) have an extendable tip that fits inside the adapter to clean the connector end-face residing behind the bulkhead.",
+      "id": "Pv9vIexjod5JFHPG7mD4"
+    },
+    {
+      "text": "While inspecting a fiber installation, you find a cable bent around a sharp 90-degree corner of a conduit. A VFL shows light escaping at the bend. What is this loss mechanism called?",
+      "options": [
+        "Microbend",
+        "Macrobend",
+        "Splice loss",
+        "Reflection"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Macrobend is a large-scale bend (visible to the eye) that violates the critical angle of reflection, causing light to leak out of the core into the cladding.",
+      "id": "UfsW3MnVfzwPXP0T5ulF"
+    },
+    {
+      "text": "An OTDR trace shows a splice with a 'negative loss' (the trace goes UP instead of down). This is physically impossible. What is this artifact called?",
+      "options": [
+        "Ghost",
+        "Echo",
+        "Gainer",
+        "Reflector"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A 'Gainer' occurs when splicing a fiber with a smaller Mode Field Diameter (MFD) to one with a larger MFD. The OTDR misinterprets the increased backscatter as a gain in power. Bidirectional testing fixes this.",
+      "id": "cYRVADy5RCjlsdQDY61p"
+    },
+    {
+      "text": "What is the #1 cause of fiber optic network failures?",
+      "options": [
+        "Broken cables",
+        "Bad splices",
+        "Dirty or Contaminated Connectors",
+        "Macrobends"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Contamination (dust, oil, skin cells) on the fiber end-face is the leading cause of signal degradation and component failure. Cleanliness is critical.",
+      "id": "gUEggk1dg2IvgA0Yk6NV"
+    },
+    {
+      "text": "When installing fiber optic cable, you must adhere to the 'Bend Radius' rule. For a cable under tension (dynamic), what is the typical minimum bend radius?",
+      "options": [
+        "20 times the cable diameter",
+        "10 times the cable diameter",
+        "1 inch",
+        "90 degrees"
+      ],
+      "correctIndex": 0,
+      "reasoning": "While pulling (dynamic), the cable is under stress, so the radius is larger (20x OD). Once installed and static, it can usually be tighter (10x OD).",
+      "id": "iiSq0yoGXOoOd6cMJbv1"
+    },
+    {
+      "text": "Multimode fiber is typically used for which type of application?",
+      "options": [
+        "Undersea cabling",
+        "Short-distance Data Centers and LANs",
+        "Metro rings",
+        "Long-haul telecom"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Multimode is cheaper for electronics (LED/VCSEL) but has high dispersion. It is ideal for short distances (<500m) like buildings and campuses.",
+      "id": "j4iF0bKT6iWeyFtnhs8u"
+    },
+    {
+      "text": "Single-mode fiber is typically used for which type of application?",
+      "options": [
+        "Short patch cables only",
+        "Audio systems",
+        "Long-distance Telecom, CATV, and WAN",
+        "Automotive lighting"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Single-mode has very low attenuation and almost zero modal dispersion, making it the only choice for long distances (km to thousands of km).",
+      "id": "j7FXUokCmAg1bweBdEFe"
+    },
+    {
+      "text": "You pick up a patch cord with a BLUE connector body. What polish type is this usually?",
+      "options": [
+        "APC (Angled)",
+        "PC (Physical Contact)",
+        "Flat",
+        "UPC (Ultra Physical Contact)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Blue indicates Single-mode UPC. Green indicates Single-mode APC. Beige/Aqua indicates Multimode.",
+      "id": "lwazo6rVKkBFnIXwB4qU"
+    },
+    {
+      "text": "What is the yellow fibrous material found inside fiber optic cables that provides tensile strength?",
+      "options": [
+        "Aramid Yarn (Kevlar)",
+        "Cotton",
+        "Nylon",
+        "Fiberglass"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Aramid yarn (trade name Kevlar) is extremely strong and prevents the fiber glass from stretching or breaking when the cable is pulled.",
+      "id": "m9gw8KmbTLN8h8elmuZy"
+    },
+    {
+      "text": "You are creating a 'Link Loss Budget' for a 2km run. You know the fiber loss is 3.0 dB and connector loss is 0.5 dB each. What is the estimated total loss?",
+      "options": [
+        "3.5 dB",
+        "4.0 dB",
+        "3.0 dB",
+        "5.0 dB"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Total Loss = Cable Loss + Connector Losses. 3.0 dB + 0.5 dB (Side A) + 0.5 dB (Side B) = 4.0 dB total.",
+      "id": "New_001"
+    },
+    {
+      "text": "Which laser safety class is considered safe for viewing with the naked eye under all normal conditions?",
+      "options": [
+        "Class 4",
+        "Class 3B",
+        "Class 1",
+        "Class 2"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Class 1 lasers are low power and safe. However, most telecom lasers are Class 1M or Class 3B, which are hazardous if viewed with magnification or directly. Always assume fiber is live and dangerous.",
+      "id": "New_002"
+    },
+    {
+      "text": "Why must you properly dispose of fiber scraps (cleaved ends) in a dedicated sharps container?",
+      "options": [
+        "They are flammable",
+        "They are toxic",
+        "They are expensive",
+        "Glass shards can penetrate skin/blood vessels and travel through the body"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Fiber shards are nearly invisible and extremely sharp. If they enter the bloodstream, they can travel to the heart or other organs, causing severe damage.",
+      "id": "New_003"
+    },
+    {
+      "text": "What is 'Fresnel Reflection'?",
+      "options": [
+        "Reflection caused by a change in refractive index (e.g., glass to air)",
+        "The bending of light",
+        "The absorption of light",
+        "The color of light"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fresnel reflection occurs at any boundary where the refractive index changes, such as the air gap between two unmated connectors (approx -14dB reflection).",
+      "id": "New_004"
+    },
+    {
+      "text": "You are stripping fiber. Which tool is used to remove the 250-micron buffer coating from the 125-micron cladding?",
+      "options": [
+        "Cable Slitter",
+        "Fiber Stripper (Miller Tool)",
+        "Utility Knife",
+        "Scissors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fiber strippers have precision holes (e.g., 140 micron) that cut the acrylate coating without nicking the glass cladding beneath.",
+      "id": "New_005"
+    },
+    {
+      "text": "What is the primary advantage of 'Ribbon Fiber'?",
+      "options": [
+        "It is stronger",
+        "It enables mass fusion splicing (12 fibers at once)",
+        "It has lower loss",
+        "It bends easier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ribbon fiber bonds 12 or 24 fibers flat. Using a ribbon splicer, a technician can splice all 12 fibers in a single arc, drastically reducing installation time.",
+      "id": "New_006"
+    },
+    {
+      "text": "A 'Bi-Directional' OTDR test is required to:",
+      "options": [
+        "Save time",
+        "Check continuity",
+        "Accurately measure true splice loss and eliminate 'Gainers'",
+        "Measure length only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Because of Mode Field Diameter mismatches, a splice might look like a gain one way and a high loss the other. Averaging the two directions gives the true splice loss.",
+      "id": "New_007"
+    },
+    {
+      "text": "In fiber optics, what does 'WDM' stand for?",
+      "options": [
+        "Wide Diameter Mode",
+        "Wave Division Multiplexing",
+        "Wire Data Modulation",
+        "Wet Dry Method"
+      ],
+      "correctIndex": 1,
+      "reasoning": "WDM allows multiple signals of different wavelengths (colors) to be transmitted simultaneously over a single fiber strand, increasing capacity.",
+      "id": "New_008"
+    },
+    {
+      "text": "Which liquid is acceptable for cleaning fiber optic end-faces?",
+      "options": [
+        "Specially formulated fiber cleaner or >99% Isopropyl Alcohol",
+        "Rubbing Alcohol (70%)",
+        "Water",
+        "Windex"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard rubbing alcohol contains water and oils that leave residue. Only optical-grade cleaners or high-purity IPA (>99%) should be used.",
+      "id": "New_009"
+    },
+    {
+      "text": "You are installing an 'OPGW' cable on a utility tower. What is OPGW?",
+      "options": [
+        "Optical Plastic Ground Wire",
+        "Optical Power Generated Wattage",
+        "Optical Ground Wire (Fiber inside electrical ground wire)",
+        "Outdoor Plenum Grade Wire"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OPGW is used by utilities. It functions as the grounding wire for high-voltage transmission lines but contains a hollow core with optical fibers for data.",
+      "id": "New_010"
+    },
+    {
+      "text": "What does the 'Mode Field Diameter' (MFD) measure?",
+      "options": [
+        "The outer jacket size",
+        "The actual diameter of the light path (which may be slightly larger than the core)",
+        "The cladding thickness",
+        "The buffer size"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In single-mode fiber, light travels partly in the core and partly in the inner cladding. MFD describes the effective size of this light transmission area.",
+      "id": "New_011"
+    },
+    {
+      "text": "You look at an LC connector and see two fibers. One sends data (TX) and one receives data (RX). What is this communication mode called?",
+      "options": [
+        "Simplex",
+        "Half-Duplex",
+        "Duplex",
+        "Multiplex"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Duplex communication uses paired fibers to allow simultaneous two-way communication (one fiber for each direction).",
+      "id": "New_012"
+    },
+    {
+      "text": "What is a 'Media Converter' used for?",
+      "options": [
+        "Cleaning fiber",
+        "Converting Copper (Ethernet) signals to Fiber Optic signals",
+        "Converting Multimode to Single-mode",
+        "Splicing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Media converters are active devices that translate electrical signals (RJ45/Copper) into light pulses for fiber transmission.",
+      "id": "New_013"
+    },
+    {
+      "text": "You are testing a fiber link and the power meter reads 'LO' or 'Under Range'. What is the most likely cause?",
+      "options": [
+        "Broken fiber or extremely high loss",
+        "Too much power",
+        "Wrong wavelength",
+        "Dead battery"
+      ],
+      "correctIndex": 0,
+      "reasoning": "LO indicates the light reaching the meter is too weak to measure, suggesting a cable cut, bad splice, or bent fiber blocking the signal.",
+      "id": "New_014"
+    },
+    {
+      "text": "When pulling fiber cable through conduit, you must use a 'Break-away Swivel'. Why?",
+      "options": [
+        "To prevent the cable from twisting",
+        "To prevent exceeding the maximum tensile load (pulling tension)",
+        "To lubricate the cable",
+        "To clean the conduit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fiber cables have a maximum pull rating (e.g., 600 lbs). The swivel breaks if tension exceeds this limit, saving the fiber from permanent physical damage.",
+      "id": "New_015"
+    },
+    {
+      "text": "What is the standard color code for the first strand in a loose tube?",
+      "options": [
+        "White",
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The standard TIA-598 color code starts: 1-Blue, 2-Orange, 3-Green, 4-Brown...",
+      "id": "New_016"
+    },
+    {
+      "text": "What is the standard color code for the 12th strand in a loose tube?",
+      "options": [
+        "Rose",
+        "Violet",
+        "Black",
+        "Aqua"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The standard TIA-598 color code ends the first group with: ...10-Violet, 11-Rose, 12-Aqua.",
+      "id": "New_017"
+    },
+    {
+      "text": "In a loose-tube cable, what is the purpose of the gel or absorbent powder inside the tubes?",
+      "options": [
+        "Water blocking",
+        "Lubrication",
+        "Insulation",
+        "Weight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water entering the cable can freeze and microbend the fibers (causing loss). Gel or dry-block powder absorbs water to prevent it from reaching the glass.",
+      "id": "New_018"
+    },
+    {
+      "text": "You are testing a fiber with an OTDR and see a large reflection peak but the trace drops straight to the noise floor immediately after. What is this?",
+      "options": [
+        "A splice",
+        "The end of the fiber (or a break)",
+        "A bend",
+        "A ghost"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A reflective event followed by no data (noise) indicates the end of the cable or a complete break where light is reflecting off the glass-air interface.",
+      "id": "New_019"
+    },
+    {
+      "text": "Why do technicians leave a 'Service Loop' (coil of slack) at splice closures?",
+      "options": [
+        "To look messy",
+        "To absorb lightning",
+        "To allow the closure to be brought down to ground level for future maintenance",
+        "To increase resistance"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Service loops allow technicians to pull the splice case out of a manhole or down from a pole to work on it safely in a truck or tent.",
+      "id": "New_020"
+    },
+    {
+      "text": "What is 'Microbending'?",
+      "options": [
+        "Microscopic distortions in the fiber axis caused by stress or freezing",
+        "Large visible bends",
+        "Coiling the cable",
+        "Splicing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Microbends are tiny kinks (not visible to the eye) caused by environmental stress (ice crush) or poor manufacturing. They cause high loss.",
+      "id": "New_021"
+    },
+    {
+      "text": "Which connector type uses a bayonet-style twist-lock mechanism (similar to a BNC)?",
+      "options": [
+        "SC",
+        "ST (Straight Tip)",
+        "LC",
+        "FC"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ST connectors are legacy connectors that use a spring-loaded twist-and-lock bayonet mount.",
+      "id": "New_022"
+    },
+    {
+      "text": "Which connector is a square, push-pull type, often found on older equipment?",
+      "options": [
+        "LC",
+        "ST",
+        "SC (Subscriber Connector)",
+        "MPO"
+      ],
+      "correctIndex": 2,
+      "reasoning": "SC connectors are square and snap in with a push-pull motion. They are larger than LC connectors.",
+      "id": "New_023"
+    },
+    {
+      "text": "Which SFP module color pull-tab usually indicates Single-mode 1310nm?",
+      "options": [
+        "Black",
+        "Beige",
+        "Red",
+        "Blue"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Industry convention for SFP latches: Blue = SM 1310nm, Yellow/Violet = SM 1550nm, Black/Beige = Multimode 850nm.",
+      "id": "New_024"
+    },
+    {
+      "text": "What is the 'Critical Angle' in fiber optics?",
+      "options": [
+        "The angle at which Total Internal Reflection occurs",
+        "90 degrees",
+        "45 degrees",
+        "The angle of the cut"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Light must hit the core/cladding boundary at an angle shallower than the Critical Angle to be reflected back into the core. If steeper, it refracts out (loss).",
+      "id": "New_025"
+    },
+    {
+      "text": "You are installing a 'Plenum' rated cable. Where is this required?",
+      "options": [
+        "Air handling spaces (above drop ceilings, below raised floors)",
+        "Underground",
+        "Risers",
+        "Outdoors"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Plenum (OFNP) cables have fire-retardant jackets that emit low smoke/fumes, required by code for spaces that circulate air for the building.",
+      "id": "New_026"
+    },
+    {
+      "text": "What is the difference between OFNR and OFNP?",
+      "options": [
+        "OFNR is for Outdoor, OFNP is for Indoor",
+        "OFNR is Riser rated, OFNP is Plenum rated",
+        "OFNR is red, OFNP is blue",
+        "OFNR is glass, OFNP is plastic"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OFNR (Optical Fiber Nonconductive Riser) is for vertical runs. OFNP (Plenum) has higher fire resistance and can substitute for OFNR, but not vice versa.",
+      "id": "New_027"
+    },
+    {
+      "text": "When stripping fiber, you hold the tool at an angle to:",
+      "options": [
+        "Sharpen it",
+        "Prevent bending/breaking the fiber",
+        "Cut faster",
+        "Look better"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The stripper should be held perpendicular to the fiber to prevent bending stress that could snap the glass during the stripping motion.",
+      "id": "New_028"
+    },
+    {
+      "text": "What is an 'Encircled Flux' launch?",
+      "options": [
+        "A specific launch condition for testing Multimode fiber to ensure accuracy",
+        "A type of cable",
+        "A power meter setting",
+        "A cleaning method"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Encircled Flux (EF) defines how light fills the core of a multimode fiber during testing, reducing measurement uncertainty caused by overfilled or underfilled launches.",
+      "id": "New_029"
+    },
+    {
+      "text": "You are testing a splice protector (heat shrink sleeve). Why does it have a metal rod inside?",
+      "options": [
+        "To conduct electricity",
+        "To prevent the fiber from bending at the splice point",
+        "To heat the fiber",
+        "To look shiny"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The splice point is stripped of its buffer and is very fragile. The steel rod in the sleeve provides rigidity so the glass cannot bend and break.",
+      "id": "New_030"
+    },
+    {
+      "text": "What is the typical range of a standard OTDR pulse width?",
+      "options": [
+        "1 meter to 10 meters",
+        "1 second to 10 seconds",
+        "5 nanoseconds to 20 microseconds",
+        "1 Hz to 100 Hz"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Pulse width is measured in time. Short pulses (5ns) give high resolution for short distances. Long pulses (20us) give energy for long distances.",
+      "id": "New_031"
+    },
+    {
+      "text": "If you increase the OTDR pulse width, what happens?",
+      "options": [
+        "Resolution increases, Dead zone decreases",
+        "Resolution increases, Dead zone increases",
+        "Dynamic Range increases, but Dead Zone gets larger (worse resolution)",
+        "Dynamic Range decreases"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Wider pulses put more energy into the fiber (seeing further), but they blind the detector for longer (larger dead zone), hiding closely spaced events.",
+      "id": "New_032"
+    },
+    {
+      "text": "A 'Figure 8' pattern is used when:",
+      "options": [
+        "Storing slack cable on the ground to prevent twisting",
+        "Cleaning connectors",
+        "Polishing",
+        "Designing networks"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Coiling cable in a circle induces twist. Using a Figure-8 pattern puts a half-twist in one side and counter-twist in the other, resulting in zero net twist.",
+      "id": "New_033"
+    },
+    {
+      "text": "You are using a 'Continuity Tester' (flashlight). It tells you:",
+      "options": [
+        "The loss of the fiber",
+        "The length of the fiber",
+        "The bandwidth",
+        "That light passes through, but not the quality"
+      ],
+      "correctIndex": 3,
+      "reasoning": "A continuity tester only confirms the fiber isn't broken. It does not measure attenuation or qualify the link for data transmission.",
+      "id": "New_034"
+    },
+    {
+      "text": "In fiber optics, 'Rx' stands for __ and 'Tx' stands for __.",
+      "options": [
+        "Receive; Transmit",
+        "Red; Teal",
+        "Router; Terminal",
+        "Radio; Telephone"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard networking abbreviations: Tx is the Transmitter (Source), Rx is the Receiver (Detector).",
+      "id": "New_035"
+    },
+    {
+      "text": "What is a 'Breakout Kit' used for?",
+      "options": [
+        "To verify breaks",
+        "To build protective tubing up over loose-tube fibers so they can be terminated",
+        "To clean fiber",
+        "To store fiber"
+      ],
+      "correctIndex": 1,
+      "reasoning": "250-micron fibers are too fragile to terminate directly. A breakout kit adds 900-micron or 3mm tubing (furcation tubing) over the fibers for protection.",
+      "id": "New_036"
+    },
+    {
+      "text": "Which of these is a 'Small Form-factor Pluggable' transceiver?",
+      "options": [
+        "GBIC",
+        "XENPAK",
+        "SFP",
+        "RJ45"
+      ],
+      "correctIndex": 2,
+      "reasoning": "SFP (and SFP+) is the modern standard for compact, hot-swappable fiber transceivers.",
+      "id": "New_037"
+    },
+    {
+      "text": "What does 'POF' stand for?",
+      "options": [
+        "Power Over Fiber",
+        "Primary Optical Fiber",
+        "Passive Optical Filter",
+        "Plastic Optical Fiber"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Plastic Optical Fiber is used for very short consumer links (like TOSLINK audio) or automotive data. It has a very large core.",
+      "id": "New_038"
+    },
+    {
+      "text": "When polishing a connector (epoxy/polish method), why do you perform a 'Figure 8' motion?",
+      "options": [
+        "To make it shiny",
+        "To polish the end-face evenly from all angles",
+        "It is faster",
+        "To heat the epoxy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A figure-8 motion ensures the abrasive film cuts the glass from all directions, creating a consistent dome radius and preventing flat spots.",
+      "id": "New_039"
+    },
+    {
+      "text": "You splice a fiber and the machine estimates a loss of 0.00 dB. What does this likely mean?",
+      "options": [
+        "The splice is perfect",
+        "The machine is estimating based on camera alignment, not measuring actual transmission",
+        "The fiber is broken",
+        "You used the wrong program"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Splicers estimate loss by looking at the alignment of the cores. A 0.00 dB estimate is good, but only an OTDR or Power Meter can verify the *actual* loss.",
+      "id": "New_040"
+    },
+    {
+      "text": "Which component in a receiver converts light pulses back into electrical signals?",
+      "options": [
+        "Laser",
+        "LED",
+        "Photodiode",
+        "Amplifier"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A photodiode (or photodetector) absorbs photons and releases electrons, creating an electrical current proportional to the light intensity.",
+      "id": "New_041"
+    },
+    {
+      "text": "What is the specific tool used to remove the 900-micron buffer from a tight-buffered fiber?",
+      "options": [
+        "Cleaver",
+        "Kevlar Shears",
+        "Ring Slitter",
+        "Fiber Stripper"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Standard fiber strippers usually have three holes: one for jacket (2-3mm), one for buffer (900um), and one for coating (250um).",
+      "id": "New_042"
+    },
+    {
+      "text": "What is the typical maximum distance for Multimode OM3 fiber at 10Gbps?",
+      "options": [
+        "300 meters",
+        "550 meters",
+        "2 kilometers",
+        "10 kilometers"
+      ],
+      "correctIndex": 0,
+      "reasoning": "OM3 is rated for 10 Gigabit Ethernet up to 300 meters. OM4 extends this to 550 meters (sometimes 400m depending on transceivers).",
+      "id": "New_043"
+    },
+    {
+      "text": "Why is 'UPC' polish (Ultra Physical Contact) better than the older 'PC' polish?",
+      "options": [
+        "It is cheaper",
+        "It has lower Back Reflection (better Return Loss)",
+        "It is easier to clean",
+        "It is blue"
+      ],
+      "correctIndex": 1,
+      "reasoning": "UPC connectors are polished with a finer grit to create a better dome shape, resulting in lower reflectance (-55dB) compared to standard PC (-40dB).",
+      "id": "New_044"
+    },
+    {
+      "text": "You are troubleshooting a fiber link. You see light on one end but no link light on the switch. You swap the TX and RX pairs on one end. The link comes up. What was the issue?",
+      "options": [
+        "Bad cable",
+        "Dirty connector",
+        "Polarity mismatch (Tx connected to Tx)",
+        "Broken switch"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fiber links must cross over (Tx to Rx). If installed straight through (Tx to Tx), communication fails. Swapping the pair corrects the polarity.",
+      "id": "New_045"
+    },
+    {
+      "text": "Which environmental factor is most damaging to unjacketed fiber (bare glass)?",
+      "options": [
+        "Air",
+        "Light",
+        "Radio waves",
+        "Moisture/Water"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Water causes micro-cracks in the silica glass surface to expand over time (stress corrosion), eventually leading to fiber breakage.",
+      "id": "New_046"
+    }
+  ]
+}

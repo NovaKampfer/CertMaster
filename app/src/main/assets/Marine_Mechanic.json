@@ -1,0 +1,1136 @@
+{
+  "icon": "directions_boat",
+  "title": "Marine Mechanic",
+  "desc": "Outboard & Diesel",
+  "id": "marine",
+  "questions": [
+    {
+      "reasoning": "Ethanol (E10) is hygroscopic, meaning it absorbs moisture from the air. In a marine environment, this leads to 'phase separation,' where water sinks to the bottom of the tank. Stabilizers help prevent oxidation and separation during storage.",
+      "options": [
+        "It increases octane for racing",
+        "It prevents phase separation and oxidation in E10 fuel",
+        "It cleans the injectors immediately",
+        "It is only required for diesel engines"
+      ],
+      "text": "A customer is storing their boat for the winter with E10 gasoline in the tank. Why is adding a marine-grade fuel stabilizer critical in this scenario?",
+      "correctIndex": 1,
+      "id": "0tBKCX2AFgWHCQ9nQc2G"
+    },
+    {
+      "reasoning": "Unlike 4-stroke engines with a crankcase sump, 2-stroke outboards rely on oil mixed into the fuel (or injected into the intake stream) to lubricate the crankshaft, bearings, and pistons.",
+      "options": [
+        "In a crankcase sump",
+        "Mixed with the fuel or injected into the intake",
+        "It uses lifetime sealed bearings",
+        "It uses gear lube from the lower unit"
+      ],
+      "text": "You are explaining 2-stroke outboard lubrication to a new apprentice. How does the engine internal lubrication differ from a standard 4-stroke car engine?",
+      "correctIndex": 1,
+      "id": "1t5EhCy0mJd9E3UhK6zU"
+    },
+    {
+      "reasoning": "The poppet valve (or pressure relief valve) opens at higher RPMs to allow a high volume of cooling water to bypass the thermostat restriction, ensuring the block gets enough flow at wide-open throttle.",
+      "options": [
+        "It relieves excess water pressure at high RPM to increase cooling flow",
+        "It regulates fuel pressure at idle",
+        "It drains oil from the cylinders",
+        "It controls the air intake shutter"
+      ],
+      "text": "An outboard overheats only at high RPM, but cools fine at idle. The water pump and thermostat are new. Which component is likely failing to open?",
+      "correctIndex": 0,
+      "id": "3I17eGwQla57RhAqmYkF"
+    },
+    {
+      "reasoning": "Dual-purpose marine batteries combine the thick plates of a deep cycle (for house loads/electronics) with the sponge-like plates of a starting battery (for cranking amps).",
+      "options": [
+        "Standard Automotive",
+        "Dual Purpose (Starting/Deep Cycle)",
+        "Lithium Polymer (LiPo)",
+        "Nickel Cadmium"
+      ],
+      "text": "A customer needs a single battery for a small center console that runs a fishfinder, radio, and starts the 150HP engine. Which battery type is the best compromise?",
+      "correctIndex": 1,
+      "id": "6zeQYdmVXyzWMxVWGHAw"
+    },
+    {
+      "reasoning": "Sacrificial anodes (zincs) are made of a metal less noble than the boat's drive components. Galvanic corrosion attacks the anode first, saving the aluminum drive housing and prop.",
+      "options": [
+        "Barnacle growth",
+        "Galvanic Corrosion of drive components",
+        "Propeller ventilation",
+        "Fuel system leaks"
+      ],
+      "text": "You notice the zinc anodes on a sterndrive are 50% wasted away. This indicates they are doing their job preventing what specific type of damage?",
+      "correctIndex": 1,
+      "id": "91Iy4rQoX4ioo5ZKJ48Q"
+    },
+    {
+      "reasoning": "Power trim systems are hydraulic. They typically require a specific Marine Power Trim/Tilt fluid or Automatic Transmission Fluid (ATF), depending on the manufacturer.",
+      "options": [
+        "5W-30 Engine Oil",
+        "ATF or Hydraulic Power Trim Fluid",
+        "80W-90 Gear Lube",
+        "DOT 3 Brake Fluid"
+      ],
+      "text": "A customer's trim system is groaning and moving slowly. You find the reservoir low. What type of fluid is generally required for these hydraulic systems?",
+      "correctIndex": 1,
+      "id": "97ohNHyfRcjr4Bc6HrQm"
+    },
+    {
+      "reasoning": "The U-joint bellows seals the opening where the driveshaft passes through the transom. If it cracks, water enters the boat (bilge) and ruins the gimbal bearing and U-joints.",
+      "options": [
+        "Exhaust manifold gasket",
+        "U-Joint Bellows",
+        "Shift cable jacket",
+        "Propeller shaft seal"
+      ],
+      "text": "On an I/O (Sterndrive), which rubber component is the critical watertight seal allowing the driveshaft to pass through the transom?",
+      "correctIndex": 1,
+      "id": "9ujp84Cl55KNZACtgkLz"
+    },
+    {
+      "reasoning": "Flame arrestors are metal screens. They should be removed and cleaned with solvent and soapy water to remove oil and dust that restricts airflow.",
+      "options": [
+        "Clean with solvent and air dry",
+        "Coat heavily with oil",
+        "Paint it to prevent rust",
+        "Replace it with a paper air filter"
+      ],
+      "text": "During a tune-up on an inboard engine, you find the flame arrestor is clogged with oily dust. What is the correct service procedure?",
+      "correctIndex": 0,
+      "id": "B0ejoUDbkH7yjLpDrHcv"
+    },
+    {
+      "reasoning": "Worn U-joints bind when operating at an angle. The noise/vibration is most prominent when the drive is trimmed up or turned hard over, increasing the joint angle.",
+      "options": [
+        "Is loudest in neutral at idle",
+        "Gets worse when turning or trimming the drive up",
+        "Is constant regardless of steering angle",
+        "Only happens when the engine is off"
+      ],
+      "text": "A customer reports a knocking sound and vibration from their sterndrive. You suspect worn U-joints. Under what condition is this symptom typically most severe?",
+      "correctIndex": 1,
+      "id": "EECaB7qzyLgqMNByZNq8"
+    },
+    {
+      "reasoning": "Without oil, a 2-stroke engine will score the pistons and seize within minutes. An oil alarm requires immediate shutdown to save the powerhead.",
+      "options": [
+        "Idle back to the dock",
+        "Stop the engine immediately",
+        "Add water to the fuel tank",
+        "Ignore it if the temperature is fine"
+      ],
+      "text": "A 2-stroke outboard sounds a continuous 'No Oil' alarm. What is the immediate action the operator should take?",
+      "correctIndex": 1,
+      "id": "Ey9p3arMi28htubuK4y2"
+    },
+    {
+      "reasoning": "In saltwater, cast iron manifolds and risers corrode internally. The wall separating cooling water from the exhaust gas eventually rusts through, allowing water to enter the cylinders (hydrolock).",
+      "options": [
+        "They last the life of the boat",
+        "3-5 years due to internal corrosion",
+        "20 years if painted",
+        "1 year only"
+      ],
+      "text": "Why is it recommended to replace cast iron exhaust manifolds and risers every 3-5 years on saltwater boats?",
+      "correctIndex": 1,
+      "id": "FDVVcxFP7QfCbfTgcEcf"
+    },
+    {
+      "reasoning": "Gasoline fumes are heavier than air and settle in the bilge. The blower sucks these fumes out. It must be run for at least 4 minutes *before* starting the engine to prevent explosion.",
+      "options": [
+        "Run 4 minutes BEFORE starting the engine",
+        "Run only while the boat is moving",
+        "Run after shutting down the engine",
+        "Never run it at the dock"
+      ],
+      "text": "What is the US Coast Guard requirement regarding the use of the bilge blower on a gasoline-powered inboard boat?",
+      "correctIndex": 0,
+      "id": "HDssmiokbNXmHKGthEnG"
+    },
+    {
+      "reasoning": "The kill switch lanyard attaches to the driver. If they are thrown from the helm, it pulls the clip, shutting off the ignition to prevent the boat from circling back and striking them.",
+      "options": [
+        "To keep the keys from falling overboard",
+        "To kill the engine if the operator falls overboard",
+        "To anchor the boat",
+        "To signal for help"
+      ],
+      "text": "What is the primary safety function of the 'Dead Man's Lanyard' (Emergency Stop Switch) found on most helm stations?",
+      "correctIndex": 1,
+      "id": "HHW5GK7ySZTaHj9Kzkdq"
+    },
+    {
+      "reasoning": "Ventilation occurs when air is sucked down from the surface into the prop blades, causing them to lose bite (rev up). This often happens during hard turns or if the motor is mounted too high.",
+      "options": [
+        "Air being sucked into the prop blades, causing loss of thrust",
+        "Water boiling on the prop surface",
+        "Exhaust restriction",
+        "Cooling system failure"
+      ],
+      "text": "A boat loses thrust and the engine over-revs during a sharp turn. You determine the prop is drawing in surface air. What is this phenomenon called?",
+      "correctIndex": 0,
+      "id": "IC0pMiFkytZOBJ15w9Xe"
+    },
+    {
+      "reasoning": "This repeats the blower usage logic. It is critical for safety to evacuate explosive fumes before the starter motor (a potential ignition source) engages.",
+      "options": [
+        "30 seconds",
+        "At least 4 minutes before starting",
+        "Only after the engine starts",
+        "It is automatic and requires no user input"
+      ],
+      "text": "To prevent a bilge explosion, how long should the bilge blower be operated before attempting to start a gasoline inboard engine?",
+      "correctIndex": 1,
+      "id": "ILSPxzpwWboM4JUl9yM1"
+    },
+    {
+      "reasoning": "Fogging oil is a sticky anti-corrosive oil sprayed into the intake. It coats the bearings, cylinder walls, and rings to prevent rust during long-term storage.",
+      "options": [
+        "To clean the carburetor jets",
+        "To coat internal cylinder/bearing surfaces against rust",
+        "To lubricate the lower unit gears",
+        "To stabilize the fuel tank"
+      ],
+      "text": "During winterization, 'Fogging Oil' is sprayed into the intake until the engine smokes or dies. What is the purpose of this oil?",
+      "correctIndex": 1,
+      "id": "INfTz6aBAgyRpoiqRQFX"
+    },
+    {
+      "reasoning": "The trim limit switch prevents the drive from being trimmed up past a safe operating angle while under power. Exceeding this angle puts excessive stress on the U-joints and gimbal bearing.",
+      "options": [
+        "Prevents raising the drive too high while running",
+        "Stops the engine if it tilts too far",
+        "Limits the boat's top speed",
+        "Restricts fuel flow at high trim"
+      ],
+      "text": "The 'Trim Limit Switch' on a sterndrive performs which safety function?",
+      "correctIndex": 0,
+      "id": "JAhaqk5ukiBHcWEIdgG2"
+    },
+    {
+      "reasoning": "A spun hub means the rubber bushing connecting the prop to the shaft has sheared. Under load (acceleration), the shaft spins inside the prop, engine RPM soars, but the boat barely moves.",
+      "options": [
+        "Engine revs up under load but boat speed decreases",
+        "Engine stalls when put in gear",
+        "Severe vibration at all speeds",
+        "Grinding noise from the gearcase"
+      ],
+      "text": "A customer complains that the engine revs high when they try to get on plane, but the boat barely moves. The prop looks undamaged. What is the most likely cause?",
+      "correctIndex": 0,
+      "id": "KeSt9xsaNy2heXC3huMD"
+    },
+    {
+      "reasoning": "On Alpha-style drives, the shift interlock momentarily cuts the ignition (stumbles the engine) when coming out of gear. This releases the torque load on the clutch dogs, allowing them to disengage.",
+      "options": [
+        "Momentarily stalls the ignition to release torque on the gears",
+        "Locks the transmission in gear",
+        "Prevents starting in gear",
+        "Activates the bilge blower"
+      ],
+      "text": "What is the function of the Shift Interlock Switch on a Mercruiser Alpha drive during the shifting process?",
+      "correctIndex": 0,
+      "id": "LQJSSRVgGPPkfj6uGEDU"
+    },
+    {
+      "reasoning": "Deep cycle batteries have thick lead plates designed to withstand repeated deep discharging and recharging, making them ideal for trolling motors and house loads.",
+      "options": [
+        "Thick plates designed for long, slow discharge",
+        "Thin plates for maximum burst current",
+        "Gel electrolyte for weight reduction",
+        "Low internal resistance for starting"
+      ],
+      "text": "Which internal construction feature characterizes a 'Deep Cycle' battery compared to a Starting battery?",
+      "correctIndex": 0,
+      "id": "MzyjawrDE3kxKACstmB0"
+    },
+    {
+      "reasoning": "Cranking batteries need to deliver massive current for seconds. Many thin plates provide maximum surface area for the chemical reaction to occur quickly.",
+      "options": [
+        "High Cold Cranking Amps (CCA)",
+        "High Reserve Capacity (RC)",
+        "Deep discharge capability",
+        "Low voltage output"
+      ],
+      "text": "When selecting a battery specifically for starting a large diesel engine, which rating is most critical?",
+      "correctIndex": 0,
+      "id": "NfWhTqrrFZMAPjSO5auI"
+    },
+    {
+      "reasoning": "Fuel/Water separators rely on the fact that water is heavier than fuel. The water settles to the bottom of the filter canister (often visible in a bowl) where it can be drained.",
+      "options": [
+        "Oil from the fuel",
+        "Water from the fuel",
+        "Ethanol only",
+        "Air bubbles"
+      ],
+      "text": "A Racor filter or 'Water Separator' is installed in the fuel line. What is its primary job?",
+      "correctIndex": 1,
+      "id": "NjJCEOrkSxTwcll1mHsR"
+    },
+    {
+      "reasoning": "While trailering, road bumps shock the heavy outboard, flexing the transom. A transom saver triangulates the weight to the trailer frame, protecting the boat's transom.",
+      "options": [
+        "Supports the motor weight against the trailer, relieving transom stress",
+        "Locks the steering",
+        "Prevents the prop from spinning",
+        "Saves fuel while towing"
+      ],
+      "text": "Why should a 'Transom Saver' or motor support bar be used when trailering a boat with a large outboard?",
+      "correctIndex": 0,
+      "id": "P412zqFQ2aR5gqwsRvlD"
+    },
+    {
+      "reasoning": "The gimbal bearing supports the driveshaft as it passes through the transom assembly, allowing the shaft to spin while the drive articulates for steering and trim.",
+      "options": [
+        "The propeller shaft",
+        "The main driveshaft passing through the transom",
+        "The steering arm",
+        "The exhaust bellows"
+      ],
+      "text": "On a sterndrive, what component supports the driveshaft and allows it to articulate with the drive unit's steering and trim movements?",
+      "correctIndex": 1,
+      "id": "SjaeeD5KMg7tYgE0Ew6d"
+    },
+    {
+      "reasoning": "The anti-ventilation (cavitation) plate should typically be mounted even with or slightly above the keel. If too low, it causes drag. If too high, the prop ventilates.",
+      "options": [
+        "Even with or slightly above the keel/bottom of hull",
+        "5 inches below the keel",
+        "5 inches above the keel",
+        "Level with the gunwale"
+      ],
+      "text": "When mounting an outboard motor, what is the general rule for the height of the anti-ventilation plate relative to the boat's keel?",
+      "correctIndex": 0,
+      "id": "Tr9SrDAMt78bHS7ixv8U"
+    },
+    {
+      "reasoning": "If the thermostat is stuck open, the engine runs cold. Piston rings don't seal well in a cold engine, and the rich fuel mixture washes past the rings, diluting the crankcase oil with gas ('making oil').",
+      "options": [
+        "The engine will overheat immediately",
+        "The engine runs cold and fuel dilutes the oil ('Making Oil')",
+        "The engine performs better",
+        "The oil pressure will increase"
+      ],
+      "text": "You find the oil level in a 4-stroke outboard is higher than when it was filled and smells like gas. A stuck-open thermostat is often the culprit. Why?",
+      "correctIndex": 1,
+      "id": "UTqQaZ52SsM6vAsuANj4"
+    },
+    {
+      "reasoning": "The flame arrestor is mounted on the air intake (carburetor/throttle body). It suppresses any backfire flames coming out of the intake to prevent igniting fumes in the engine compartment.",
+      "options": [
+        "The exhaust outlet",
+        "The air intake (Carburetor/Throttle Body)",
+        "The fuel tank vent",
+        "The battery box"
+      ],
+      "text": "Where is the USCG-approved Flame Arrestor located on a marine engine?",
+      "correctIndex": 1,
+      "id": "UiaKidsJooH5kwu0wtv9"
+    },
+    {
+      "reasoning": "Battery switches isolate banks. '1' draws from Bank 1. '2' draws from Bank 2. 'Both' combines them (for emergency starting). 'Off' disconnects everything.",
+      "options": [
+        "Engine RPM speeds",
+        "Battery Bank selection (1, 2, or Combined)",
+        "Radio channels",
+        "Fuel tank selection"
+      ],
+      "text": "The main battery switch typically has positions labeled '1', '2', 'Both', and 'Off'. What do these positions select?",
+      "correctIndex": 1,
+      "id": "V7QTCjWNu5nt9hlTw43H"
+    },
+    {
+      "reasoning": "The flexible rubber impeller spins in an eccentric housing, creating suction to draw raw water from the lake/ocean to cool the engine.",
+      "options": [
+        "High voltage for spark",
+        "Raw water flow for cooling",
+        "Fuel pressure for injection",
+        "Hydraulic pressure for trim"
+      ],
+      "text": "The raw water pump contains a flexible rubber component that pumps water. What is this component called?",
+      "correctIndex": 1,
+      "id": "W983Rg3IQjJYhlEhD37V"
+    },
+    {
+      "reasoning": "Galvanic Isolators block low-voltage DC currents (which cause corrosion) from flowing through the shore power ground wire, while still allowing AC safety ground to function.",
+      "options": [
+        "Blocks low-voltage DC current from shore power ground",
+        "Disconnects the AC power completely",
+        "Filters drinking water",
+        "Prevents lightning strikes"
+      ],
+      "text": "A boat plugged into shore power is eating zincs rapidly. What device should be installed on the green safety ground wire to prevent this?",
+      "correctIndex": 0,
+      "id": "XPGNZAnyLy8xRfPkiFSh"
+    },
+    {
+      "reasoning": "The tell-tale is a visual indicator that the water pump is working. A strong stream means water is circulating. No stream usually means a bad pump or blockage.",
+      "options": [
+        "Exhaust relief",
+        "Visual indicator of water pump operation",
+        "Oil pressure release",
+        "Fuel vent"
+      ],
+      "text": "What is the primary purpose of the 'Tell-Tale' or 'Pee Hole' stream on an outboard motor?",
+      "correctIndex": 1,
+      "id": "XsGq1UkxvEvaobXXI1AS"
+    },
+    {
+      "reasoning": "A keel guard is a durable strip adhered to the keel. It prevents gelcoat damage when beaching the boat on sand or rocks.",
+      "options": [
+        "Protects the hull when beaching the boat",
+        " Improves top speed",
+        "Acts as a trim tab",
+        "Prevents barnacle growth"
+      ],
+      "text": "A customer wants to beach their fiberglass boat on sandy shores often. What accessory would you recommend installing on the hull bottom?",
+      "correctIndex": 0,
+      "id": "Y87opOrL6VCuMNUv8nk3"
+    },
+    {
+      "reasoning": "Automatic bilge pumps use a float switch (mechanical) or a sensor (electronic) to detect water level and turn on the pump without human intervention.",
+      "options": [
+        "Float switch",
+        "Ignition switch",
+        "Throttle position sensor",
+        "Kill switch"
+      ],
+      "text": "An automatic bilge pump relies on what component to detect the presence of water?",
+      "correctIndex": 0,
+      "id": "abTl5nZF6EIk1t7sK1uJ"
+    },
+    {
+      "reasoning": "Trim tabs are independent plates on the transom. Lowering one side creates lift on that side, allowing the operator to level the boat (correct a list) due to uneven weight distribution.",
+      "options": [
+        "Engine RPM",
+        "Listing (Leaning) to port or starboard",
+        "Battery voltage",
+        "Propeller ventilation"
+      ],
+      "text": "A boat lists to the port side while running on plane. Using the Trim Tabs can correct this. What do trim tabs primarily adjust?",
+      "correctIndex": 1,
+      "id": "bewQ2n9BLUHWkrJFKnjt"
+    },
+    {
+      "reasoning": "Winterizing involves draining all water from the block/manifolds (to prevent freeze cracking) and treating the fuel system (to prevent gum/varnish).",
+      "options": [
+        "Waxing the hull",
+        "Draining water to prevent freezing and stabilizing fuel",
+        "Replacing the upholstery",
+        "Painting the bottom"
+      ],
+      "text": "In freezing climates, what is the most critical mechanical objective of the 'Winterizing' process?",
+      "correctIndex": 1,
+      "id": "csPgCiIECL0CNFZxcMiI"
+    },
+    {
+      "reasoning": "Exhaust flappers (shutters) prevent water from surging up the exhaust pipe and entering the engine (reversion) when the boat slows down quickly or is hit by a following sea.",
+      "options": [
+        "Prevents water from backwashing into the engine",
+        "Reduces exhaust noise",
+        "Increases horsepower",
+        "Filters exhaust fumes"
+      ],
+      "text": "What is the purpose of the 'Flapper Valve' or 'Shutter' located in the exhaust Y-pipe?",
+      "correctIndex": 0,
+      "id": "fW3oKMJCy9pXyYXYNw2C"
+    },
+    {
+      "reasoning": "The bonding system connects all underwater metals (thrus-hulls, struts, rudders, engine) to the boat's ground. This ensures they are at the same electrical potential, allowing the zinc anode to protect them all.",
+      "options": [
+        "Connects all underwater metals to a common ground/anode",
+        "Provides power to the lights",
+        "Acts as a lightning rod",
+        "Strengthens the hull"
+      ],
+      "text": "On a large inboard boat, a green wire connects the sea strainers, rudders, and shaft logs. What is this system called?",
+      "correctIndex": 0,
+      "id": "ft0QIubrlx43wwTHy2OC"
+    },
+    {
+      "reasoning": "When water mixes with gear oil, it emulsifies into a milky white or creamy color. This indicates a failed seal (prop shaft, driveshaft, or shift shaft seal).",
+      "options": [
+        "It is fresh and clean",
+        "Water intrusion (emulsification)",
+        "It has overheated",
+        "It is the wrong type of oil"
+      ],
+      "text": "When draining the lower unit gear lube, the fluid comes out looking like a milky milkshake. What does this indicate?",
+      "correctIndex": 1,
+      "id": "h4AwSHoWFtQGxTx3vZ5w"
+    },
+    {
+      "reasoning": "Filling from the bottom forces air out the top vent hole. If you fill from the top, air pockets get trapped, leading to low oil level and gear failure.",
+      "options": [
+        "Pour it in the top hole until full",
+        "Pump it in the bottom drain hole until it exits the top vent hole",
+        "Pour it down the dipstick tube",
+        "Fill the reservoir tank only"
+      ],
+      "text": "What is the correct procedure for refilling a lower unit with gear lube?",
+      "correctIndex": 1,
+      "id": "hCjxFUojQvjMfGNGmW75"
+    },
+    {
+      "reasoning": "4-stroke outboards function like car engines. They have an oil sump (crankcase) and an oil pump. They do not burn oil mixed in fuel.",
+      "options": [
+        "Mixed with the gasoline",
+        "Circulated from a crankcase sump (requires oil & filter changes)",
+        "Lifetime sealed",
+        "Splash lubrication only"
+      ],
+      "text": "How is the powerhead lubricated on a modern 4-stroke outboard?",
+      "correctIndex": 1,
+      "id": "iPBkEtfnbR5PwiwnpcPO"
+    },
+    {
+      "reasoning": "Hydro-lock occurs when water enters the cylinder. Since water cannot be compressed, the piston stops abruptly on the compression stroke, often bending the connecting rod.",
+      "options": [
+        "Water entering the cylinder, preventing piston movement",
+        "The steering wheel locking up",
+        "The propeller hitting a log",
+        "The ignition key getting stuck"
+      ],
+      "text": "A customer tries to start their engine, but it makes a sudden 'clunk' and stops turning. You suspect 'Hydro-lock'. What is this?",
+      "correctIndex": 0,
+      "id": "mlGpNJ9qPmdwKmmLZfUM"
+    },
+    {
+      "reasoning": "Zinc or Aluminum anodes are suitable for saltwater. Magnesium is too active for saltwater and will disappear in weeks (over-protection).",
+      "options": [
+        "Magnesium",
+        "Zinc or Aluminum",
+        "Mild Steel",
+        "Plastic"
+      ],
+      "text": "Which anode material is recommended for use in Saltwater environments?",
+      "correctIndex": 1,
+      "id": "n6UAgo3UzE60n4ZeUs16"
+    },
+    {
+      "reasoning": "Pitch is the theoretical distance a prop would move forward in one revolution if moving through a solid (no slip). Higher pitch = more speed/lower RPM. Lower pitch = more power/higher RPM.",
+      "options": [
+        "The number of blades",
+        "The theoretical distance traveled in one revolution",
+        "The diameter of the hub",
+        "The material of the prop"
+      ],
+      "text": "A propeller is stamped '14 x 19'. The '19' represents the Pitch. What is Pitch?",
+      "correctIndex": 1,
+      "id": "oeZ6VrSYAxxSRdppyWw3"
+    },
+    {
+      "reasoning": "See reasoning for previous question (duplicate concept, reinforced here).",
+      "options": [
+        "The weight of the prop",
+        "The theoretical forward distance traveled in one revolution",
+        "The diameter",
+        "The rake angle"
+      ],
+      "text": "You are explaining propeller basics. What does 'Pitch' define?",
+      "correctIndex": 1,
+      "id": "pycdJaOXVqXYSGxRrO1c"
+    },
+    {
+      "reasoning": "Cavitation creates low-pressure vapor bubbles on the prop face. When these bubbles collapse, they create intense shockwaves that pit the metal surface and reduce thrust.",
+      "options": [
+        "Increased top speed",
+        "Pitting damage on the prop surface and loss of efficiency",
+        "Smoother ride",
+        "Better fuel economy"
+      ],
+      "text": "True 'Cavitation' (boiling of water due to low pressure) on a propeller blade surface typically results in:",
+      "correctIndex": 1,
+      "id": "sLRxbbsq0F4jrEQSkEKT"
+    },
+    {
+      "reasoning": "The skeg is the fin extending down from the gearcase. It protects the prop from hitting the bottom first and acts as a rudder for steering stability.",
+      "options": [
+        "The fin extending from the bottom of the gearcase",
+        "The steering wheel",
+        "The top cowl",
+        "The fuel cap"
+      ],
+      "text": "What is the name of the fin located at the very bottom of the outboard lower unit that protects the propeller?",
+      "correctIndex": 0,
+      "id": "tf4JvgdZKkS9sunRXK9I"
+    },
+    {
+      "reasoning": "Slip is the difference between theoretical travel (Pitch) and actual travel. Water is fluid, so some slip (10-20%) is necessary for thrust.",
+      "options": [
+        "The prop falling off",
+        "The difference between theoretical pitch and actual distance traveled",
+        "The boat sliding sideways",
+        "A transmission clutch failure"
+      ],
+      "text": "A 20-pitch prop theoretically moves 20 inches, but actually moves 16 inches. What is this loss called?",
+      "correctIndex": 1,
+      "id": "vh0VqF6gLR4EfDT9vdCF"
+    },
+    {
+      "reasoning": "Freshwater is less conductive. Zinc creates a coating in freshwater that stops it from working. Magnesium is more active and provides the necessary voltage difference in freshwater.",
+      "options": [
+        "Zinc",
+        "Magnesium",
+        "Brass",
+        "Carbon Fiber"
+      ],
+      "text": "Which anode material is specifically recommended for use in Freshwater only?",
+      "correctIndex": 1,
+      "id": "xob9Z8fqut87zwcAWnxs"
+    },
+    {
+      "reasoning": "Impellers take a 'set' (blades stay bent) if left too long, and dry rot causes vanes to crack. Replacement every 1-2 years prevents catastrophic overheating.",
+      "options": [
+        "Every 10 years",
+        "Every 1-2 years or annually",
+        "Only when it fails",
+        "Every month"
+      ],
+      "text": "What is the recommended service interval for replacing the rubber raw water pump impeller?",
+      "correctIndex": 1,
+      "id": "zZr8xJXehU27FYFdDTUn"
+    },
+    {
+      "reasoning": "Mechanical steering cables have a grease ram inside the tilt tube. Old grease hardens over time, freezing the cable. Often, the only fix is replacing the cable.",
+      "options": [
+        "Pour water on it",
+        "Replace the steering cable",
+        "Replace the steering wheel",
+        "Adjust the trim tab"
+      ],
+      "text": "The steering wheel is frozen and won't turn. The engine pivots freely when disconnected from the cable. What is the most common fix for a seized mechanical steering cable?",
+      "correctIndex": 1,
+      "id": "ztdXv0QBgAxeJCPXyvYZ"
+    },
+    {
+      "id": "q_057",
+      "text": "A diesel engine starts but runs rough and emits white smoke that smells like raw fuel. This typically indicates:",
+      "options": [
+        "An unburned fuel condition (Injector nozzle stuck open or low compression)",
+        "Burning oil",
+        "Coolant leak",
+        "Restricted air filter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "White smoke with a raw fuel smell means fuel is being injected but not burning. This can be a bad injector (dribbling) or low cylinder compression heat."
+    },
+    {
+      "id": "q_058",
+      "text": "When testing a boat's CAN bus network (NMEA 2000 or J1939), you measure the resistance between CAN High and CAN Low with power off. A healthy network should read:",
+      "options": [
+        "0 Ohms",
+        "60 Ohms",
+        "120 Ohms",
+        "Infinite Ohms"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A CAN bus requires two 120 Ohm terminating resistors at the ends. Parallel resistance calculation: 120 / 2 = 60 Ohms total."
+    },
+    {
+      "id": "q_059",
+      "text": "You are installing a thru-hull transducer. Which sealant is typically NOT recommended for use below the waterline on plastic housings?",
+      "options": [
+        "3M 5200",
+        "3M 4200",
+        "Silicone",
+        "Sikaflex 291"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Silicone generally has poor long-term adhesion for underwater structural fittings compared to polyurethane sealants like 5200/4200/Sikaflex."
+    },
+    {
+      "id": "q_060",
+      "text": "A customer's trim gauge reads 'Up' all the time. You short the sender wire to ground and the gauge pegs 'Down'. What does this confirm?",
+      "options": [
+        "The gauge is broken",
+        "The gauge and wiring are good; the sender or its ground is the issue",
+        "The battery is dead",
+        "The trim pump is broken"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gauges work on resistance to ground. Shorting the sender wire to ground simulates 0 resistance (Full Down). If the gauge responds, the gauge/wiring is functional."
+    },
+    {
+      "id": "q_061",
+      "text": "In a diesel fuel system, what is the 'return line' for?",
+      "options": [
+        "To vent air",
+        "To return excess fuel (used for cooling and lubrication) back to the tank",
+        "To return exhaust gas",
+        "To supply the heater"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Diesel injectors use excess fuel to cool and lubricate the injector components. This excess fuel must be returned to the tank."
+    },
+    {
+      "id": "q_062",
+      "text": "What is the primary cause of 'Black Smoke' from a diesel engine?",
+      "options": [
+        "Incomplete combustion due to insufficient air (overloading) or excess fuel",
+        "Burning oil",
+        "Water in fuel",
+        "Timing too advanced"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Black smoke is carbon (soot). It means there is too much fuel for the available air. Common causes: overloaded engine (wrong prop), dirty air filter, or bad turbo."
+    },
+    {
+      "id": "q_063",
+      "text": "On a modern EFI outboard, the 'VST' stands for:",
+      "options": [
+        "Variable Speed Transmission",
+        "Vapor Separator Tank",
+        "Vacuum System Test",
+        "Valve Seat Tool"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The VST is a small tank on the engine housing the high-pressure fuel pump. It separates vapor bubbles from the fuel to prevent vapor lock in the injectors."
+    },
+    {
+      "id": "q_064",
+      "text": "You are checking propeller shaft runout. What is the maximum acceptable runout for most standard shafts?",
+      "options": [
+        "0.000 inches",
+        "0.005 to 0.010 inches",
+        "0.100 inches",
+        "0.500 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Acceptable runout is typically very small. Anything over 0.010\" will likely cause vibration and seal damage."
+    },
+    {
+      "id": "q_065",
+      "text": "A 'Heat Exchanger' in a closed-cooling system transfers heat from:",
+      "options": [
+        "The engine coolant to the exhaust gas",
+        "The engine coolant (antifreeze) to the raw water",
+        "The oil to the air",
+        "The fuel to the water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The heat exchanger acts like a radiator. Hot antifreeze passes through tubes surrounded by cool raw water, transferring heat without mixing the fluids."
+    },
+    {
+      "id": "q_066",
+      "text": "Which tool is best for checking the specific gravity of battery electrolyte?",
+      "options": [
+        "Multimeter",
+        "Hydrometer",
+        "Thermometer",
+        "Manometer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A hydrometer measures the density of the fluid. A fully charged lead-acid battery cell should read 1.265-1.275."
+    },
+    {
+      "id": "q_067",
+      "text": "What is 'Walk' in relation to a propeller?",
+      "options": [
+        "The tendency of the stern to move sideways (paddlewheel effect) in reverse",
+        "The prop slipping",
+        "The boat moving forward at idle",
+        "Vibration"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Prop walk is the side-force generated by the prop. In reverse, a right-hand prop pulls the stern to port (walks left)."
+    },
+    {
+      "id": "q_068",
+      "text": "When aligning an inboard engine to the propshaft, the coupling faces should be parallel within:",
+      "options": [
+        "0.003 inches",
+        "0.050 inches",
+        "0.100 inches",
+        "1/4 inch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Alignment must be precise (usually 0.003\" or less) to prevent vibration and transmission/shaft damage. A feeler gauge is used to check the gap."
+    },
+    {
+      "id": "q_069",
+      "text": "Why must marine alternators and starters be 'Ignition Protected' (SAE J1171)?",
+      "options": [
+        "To be waterproof",
+        "To prevent sparks from igniting fuel vapors in the bilge",
+        "To produce more power",
+        "To resist salt corrosion"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard automotive electrical parts spark internally. Marine parts are sealed/screened to contain sparks, preventing bilge explosions."
+    },
+    {
+      "id": "q_070",
+      "text": "A boat has a 'Stuffing Box' on the driveshaft. What is its function?",
+      "options": [
+        "To store tools",
+        "To seal the shaft log while allowing the shaft to turn",
+        "To filter water",
+        "To hold grease"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The stuffing box uses wax rope packing compressed around the shaft to prevent water entry while allowing the shaft to spin."
+    },
+    {
+      "id": "q_071",
+      "text": "How many drips per minute should a traditional flax-packing stuffing box drip while the shaft is turning?",
+      "options": [
+        "Zero drips",
+        "1-3 drips per minute",
+        "A steady stream",
+        "100 drips"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A slight drip is necessary to lubricate and cool the shaft/packing. Zero drips usually means it's too tight and will burn the shaft."
+    },
+    {
+      "id": "q_072",
+      "text": "What is the symptom of a 'stuck open' injector in a diesel engine?",
+      "options": [
+        "Engine runs away (RPM increases uncontrollably)",
+        "Engine stops",
+        "Black smoke",
+        "Loud knocking and potential piston damage"
+      ],
+      "correctIndex": 3,
+      "reasoning": "An injector pouring fuel causes a massive pressure spike during combustion (diesel knock) and can melt the piston."
+    },
+    {
+      "id": "q_073",
+      "text": "When testing a thermostat in a pot of heating water, it should:",
+      "options": [
+        "Open fully just before the rated temperature",
+        "Start opening at the rated temperature and be fully open shortly after",
+        "Stay closed until boiling",
+        "Dissolve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A 160F thermostat should start to crack open at 160F and be fully open by ~180F."
+    },
+    {
+      "id": "q_074",
+      "text": "On a Bravo 3 drive (Dual Prop), why are there two propellers?",
+      "options": [
+        "One is a spare",
+        "They are counter-rotating to improve efficiency and eliminate steering torque",
+        "For shallow water",
+        "To chop weeds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Counter-rotating props balance the torque, eliminate list/steering pull, and provide massive surface area for better hole shot and handling."
+    },
+    {
+      "id": "q_075",
+      "text": "What does 'WOT' stand for in marine diagnostics?",
+      "options": [
+        "Wide Open Throttle",
+        "Water Over Transom",
+        "Waste Of Time",
+        "Wiring On Top"
+      ],
+      "correctIndex": 0,
+      "reasoning": "WOT RPM range is the manufacturer's specified operating range (e.g., 5000-6000 RPM). Prop selection is based on hitting this number."
+    },
+    {
+      "id": "q_076",
+      "text": "A 'Dripless Shaft Seal' (PSS) uses what mechanism to seal?",
+      "options": [
+        "Wax packing",
+        "A carbon face rotating against a stainless steel rotor",
+        "O-rings",
+        "Silicone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dripless seals use a precision-lapped carbon face held against a stainless rotor by a rubber bellows. They rely on water pressure for lubrication."
+    },
+    {
+      "id": "q_077",
+      "text": "What is the purpose of the 'neutral safety switch'?",
+      "options": [
+        "Prevents the engine from cranking while in gear",
+        "Stops the engine if neutral is selected",
+        "Locks the prop",
+        "Turns on the lights"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Starting an engine in gear creates a dangerous situation where the boat immediately surges forward. The switch opens the start circuit unless in neutral."
+    },
+    {
+      "id": "q_078",
+      "text": "You are servicing an IPS (Pod Drive) system. Unlike shaft drives, the props on IPS drives typically face:",
+      "options": [
+        "Forward (Pulling)",
+        "Backward (Pushing)",
+        "Sideways",
+        "Up"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Volvo IPS drives use forward-facing, counter-rotating props that pull the boat through undisturbed water for higher efficiency."
+    },
+    {
+      "id": "q_079",
+      "text": "What happens if you use automotive freeze plugs in a marine engine?",
+      "options": [
+        "Nothing",
+        "They rust through quickly (steel vs brass)",
+        "They fit better",
+        "They are lighter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Automotive plugs are steel. Marine plugs (for raw water cooling) must be Brass to resist corrosion. Steel plugs will rot out."
+    },
+    {
+      "id": "q_080",
+      "text": "In a hydraulic steering system, if the wheel turns endlessly without moving the engine, the likely cause is:",
+      "options": [
+        "Low fluid / Air in the system",
+        "Engine seized",
+        "Propeller loose",
+        "Battery dead"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hydraulic helms are pumps. If there is air in the lines or no fluid, the pump spins but builds no pressure to move the ram."
+    },
+    {
+      "id": "q_081",
+      "text": "A 'Sea Strainer' is typically located:",
+      "options": [
+        "In the fuel line",
+        "Between the thru-hull intake and the raw water pump",
+        "In the exhaust",
+        "In the bilge pump line"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The sea strainer filters debris (grass/seaweed) from the raw water before it enters the pump to prevent impeller damage."
+    },
+    {
+      "id": "q_082",
+      "text": "What is the purpose of a 'Siphon Break' (Anti-siphon valve) in a marine exhaust or head system?",
+      "options": [
+        "To stop water flow",
+        "To allow air into the line to prevent water from siphoning back into the boat",
+        "To filter smells",
+        "To build pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If a discharge line is below the waterline, water can siphon back in and sink the boat. A siphon break (vent loop) introduces air to break the suction."
+    },
+    {
+      "id": "q_083",
+      "text": "Diesel engines do not have spark plugs. They ignite fuel via:",
+      "options": [
+        "Glow plugs always",
+        "Compression Ignition (Heat of compression)",
+        "Spark",
+        "Magic"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Diesels compress air until it is hot enough (1000F+) to auto-ignite the diesel fuel when it is injected."
+    },
+    {
+      "id": "q_084",
+      "text": "A 'Turbocharger' increases engine power by:",
+      "options": [
+        "Using exhaust gas to spin a compressor, forcing more air into the cylinders",
+        "Adding more fuel only",
+        "Cooling the engine",
+        "Spinning the prop faster"
+      ],
+      "correctIndex": 0,
+      "reasoning": "More air allows more fuel to be burned. Turbos recover waste energy from exhaust to compress intake air."
+    },
+    {
+      "id": "q_085",
+      "text": "Why is an 'Aftercooler' (Intercooler) used on turbocharged diesels?",
+      "options": [
+        "To cool the exhaust",
+        "To cool the compressed intake air, making it denser",
+        "To cool the oil",
+        "To cool the captain"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Compressing air heats it up. Hot air is less dense. Cooling the air increases oxygen density, improving combustion efficiency."
+    },
+    {
+      "id": "q_086",
+      "text": "What is a 'Cutless Bearing'?",
+      "options": [
+        "A bearing in the transmission",
+        "The water-lubricated rubber bearing in the strut that supports the propshaft",
+        "A wheel bearing",
+        "An engine bearing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The cutless bearing is a brass tube lined with fluted rubber. Water flows through the flutes to lubricate the shaft."
+    },
+    {
+      "id": "q_087",
+      "text": "When inspecting a serpentine belt, you look for:",
+      "options": [
+        "Color",
+        "Cracking, fraying, or glazing",
+        "Brand name",
+        "Length"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cracks on the ribs or glazed (shiny) surfaces indicate wear or slipping. Failure causes loss of water pump and alternator function."
+    },
+    {
+      "id": "q_088",
+      "text": "What is the function of the 'IAC' (Idle Air Control) valve on an EFI engine?",
+      "options": [
+        "It controls top speed",
+        "It regulates airflow at idle to maintain stable RPM",
+        "It injects fuel",
+        "It controls timing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The IAC bypasses the throttle plate to provide the exact amount of air needed for a smooth idle."
+    },
+    {
+      "id": "q_089",
+      "text": "If a boat has a 'list' (leans to one side) at rest, the likely cause is:",
+      "options": [
+        "Prop torque",
+        "Uneven weight distribution (gear/fuel/water)",
+        "Trim tabs",
+        "Wind"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Static list is weight-related. Dynamic list (underway) can be prop torque or wind."
+    },
+    {
+      "id": "q_090",
+      "text": "A 'Glow Plug' in a diesel engine is used to:",
+      "options": [
+        "Ignite the fuel constantly",
+        "Pre-heat the combustion chamber to aid cold starting",
+        "Monitor temperature",
+        "Clean exhaust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cold diesels may not generate enough compression heat to start. Glow plugs provide a hot spot to initiate ignition."
+    },
+    {
+      "id": "q_091",
+      "text": "The 'MAP' sensor measures:",
+      "options": [
+        "Manifold Absolute Pressure (Engine load)",
+        "Mass Air Pressure",
+        "Maximum Air Point",
+        "Motor Air Position"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MAP sensors measure intake vacuum/pressure to calculate engine load and adjust fuel/timing."
+    },
+    {
+      "id": "q_092",
+      "text": "Why should you never mix AGM and Lead-Acid batteries in the same bank?",
+      "options": [
+        "They look different",
+        "They require different charging voltages and profiles",
+        "It voids the warranty",
+        "One is heavier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "AGM batteries typically need lower charging voltages (max 14.4V) compared to flooded lead-acid. Mixing them leads to undercharging or overcharging one type."
+    },
+    {
+      "id": "q_093",
+      "text": "A 'Fuse' is designed to:",
+      "options": [
+        "Increase voltage",
+        "Sacrifice itself to break the circuit during an overload",
+        "Filter noise",
+        "Connect wires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fuses are safety devices. They melt (blow) if current exceeds the rating, preventing wire fires."
+    },
+    {
+      "id": "q_094",
+      "text": "What is 'Cavitation Burn'?",
+      "options": [
+        "Sunburn",
+        "Physical erosion of metal caused by imploding cavitation bubbles",
+        "Rust",
+        "Heat damage"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The shockwave from collapsing bubbles is strong enough to chip away metal from props and lower units."
+    },
+    {
+      "id": "q_095",
+      "text": "When torquing cylinder head bolts, you should:",
+      "options": [
+        "Tighten randomly",
+        "Follow the manufacturer's sequence and torque stages",
+        "Tighten until they stop turning",
+        "Use an impact gun"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Head bolts must be tightened in a spiral or cross pattern to flatten the head evenly and prevent warping/gasket failure."
+    },
+    {
+      "id": "q_096",
+      "text": "A 'Compression Test' tells you:",
+      "options": [
+        "Fuel pressure",
+        "The mechanical sealing ability of the cylinder (rings/valves)",
+        "Oil pressure",
+        "Spark strength"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Low compression indicates worn rings, bad valves, or a blown head gasket."
+    },
+    {
+      "id": "q_097",
+      "text": "What is the primary danger of a 'fuel leak' in the bilge?",
+      "options": [
+        "Stain the fiberglass",
+        "Explosion / Fire",
+        "Bad smell",
+        "Loss of fuel economy"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gasoline vapors are explosive. A leak in the confined bilge is a lethal hazard."
+    },
+    {
+      "id": "q_098",
+      "text": "You are replacing a starter motor. You must disconnect the battery first to prevent:",
+      "options": [
+        "Losing radio presets",
+        "Arcing the main positive cable to ground (short circuit)",
+        "Electric shock",
+        "Draining the battery"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The starter cable is unfused and connected directly to the battery. Touching it to the block with a wrench creates a massive short circuit."
+    },
+    {
+      "id": "q_099",
+      "text": "What is 'Blow-by'?",
+      "options": [
+        "Wind",
+        "Combustion gases leaking past the piston rings into the crankcase",
+        "Exhaust leak",
+        "Turbo noise"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blow-by indicates worn rings/cylinders. It pressurizes the crankcase and contaminates the oil."
+    },
+    {
+      "id": "q_100",
+      "text": "On an outboard, the 'Trim Tab' (sacrificial anode fin) is adjustable to compensate for:",
+      "options": [
+        "Propeller torque (Steering pull)",
+        "List",
+        "Speed",
+        "Draft"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the boat pulls to the right, adjusting the tab to the right helps counteract the prop torque."
+    }
+  ]
+}

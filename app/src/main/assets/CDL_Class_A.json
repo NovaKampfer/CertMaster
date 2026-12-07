@@ -1,0 +1,1185 @@
+{
+  "icon": "cdl",
+  "title": "CDL Class A",
+  "desc": "Air Brakes & Combo",
+  "id": "cdl",
+  "questions": [
+    {
+      "text": "While driving a combination vehicle, your supply pressure gauge drops rapidly, but the application gauge reads zero. What is the most likely cause?",
+      "options": [
+        "A massive air leak in the supply tank or lines",
+        "The brake pedal is stuck down",
+        "The parking brake is engaged",
+        "The oil pressure is low"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The supply pressure gauge measures air available in the tanks. A rapid drop without brake application indicates a massive leak in the supply side (compressor, tanks, or lines). If the pedal were stuck, the application gauge would show pressure."
+    },
+    {
+      "text": "You are verifying the axle weights on a vehicle with a single rear axle. According to federal limits, what is the maximum weight typically allowed on this single axle?",
+      "options": [
+        "12,000 lbs",
+        "20,000 lbs",
+        "34,000 lbs",
+        "10,000 lbs"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Federal regulations typically limit a single axle to 20,000 lbs. 34,000 lbs is for tandem axles, and 12,000 lbs is a common limit for steer axles."
+    },
+    {
+      "text": "During a pre-trip inspection of your steer tires, you measure the tread depth. What is the minimum legal tread depth required on every major groove?",
+      "options": [
+        "2/32 inch",
+        "4/32 inch",
+        "1/2 inch",
+        "1/4 inch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Steer tires require a minimum of 4/32 inch tread depth to ensure adequate steering control and water evacuation. All other tires (drive/trailer) require 2/32 inch."
+    },
+    {
+      "text": "You are performing an air brake system check. At what pressure level must the low air pressure warning signal (light/buzzer) activate?",
+      "options": [
+        "80 psi or less",
+        "60 psi or less",
+        "40 psi or less",
+        "20 psi or less"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Federal law requires the low air warning signal to activate before pressure drops below 60 psi. This gives the driver time to stop safely before the spring brakes automatically apply (typically at 20-45 psi)."
+    },
+    {
+      "text": "Your air compressor is building pressure normally. At approximately what pressure should the air compressor governor cut-out (stop pumping)?",
+      "options": [
+        "100 psi",
+        "125 psi",
+        "150 psi",
+        "85 psi"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The governor is set to cut out (stop the compressor) at approximately 125 psi to prevent over-pressurization. It cuts back in at around 100 psi to maintain working pressure."
+    },
+    {
+      "text": "You are driving a truck equipped with a dual air brake system. What does this system configuration imply?",
+      "options": [
+        "It uses two compressors",
+        "It has two separate air systems (Primary/Secondary) operating different brakes",
+        "It has two brake pedals",
+        "It uses two air horns"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A dual air system consists of two separate air circuits (Primary and Secondary). One typically operates the rear axle brakes, and the other operates the front axle brakes. This provides redundancy; if one fails, the other can still stop the vehicle."
+    },
+    {
+      "text": "A DOT officer mentions the 'Bridge Formula' while weighing your truck. What is the primary purpose of this formula?",
+      "options": [
+        "To limit vehicle speed on bridges",
+        "To limit weight based on the number of axles and the distance between them",
+        "To limit vehicle height for clearance",
+        "To limit vehicle width for lanes"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Bridge Gross Weight Formula limits the weight placed on any group of axles based on the distance between them. This prevents concentrated weight from damaging bridges and roads."
+    },
+    {
+      "text": "You are driving a heavy truck at 55 mph and need to stop. Due to the nature of air brakes, there is a delay called 'brake lag'. Approximately how much distance does this lag add to your stop?",
+      "options": [
+        "32 feet",
+        "10 feet",
+        "60 feet",
+        "100 feet"
+      ],
+      "correctIndex": 0,
+      "reasoning": "At 55 mph, brake lag (the time it takes for air to travel through the lines, approx 0.5 seconds) adds about 32 feet to the total stopping distance before the brakes actually apply."
+    },
+    {
+      "text": "If the air compressor governor fails to cut out, what safety device prevents the tank from exploding?",
+      "options": [
+        "The check valve",
+        "The drain valve",
+        "The safety valve (set to ~150 psi)",
+        "The alcohol evaporator"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The safety valve is a pressure relief valve installed in the supply tank. It is set to open automatically at approximately 150 psi to release excess pressure if the governor fails."
+    },
+    {
+      "text": "You are loading a trailer with tandem axles. What is the maximum weight typically allowed on a tandem axle group under federal limits?",
+      "options": [
+        "20,000 lbs",
+        "34,000 lbs",
+        "40,000 lbs",
+        "80,000 lbs"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The federal weight limit for a tandem axle pair is 34,000 lbs. A single axle is 20,000 lbs, and the total gross weight is typically 80,000 lbs."
+    },
+    {
+      "text": "A mechanic tells you a spring brake chamber is 'caged'. What does this mean?",
+      "options": [
+        "It has been replaced with a new one",
+        "The spring has been mechanically locked in the release position",
+        "The brake is permanently locked ON",
+        "The chamber has been cleaned"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Caging a brake means manually winding a release bolt to compress the power spring. This mechanically releases the parking/emergency brake, allowing the vehicle to be towed if air pressure cannot be restored."
+    },
+    {
+      "text": "In freezing weather, some air brake systems use an alcohol evaporator. What is its function?",
+      "options": [
+        "To detect alcohol on the driver's breath",
+        "To introduce alcohol vapor into the air system to prevent ice in lines/valves",
+        "To cool the engine",
+        "To prevent fuel gelling"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An alcohol evaporator adds alcohol vapor to the compressed air system. This lowers the freezing point of moisture in the system, preventing ice from blocking air lines and valves in cold weather."
+    },
+    {
+      "text": "You are performing a pre-trip inspection on a truck with manual slack adjusters. Why is it critical to check them daily?",
+      "options": [
+        "They leak oil frequently",
+        "Brake adjustment can change with wear, reducing stopping power",
+        "They rust easily",
+        "Regulations require annual checks only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "As brake linings wear, the slack (clearance) increases. If the slack adjuster is out of adjustment, the pushrod travel increases, potentially causing brake fade or failure. Manual adjusters must be checked and adjusted frequently."
+    },
+    {
+      "text": "When inspecting the fifth wheel coupling, you must verify the locking jaws. Where should they be positioned?",
+      "options": [
+        "Fully closed around the shank of the kingpin",
+        "Closed over the head of the kingpin",
+        "Pressed against the apron",
+        "Touching the tires"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The locking jaws must close securely around the *shank* (the narrower neck) of the kingpin. If they close over the head, the trailer is not locked and will detach."
+    },
+    {
+      "text": "Compared to hydraulic brakes, air brakes have a noticeable delay when the pedal is pressed. What is this phenomenon called?",
+      "options": [
+        "Driver reaction time",
+        "Brake lag",
+        "Brake fade",
+        "Tire slide"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brake lag is the time required for the air to flow through the lines and fill the brake chambers. This physical delay (approx 0.5s) adds to the total stopping distance."
+    },
+    {
+      "text": "Before coupling, you inspect the fifth wheel skid plate. How should it be prepared?",
+      "options": [
+        "Completely dry and clean",
+        "Properly lubricated (greased)",
+        "Painted with non-skid paint",
+        "Rusted for friction"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The fifth wheel skid plate must be generously greased to prevent friction and binding between the tractor and trailer apron. Lack of grease can cause steering issues and damage."
+    },
+    {
+      "text": "You are driving at night on a rural highway with no oncoming traffic. When should you use your high beams?",
+      "options": [
+        "Whenever it is safe and legal to see further down the road",
+        "Always, regardless of traffic",
+        "Never, they are illegal in trucks",
+        "Only in city limits"
+      ],
+      "correctIndex": 0,
+      "reasoning": "High beams should be used whenever safe and legal (no oncoming traffic within 500ft, no vehicle ahead within 500ft) to maximize visibility distance, giving you more time to react to hazards."
+    },
+    {
+      "text": "You are driving a tanker truck that is half-full. When you stop, the truck rocks back and forth. What is this effect called?",
+      "options": [
+        "Liquid Surge",
+        "Engine Surge",
+        "Air Suspension bounce",
+        "Off-tracking"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Liquid surge is the movement of liquid inside a partially filled tank. When stopping, the liquid rushes forward, pushing the truck. When accelerating, it rushes back. This makes handling and braking difficult."
+    },
+    {
+      "text": "While driving, you notice the air pressure gauge drop. At what pressure should the air compressor governor typically 'cut in' and start pumping?",
+      "options": [
+        "85 psi",
+        "100 psi",
+        "60 psi",
+        "120 psi"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The governor is set to cut in (start pumping) when tank pressure drops to approximately 100 psi. This ensures the system maintains sufficient pressure for braking."
+    },
+    {
+      "text": "You are hauling hazardous materials requiring placards. Where must these placards be displayed on the vehicle?",
+      "options": [
+        "Front bumper only",
+        "Rear door only",
+        "On all four sides (Front, Rear, Left, Right)",
+        "Driver and Passenger doors only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Hazmat regulations generally require placards to be displayed on all four sides of the vehicle (front, rear, and both sides) to ensure visibility from any angle."
+    },
+    {
+      "text": "You are performing the static air loss test on a combination vehicle. After turning off the engine and releasing the parking brake, you apply the service brake. What is the maximum acceptable air loss rate?",
+      "options": [
+        "2 psi per minute",
+        "3 psi per minute",
+        "4 psi per minute",
+        "10 psi per minute"
+      ],
+      "correctIndex": 2,
+      "reasoning": "For a combination vehicle (tractor + trailer) with brakes applied, the maximum acceptable air loss rate is 4 psi per minute. (For a straight truck, it is 3 psi/min)."
+    },
+    {
+      "text": "The application pressure gauge on your dashboard spikes when you brake hard. What does this gauge measure?",
+      "options": [
+        "Available air in the tanks",
+        "Air pressure currently being applied to the brake chambers",
+        "Tire pressure",
+        "Oil pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The application pressure gauge shows how much air pressure is being sent to the brake chambers when the pedal is pressed. Increasing pressure generally means increased braking force."
+    },
+    {
+      "text": "You are turning a corner with a long trailer. The trailer wheels follow a tighter path than the tractor wheels. What is this called?",
+      "options": [
+        "Tail swing",
+        "Off-tracking (or Cheating)",
+        "Jackknifing",
+        "Drifting"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Off-tracking (cheating) occurs when the rear wheels of a long vehicle follow a shorter path than the front wheels during a turn. Drivers must compensate by taking a wider turn."
+    },
+    {
+      "text": "You are connecting air lines to a trailer. What is the function of the Blue 'Service' line?",
+      "options": [
+        "It supplies constant emergency air",
+        "It carries air controlled by the foot brake or hand valve",
+        "It powers the trailer lights",
+        "It operates the ABS computer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Blue line (Service line) carries air only when the driver applies the service brakes (foot pedal or hand valve). The Red line (Emergency/Supply) provides constant air."
+    },
+    {
+      "text": "After coupling to a trailer, what position must the landing gear be in before driving?",
+      "options": [
+        "Halfway up",
+        "Fully raised with the handle secured",
+        "Just barely off the ground",
+        "Removed completely"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Landing gear must be fully raised and the crank handle secured. If left low, it can catch on railroad tracks, curbs, or uneven ground, causing severe damage or accidents."
+    },
+    {
+      "text": "What are the coupling devices used to connect the service and emergency air lines from the truck to the trailer called?",
+      "options": [
+        "Quick connects",
+        "Glad hands",
+        "Air clamps",
+        "Compression fittings"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glad hands are the coupling devices used to connect the air lines. They have rubber seals that press together to form an airtight connection when rotated."
+    },
+    {
+      "text": "Why must you drain the air tanks (especially on trailers without automatic drains) daily?",
+      "options": [
+        "To check for leaks",
+        "To remove accumulated water and oil that can freeze or damage valves",
+        "To reduce weight",
+        "To reset the governor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Compressed air contains moisture and compressor oil. This mixture accumulates in the tanks. If not drained, it can freeze in winter (blocking lines) or corrode valves and brake components."
+    },
+    {
+      "text": "If your air compressor drive belt breaks while driving, what will happen to your air system?",
+      "options": [
+        "Pressure will increase rapidly",
+        "Pressure will stay constant indefinitely",
+        "Air pressure will leak out immediately",
+        "Pressure will stop building and drop as you use the brakes"
+      ],
+      "correctIndex": 3,
+      "reasoning": "If the compressor stops working, no new air is pumped. The existing air in the tanks is finite. Every time you use the brakes, pressure will drop until the emergency brakes automatically apply."
+    },
+    {
+      "text": "During a pre-trip inspection of S-cam brakes, you pull on the slack adjuster. How much free play is generally acceptable?",
+      "options": [
+        "None",
+        "No more than 1 inch",
+        "No more than 2 inches",
+        "No more than 1/2 inch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "For typical Type 30 brake chambers, if the slack adjuster moves more than 1 inch where the pushrod attaches, it needs adjustment. Excessive slack delays braking and reduces force."
+    },
+    {
+      "text": "On a long downgrade, you repeatedly press and release the brakes (fanning). Why is this dangerous?",
+      "options": [
+        "It cools the brakes",
+        "It wastes air pressure and can heat brakes faster than steady pressure",
+        "It improves stopping distance",
+        "It engages the ABS"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fanning the brakes wastes compressed air (each release vents air). On a long grade, it can also fail to keep speed under control and heat the brakes more than utilizing proper gear selection and snub braking."
+    },
+    {
+      "text": "How does an S-cam brake system function mechanically?",
+      "options": [
+        "Air pushes a piston directly against the drum",
+        "Air pushes a pushrod, which rotates the S-cam, forcing shoes against the drum",
+        "Hydraulic fluid squeezes a caliper",
+        "A cable pulls the pads tight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Air pressure enters the chamber, pushing the diaphragm and pushrod out. The pushrod rotates the slack adjuster and S-cam. The S-shape of the cam forces the brake shoes apart against the drum."
+    },
+    {
+      "text": "You need to supply air to the trailer to release its parking brakes. Which dash knob do you push in?",
+      "options": [
+        "The Red Octagon knob",
+        "The Yellow Diamond knob",
+        "The Blue Circle knob",
+        "The Green Square knob"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Trailer Air Supply knob is Red and Octagonal. Pushing it in supplies air to the trailer emergency line. The Yellow Diamond is the Tractor Parking Brake."
+    },
+    {
+      "text": "When coupling a tractor-trailer, where is the kingpin located?",
+      "options": [
+        "On the tractor fifth wheel",
+        "Under the front of the trailer apron",
+        "On the trailer axles",
+        "In the engine compartment"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The kingpin is the solid metal pin located underneath the front apron of the trailer. It locks into the locking jaws of the tractor's fifth wheel."
+    },
+    {
+      "text": "Spring brakes are mechanical brakes used for parking and emergency stopping. What force holds them in the RELEASED (off) position?",
+      "options": [
+        "Heavy springs",
+        "Air pressure",
+        "Bolts",
+        "Hydraulic fluid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spring brakes are 'fail-safe'. Powerful springs want to apply the brakes. Air pressure must be pumped into the chamber to compress the spring and hold the brakes OFF. If air is lost, the spring applies the brakes."
+    },
+    {
+      "text": "If the Red (Emergency) air line disconnects or ruptures while driving, what will happen to the trailer?",
+      "options": [
+        "The trailer will have no brakes",
+        "The trailer emergency (spring) brakes will apply immediately",
+        "The tractor brakes will lock up",
+        "The service brakes will still work normally"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The trailer emergency brakes are held off by air from the Red line. If that pressure is lost (disconnect/rupture), the springs will automatically fire, locking the trailer brakes."
+    },
+    {
+      "text": "Which dashboard knob controls the parking brakes for the tractor (or the entire combination if properly equipped)?",
+      "options": [
+        "Red Octagon",
+        "Yellow Diamond",
+        "Blue Circle",
+        "Green Square"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Yellow Diamond knob controls the tractor parking brakes. Pulling it applies the brakes; pushing it releases them."
+    },
+    {
+      "text": "What does 'Gross Combination Weight' (GCW) refer to?",
+      "options": [
+        "Weight of the truck only",
+        "Weight of the trailer only",
+        "Total weight of the powered unit + trailer + the load",
+        "Weight of the cargo only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "GCW is the total weight of the entire combination: Tractor + Trailer + Cargo + Fuel + Driver."
+    },
+    {
+      "text": "After uncoupling, you pull the fifth wheel release handle. What does this action mechanically do?",
+      "options": [
+        "Locks the jaws",
+        "Unlocks/Opens the locking jaws",
+        "Lowers the landing gear",
+        "Dumps the air suspension"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The release handle (or arm) retracts the locking mechanism, opening the jaws so they can release the kingpin, allowing the tractor to pull away."
+    },
+    {
+      "text": "What is the primary function of the Red (Emergency) air line?",
+      "options": [
+        "To carry the braking signal",
+        "To supply constant air to trailer tanks and hold spring brakes off",
+        "To power the trailer ABS",
+        "To operate the air horn"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Red line supplies air to fill the trailer reservoirs and provides the pressure needed to hold the spring brakes open. It does not control service braking."
+    },
+    {
+      "text": "Some liquid tankers have internal walls with holes in them called baffles. What is their purpose?",
+      "options": [
+        "To stop surge completely",
+        "To reduce the front-to-back surge of liquid",
+        "To clean the liquid",
+        "To heat the liquid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Baffles are perforated walls that slow down the movement of liquid inside the tank, reducing the force of the 'surge' when stopping or starting. Smooth bore tanks (no baffles) have stronger surge."
+    },
+    {
+      "text": "You are driving on a slippery road. Why should you avoid using the retarder (Jake Brake)?",
+      "options": [
+        "It uses too much fuel",
+        "It can cause the drive wheels to lose traction and skid",
+        "It is illegal in winter",
+        "It overheats the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Retarders apply braking force to the drive wheels only. On slippery surfaces, this braking force can overcome tire traction, causing the drive wheels to lock up or spin, leading to a jackknife."
+    },
+    {
+      "text": "When coupling, why should the trailer be positioned slightly lower than the fifth wheel?",
+      "options": [
+        "To avoid hitting the kingpin",
+        "So the trailer lifts up slightly as the tractor backs under, ensuring no gap",
+        "To prevent tire damage",
+        "It should be higher, not lower"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The trailer apron should be slightly lower than the fifth wheel so that as the tractor backs under, it lifts the trailer. This ensures the fifth wheel and apron are flush with no gap."
+    },
+    {
+      "text": "What is 'Snub Braking'?",
+      "options": [
+        "Pumping the brakes rapidly",
+        "Applying brakes to slow down 5mph below safe speed, then releasing",
+        "Riding the brakes lightly",
+        "Using the hand valve only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Snub braking involves applying the brakes firmly to reduce speed by 5 mph, then releasing them to let them cool while the vehicle accelerates back to the safe speed. This prevents overheating on long grades."
+    },
+    {
+      "text": "If the ABS light on your trailer stays on while driving, what does it mean?",
+      "options": [
+        "The trailer has no brakes",
+        "The ABS system is malfunctioning, but normal brakes still work",
+        "The trailer is disconnected",
+        "The tires are flat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An ABS light indicates a fault in the Anti-lock Braking System. The ABS function (anti-skid) may not work, but the standard pneumatic brakes will still function normally."
+    },
+    {
+      "text": "When backing a tractor-trailer, which way do you turn the steering wheel to move the trailer to the left?",
+      "options": [
+        "To the left",
+        "To the right (opposite direction)",
+        "Keep it straight",
+        "Spin it rapidly"
+      ],
+      "correctIndex": 1,
+      "reasoning": "When backing a trailer, you must steer the tractor in the *opposite* direction you want the trailer to go. Turning the wheel right pushes the rear of the tractor left, which pushes the front of the trailer left, swinging the rear of the trailer right."
+    },
+    {
+      "text": "You are testing the low pressure warning signal. You must turn the electrical power on and:",
+      "options": [
+        "Start the engine",
+        "Pump the brake pedal to lower pressure",
+        "Disconnect the air lines",
+        "Drain the tanks manually"
+      ],
+      "correctIndex": 1,
+      "reasoning": "With the engine off and key on (so electrical power is active), pump the foot brake to deplete air pressure. Watch the gauges to ensure the warning activates before 60 psi."
+    },
+    {
+      "text": "What is the danger of a 'High Center of Gravity' cargo load?",
+      "options": [
+        "It improves fuel economy",
+        "It makes the vehicle more likely to tip over in curves",
+        "It increases traction",
+        "It reduces wind resistance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A high center of gravity makes the vehicle unstable. Lateral forces in a turn are more likely to cause a rollover compared to a load kept low to the ground."
+    },
+    {
+      "text": "When inspecting the air hoses (glad hands) between the tractor and trailer, what should you look for?",
+      "options": [
+        "Cracked rubber seals (grommets) or leaks",
+        "Color of the hoses",
+        "Length of the hoses",
+        "Brand of the hoses"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The rubber seals inside the glad hands eventually dry out and crack. Bad seals cause air leaks, which can lead to brake lockup or system failure."
+    },
+    {
+      "text": "Why do some trucks have a 'Wig Wag' signal?",
+      "options": [
+        "To signal a turn",
+        "It is a mechanical low air pressure warning device",
+        "To scare birds",
+        "To clean the windshield"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A wig wag is a mechanical arm that drops down in front of the driver's face when air pressure drops below 60 psi. It is an older style of low air warning."
+    },
+    {
+      "text": "What happens if you cross the air lines (connect Red to Blue) when coupling?",
+      "options": [
+        "The brakes will work better",
+        "The trailer spring brakes will not release (no air supply)",
+        "The lights will flash",
+        "The engine will stop"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Service (Blue) line on the trailer has no way to fill the tanks. If you connect the Red supply line to the Blue service glad hand, no air will reach the reservoir to release the spring brakes."
+    },
+    {
+      "text": "The braking power of the spring brakes depends on:",
+      "options": [
+        "Air pressure",
+        "The service brakes being adjusted correctly",
+        "The weight of the truck",
+        "The engine RPM"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spring brakes act on the same mechanical linkage (slack adjuster/S-cam) as the service brakes. If the service brakes are out of adjustment, the spring brakes will also be out of adjustment and may fail to hold the vehicle."
+    },
+    {
+      "text": "What is 'fading' brakes?",
+      "options": [
+        "Brakes that are wet",
+        "Brakes losing stopping power due to excessive heat",
+        "Brakes that grab too hard",
+        "Brakes that squeak"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brake fade occurs when brakes overheat (usually on long downgrades). The drums expand away from the shoes, and the friction material changes chemically, reducing stopping power significantly."
+    },
+    {
+      "text": "You are checking the stopping distance of your truck. At 55 mph, on dry pavement, the total stopping distance is approximately:",
+      "options": [
+        "100 feet",
+        "200 feet",
+        "450 feet",
+        "50 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Total stopping distance includes perception distance + reaction distance + brake lag + braking distance. For a heavy truck at 55 mph, this totals over 450 feet (length of a football field)."
+    },
+    {
+      "text": "When uncoupling, why should you disconnect the electrical cable before the air lines?",
+      "options": [
+        "To prevent shock",
+        "To prevent damage to the electrical cable if the truck moves",
+        "It doesn't matter",
+        "Air lines support the weight of the electrical cable"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard practice is often to disconnect the electrical cable and hang it up first to prevent it from getting snagged or stretched if the tractor moves slightly during the process."
+    },
+    {
+      "text": "A 'Jackknife' typically occurs when:",
+      "options": [
+        "The trailer wheels lock up and swing out",
+        "The drive wheels lock up or lose traction",
+        "The steer wheels lock up",
+        "The engine stalls"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tractor jackknife happens when the drive wheels lose traction (braking too hard or overpowering). The rear of the tractor swings out, pushing into the trailer."
+    },
+    {
+      "text": "If you must make an emergency stop on the side of the road, when must you place your warning devices (triangles)?",
+      "options": [
+        "Within 1 hour",
+        "Within 10 minutes",
+        "Only at night",
+        "Whenever you feel like it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Federal regulations require warning devices (triangles/flares) to be placed within 10 minutes of stopping on the shoulder or road."
+    },
+    {
+      "text": "What is the correct placement for warning triangles on a two-lane, two-way road?",
+      "options": [
+        "10 ft front, 10 ft rear, 100 ft rear",
+        "100 ft front, 10 ft rear, 100 ft rear",
+        "All behind the truck",
+        "On top of the truck"
+      ],
+      "correctIndex": 1,
+      "reasoning": "On a two-way road, traffic comes from both directions. You place one 100 ft in front, one 10 ft behind, and one 100 ft behind to warn traffic in both lanes."
+    },
+    {
+      "text": "You are driving a 'double' (tractor + 2 trailers). Which trailer is most likely to turn over in a sudden maneuver?",
+      "options": [
+        "The tractor",
+        "The first trailer",
+        "The rear trailer (crack-the-whip effect)",
+        "None of them"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The 'crack-the-whip' effect amplifies movement from the tractor to the rear. The last trailer in a combination is always the most unstable and prone to rollover."
+    },
+    {
+      "text": "What is the converter dolly?",
+      "options": [
+        "A type of jack",
+        "A coupling device of one or two axles and a fifth wheel used to connect a second trailer",
+        "A spare tire",
+        "A tool for changing gears"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A converter dolly is the auxiliary axle assembly equipped with a fifth wheel, drawbar, and chains used to attach a second trailer to the first one."
+    },
+    {
+      "text": "When coupling a converter dolly to the rear of the first trailer, where do you attach the safety chains?",
+      "options": [
+        "To the tires",
+        "To the frame of the first trailer",
+        "To the pintle hook only",
+        "You don't need chains"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Safety chains are a secondary connection. They must be secured to the frame or hooks on the rear of the towing trailer to keep the dolly attached if the pintle hook fails."
+    },
+    {
+      "text": "Before you back under a trailer, you must verify the height. The trailer should be:",
+      "options": [
+        "High enough to clear the tires",
+        "Low enough that the tractor tilts it up when backing under",
+        "High enough to see daylight between the fifth wheel and apron",
+        "Touching the ground"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To ensure a tight couple with no gap, the trailer should be slightly lower than the fifth wheel so the tractor lifts it. If it's too high, the kingpin may miss the jaws (high hitch)."
+    },
+    {
+      "text": "After locking the kingpin into the fifth wheel, how do you check the connection?",
+      "options": [
+        "Drive away fast",
+        "Pull gently forward with the trailer brakes locked (Tug Test)",
+        "Look in the mirror",
+        "Listen for a click"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Tug Test involves applying the trailer brakes and gently trying to pull forward. If the truck doesn't move and the trailer stays attached, the jaws are likely locked."
+    },
+    {
+      "text": "If you are testing the trailer service brakes alone, which valve do you use?",
+      "options": [
+        "The foot pedal",
+        "The Hand Valve (Trolley Valve)",
+        "The Yellow knob",
+        "The Red knob"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Hand Valve (Johnson Bar/Trolley Valve) applies only the trailer service brakes. It is used for testing but should not be used for normal driving or parking."
+    },
+    {
+      "text": "What is the purpose of the 'dummy couplers' or dead-end holders on the back of the tractor cab?",
+      "options": [
+        "To hold spare tires",
+        "To store the air lines when not in use to keep them clean",
+        "To check air pressure",
+        "To look good"
+      ],
+      "correctIndex": 1,
+      "reasoning": "When not connected to a trailer, air lines should be attached to dummy couplers. This keeps water and dirt out of the lines and prevents them from dragging."
+    },
+    {
+      "text": "Your truck has a dual air system and one system loses pressure. What happens?",
+      "options": [
+        "The entire system fails",
+        "The remaining system will still operate its specific brakes",
+        "The truck stops immediately",
+        "The engine shuts down"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dual systems are redundant. If the Primary (rear) fails, the Secondary (front) will still operate, allowing you to stop, though it will take longer."
+    },
+    {
+      "text": "When checking brake drums/discs, what are you looking for?",
+      "options": [
+        "Shiny metal",
+        "Cracks (more than 1/2 the width of the friction area) or oil/grease contamination",
+        "Rust",
+        "Paint color"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heat cracks are dangerous if they are large (generally >1/2 width). Any oil or grease on the friction surface means the brake will not hold and is a major defect."
+    },
+    {
+      "text": "You press the brake pedal and hear air escaping, but the pressure remains steady. What might be the cause?",
+      "options": [
+        "Normal exhaust air",
+        "A leak in the service line",
+        "The compressor is working",
+        "The tank is full"
+      ],
+      "correctIndex": 0,
+      "reasoning": "When you *release* the pedal, hearing air escape is normal (exhaust). If you hear continuous escaping air *while holding* the pedal, it indicates a leak."
+    },
+    {
+      "text": "Why must you chock the wheels when parking a trailer without spring brakes?",
+      "options": [
+        "It is required by law for all trailers",
+        "If the air leaks out, the trailer could roll away",
+        "To protect the tires",
+        "To level the trailer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Older trailers or dollies might not have spring brakes. They rely on air for emergency braking. If that air leaks out over time, the brakes release. Chocks prevent roll-away."
+    },
+    {
+      "text": "What is the 'shut-off valve' (cut-out cock) at the rear of a trailer used for?",
+      "options": [
+        "To drain the tank",
+        "To close the air line so air doesn't leak out when pulling doubles",
+        "To turn off the lights",
+        "To stop the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you are only pulling one trailer, the valves at the back must be closed to seal the system. If pulling doubles, they are opened to let air flow to the second trailer."
+    },
+    {
+      "text": "When driving a combo vehicle, you take a curve too fast. Which wheels usually lift off the ground first?",
+      "options": [
+        "The tractor steer wheels",
+        "The tractor drive wheels",
+        "The inside rear trailer wheels",
+        "The outside trailer wheels"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In a rollover, centrifugal force pushes the top of the trailer out. This lifts the *inside* wheels off the ground first. By the time you see this in the mirror, it is often too late."
+    },
+    {
+      "text": "What is the proper way to use the brakes on a long, steep downhill grade?",
+      "options": [
+        "Fan them constantly",
+        "Use snub braking: Apply to slow 5mph below limit, release, repeat",
+        "Hold pedal down lightly the whole way",
+        "Use hand valve only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Snub braking allows the brakes to cool between applications. Constant light pressure (riding the brake) generates immense heat and leads to fade."
+    },
+    {
+      "text": "You check the Slack Adjuster angle. Ideally, the angle between the push rod and adjuster arm should be:",
+      "options": [
+        "Less than 90 degrees when applied",
+        "More than 90 degrees when applied",
+        "Exactly 90 degrees when brakes are fully applied",
+        "180 degrees"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Mechanical leverage is maximized at 90 degrees. If the angle goes past 90 (over-center), braking force decreases significantly."
+    },
+    {
+      "text": "If your truck has an air dryer, what does it do?",
+      "options": [
+        "Cools the air",
+        "Removes water and oil from the compressed air",
+        "Adds moisture",
+        "Heats the cab"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An air dryer uses a desiccant cartridge to remove moisture and oil mist from the air before it enters the tanks, reducing the need for daily draining."
+    },
+    {
+      "text": "When inspecting air suspension, what should you listen for?",
+      "options": [
+        "Music",
+        "Hissing sounds indicating air leaks",
+        "Grinding gears",
+        "Engine noise"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Air suspension uses rubber bags (bellows). Leaks (hissing) will cause the suspension to sag, altering ride height and stability."
+    },
+    {
+      "text": "Why are 'glad hands' color coded?",
+      "options": [
+        "To look nice",
+        "To prevent cross-connection (Red to Red, Blue to Blue)",
+        "To indicate pressure",
+        "To match the truck paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Connecting the Supply (Red) to Service (Blue) disables the braking system. Color coding helps drivers make the correct connection quickly."
+    },
+    {
+      "text": "When coupling, you should back the tractor up until:",
+      "options": [
+        "You hit the dock",
+        "The fifth wheel just touches the trailer apron",
+        "The kingpin hits the cab",
+        "The air lines are tight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Back until the fifth wheel touches the apron. Then check height. Then continue backing to lock."
+    },
+    {
+      "text": "If the trailer is too high when you try to couple:",
+      "options": [
+        "It will lock perfectly",
+        "The kingpin may overshoot the fifth wheel (High Hitch)",
+        "The tires will pop",
+        "The landing gear will break"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If too high, the kingpin passes over the jaws and locking mechanism. The tractor cab can hit the trailer nose, and you cannot lock the kingpin."
+    },
+    {
+      "text": "You are driving a truck with a manual transmission. When going down a steep hill, when should you downshift?",
+      "options": [
+        "Before starting down the hill",
+        "Halfway down",
+        "When the brakes fade",
+        "At the bottom"
+      ],
+      "correctIndex": 0,
+      "reasoning": "You must select the proper low gear *before* starting the descent. Attempting to downshift while speeding up downhill often results in getting stuck in neutral (no engine braking)."
+    },
+    {
+      "text": "The braking effect of the engine is best when the engine RPM is:",
+      "options": [
+        "Very low",
+        "Near the governed max RPM",
+        "Off",
+        "Idling"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Engine braking (and Jake Brake) efficiency increases with RPM. You want to be in a gear that keeps RPM high (but not over redline) for maximum holding power."
+    },
+    {
+      "text": "If you experience a front tire blowout, the truck will pull:",
+      "options": [
+        "To the side of the blowout",
+        "Away from the blowout",
+        "It won't pull",
+        "Backwards"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A blown steer tire creates immense drag on that side, pulling the steering wheel violently toward the failed tire."
+    },
+    {
+      "text": "What is the first thing you should do if your brakes fail on a downgrade?",
+      "options": [
+        "Jump out",
+        "Look for an escape ramp",
+        "Call 911",
+        "Turn off the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Escape ramps (runaway truck ramps) are designed to stop vehicles safely with gravel beds or gravity. This is the safest option if speed is out of control."
+    },
+    {
+      "text": "Air brake systems on trucks manufactured after 1998 are required to have:",
+      "options": [
+        "Air conditioning",
+        "Anti-lock Braking Systems (ABS)",
+        "GPS",
+        "Automatic transmissions"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Federal mandate FMVSS 121 requires ABS on all air-braked trucks and trailers built after March 1, 1998."
+    },
+    {
+      "text": "You are doing a walk-around inspection. You see the landing gear handle hanging loose. What should you do?",
+      "options": [
+        "Secure it in its holder",
+        "Leave it",
+        "Remove it",
+        "Tie it with string"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A loose handle can spin violently or vibrate off while driving, creating a hazard. It must be secured in the crank holder."
+    },
+    {
+      "text": "When checking lights on a trailer, which lights must be working?",
+      "options": [
+        "Brake lights only",
+        "Turn signals, brake lights, tail lights, and clearance lights",
+        "Headlights",
+        "Interior lights"
+      ],
+      "correctIndex": 1,
+      "reasoning": "All exterior safety lighting (Turn, Stop, Tail, Marker/Clearance) is required by law and must be functional."
+    },
+    {
+      "text": "What is the maximum height for most commercial vehicles (without permit)?",
+      "options": [
+        "12 feet",
+        "13 feet 6 inches",
+        "14 feet",
+        "15 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The standard federal bridge clearance and max vehicle height is 13'6\". In some western states, it is 14', but 13'6\" is the national standard to know."
+    },
+    {
+      "text": "While driving, you hear a loud 'pop' and the air pressure drops to zero immediately. What likely happened?",
+      "options": [
+        "The compressor broke",
+        "An air tank or main supply line ruptured",
+        "A tire blew",
+        "The electrical fuse blew"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Immediate total loss of pressure indicates a catastrophic failure of the reservoir or main supply line. The spring brakes will apply immediately."
+    },
+    {
+      "text": "The 'Service Brake' refers to:",
+      "options": [
+        "The parking brake",
+        "The brake pedal used for normal stops",
+        "The emergency brake",
+        "The engine brake"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Service brakes are the foundation brakes controlled by the foot pedal for normal driving operations."
+    },
+    {
+      "text": "If your truck has automatic slack adjusters:",
+      "options": [
+        "You never need to check them",
+        "You still must check brake adjustment during pre-trip",
+        "You can adjust them manually every day",
+        "They are illegal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Automatic adjusters can fail or seize. Drivers are still responsible for checking pushrod travel. Note: You should generally NOT manually adjust automatic slacks unless performing a repair, as it masks the underlying mechanical failure."
+    },
+    {
+      "text": "When carrying a load that overhangs the rear by more than 4 feet, you must:",
+      "options": [
+        "Drive slower",
+        "Mark it with a red flag (day) or red light (night)",
+        "Get a police escort",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Overhanging loads are a hazard to following traffic. They must be clearly marked with red warning devices at the extreme end."
+    },
+    {
+      "text": "The 'center of gravity' of a load should be kept:",
+      "options": [
+        "As high as possible",
+        "As low as possible",
+        "To the left",
+        "To the right"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A low center of gravity improves stability and reduces rollover risk. A high CG acts like a lever during turns."
+    },
+    {
+      "text": "You are inspecting the tires. You see a gap between the dual rear tires. What should you check for?",
+      "options": [
+        "Nothing, gaps are normal",
+        "Debris (rocks/bricks) lodged between them",
+        "Air pressure",
+        "Tread depth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Debris lodged between duals can fly out at highway speeds (projectile hazard) or cause tire friction/fire. It must be removed."
+    },
+    {
+      "text": "When driving a combination vehicle, 'yaw' refers to:",
+      "options": [
+        "Speed",
+        "Fishtailing or side-to-side movement of the trailer",
+        "Braking force",
+        "Engine noise"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Yaw is the rotation around the vertical axis. Excessive yaw leads to a rollover or jackknife."
+    },
+    {
+      "text": "Which of these is NOT part of the air brake system?",
+      "options": [
+        "Air compressor",
+        "Slack adjuster",
+        "Master cylinder",
+        "Brake chamber"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A Master Cylinder is a hydraulic brake component. Air brakes use compressors, tanks, and valves."
+    },
+    {
+      "text": "If the low air warning light comes on while driving, what is your immediate action?",
+      "options": [
+        "Drive to the next service station",
+        "Stop safely as soon as possible",
+        "Ignore it if brakes work",
+        "Speed up"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The light means you have less than 60 psi. The spring brakes will automatically lock up between 20-45 psi. You have very little time before you lose control of the vehicle."
+    },
+    {
+      "text": "When checking the compressor belt, how much 'give' or play is allowed?",
+      "options": [
+        "None",
+        "Up to 3/4 inch",
+        "2 inches",
+        "It should be loose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Belts should be tight. Generally, up to 1/2 to 3/4 inch of deflection is allowed when pressed in the center."
+    },
+    {
+      "text": "Air tanks must be protected by a:",
+      "options": [
+        "Check valve (One-way valve)",
+        "Drain plug",
+        "Fan",
+        "Heater"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The first reservoir receives air from the compressor. A check valve prevents that air from flowing *back* out if the compressor fails or the supply line breaks."
+    },
+    {
+      "text": "You see oil or grease on the brake linings. This can cause:",
+      "options": [
+        "Better braking",
+        "The brakes to grab or fail",
+        "Less noise",
+        "Rust prevention"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Contaminated linings change the friction coefficient. The brake may slip (no stop) or grab suddenly (lock up), causing dangerous steering pulls."
+    },
+    {
+      "text": "When checking the trailer connection, you should verify there is no space between:",
+      "options": [
+        "The tires and ground",
+        "The upper and lower fifth wheel plates (apron and skid plate)",
+        "The tractor and trailer bumper",
+        "The air lines"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Any visible daylight between the upper apron and the lower fifth wheel indicates a bad coupling or high hitch. The kingpin may not be locked."
+    },
+    {
+      "text": "The purpose of the 'modulating control valve' (if equipped) on the dash is to:",
+      "options": [
+        "Control the radio",
+        "Allow the driver to apply spring brakes gradually if service air fails",
+        "Adjust the seat",
+        "Control air conditioning"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In older trucks, this lever allowed the driver to bleed air out of the spring brake line to apply emergency brakes gradually, rather than a sudden lockup."
+    },
+    {
+      "text": "Modern air brake systems use a 'dual parking control valve'. If primary air is lost:",
+      "options": [
+        "You cannot brake",
+        "You can use air from the secondary tank to release spring brakes short-term to move the vehicle",
+        "The engine stops",
+        "The lights turn off"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This valve allows using the remaining air in the other system to release the parking brakes temporarily to move the truck to a safe spot."
+    },
+    {
+      "text": "If you are towing a disabled vehicle that has no air pressure, you must:",
+      "options": [
+        "Cage the spring brakes on the towed vehicle",
+        "Drag it",
+        "Push it",
+        "Fill it with water"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Without air, the spring brakes are locked. You must manually cage (release) them to let the wheels turn for towing."
+    },
+    {
+      "text": "Which gauge indicates how much fuel is being consumed?",
+      "options": [
+        "Speedometer",
+        "Pyrometer",
+        "Fuel gauge",
+        "Manifold pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While fuel gauges show level, a Pyrometer (EGT) indicates exhaust temperature, which correlates to how hard the engine is working and fuel burn. (Though 'Fuel Economy' gauge is most direct, Pyrometer is the technical gauge for engine load)."
+    },
+    {
+      "text": "When driving in hot weather, you should check your tires every 2 hours or 100 miles. If pressure is high:",
+      "options": [
+        "Let air out",
+        "Do not let air out; pressure builds with heat naturally",
+        "Add water",
+        "Change the tire"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heat expands air, increasing pressure. This is normal. If you let air out, the tire will be under-inflated when it cools down, causing failure."
+    },
+    {
+      "text": "What is 'Threshold Braking'?",
+      "options": [
+        "Stomping the pedal",
+        "Applying brakes just short of locking up the wheels",
+        "Using the parking brake",
+        "Not braking at all"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Threshold braking provides maximum stopping power without skidding (if no ABS). You press until the wheels are about to lock, then ease off slightly."
+    },
+    {
+      "text": "If your mirrors are properly adjusted, you should see:",
+      "options": [
+        "Only the road",
+        "The side of your vehicle and the lane behind/beside you",
+        "Only the sky",
+        "Your own face"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You need a reference point. Seeing the side of the trailer/truck in the inner edge of the mirror helps you judge the position of traffic relative to your vehicle."
+    },
+    {
+      "text": "When must you conduct a pre-trip inspection?",
+      "options": [
+        "Before every trip",
+        "Once a week",
+        "Once a month",
+        "Only when asked"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Federal regulations require a driver to be satisfied the vehicle is safe before driving. This effectively mandates a pre-trip before every shift/trip."
+    },
+    {
+      "text": "When carrying a sealed load, the driver is responsible for:",
+      "options": [
+        "Opening the seal to check",
+        "Ensuring the vehicle is not overloaded and weight is balanced",
+        "Knowing exactly what is inside",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot break the seal. However, you are still responsible for the safety of the vehicle, which includes gross weight and axle weight distribution."
+    }
+  ]
+}

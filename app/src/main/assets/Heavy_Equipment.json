@@ -1,0 +1,1208 @@
+{
+  "icon": "tractor",
+  "title": "Heavy Equipment",
+  "desc": "Excavator & Dozer",
+  "id": "heavy_equip",
+  "questions": [
+    {
+      "id": "HE001",
+      "text": "You arrive at a job site and see yellow paint markings and flags running across the planned excavation route. Which utility must you avoid in this area?",
+      "options": [
+        "Potable Water lines",
+        "Gas, Oil, or Steam pipelines",
+        "Electrical power lines",
+        "Communication cables"
+      ],
+      "correctIndex": 1,
+      "reasoning": "APWA color codes designate Yellow for Gas, Oil, Steam, or Petroleum lines. Red is Electric, Blue is Water, Orange is Communications."
+    },
+    {
+      "id": "HE002",
+      "text": "While operating a dozer, you need to make a gradual turn to the left without tearing up the ground. What is the correct technique?",
+      "options": [
+        "Apply the left brake fully to pivot",
+        "Counter-rotate the tracks",
+        "Power the right track more while declutching the left track slightly",
+        "Drop the blade to act as a pivot point"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Gradual turns are best achieved by maintaining power to the outside track (right) while reducing speed/power to the inside track (left). Pivot turns (braking) or counter-rotation tear up the surface."
+    },
+    {
+      "id": "HE003",
+      "text": "A hydraulic hose bursts, and a high-pressure stream injects fluid into your hand. The wound looks like a small pinprick. What is your immediate course of action?",
+      "options": [
+        "Wash it with soap and water and continue working",
+        "Treat it as a life-threatening medical emergency and seek surgery immediately",
+        "Apply a bandage and antibiotic ointment",
+        "Flush the wound with alcohol"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High-pressure injection injuries are deceptive. The fluid causes tissue necrosis and gangrene deep inside the limb. Immediate surgical debridement is required to prevent amputation."
+    },
+    {
+      "id": "HE004",
+      "text": "During a daily walk-around, you notice the excavator tracks are sagging excessively. How do you increase the track tension?",
+      "options": [
+        "Inject grease into the adjuster cylinder",
+        "Tighten the sprocket bolts with an impact wrench",
+        "Remove a track link",
+        "Release air pressure from the idler"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Track adjusters are hydraulic cylinders extended by grease pressure. Adding grease pushes the idler wheel out, tightening the track."
+    },
+    {
+      "id": "HE005",
+      "text": "You are preparing to dig a trench in a residential area. You have reviewed the blueprints, but there are no paint marks on the ground. What must be done before the bucket touches dirt?",
+      "options": [
+        "Ask the homeowner where the pipes are",
+        "Call 811 (Utility Locate) and wait for markings",
+        "Dig carefully using a toothless bucket",
+        "Assume the blueprints are correct and proceed"
+      ],
+      "correctIndex": 1,
+      "reasoning": "It is a federal requirement to call 811 (or local equivalent) to locate underground utilities before digging. Blueprints are often inaccurate."
+    },
+    {
+      "id": "HE006",
+      "text": "You are lifting a heavy concrete pipe with an excavator. Suddenly, the engine dies and hydraulic pressure fails. The load is suspended 5 feet in the air. What is the safest first step?",
+      "options": [
+        "Jump out of the cab immediately",
+        "Use the dead-engine lower lever (or pilot accumulator) to safely lower the load",
+        "Climb out onto the boom to inspect the lines",
+        "Try to restart the engine while swinging the load"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hydraulic systems store pressure in an accumulator for emergencies. You should use the controls to lower the suspended load to the ground before exiting the cab."
+    },
+    {
+      "id": "HE007",
+      "text": "You are stockpiling loose dry sand. You notice the pile keeps sliding down when it gets too steep. This natural limit of stability is known as:",
+      "options": [
+        "The Shear Strength",
+        "The Angle of Repose",
+        "The Proctor Density",
+        "The Atterberg Limit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Angle of Repose is the steepest angle at which a granular material can be piled without slumping. For dry sand, this is typically around 34 degrees."
+    },
+    {
+      "id": "HE008",
+      "text": "You need to cross a shallow drainage ditch with a tracked excavator. How should you approach the ditch to maximize stability?",
+      "options": [
+        "Drive at a 45-degree angle",
+        "Drive straight on (perpendicular) to the ditch",
+        "Drive parallel to the ditch with one track in it",
+        "Swing the boom to the side to act as a counterweight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Crossing straight on ensures both tracks encounter the change in terrain simultaneously, preventing the machine from tipping sideways, which is its most unstable axis."
+    },
+    {
+      "id": "HE009",
+      "text": "While excavating, you encounter blue plastic tape buried 12 inches above a pipe. What does this tape warn you of?",
+      "options": [
+        "Potable Water line below",
+        "Sewer line below",
+        "Gas line below",
+        "Fiber optic line below"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Blue marking tape (and paint) universally indicates Potable Water. Green is sewer, Yellow is gas/oil, Orange is communications."
+    },
+    {
+      "id": "HE010",
+      "text": "You are working in a trench that is 8 feet deep. A trench box is being used. Where must the top of the trench box be located relative to the surrounding grade?",
+      "options": [
+        "Flush with the ground level",
+        "At least 18 inches above the vertical side of the excavation",
+        "2 feet below ground level",
+        "It doesn't matter as long as it covers the workers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The shield must extend at least 18 inches above the vertical cut to prevent materials from rolling into the trench and striking workers."
+    },
+    {
+      "id": "HE011",
+      "text": "Using standard ISO excavator controls, you pull the right joystick backward (toward you). What is the resulting machine action?",
+      "options": [
+        "Boom Up",
+        "Boom Down",
+        "Stick In",
+        "Bucket Curl"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Right Joystick Back = Boom Up. Right Joystick Forward = Boom Down. Right Left/Right = Bucket Curl/Dump."
+    },
+    {
+      "id": "HE012",
+      "text": "A newer dozer displays a warning light for 'DEF Fluid Low'. What is the purpose of this fluid?",
+      "options": [
+        "It lubricates the track pins",
+        "It reduces Nitrogen Oxide (NOx) emissions in the exhaust",
+        "It cools the hydraulic system",
+        "It increases fuel cetane rating"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Diesel Exhaust Fluid (DEF) is injected into the exhaust stream to break down harmful NOx pollutants into nitrogen and water, required for Tier 4 Final compliance."
+    },
+    {
+      "id": "HE013",
+      "text": "Using ISO controls, you push the left joystick forward. How does the excavator respond?",
+      "options": [
+        "The Boom goes down",
+        "The Swing rotates right",
+        "The Stick (Dipper) moves out/away",
+        "The Bucket opens"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Left Joystick Forward = Stick Out. Left Joystick Back = Stick In. Left Joystick Left/Right = Swing."
+    },
+    {
+      "id": "HE014",
+      "text": "You are digging a drainage ditch that requires a precise flat bottom and angled sides. Which bucket type is specifically designed for this profile?",
+      "options": [
+        "Skeleton bucket",
+        "Trapezoidal (V-Ditch) bucket",
+        "Rock bucket",
+        "Clean-up bucket"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Trapezoidal or V-bucket is shaped to dig the flat bottom and angled walls of a ditch in a single pass, improving efficiency."
+    },
+    {
+      "id": "HE015",
+      "text": "You are rigging a concrete barrier to move it with an excavator. The barrier weighs 4,000 lbs. The lifting strap is rated for a SWL (Safe Working Load) of 3,500 lbs. What should you do?",
+      "options": [
+        "Do not lift; replace rigging with a strap rated for the load",
+        "Lift it slowly to avoid shock loading",
+        "Double wrap the strap to increase strength",
+        "Drag it instead of lifting it"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Never exceed the Safe Working Load (SWL) or Working Load Limit (WLL). Even if the safety factor exists, it is a violation and safety risk to exceed the rated capacity."
+    },
+    {
+      "id": "HE016",
+      "text": "You are excavating a 15-foot deep foundation. To prevent cave-ins without using shoring, you cut the sides back in a series of steps. This technique is called:",
+      "options": [
+        "Shielding",
+        "Benching",
+        "Sloping",
+        "Underpinning"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Benching involves cutting stair-steps into the soil to reduce the wall height and prevent collapse. Sloping involves cutting back at an angle (ramp)."
+    },
+    {
+      "id": "HE017",
+      "text": "During a rollover incident, what is the primary function of the ROPS system?",
+      "options": [
+        "To prevent the machine from tipping over",
+        "To maintain a survival space (crush zone) for the operator",
+        "To automatically shut off the engine",
+        "To eject the operator safely"
+      ],
+      "correctIndex": 1,
+      "reasoning": "ROPS (Roll-Over Protective Structure) ensures the cab does not crush flat, preserving a space for the operator to survive, provided they are wearing a seatbelt."
+    },
+    {
+      "id": "HE018",
+      "text": "While operating a compactor, you release the travel handle and the machine immediately stops moving. This safety feature is known as a:",
+      "options": [
+        "Clutch brake",
+        "Dead Man switch",
+        "Throttle lock",
+        "Governed idle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Dead Man switch requires active operator engagement (holding a lever/pedal). If the operator becomes incapacitated or leaves controls, the machine stops."
+    },
+    {
+      "id": "HE019",
+      "text": "According to OSHA, a trench requires a ladder or ramp for egress if it reaches a depth of:",
+      "options": [
+        "3 feet or more",
+        "4 feet or more",
+        "5 feet or more",
+        "6 feet or more"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA requires a safe means of egress (ladder/ramp) located within 25 feet of workers in any trench 4 feet deep or greater."
+    },
+    {
+      "id": "HE020",
+      "text": "When digging with an excavator, where should the drive sprockets be positioned relative to the digging action?",
+      "options": [
+        "At the front (closest to bucket)",
+        "At the rear (furthest from bucket)",
+        "To the side",
+        "It does not matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dig over the idlers, with sprockets at the rear. This keeps the drive motors protected from debris and keeps the chain in tension properly, reducing wear."
+    },
+    {
+      "id": "HE021",
+      "text": "You are placing the 'spoil pile' from a trench excavation. To prevent the weight of the dirt from causing a wall collapse, OSHA requires the pile be placed:",
+      "options": [
+        "Directly on the edge for easy backfilling",
+        "At least 2 feet back from the edge of the excavation",
+        "At least 5 feet back",
+        "On the upwind side only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Spoil piles must be at least 2 feet from the edge. This prevents loose rocks from rolling in on workers and reduces the surcharge load on the trench wall."
+    },
+    {
+      "id": "HE022",
+      "text": "Your dozer is equipped with a laser receiver on the mast. The display shows a 'down arrow'. What does this indicate?",
+      "options": [
+        "The blade is too low; raise the blade",
+        "The blade is too high; lower the blade to reach grade",
+        "The battery is low",
+        "The laser signal is lost"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A down arrow on a laser receiver typically indicates you need to cut deeper (go down) to reach the target grade because the blade is currently too high."
+    },
+    {
+      "id": "HE023",
+      "text": "A locator has marked the ground with Red paint. You need to dig near these marks. What hazard exists?",
+      "options": [
+        "A high-pressure gas main",
+        "A sewer force main",
+        "Underground electrical power lines",
+        "A chemical pipeline"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Red is the universal code for Electric Power Lines, Cables, Conduit, and Lighting Cables."
+    },
+    {
+      "id": "HE024",
+      "text": "How does a skid steer loader achieve a 'zero-radius' turn?",
+      "options": [
+        "By turning the rear wheels 90 degrees",
+        "By driving wheels on one side forward and the other side in reverse",
+        "By articulating the frame in the middle",
+        "By braking the front wheels only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Skid steers turn by 'skidding'. Counter-rotating the wheels (left side forward, right side reverse) allows the machine to spin in its own footprint."
+    },
+    {
+      "id": "HE025",
+      "text": "Your Tier 4 machine displays a 'High Exhaust System Temperature' (HEST) lamp and idle speed increases. What is the machine doing?",
+      "options": [
+        "Overheating due to low coolant",
+        "Performing a 'Regen' to burn off soot in the DPF",
+        "Burning oil due to a leak",
+        "Purging water from the fuel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Regeneration involves injecting fuel to raise exhaust temps, burning off soot trapped in the Diesel Particulate Filter (DPF). The machine effectively cleans its own filter."
+    },
+    {
+      "id": "HE026",
+      "text": "You are compacting a layer of wet, cohesive clay. Which type of roller is most effective for this material?",
+      "options": [
+        "Smooth drum vibratory roller",
+        "Pneumatic tire roller",
+        "Sheepsfoot (Padfoot) roller",
+        "Static steel wheel roller"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Sheepsfoot rollers have knobs that penetrate the clay, kneading it to squeeze out air and water pockets. Smooth drums bridge over soft spots in clay."
+    },
+    {
+      "id": "HE027",
+      "text": "You are digging in frozen ground and hardpan. Your standard bucket is struggling to penetrate. Which tooth configuration should you switch to?",
+      "options": [
+        "Wide finishing blade",
+        "Tiger teeth (Single point)",
+        "Twin tiger teeth",
+        "Flat spade teeth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tiger teeth taper to a single sharp point, maximizing the psi (pressure) applied to the ground to fracture rock or frost."
+    },
+    {
+      "id": "HE028",
+      "text": "You are operating near overhead power lines rated at 40kV. What is the OSHA mandated minimum clearance distance?",
+      "options": [
+        "5 feet",
+        "10 feet",
+        "20 feet",
+        "There is no minimum if you have a spotter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "For lines 50kV or below, OSHA requires a minimum clearance of 10 feet. This distance increases for higher voltages."
+    },
+    {
+      "id": "HE029",
+      "text": "You are finishing a gravel driveway and preparing it for asphalt. Which compactor is best suited for this final smooth finish?",
+      "options": [
+        "Sheepsfoot roller",
+        "Smooth drum vibratory roller",
+        "Plate compactor",
+        "Backhoe bucket"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Smooth drum rollers provide a flat, finished surface and use vibration to settle granular materials like gravel and sand."
+    },
+    {
+      "id": "HE030",
+      "text": "The foreman asks you to 'track' the excavator to the other side of the site. What does this instruction mean?",
+      "options": [
+        "Use the GPS tracking system",
+        "Drive the machine to the new location",
+        "Inspect the tracks for wear",
+        "Rotate the cab 360 degrees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In operator jargon, 'tracking' means driving a track-mounted machine from one location to another."
+    },
+    {
+      "id": "HE031",
+      "text": "It is -10°F (-23°C) and you just started the machine. The hydraulics are sluggish. How should you warm the oil?",
+      "options": [
+        "Drive at full speed immediately",
+        "Cycle the hydraulic cylinders to their stops and hold briefly over relief",
+        "Build a fire under the tank",
+        "Pour hot water on the pump"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Forcing oil over the relief valve (by holding a cylinder against its stop) generates heat, which circulates back to the tank and warms the fluid safely."
+    },
+    {
+      "id": "HE032",
+      "text": "Which maintenance task should be performed at the start of every shift (or every 8-10 hours) on a heavy machine?",
+      "options": [
+        "Changing the hydraulic fluid",
+        "Greasing the pivot points (Zerks)",
+        "Replacing the air filter",
+        "Rotating the tracks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pivot points are under immense stress and dirt exposure. Daily greasing pushes out contaminants and ensures lubrication. Fluid changes are scheduled by hours (e.g., 500/1000)."
+    },
+    {
+      "id": "HE033",
+      "text": "An excavator is equipped with a hydraulic thumb. This attachment allows the operator to:",
+      "options": [
+        "Grasp and hold irregular objects like rocks or logs",
+        "Dig significantly deeper",
+        "Break concrete like a hammer",
+        "Mix concrete in the bucket"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A thumb acts like a human thumb against the fingers (bucket), allowing the machine to pinch and grab debris, rocks, or trees."
+    },
+    {
+      "id": "HE034",
+      "text": "Using ISO excavator controls, moving the Left Joystick to the Left results in:",
+      "options": [
+        "Swing Upper Structure Left",
+        "Stick Out",
+        "Tracks Turn Left",
+        "Bucket Close"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Left Joy Left/Right controls the Swing (rotation) of the house/cab."
+    },
+    {
+      "id": "HE035",
+      "text": "You are driving a wheel loader down a steep grade with a full bucket of wet sand. How should you proceed?",
+      "options": [
+        "Drive forward in high gear",
+        "Coast in neutral to save fuel",
+        "Drive in reverse, keeping the heavy load uphill",
+        "Raise the bucket high to see better"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Always keep the heaviest part of the machine uphill to prevent tipping. A loaded bucket is heavy, so you back down the hill. If empty, the engine/counterweight is heavy, so you drive forward down."
+    },
+    {
+      "id": "HE036",
+      "text": "You put the dozer blade control lever into the detent 'Float' position. What happens?",
+      "options": [
+        "The hydraulics disengage, allowing the blade to ride over the ground contours",
+        "The blade locks in the 'Up' position",
+        "The blade applies maximum down pressure",
+        "The machine drives automatically"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Float allows the fluid to flow freely between both sides of the cylinder. The blade rests on the ground by its own weight and follows the terrain, useful for back-dragging."
+    },
+    {
+      "id": "HE037",
+      "text": "When lifting and carrying a load with a wheel loader, for maximum stability the bucket should be:",
+      "options": [
+        "Raised above cab height",
+        "Kept low (approx 15 inches off ground) and curled back",
+        "Extended as far forward as possible",
+        "Swinging freely"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Keeping the load low lowers the machine's center of gravity, reducing the risk of tipping. Curling it back retains the material."
+    },
+    {
+      "id": "HE038",
+      "text": "You are stuck in deep mud with a wheel loader. One wheel spins while the other is still. What feature can you engage to regain traction?",
+      "options": [
+        "Parking Brake",
+        "Differential Lock",
+        "Transmission disconnect",
+        "Boom Float"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Diff Lock mechanically locks the left and right axles together, forcing both wheels to turn at the same speed regardless of traction."
+    },
+    {
+      "id": "HE039",
+      "text": "A spotter on the ground makes a fist with one hand and places it at their waist. What does this hand signal mean?",
+      "options": [
+        "Raise the load",
+        "Emergency Stop",
+        "Dog Everything (Hold/Lock all movements)",
+        "Swing Left"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Clasping hands or a fist at the waist indicates 'Dog Everything' – meaning pause, hold position, and wait for the next command."
+    },
+    {
+      "id": "HE040",
+      "text": "When backfilling a trench, why is it important to place soil in 'lifts' (layers) rather than filling it all at once?",
+      "options": [
+        "To allow proper compaction of each layer",
+        "To save fuel",
+        "To make the pile look bigger",
+        "To use less dirt"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Compaction equipment can only consolidate a certain depth of soil (usually 6-12 inches). Filling a trench all at once results in loose soil at the bottom that will settle later."
+    },
+    {
+      "id": "HE041",
+      "text": "You are operating an excavator near a walkway. Why is the 'counterweight clearance' danger zone critical?",
+      "options": [
+        "The engine exhaust is hot",
+        "The tracks kick up rocks",
+        "The rear of the machine swings outside the track width, crushing anything pinned against a wall or obstacle",
+        "The operator cannot see forward"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Tail swing is a major hazard. As the operator swings left, the counterweight swings right. If a worker is between the counterweight and a wall, they will be crushed."
+    },
+    {
+      "id": "HE042",
+      "text": "During a soil analysis, the soil is determined to be 'Type A'. This means:",
+      "options": [
+        "It is granular sand (Least stable)",
+        "It is submerged soil",
+        "It is cohesive clay with high compressive strength (Most stable)",
+        "It is gravel"
+      ],
+      "correctIndex": 2,
+      "reasoning": "OSHA classifies Type A soil as cohesive (clay/hardpan) with unconfined compressive strength of 1.5 tons per sq ft or greater. It is the most stable."
+    },
+    {
+      "id": "HE043",
+      "text": "To protect workers from the excavator's swing radius, what is the most effective administrative control?",
+      "options": [
+        "Honk the horn continuously",
+        "Barricade the entire swing radius zone",
+        "Tell workers to be careful",
+        "Paint the machine yellow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Physical barricades (tape/fencing) prevent unauthorized entry into the danger zone. Reliance on verbal warnings or horns is less effective."
+    },
+    {
+      "id": "HE044",
+      "text": "You check the engine oil immediately after shutting down a hot engine and the level shows 'Low'. Why might this be inaccurate?",
+      "options": [
+        "Oil is still suspended in the upper engine galleys and hasn't drained to the pan",
+        "Oil expands when cold",
+        "The dipstick shrinks when hot",
+        "The oil filter absorbs the oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "You should wait 10-15 minutes after shutdown for the oil to drain back into the sump (oil pan) to get an accurate reading on the dipstick."
+    },
+    {
+      "id": "HE045",
+      "text": "OSHA classifies 'Type C' soil as the least stable. Which material falls into this category?",
+      "options": [
+        "Solid Rock",
+        "Stiff Clay",
+        "Granular soil (Sand/Gravel) or submerged soil",
+        "Frozen soil"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Type C soil includes granular soils like sand and gravel that do not stick together, or submerged soil. It requires the steepest sloping (1.5:1) for safety."
+    },
+    {
+      "id": "HE046",
+      "text": "When lowering a large pipe into a trench, a worker on the ground holds a rope attached to the load. What is this rope called and what is its purpose?",
+      "options": [
+        "A Tow Line; to pull the machine",
+        "A Tag Line; to control the rotation and swing of the load",
+        "A Life Line; to catch the worker",
+        "A Static Line; to ground electricity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Tag Line allows a ground worker to guide the load and prevent it from spinning without getting close to the heavy suspended object."
+    },
+    {
+      "id": "HE047",
+      "text": "You read a grade stake marked 'C-2.0'. What does this tell you to do?",
+      "options": [
+        "Fill (Add) 2 feet of dirt",
+        "Cut (Remove) 2 feet of dirt",
+        "Move 2 feet to the right",
+        "Compact the soil"
+      ],
+      "correctIndex": 1,
+      "reasoning": "C = Cut (Remove material/Lower grade). F = Fill (Add material/Raise grade). The number indicates the depth in feet/tenths."
+    },
+    {
+      "id": "HE048",
+      "text": "You read a grade stake marked 'F-1.5'. What does this tell you to do?",
+      "options": [
+        "Fill (Add) 1.5 feet of dirt",
+        "Cut (Remove) 1.5 feet of dirt",
+        "Finish the grade",
+        "Find the surveyor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "F = Fill. You need to bring the elevation up by 1.5 feet."
+    },
+    {
+      "id": "HE049",
+      "text": "According to regulations, where must the Manufacturer's Operator Manual be kept?",
+      "options": [
+        "In the site office",
+        "On the machine, accessible to the operator",
+        "At the rental company HQ",
+        "In the mechanic's truck"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The manual contains critical load charts and safety info specific to that unit. It must be inside the cab/on the machine at all times."
+    },
+    {
+      "id": "HE050",
+      "text": "A wheel loader has an 'articulated' frame. This design feature primarily allows the machine to:",
+      "options": [
+        "Lift higher",
+        "Turn in a tighter radius by pivoting in the middle",
+        "Drive faster",
+        "Float on water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Articulation means the machine bends in the middle. This allows the rear wheels to follow the front, providing a much tighter turning radius than rigid frame steering."
+    },
+    {
+      "id": "HE051",
+      "text": "Before leaving the cab of an excavator for the day, which position should the attachment be in?",
+      "options": [
+        "Fully extended in the air",
+        "Bucket curled and boom raised",
+        "Bucket resting flat on the ground",
+        "Swung over the side"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Hydraulic pressure can bleed off over time, causing raised attachments to drop. Always lower buckets/blades to the ground to remove potential energy hazards."
+    },
+    {
+      "id": "HE052",
+      "text": "You are loading a dump truck with an excavator. Where should the driver be?",
+      "options": [
+        "Standing on the back of the truck directing you",
+        "Sitting in the truck cab",
+        "Checking the tires",
+        "Standing in the bucket"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The driver should remain in the cab to move the truck if necessary and to be protected from falling debris (the cab guard/FOPS)."
+    },
+    {
+      "id": "HE053",
+      "text": "What is the 'Three Points of Contact' rule referring to?",
+      "options": [
+        "How the bucket touches the ground",
+        "Electrical grounding",
+        "Climbing on/off the machine (Two hands/one foot or two feet/one hand)",
+        "The tripod setup for the laser"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Falls from machines are a leading cause of injury. Maintaining three points of contact on the ladder/steps ensures stability."
+    },
+    {
+      "id": "HE054",
+      "text": "When tracking an excavator up a steep slope, where should the bucket be positioned?",
+      "options": [
+        "High in the air",
+        "Behind the machine",
+        "Low to the ground, facing forward (upslope)",
+        "Resting on the tracks"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Keep the bucket low and forward. If the machine starts to slide or tip, you can immediately drop the bucket teeth into the ground to anchor the machine."
+    },
+    {
+      "id": "HE055",
+      "text": "Why should you never coast a heavy machine downhill in neutral?",
+      "options": [
+        "It saves too much fuel",
+        "You lose engine braking and may lose control of speed",
+        "The transmission will overheat",
+        "The bucket will drop"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heavy equipment relies on the engine and transmission drag to control descent speed. Coasting allows gravity to accelerate the machine beyond braking capacity."
+    },
+    {
+      "id": "HE056",
+      "text": "A 'Quick Coupler' allows the operator to change buckets rapidly. What is the critical safety step after engaging a new bucket?",
+      "options": [
+        "Start digging immediately",
+        "Wait 5 minutes",
+        "Perform a ground-press test to verify the pins are locked",
+        "Grease the pins"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Operators must press the bucket against the ground (lift the machine slightly) to physically verify the coupler has locked onto the pins. Dropped buckets are a major fatality risk."
+    },
+    {
+      "id": "HE057",
+      "text": "You are digging a trench 5 feet deep. Are shoring, shielding, or sloping required?",
+      "options": [
+        "No, only for 10 feet or deeper",
+        "Yes, protective systems are required for trenches 5 feet or deeper",
+        "Only if the soil is wet",
+        "Only if you are alone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA mandates protective systems (Shoring, Sloping, or Shielding) for any trench 5 feet or deeper, or shallower if signs of collapse exist."
+    },
+    {
+      "id": "HE058",
+      "text": "When loading a truck with a wheel loader, which pattern is most efficient?",
+      "options": [
+        "The I-Pattern",
+        "The V-Pattern",
+        "The Circle Pattern",
+        "The Z-Pattern"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The V-Pattern minimizes travel distance. The loader moves forward to the pile, reverses, turns, and moves forward to the truck in a V shape."
+    },
+    {
+      "id": "HE059",
+      "text": "What is 'slot dozing'?",
+      "options": [
+        "Dozing in a dedicated casino area",
+        "Pushing material in the same path repeatedly to create windrows that keep material in front of the blade",
+        "Dozing with the blade angled all the way right",
+        "Dozing backwards"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Slot dozing increases productivity. The ridges (windrows) on the side of the slot prevent dirt from spilling off the sides of the blade, allowing larger loads per push."
+    },
+    {
+      "id": "HE060",
+      "text": "When traveling a long distance with an excavator, why should the idlers be in front?",
+      "options": [
+        "It is faster",
+        "It puts the drive motors in the rear, reducing wear on the sprockets and chain",
+        "It looks better",
+        "It helps steering"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tracking with idlers forward keeps the chain tight on the bottom (load bearing) side and prevents the sprocket from trying to 'climb' the chain under load."
+    },
+    {
+      "id": "HE061",
+      "text": "Which utility color code is Orange?",
+      "options": [
+        "Sewer",
+        "Water",
+        "Gas",
+        "Communication/CATV/Fiber"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Orange marks Communication lines (Telephone, TV, Fiber Optics)."
+    },
+    {
+      "id": "HE062",
+      "text": "You are operating a vibratory roller. When should you turn the vibration OFF?",
+      "options": [
+        "When traveling fast",
+        "When moving backward",
+        "Before stopping or changing direction on the mat",
+        "When on asphalt"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Stopping the roller with vibration on creates a divot or 'dent' in the asphalt/soil surface. Always turn vib off before stopping."
+    },
+    {
+      "id": "HE063",
+      "text": "What is the purpose of the 'turbo cool-down' period before shutting off the engine?",
+      "options": [
+        "To use up remaining fuel",
+        "To allow turbo bearings to cool while oil is still circulating",
+        "To charge the battery",
+        "To warm the cab"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Turbos spin at high RPM and get very hot. Shutting the engine off immediately cuts oil flow, causing the oil to cook (coke) onto the hot bearings, leading to failure."
+    },
+    {
+      "id": "HE064",
+      "text": "If an excavator is lifting a load over the side (perpendicular to tracks), how does capacity compare to lifting over the front?",
+      "options": [
+        "It is greater over the side",
+        "It is significantly reduced (less stable) over the side",
+        "It is exactly the same",
+        "It depends on the wind"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Excavators are most stable over the front/rear (long track footprint). Lifting over the side relies on the shorter track width, reducing tipping load capacity."
+    },
+    {
+      "id": "HE065",
+      "text": "What does a 'green' utility marking indicate?",
+      "options": [
+        "Sewer/Drain lines",
+        "Electric",
+        "Water",
+        "Safe to dig"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Green is the APWA color code for Sewer and Drain lines."
+    },
+    {
+      "id": "HE066",
+      "text": "When attempting to climb a steep slope with a dozer, you lose traction. What should you do?",
+      "options": [
+        "Raise the blade and gun it",
+        "Turn sideways",
+        "Back down slowly",
+        "Jump out"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Turning sideways on a steep slope risks rolling over. The safest action is to back down straight and try a different approach or reduce load."
+    },
+    {
+      "id": "HE067",
+      "text": "A 'sight glass' on a hydraulic tank is used to:",
+      "options": [
+        "Look inside for debris",
+        "Quickly check the fluid level without opening the tank",
+        "Check pressure",
+        "See if the oil is boiling"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The sight glass allows a visual check of fluid level. Machines typically have specific positions (e.g., bucket on ground) for checking this level accurately."
+    },
+    {
+      "id": "HE068",
+      "text": "While digging, you hit a cable and sparks fly. What is the FIRST thing you should do?",
+      "options": [
+        "Climb out and inspect the damage",
+        "Stay in the cab (unless there is fire)",
+        "Drive away quickly",
+        "Touch the ground to test for current"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you hit a power line, the machine and surrounding ground may be energized. Staying in the cab is the safest place (Faraday cage). Stepping out creates a path to ground for electricity."
+    },
+    {
+      "id": "HE069",
+      "text": "When traveling on a public road with a backhoe loader, what must be engaged?",
+      "options": [
+        "The bucket float",
+        "The brake pedal interlock (locking left and right brakes together)",
+        "The rear differential lock",
+        "The 4-wheel drive"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Loaders have individual brake pedals for tight turns. On the road, these must be locked together. If not, hitting one pedal at speed will cause the machine to swerve violently into traffic."
+    },
+    {
+      "id": "HE070",
+      "text": "Which bucket is best for loading shot rock or abrasive material?",
+      "options": [
+        "Ditching bucket",
+        "General purpose bucket",
+        "Severe-duty or Rock bucket (with wear plates)",
+        "Skeleton bucket"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Rock buckets are reinforced with thicker steel and wear plates to withstand the abrasion and impact of heavy rock."
+    },
+    {
+      "id": "HE071",
+      "text": "What is the purpose of 'priming' a fuel system after running out of diesel?",
+      "options": [
+        "To clean the tank",
+        "To mix oil into the fuel",
+        "To remove air from the fuel lines",
+        "To cool the engine"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Diesel engines rely on high pressure. Air in the lines compresses and prevents fuel injection. Priming (manual or electric pump) bleeds the air out."
+    },
+    {
+      "id": "HE072",
+      "text": "You are operating a dozer. Tilting the blade (lowering one corner) is primarily used for:",
+      "options": [
+        "Pushing more dirt",
+        "Cutting a ditch or starting a cut on a slope",
+        "Back dragging",
+        "Dumping the load"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blade tilt allows the operator to concentrate force on one corner to penetrate hard ground or cut a V-ditch."
+    },
+    {
+      "id": "HE073",
+      "text": "When parking a machine overnight, why should you fill the fuel tank?",
+      "options": [
+        "To prevent condensation of water in the tank as it cools",
+        "To save time in the morning",
+        "To add weight",
+        "To test the gauge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "As the tank cools at night, moist air inside condenses into water droplets. Filling the tank displaces the air, reducing water contamination in the fuel."
+    },
+    {
+      "id": "HE074",
+      "text": "You are using a chainsaw to clear brush near the excavator. What PPE is specifically required for chainsaw use?",
+      "options": [
+        "Just a hard hat",
+        "Chaps, eye/face protection, and hearing protection",
+        "Reflective vest",
+        "Seatbelt"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Chainsaw chaps contain fibers that jam the chain if it hits the leg. This, along with eye and ear protection, is mandatory PPE."
+    },
+    {
+      "id": "HE075",
+      "text": "What does 'cribbing' refer to in heavy equipment?",
+      "options": [
+        "Stealing fuel",
+        "Using timber blocks to support a load or machine component safely",
+        "Digging a basement",
+        "Cleaning the tracks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cribbing involves stacking wood blocks to physically support a machine or attachment, preventing it from falling during maintenance."
+    },
+    {
+      "id": "HE076",
+      "text": "A 'swamp pad' or 'LGP' (Low Ground Pressure) track shoe is designed to:",
+      "options": [
+        "Dig into rock",
+        "Increase flotation in soft/muddy soil",
+        "Look wider",
+        "Travel faster on road"
+      ],
+      "correctIndex": 1,
+      "reasoning": "LGP tracks are wider, distributing the machine's weight over a larger area to prevent sinking in soft ground."
+    },
+    {
+      "id": "HE077",
+      "text": "When excavating around a 'Type C' soil trench, the vibration from the machine:",
+      "options": [
+        "Helps pack the walls",
+        "Has no effect",
+        "Can cause trench wall collapse",
+        "Makes digging easier"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Vibration is a major destabilizing force. Operating heavy machinery near a trench lip can shake the loose Type C soil, causing a cave-in."
+    },
+    {
+      "id": "HE078",
+      "text": "On an excavator, the 'Boom' cylinder is located:",
+      "options": [
+        "On the back of the boom (usually)",
+        "Under the cab",
+        "Inside the arm",
+        "On the bucket"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The massive cylinders on top/back of the boom provide the lifting force. The cylinder on top of the stick controls the bucket."
+    },
+    {
+      "id": "HE079",
+      "text": "Why must you verify the Swing Brake is engaged before transport?",
+      "options": [
+        "To save hydraulic fluid",
+        "To prevent the upper structure from rotating while on the trailer",
+        "To lock the tracks",
+        "To stop the engine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If the house swing isn't mechanically locked, the upper structure can drift or swing into traffic during transport."
+    },
+    {
+      "id": "HE080",
+      "text": "When carrying a load with an excavator, why should you avoid sudden starts and stops?",
+      "options": [
+        "It uses too much fuel",
+        "It creates dynamic shock loads that can tip the machine",
+        "It scares the spotter",
+        "It wears out the seat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sudden stops cause the load to swing out, increasing the leverage arm and potentially tipping the machine over."
+    },
+    {
+      "id": "HE081",
+      "text": "What does 'feathering' the controls mean?",
+      "options": [
+        "Moving levers rapidly",
+        "Using small, smooth movements to control speed and precision",
+        "Putting feathers on the levers",
+        "Using only one finger"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Feathering involves easing the hydraulic valve open slightly to move the implement slowly and smoothly, essential for precision work."
+    },
+    {
+      "id": "HE082",
+      "text": "A 'pot-holing' or 'daylighting' excavation technique involves:",
+      "options": [
+        "Digging holes in the road",
+        "Exposing underground utilities carefully (often by hand or vacuum) to verify exact location",
+        "Working only during the day",
+        "Burying pots"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Before mechanical digging, utilities must be visually verified. This is often done by vacuum excavation or hand digging (potholing)."
+    },
+    {
+      "id": "HE083",
+      "text": "If a warning label is 'Caution', 'Warning', or 'Danger', which indicates the highest hazard level?",
+      "options": [
+        "Caution",
+        "Warning",
+        "Danger",
+        "They are the same"
+      ],
+      "correctIndex": 2,
+      "reasoning": "ANSI standards dictate: Danger (High probability of death/injury), Warning (Potential for death/injury), Caution (Potential for minor injury/damage)."
+    },
+    {
+      "id": "HE084",
+      "text": "When loading a truck, you should never swing the bucket:",
+      "options": [
+        "Over the truck cab",
+        "Over the truck bed",
+        "From the rear",
+        "From the side"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Never swing a load over the truck cab or any person. If the load falls or the hydraulic cylinder fails, the driver could be killed."
+    },
+    {
+      "id": "HE085",
+      "text": "You notice the excavator bucket cylinder is leaking oil. What is the environmental risk?",
+      "options": [
+        "None, oil is natural",
+        "Groundwater and soil contamination",
+        "The machine will rust",
+        "The bucket will squeak"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hydraulic oil is a pollutant. Leaks must be contained, cleaned up, and reported according to environmental regulations."
+    },
+    {
+      "id": "HE086",
+      "text": "What is the primary danger of inflating a split-rim tire or large equipment tire?",
+      "options": [
+        "It takes too long",
+        "Explosive separation of the lock ring/zipper rupture",
+        "The air is toxic",
+        "The valve stem freezes"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Split rims and large tires contain massive pressure. If the lock ring isn't seated, it can blow off with lethal force. Always use a tire cage."
+    },
+    {
+      "id": "HE087",
+      "text": "Why is 'contacting' the bucket to the ground important during a stability test?",
+      "options": [
+        "To clean it",
+        "To ensure the machine can lift itself (verify hydraulic power)",
+        "To park it",
+        "To ground electricity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Operators often push the bucket against the ground to lift the tracks. This verifies the hydraulic system has full power and the machine is stable."
+    },
+    {
+      "id": "HE088",
+      "text": "When operating a dozer on soft ground, you lose track speed but engine RPM stays high. This indicates:",
+      "options": [
+        "The torque converter is slipping (normal)",
+        "The tracks are spinning",
+        "The engine is broken",
+        "The blade is too high"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If engine RPM is high but movement is slow, and you aren't in neutral, the tracks are likely spinning in the mud, or the torque converter is doing its job under heavy load (but spinning tracks is the operator error to check)."
+    },
+    {
+      "id": "HE089",
+      "text": "A 'One Call' system is used to:",
+      "options": [
+        "Order lunch",
+        "Notify all utility owners with one phone call before digging",
+        "Call the mechanic",
+        "Call 911"
+      ],
+      "correctIndex": 1,
+      "reasoning": "811 is the 'One Call' system. One call alerts all member utilities (gas, electric, water) to come mark their lines."
+    },
+    {
+      "id": "HE090",
+      "text": "When back dragging with a loader bucket, the bucket should be:",
+      "options": [
+        "Curled fully back",
+        "Dumped to 90 degrees (cutting edge vertical)",
+        "Flat on the bottom",
+        "Upside down"
+      ],
+      "correctIndex": 1,
+      "reasoning": "For back dragging, tilt the bucket forward so the cutting edge or teeth are vertical (or nearly so), allowing you to pull material backward effectively."
+    },
+    {
+      "id": "HE091",
+      "text": "What is a 'hydraulic hammer' attachment used for?",
+      "options": [
+        "Driving nails",
+        "Breaking rock or concrete",
+        "Compacting soil",
+        "Digging soft dirt"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hydraulic hammers (breakers) deliver high-frequency impacts to fracture concrete, asphalt, or rock."
+    },
+    {
+      "id": "HE092",
+      "text": "Why should you never wear loose clothing or jewelry when operating or maintaining machinery?",
+      "options": [
+        "It looks unprofessional",
+        "It can get caught in moving parts/controls, causing severe injury",
+        "It gets dirty",
+        "It scratches the paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Entanglement is a major hazard. Rotating shafts, fans, and tracks can grab loose items and pull the operator in."
+    },
+    {
+      "id": "HE093",
+      "text": "You are grading a slope. Is it safer to operate the dozer vertically (up/down) or horizontally (across)?",
+      "options": [
+        "Horizontally (Across the face)",
+        "Vertically (Up and Down)",
+        "Diagonally",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dozers are designed to work up and down slopes. Operating across a steep slope increases the risk of rollover significantly."
+    },
+    {
+      "id": "HE094",
+      "text": "What is 'bridging' in compaction?",
+      "options": [
+        "Building a bridge",
+        "When the roller rides on high spots, leaving low spots uncompacted",
+        "Crossing a river",
+        "Connecting two machines"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bridging occurs when a roller (especially a smooth drum on uneven ground) spans across high points, failing to compact the soil in the hollows between them."
+    },
+    {
+      "id": "HE095",
+      "text": "The 'Travel Alarm' on a machine activates when:",
+      "options": [
+        "The machine moves forward",
+        "The machine moves in reverse",
+        "The horn is pressed",
+        "The engine starts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Reverse motion alarms are mandated because rear visibility is often limited. It warns ground workers that the machine is backing up."
+    },
+    {
+      "id": "HE096",
+      "text": "You are using a trench box. The space between the excavation wall and the box (the void) should be:",
+      "options": [
+        "Left empty",
+        "Backfilled with loose soil to prevent the walls from slamming into the box if they collapse",
+        "Filled with concrete",
+        "Used for tool storage"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Backfilling the void minimizes the impact load if the trench wall fails, preventing the box from shifting or toppling."
+    },
+    {
+      "id": "HE097",
+      "text": "What is the function of the 'master disconnect' switch?",
+      "options": [
+        "Disconnects the hydraulic pump",
+        "Disconnects the battery from the electrical system",
+        "Disconnects the fuel line",
+        "Disconnects the tracks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The master disconnect kills all electrical power to the machine, preventing battery drain and unauthorized starting/theft."
+    },
+    {
+      "id": "HE098",
+      "text": "When positioning a truck for loading, the driver should ideally be positioned so the excavator swings:",
+      "options": [
+        "180 degrees behind the excavator",
+        "45 to 90 degrees to the side",
+        "Zero degrees (Directly in front)",
+        "360 degrees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A 45 to 90-degree swing is the most efficient cycle time. 180-degree swings waste time and fuel."
+    },
+    {
+      "id": "HE099",
+      "text": "A 'check valve' on a hydraulic cylinder is a safety device that:",
+      "options": [
+        "Checks the oil level",
+        "Prevents fluid from flowing back out (dropping the load) if a hose bursts",
+        "Makes the cylinder move faster",
+        "Cools the oil"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Load-holding check valves trap the oil in the cylinder even if the supply line is cut, preventing the boom or bucket from crashing down."
+    },
+    {
+      "id": "HE100",
+      "text": "You are digging and notice water seeping into the trench bottom. What is the concern?",
+      "options": [
+        "Muddy boots",
+        "Soil instability and boiling/heaving of the trench floor",
+        "Free water for cleaning",
+        "Better compaction"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water reduces the shear strength of soil. Seeping water can cause the trench walls to slough off or the floor to boil up, leading to collapse."
+    }
+  ]
+}

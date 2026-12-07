@@ -1,0 +1,1148 @@
+{
+  "icon": "hammer",
+  "title": "Carpentry",
+  "desc": "Framing & Finish (100 Question Exam)",
+  "id": "carpentry",
+  "questions": [
+    {
+      "reasoning": "The soffit is the material covering the underside of a roof overhang (eave). It often contains vents to allow airflow into the attic. The fascia is the face board, the jamb is part of a door frame, and the joist is structural framing.",
+      "options": [
+        "The vertical face board of the roof edge",
+        "The underside of the roof overhang (eave)",
+        "The interior trim around a door",
+        "The structural member supporting the floor"
+      ],
+      "text": "You are installing exterior trim on a corniced roof. Where exactly is the 'soffit' installed?",
+      "correctIndex": 1,
+      "id": "2wZBAoa9rsUm4LYyugPR"
+    },
+    {
+      "reasoning": "A biscuit joiner cuts crescent-shaped slots into the mating edges of wood. Compressed wood wafers (biscuits) are glued and inserted to align the surfaces perfectly flush during glue-up. They provide alignment, not heavy structural strength like a tenon.",
+      "options": [
+        "Crescent slots for compressed wood wafers",
+        "Perfect circles for dowels",
+        "Square mortises for tenons",
+        "Continuous grooves for splines"
+      ],
+      "text": "When gluing up a solid wood tabletop, what specific cut does a biscuit joiner make to help align the boards?",
+      "correctIndex": 0,
+      "id": "3DB8tPUYHOOewM80wSoF"
+    },
+    {
+      "reasoning": "Per IRC (International Residential Code), the minimum tread depth is typically 10 inches (often with a nosing requirement) to ensure enough surface area for a foot. 8 inches is too steep/dangerous; 14 inches is unusually deep for residential stairs.",
+      "options": [
+        "8 inches",
+        "10 inches (min)",
+        "14 inches",
+        "16 inches"
+      ],
+      "text": "According to general residential building codes (IRC), what is the minimum required depth for a stair tread?",
+      "correctIndex": 1,
+      "id": "3Tm8TPmbflI13us4jvw8"
+    },
+    {
+      "reasoning": "High TPI (60-80+) yields a smoother, cleaner cut but cuts slower. It is ideal for plywood or cross-cutting trim. Low TPI (24) cuts fast but leaves rough edges, suitable for framing (ripping).",
+      "options": [
+        "Smoother finish cut, but slower feed rate",
+        "Rougher cut, but faster feed rate",
+        "Designed strictly for metal cutting",
+        "Designed strictly for demolition"
+      ],
+      "text": "You are selecting a circular saw blade. What does a high 'Teeth Per Inch' (TPI) count indicate regarding performance?",
+      "correctIndex": 0,
+      "id": "512JWhRMVz5NppUB3LFZ"
+    },
+    {
+      "reasoning": "The maximum riser height allowed by standard residential code is typically 7 3/4 inches. Higher risers are a trip hazard. Commercial codes often cap it at 7 inches.",
+      "options": [
+        "5 inches",
+        "7 3/4 inches",
+        "10 inches",
+        "12 inches"
+      ],
+      "text": "When laying out a residential staircase, what is the generally accepted maximum height for a riser?",
+      "correctIndex": 1,
+      "id": "6iSeRj3i1ZHwShHNGIMl"
+    },
+    {
+      "reasoning": "Pressure-treated (PT) lumber is infused with chemicals (like copper azole) to resist rot and insect damage. It is code-mandated for any wood touching concrete or masonry (sills) or used outdoors (decks).",
+      "options": [
+        "Roof trusses",
+        "Interior wall studs",
+        "Sill plates in contact with concrete foundations",
+        "Second floor joists"
+      ],
+      "text": "Where is the use of Pressure Treated (PT) lumber strictly required by building code?",
+      "correctIndex": 2,
+      "id": "7RiFnW9sqgCl3LgcZXey"
+    },
+    {
+      "reasoning": "Span tables allow carpenters/architects to determine the maximum distance a specific species and grade of lumber (e.g., SYP #2) can span without excessive deflection or failure based on the load (live/dead).",
+      "options": [
+        "The paint grade of the wood",
+        "The maximum unsupported distance a joist can cover",
+        "The required nail size for connections",
+        "The labor cost per linear foot"
+      ],
+      "text": "What vital structural information do 'Span Tables' provide to a carpenter?",
+      "correctIndex": 1,
+      "id": "9IWpMHCNQADGmAPdi7Mj"
+    },
+    {
+      "reasoning": "The kerf is the material turned into sawdust by the blade width. When measuring, you must account for the kerf (usually 1/8 inch) or your final piece will be short.",
+      "options": [
+        "The type of wood grain",
+        "The width of material removed by the saw blade",
+        "The rotational speed of the blade",
+        "The bevel angle of the cut"
+      ],
+      "text": "In carpentry, what is the definition of 'Kerf'?",
+      "correctIndex": 1,
+      "id": "9bxFW2O1ko7raVfBVdhm"
+    },
+    {
+      "reasoning": "A jigsaw (or reciprocating saw/bandsaw) uses a thin, reciprocating blade that allows it to turn tight radii. Circular and miter saws act as straight-line tools.",
+      "options": [
+        "Circular saw",
+        "Miter saw",
+        "Jigsaw",
+        "Table saw"
+      ],
+      "text": "You need to cut a complex curved shape out of a sheet of plywood. Which tool is most appropriate?",
+      "correctIndex": 2,
+      "id": "A2qyLRgYCU62LspEqJn0"
+    },
+    {
+      "reasoning": "A header transfers the weight from the roof or floor above around an opening (window/door) to the jack studs (trimmers), preventing the opening from crushing.",
+      "options": [
+        "To cap the top of a wall",
+        "To span an opening and redistribute load to the sides",
+        "To support the subfloor seams",
+        "To provide a nailing surface for baseboard"
+      ],
+      "text": "What is the structural purpose of a 'Header' in wall framing?",
+      "correctIndex": 1,
+      "id": "A6XrjK7RGD06bg2cdTFY"
+    },
+    {
+      "reasoning": "Crown molding typically sits at a 'spring angle' (usually 38 or 52 degrees) relative to the wall, not flat (90) or 45. It bridges the junction between wall and ceiling.",
+      "options": [
+        "Flat against the wall (90 degrees)",
+        "At a specific 'spring angle' (e.g., 38 or 52 degrees)",
+        "Flush with the ceiling (0 degrees)",
+        "At a 30 degree bevel"
+      ],
+      "text": "Unlike baseboard, how is Crown Molding installed relative to the wall and ceiling?",
+      "correctIndex": 1,
+      "id": "Fq2KqVCjkME0IdWyxs8y"
+    },
+    {
+      "reasoning": "The fascia is the board nailed to the ends of the rafter tails. It provides the mounting surface for gutters and creates the finished look of the roof edge.",
+      "options": [
+        "The finish board nailed to the rafter tails",
+        "The plywood roof decking",
+        "The underside of the eave",
+        "The first row of shingles"
+      ],
+      "text": "What is the 'Fascia' board on a roof cornice?",
+      "correctIndex": 0,
+      "id": "GyZ4Bbs86wTbSLqIPl9M"
+    },
+    {
+      "reasoning": "MDF (Medium Density Fiberboard) is an engineered wood product made of wood fibers glued under heat/pressure. It is uniform, has no grain, and paints well, but swells if wet.",
+      "options": [
+        "Medium Density Fiberboard",
+        "Major Deck Floor",
+        "Main Door Frame",
+        "Medium Dry Finish"
+      ],
+      "text": "You are ordering material for painted cabinet doors. What does the acronym MDF stand for?",
+      "correctIndex": 0,
+      "id": "I8qBnbY8pPi35Q5XCFYa"
+    },
+    {
+      "reasoning": "Ripping is cutting parallel to the grain (widthwise), usually on a table saw. Crosscutting is cutting perpendicular to the grain (lengthwise), usually on a miter saw.",
+      "options": [
+        "Ripping is with the grain; Crosscutting is across the grain",
+        "Ripping is across the grain; Crosscutting is with the grain",
+        "Ripping is for plywood; Crosscutting is for hardwood",
+        "Ripping uses a knife; Crosscutting uses a saw"
+      ],
+      "text": "What is the primary difference between 'Ripping' and 'Crosscutting' lumber?",
+      "correctIndex": 0,
+      "id": "NLVu9Sq4f0JpfF0VjjUi"
+    },
+    {
+      "reasoning": "The sill plate (mud sill) is the lowest framing member, bolted directly to the concrete foundation. It must be pressure treated and separated from the concrete by a sill sealer.",
+      "options": [
+        "The concrete foundation wall",
+        "The top of the wall studs",
+        "The roof rafters",
+        "The subfloor sheathing"
+      ],
+      "text": "In platform framing, what does the pressure-treated 'Sill Plate' sit directly on top of?",
+      "correctIndex": 0,
+      "id": "OF0zrYlceD2P5QLNM9hl"
+    },
+    {
+      "reasoning": "The 'penny' system (abbreviated 'd') historically referred to the cost of 100 nails, but now denotes length. A 16d nail is 3.5 inches; an 8d nail is 2.5 inches.",
+      "options": [
+        "The length of the nail",
+        "The diameter of the shank",
+        "The cost per pound",
+        "The size of the head"
+      ],
+      "text": "When buying nails, what does the Penny system (e.g., 8d, 16d) primarily indicate?",
+      "correctIndex": 0,
+      "id": "PSvc1dvdoBNJqc3vL8hN"
+    },
+    {
+      "reasoning": "R-Value measures thermal resistance. The higher the R-value, the better the material is at preventing heat transfer (insulation).",
+      "options": [
+        "Structural rigidity",
+        "Resistance to heat flow",
+        "Roof slope ratio",
+        "Resistance to rot"
+      ],
+      "text": "You are installing insulation. What does the 'R-Value' measure?",
+      "correctIndex": 1,
+      "id": "Qqxwe6GrHVbJ68VvDRMO"
+    },
+    {
+      "reasoning": "A plumb bob is a weighted pointed object suspended from a string. Gravity pulls the string perfectly vertical, establishing a plumb line independent of the structure.",
+      "options": [
+        "Gravity",
+        "Magnetism",
+        "Laser projection",
+        "Wind resistance"
+      ],
+      "text": "How does a traditional Plumb Bob establish a vertical line?",
+      "correctIndex": 0,
+      "id": "RBZLds8nSruXx2dw7GaL"
+    },
+    {
+      "reasoning": "A speed square (rafter square) is a triangular tool used to quickly mark 90-degree crosscuts and 45-degree angles, as well as guide a circular saw.",
+      "options": [
+        "45 and 90 degrees",
+        "30 and 60 degrees",
+        "10 and 20 degrees",
+        "It only marks straight lines"
+      ],
+      "text": "A 'Speed Square' is primarily designed to quickly mark which two angles?",
+      "correctIndex": 0,
+      "id": "RZ4XOdRKYOPDUS4mZzsl"
+    },
+    {
+      "reasoning": "Finish nailers typically use 15 or 16-gauge nails. These have small heads that can be set and puttied but provide more holding power than 18-gauge brads.",
+      "options": [
+        "15 or 16 gauge nails",
+        "23 gauge pins",
+        "Large framing spikes",
+        "Upholstery staples"
+      ],
+      "text": "Which gauge of fastener is standard for a pneumatic 'Finish Nailer' used on door casings and baseboards?",
+      "correctIndex": 0,
+      "id": "UDZfL0FmucUoR7LUHXTM"
+    },
+    {
+      "reasoning": "Galvanization adds a zinc coating that resists oxidation (rust). This is required for exterior applications or when nailing into pressure-treated wood (which corrodes standard steel).",
+      "options": [
+        "Exterior applications and pressure-treated lumber",
+        "Interior furniture making",
+        "Drywall installation",
+        "Temporary bracing"
+      ],
+      "text": "Why would a carpenter choose hot-dipped galvanized nails over bright steel nails?",
+      "correctIndex": 0,
+      "id": "UFoMtbKucw3y1JawSgcZ"
+    },
+    {
+      "reasoning": "Adhesive prevents the subfloor from moving slightly up and down on the joist shank when walked on, which is the primary cause of floor squeaks. It also adds structural rigidity.",
+      "options": [
+        "Floor squeaks",
+        "Dry rot",
+        "Fire spreading",
+        "Termite infestation"
+      ],
+      "text": "Applying construction adhesive to floor joists before laying subfloor sheets is primarily done to prevent:",
+      "correctIndex": 0,
+      "id": "VlqhRp8VWNYog4EAmR8k"
+    },
+    {
+      "reasoning": "A hip rafter forms the outside corner of a roof where two slopes meet, running from the ridge down to the outside corner of the building.",
+      "options": [
+        "From the ridge to an outside building corner",
+        "From the ridge to an inside building corner",
+        "From wall to wall",
+        "Vertically from the plate to the ridge"
+      ],
+      "text": "In roof framing, what is the path of a 'Hip Rafter'?",
+      "correctIndex": 0,
+      "id": "XiGBm9xWsL7j0qz0WVbG"
+    },
+    {
+      "reasoning": "Brad nailers use thin 18-gauge wire nails. They leave very small holes that are easy to hide, making them ideal for delicate trim, shoe molding, and cabinetry.",
+      "options": [
+        "18 gauge",
+        "15 gauge",
+        "10 gauge",
+        "Roofing nails"
+      ],
+      "text": "What gauge nail does a pneumatic 'Brad Nailer' typically shoot?",
+      "correctIndex": 0,
+      "id": "ZhTkhYrRhNHyfqEiBfJh"
+    },
+    {
+      "reasoning": "A bird's mouth is a triangular notch cut into the rafter. The horizontal cut (seat cut) rests on the top plate, and the vertical cut (heel cut) fits against the outside of the wall.",
+      "options": [
+        "A notch in a rafter to sit flush on the top plate",
+        "A joint for connecting trim",
+        "A hinge mortise",
+        "A decorative end on a stair tread"
+      ],
+      "text": "What is a 'Bird's Mouth' cut in roof framing?",
+      "correctIndex": 0,
+      "id": "b2Guh5VaGOBoug31H7ex"
+    },
+    {
+      "reasoning": "A chalk line is a retractable string coated in chalk powder. When pulled tight and snapped against a surface, it leaves a long, perfectly straight line for layout (e.g., cutting plywood or snapping wall plates).",
+      "options": [
+        "Snapping long, straight layout lines over distance",
+        "Writing measurements on wood",
+        "Checking for plumb",
+        "Measuring angles"
+      ],
+      "text": "What is the primary function of a chalk line tool?",
+      "correctIndex": 0,
+      "id": "cXoMPCmtS8M6ldqr8AFr"
+    },
+    {
+      "reasoning": "Common rafters are the standard structural members that run perpendicular from the wall plate up to the ridge board, defining the main slope of the roof.",
+      "options": [
+        "From the wall plate to the ridge board",
+        "From the valley to the ridge",
+        "From the hip to the eave",
+        "From corner to corner"
+      ],
+      "text": "Where does a 'Common Rafter' run in a gable roof system?",
+      "correctIndex": 0,
+      "id": "dLt5wWjU8fZGq5D2Jb0r"
+    },
+    {
+      "reasoning": "Lumber is sold by 'nominal' size (2x4). The 'actual' size after drying and planing is 1 1/2 inches by 3 1/2 inches.",
+      "options": [
+        "2 inches x 4 inches",
+        "1.75 inches x 3.75 inches",
+        "1.5 inches x 3.5 inches",
+        "1.5 inches x 3.75 inches"
+      ],
+      "text": "What are the actual dimensions of a standard dry '2x4' stud?",
+      "correctIndex": 2,
+      "id": "dV6bX2uoX9QOMxRDgueU"
+    },
+    {
+      "reasoning": "Tongue and Groove (T&G) panels interlock. This supports the edges of the plywood between joists, preventing one sheet from dipping below the other when a load is applied (differential deflection).",
+      "options": [
+        "Subflooring sheathing",
+        "Wall studs",
+        "Roof rafters",
+        "Window headers"
+      ],
+      "text": "Tongue and Groove (T&G) edges are most commonly found on which sheet material?",
+      "correctIndex": 0,
+      "id": "ddDY5Lk0mrQX0y53xiBG"
+    },
+    {
+      "reasoning": "1/2 inch is the standard for residential walls (16\" OC). 5/8 inch (Type X) is used for fire ratings or ceilings to prevent sagging. 1/4 inch is for curves/overlays.",
+      "options": [
+        "1/4 inch",
+        "3/8 inch",
+        "1/2 inch",
+        "5/8 inch"
+      ],
+      "text": "What is the standard thickness for drywall used on residential interior walls with 16-inch stud spacing?",
+      "correctIndex": 2,
+      "id": "ee13f0D0AhBF1kmY2FDU"
+    },
+    {
+      "reasoning": "Rise is the vertical distance; Run is the horizontal distance. This ratio determines the slope of a roof (e.g., 6/12 pitch) or the angle of stairs.",
+      "options": [
+        "Stair and Roof slopes",
+        "Wall plumbing",
+        "Floor sanding direction",
+        "Door swing radius"
+      ],
+      "text": "The terms 'Rise' and 'Run' are critical for calculating:",
+      "correctIndex": 0,
+      "id": "f4xpvMBysQ8sGgBj4J21"
+    },
+    {
+      "reasoning": "Fire blocking (often 2x4s installed horizontally between studs) prevents the stud bay from acting like a chimney, slowing the vertical spread of fire and smoke.",
+      "options": [
+        "The vertical movement of fire/smoke inside wall cavities",
+        "Insect intrusion",
+        "Water leaks",
+        "Sound transmission"
+      ],
+      "text": "What is the safety purpose of installing 'Fire Blocking' in a wall frame?",
+      "correctIndex": 0,
+      "id": "hQHUvruDQ4pRJJKRQuYy"
+    },
+    {
+      "reasoning": "OSB stands for Oriented Strand Board. It is made of cross-oriented layers of wood strands/flakes glued together, providing shear strength similar to plywood but at a lower cost.",
+      "options": [
+        "Old Structural Board",
+        "Oriented Strand Board",
+        "Outer Sheathing Board",
+        "Oak Strand Beam"
+      ],
+      "text": "What does the acronym OSB stand for in construction materials?",
+      "correctIndex": 1,
+      "id": "hc16vJkk01H1rdFvHrvF"
+    },
+    {
+      "reasoning": "A jack stud (or trimmer) is cut shorter than the full wall height to support the header, which spans the opening.",
+      "options": [
+        "The Header",
+        "The Top plate",
+        "The Sole plate",
+        "The Rafter tails"
+      ],
+      "text": "In a door opening, the 'Jack Stud' (or Trimmer) is installed specifically to support:",
+      "correctIndex": 0,
+      "id": "hvIuXSV3CduU6bxBW1y8"
+    },
+    {
+      "reasoning": "Ring shank nails have ridges (rings) along the shank that act like barbs, locking into the wood fibers to provide superior pull-out resistance compared to smooth shank nails. Common for subfloors and siding.",
+      "options": [
+        "Better holding power (pull-out resistance)",
+        "Easier removal for temporary work",
+        "Lower manufacturing cost",
+        "Less chance of splitting the wood"
+      ],
+      "text": "Why would a carpenter use a 'Ring Shank' nail instead of a smooth shank nail?",
+      "correctIndex": 0,
+      "id": "iwnhjwQZJ4H0haoya2QW"
+    },
+    {
+      "reasoning": "A scarf joint involves cutting angled miters (usually 45 degrees) on the ends of two trim pieces. When joined, the overlap hides the seam better than a butt joint and provides a larger gluing surface.",
+      "options": [
+        "An angled lap joint used to splice two pieces of trim linearly",
+        "A corner joint for casing",
+        "A T-joint for joining headers",
+        "A square cut butt joint"
+      ],
+      "text": "When running long lengths of baseboard, what is a 'Scarf Joint'?",
+      "correctIndex": 0,
+      "id": "lZJRaXCdE9OUBkkcVUBa"
+    },
+    {
+      "reasoning": "The stringer is the diagonal structural member of a staircase. It is typically notched (sawtoothed) to support the treads (horizontal) and risers (vertical).",
+      "options": [
+        "The diagonal structural board supporting the treads and risers",
+        "The handrail support",
+        "The trim along the wall",
+        "The landing joist"
+      ],
+      "text": "In stair building, what is a 'Stringer'?",
+      "correctIndex": 0,
+      "id": "nnvPNFpPqf5OqIZdGeOo"
+    },
+    {
+      "reasoning": "A valley rafter is located at the intersection of two roof slopes that form an inside corner (trough). Water flows toward the valley.",
+      "options": [
+        "From the ridge to an outside corner",
+        "From the ridge to an inside corner (trough)",
+        "Parallel to the ridge",
+        "Vertically up the wall"
+      ],
+      "text": "Where is a 'Valley Rafter' located in roof framing?",
+      "correctIndex": 1,
+      "id": "nuvb5RwvWHvV3cqbJ1iz"
+    },
+    {
+      "reasoning": "The 3-4-5 rule is based on the Pythagorean theorem (a²+b²=c²). If you measure 3 units one way and 4 units the other, the diagonal MUST be 5 units for the corner to be exactly 90 degrees.",
+      "options": [
+        "3-4-5 method",
+        "2-4-6 method",
+        "1-2-3 method",
+        "10-20-30 method"
+      ],
+      "text": "Which geometric ratio is commonly used to check if a large framed corner is perfectly square (90 degrees)?",
+      "correctIndex": 0,
+      "id": "om7oPbnlV2eWYybnyMUm"
+    },
+    {
+      "reasoning": "Codes typically require anchor bolts (holding the sill plate to the foundation) to be spaced no more than 6 feet apart and within 12 inches of the end of each plate section.",
+      "options": [
+        "Max 12 feet",
+        "Max 6 feet",
+        "Every 2 feet",
+        "Only at the corners"
+      ],
+      "text": "What is the typical maximum spacing for foundation anchor bolts per residential code?",
+      "correctIndex": 1,
+      "id": "qQBsUuSHPpD3HxBjidTl"
+    },
+    {
+      "reasoning": "Cripple studs are short studs used to fill the space above a header or below a window sill. They maintain the 16\" on-center layout for nailing sheathing/drywall.",
+      "options": [
+        "Short studs above a header or below a sill",
+        "Studs that are warped or broken",
+        "Horizontal blocking between studs",
+        "Diagonal bracing studs"
+      ],
+      "text": "What is a 'Cripple Stud'?",
+      "correctIndex": 0,
+      "id": "qUVvjf5QJcFmd4pqN7sF"
+    },
+    {
+      "reasoning": "Lookout rafters cantilever out from the last common rafter, over the gable end wall, to support the fly rafter and the roof overhang (eave).",
+      "options": [
+        "Support the gable end roof overhang (eaves)",
+        "Support the interior ceiling drywall",
+        "Support the floor joists",
+        "Provide attic access"
+      ],
+      "text": "In gable roof framing, what is the function of a 'Lookout' rafter?",
+      "correctIndex": 0,
+      "id": "qrKBp4HGGtvec4AIoxQ5"
+    },
+    {
+      "reasoning": "Plumb refers to perfect vertical alignment (straight up and down, like a string holding a weight). Level refers to horizontal alignment.",
+      "options": [
+        "Perfectly horizontal",
+        "Perfectly vertical",
+        "90 degree square",
+        "Straight but angled"
+      ],
+      "text": "If a wall is described as 'Plumb', what does that mean?",
+      "correctIndex": 1,
+      "id": "sVbwXRhF5pCjbKzojgTk"
+    },
+    {
+      "reasoning": "16 inches On-Center (OC) is the industry standard. It aligns with 4x8 sheet goods (plywood/drywall) because 48 inches is divisible by 16.",
+      "options": [
+        "12 inches OC",
+        "16 inches OC",
+        "20 inches OC",
+        "24 inches OC"
+      ],
+      "text": "What is the standard spacing for wall studs in residential construction?",
+      "correctIndex": 1,
+      "id": "uq051lI8fQsakwCUCh15"
+    },
+    {
+      "reasoning": "A pocket hole jig drills an angled hole into one piece of wood, allowing a screw to be driven into the adjoining piece. It creates strong, flush joints without clamps or complex joinery.",
+      "options": [
+        "Creating strong, hidden screw joints",
+        "Drilling holes for cabinet knobs",
+        "Routing pockets for hinges",
+        "Cutting mortises for locks"
+      ],
+      "text": "What is the primary use of a 'Pocket Hole Jig' in cabinetry and framing?",
+      "correctIndex": 0,
+      "id": "wEdr4ZZutixZi70ZDk3i"
+    },
+    {
+      "reasoning": "Coping involves cutting the profile of one molding piece to fit over the face of another. Unlike miters, coped joints don't open up gaps when the walls aren't perfectly square or the wood shrinks.",
+      "options": [
+        "Cutting a simple 45 degree miter",
+        "Cutting the profile of one piece to fit over the other",
+        "Butting two square ends together",
+        "Sanding the joint until smooth"
+      ],
+      "text": "What does 'Coping' an inside corner joint refer to?",
+      "correctIndex": 1,
+      "id": "wnyZL0WieQ8zMoPvh86t"
+    },
+    {
+      "reasoning": "Kickback happens when the back of the blade catches the wood (often due to pinching the kerf) and violently throws the workpiece back at the operator. Riving knives help prevent this.",
+      "options": [
+        "The wood pinches the back of the spinning blade",
+        "The motor overheats and stops",
+        "The wood is too wet",
+        "The blade is too sharp"
+      ],
+      "text": "On a table saw, dangerous 'Kickback' is most likely to occur when:",
+      "correctIndex": 0,
+      "id": "xzgJ9C9k2d1gfh8NANPt"
+    },
+    {
+      "reasoning": "The King stud is the full-height stud adjacent to the jack (trimmer) stud. It provides stability to the opening and nailed connection for the jack stud.",
+      "options": [
+        "The full-length stud running alongside a jack stud",
+        "A short stud above a header",
+        "The stud in the very corner of the room",
+        "The top plate of the wall"
+      ],
+      "text": "In window framing, what is the 'King Stud'?",
+      "correctIndex": 0,
+      "id": "y9zIjudSB5uM37cwTAMA"
+    },
+    {
+      "reasoning": "A router spins bits at high speed to shape edges (round overs, chamfers), cut grooves (dados), or follow templates for pattern work.",
+      "options": [
+        "Shape decorative edges or cut grooves",
+        "Drill perfectly round holes",
+        "Sand rough surfaces",
+        "Plane boards to thickness"
+      ],
+      "text": "What is the primary function of a wood router?",
+      "correctIndex": 0,
+      "id": "zDgpY0QVGXeain5kn9BA"
+    },
+    {
+      "reasoning": "Simpson Strong-Tie is the leading brand of structural metal connectors (joist hangers, hurricane ties) used to reinforce framing connections for wind/seismic loads.",
+      "options": [
+        "A brand of construction adhesive",
+        "Structural metal framing connectors",
+        "A type of anchor bolt",
+        "A grade of lumber"
+      ],
+      "text": "In carpentry, 'Simpson Strong-Tie' refers to:",
+      "correctIndex": 1,
+      "id": "zWwf9bVxbGFGJtn9KXod"
+    },
+    {
+      "reasoning": "OSHA requires a 4:1 ratio for extension ladders. For every 4 feet of height, the base should be moved 1 foot away from the wall to ensure stability.",
+      "options": [
+        "1 foot out for every 1 foot of height (1:1)",
+        "1 foot out for every 4 feet of height (4:1)",
+        "The base should touch the wall",
+        "As far back as possible"
+      ],
+      "text": "According to OSHA, what is the proper base-to-height ratio for setting up an extension ladder?",
+      "correctIndex": 1,
+      "id": "safe01"
+    },
+    {
+      "reasoning": "Cutting concrete or masonry produces silica dust, which causes silicosis (lung disease). OSHA mandates wet cutting or HEPA vacuum attachment to control this dust.",
+      "options": [
+        "Asbestos",
+        "Respirable Crystalline Silica",
+        "Lead particles",
+        "Carbon monoxide"
+      ],
+      "text": "When cutting concrete or fiber cement siding, what specific hazardous dust requires wet-cutting or HEPA filtration?",
+      "correctIndex": 1,
+      "id": "safe02"
+    },
+    {
+      "reasoning": "GFCI (Ground Fault Circuit Interrupter) detects imbalances in current (leaks) and shuts off power to prevent shock. It is required for all temporary power on job sites.",
+      "options": [
+        "Surge Protector",
+        "GFCI (Ground Fault Circuit Interrupter)",
+        "AFCI (Arc Fault Circuit Interrupter)",
+        "Standard 20A Breaker"
+      ],
+      "text": "OSHA requires temporary power on construction sites to be protected by which device to prevent electrical shock?",
+      "correctIndex": 1,
+      "id": "safe03"
+    },
+    {
+      "reasoning": "The ladder must extend 3 feet above the landing surface to provide a handhold for workers transitioning on and off the roof.",
+      "options": [
+        "1 foot",
+        "3 feet",
+        "5 feet",
+        "Flush with the roof"
+      ],
+      "text": "When accessing a roof, how far must the ladder extend above the roofline?",
+      "correctIndex": 1,
+      "id": "safe04"
+    },
+    {
+      "reasoning": "Diagonals check for squareness. If the diagonals are equal, the rectangle is square. If one is longer, the frame is racked.",
+      "options": [
+        "The boards are the same length",
+        "The structure is level",
+        "The structure is square (90 degree corners)",
+        "The wood is warped"
+      ],
+      "text": "You measure the diagonals of a floor frame and they match exactly. What does this confirm?",
+      "correctIndex": 2,
+      "id": "found01"
+    },
+    {
+      "reasoning": "Batter boards are temporary frames set back from the excavation corners. String lines are attached to them to represent the building lines, allowing the lines to be removed and replaced accurately during digging.",
+      "options": [
+        "To hold the concrete forms in place",
+        "To hold string lines representing building layout",
+        "To mix concrete on",
+        "To serve as the permanent foundation"
+      ],
+      "text": "What is the purpose of 'Batter Boards' during foundation layout?",
+      "correctIndex": 1,
+      "id": "found02"
+    },
+    {
+      "reasoning": "Rebar provides tensile strength. Concrete is strong in compression but weak in tension. Rebar prevents it from cracking apart when pulled or bent.",
+      "options": [
+        "Compression strength",
+        "Tensile strength",
+        "Waterproofing",
+        " insulation"
+      ],
+      "text": "Why is steel rebar added to concrete footings and walls?",
+      "correctIndex": 1,
+      "id": "found03"
+    },
+    {
+      "reasoning": "Oil (release agent) prevents the concrete from bonding to the wood forms, making stripping the forms easier and leaving a cleaner finish.",
+      "options": [
+        "To cure the concrete faster",
+        "To prevent concrete from sticking to the forms",
+        "To waterproof the concrete",
+        "To add color"
+      ],
+      "text": "Why are wood concrete forms sprayed with oil before pouring?",
+      "correctIndex": 1,
+      "id": "found04"
+    },
+    {
+      "reasoning": "Joists are crowned (bowed) slightly. You install them 'crown up'. Gravity and the floor load will push them straight. If installed crown down, they will sag further.",
+      "options": [
+        "Crown down",
+        "Crown up",
+        "Sideways",
+        "Randomly"
+      ],
+      "text": "When installing floor joists, if a board has a slight bow (crown), how should it be oriented?",
+      "correctIndex": 1,
+      "id": "frame01"
+    },
+    {
+      "reasoning": "Bridging (or blocking) prevents joists from twisting (rotation) under load, which stiffens the floor and reduces bounce.",
+      "options": [
+        "To prevent fire spread",
+        "To prevent joists from twisting/rotating",
+        "To support insulation",
+        "To look decorative"
+      ],
+      "text": "What is the purpose of installing 'Bridging' or solid blocking between floor joists?",
+      "correctIndex": 1,
+      "id": "frame02"
+    },
+    {
+      "reasoning": "H-clips support the edges of roof sheathing between trusses, allowing for wider truss spacing without the plywood sagging at the seams.",
+      "options": [
+        "Hold insulation in place",
+        "Support roof sheathing edges between trusses",
+        "Connect trusses to the wall",
+        "Mark truss spacing"
+      ],
+      "text": "What are metal 'H-Clips' used for in roof framing?",
+      "correctIndex": 1,
+      "id": "frame03"
+    },
+    {
+      "reasoning": "Collar ties are in the upper third to prevent rafter separation at the ridge (uplift). Rafter ties (or ceiling joists) are in the lower third to prevent walls from spreading.",
+      "options": [
+        "Bottom third",
+        "Middle",
+        "Upper third",
+        "Outside the roof"
+      ],
+      "text": "Where is a 'Collar Tie' typically installed on a rafter pair?",
+      "correctIndex": 2,
+      "id": "frame04"
+    },
+    {
+      "reasoning": "Holes should be in the center third of the joist depth. Drilling too close to the top or bottom flange weakens the beam significantly where tension/compression forces are highest.",
+      "options": [
+        "Top 2 inches",
+        "Bottom 2 inches",
+        "Center of the joist depth",
+        "Anywhere"
+      ],
+      "text": "When drilling holes in floor joists for plumbing, where is the safest place to drill to maintain structural integrity?",
+      "correctIndex": 2,
+      "id": "frame05"
+    },
+    {
+      "reasoning": "Sheathing provides shear strength (bracing) to the wall, preventing it from racking (tipping over) during wind or seismic events.",
+      "options": [
+        "Insulation value",
+        "Shear strength (prevents racking)",
+        "Waterproofing",
+        "Soundproofing"
+      ],
+      "text": "Aside from providing a nailing surface for siding, what structural function does OSB wall sheathing perform?",
+      "correctIndex": 1,
+      "id": "frame06"
+    },
+    {
+      "reasoning": "In a California Corner (or 3-stud corner), the studs are arranged in a U-shape or L-shape to allow insulation to reach all the way into the corner, unlike a solid wood corner.",
+      "options": [
+        "It uses more wood",
+        "It is stronger",
+        "It allows insulation to fill the corner cavity",
+        "It requires no nails"
+      ],
+      "text": "What is the main advantage of an 'Advanced Framing' corner (California Corner) over a solid 3-stud corner?",
+      "correctIndex": 2,
+      "id": "frame07"
+    },
+    {
+      "reasoning": "Typically 6 feet 8 inches (80 inches) is the standard minimum headroom measured vertically from the nose of the tread to the ceiling/structure above.",
+      "options": [
+        "6 feet",
+        "6 feet 8 inches",
+        "7 feet",
+        "8 feet"
+      ],
+      "text": "What is the minimum required headroom clearance for a residential staircase?",
+      "correctIndex": 1,
+      "id": "stairs01"
+    },
+    {
+      "reasoning": "The bottom riser must be shorter by the thickness of the tread material. When the tread is added, the step height becomes equal to the others. If not cut, the bottom step will be too tall.",
+      "options": [
+        "Add tread thickness",
+        "Subtract tread thickness",
+        "Make it the same as others",
+        "Cut it in half"
+      ],
+      "text": "When cutting stair stringers, what must you do to the bottom riser height?",
+      "correctIndex": 1,
+      "id": "stairs02"
+    },
+    {
+      "reasoning": "A story pole is a layout tool (usually a stick/lath) marked with exact heights for siding courses, window headers, or stair landings to ensure consistency without cumulative measuring errors.",
+      "options": [
+        "A scaffolding pole",
+        "A layout tool marked with vertical heights",
+        "A structural column",
+        "A flagpole"
+      ],
+      "text": "What is a 'Story Pole' used for in siding or stair layout?",
+      "correctIndex": 1,
+      "id": "tool01"
+    },
+    {
+      "reasoning": "You flash from the bottom up (Sill, then Jambs, then Head). This creates a shingle effect where water runs over the laps, not behind them.",
+      "options": [
+        "Top, Sides, Bottom",
+        "Sides, Top, Bottom",
+        "Bottom (Sill), Sides (Jambs), Top (Head)",
+        "Order does not matter"
+      ],
+      "text": "When flashing a window opening, what is the correct order of installation to ensure water shedding?",
+      "correctIndex": 2,
+      "id": "ext01"
+    },
+    {
+      "reasoning": "Shims are placed behind the hinges to plumb the jamb and prevent the heavy door from sagging. Screws pass through the hinge, shim, and into the framing.",
+      "options": [
+        "At the lock striker",
+        "Behind the hinges",
+        "At the top center",
+        "Under the threshold"
+      ],
+      "text": "When hanging a heavy solid-core door, where are shims most critical to prevent sagging?",
+      "correctIndex": 1,
+      "id": "int01"
+    },
+    {
+      "reasoning": "An 18-gauge brad is standard. It holds the molding but has a small head. 23-gauge pins have almost no holding power (only for glue alignment), and 15-gauge is too large and might split the thin shoe.",
+      "options": [
+        "15 gauge finish nail",
+        "18 gauge brad nail",
+        "23 gauge pin nail",
+        "Drywall screw"
+      ],
+      "text": "You are installing shoe molding (quarter round) along a baseboard. Which fastener is most appropriate?",
+      "correctIndex": 1,
+      "id": "int02"
+    },
+    {
+      "reasoning": "Acclimatization allows the wood flooring to reach equilibrium moisture content with the home's environment. If skipped, the wood may shrink (gaps) or swell (cupping) after installation.",
+      "options": [
+        "To let the finish cure",
+        "To allow wood moisture content to stabilize with the room",
+        "To make the wood softer",
+        "To let the glue dry"
+      ],
+      "text": "Why must solid hardwood flooring be stored in the room for several days before installation?",
+      "correctIndex": 1,
+      "id": "floor01"
+    },
+    {
+      "reasoning": "Underlayment smooths subfloor imperfections and provides a slip surface for the vinyl to expand/contract. Installing directly over rough OSB would transmit texture (telegraphing) through the thin vinyl.",
+      "options": [
+        "To add R-value",
+        "To prevent 'telegraphing' of subfloor texture",
+        "To glue the vinyl down",
+        "To waterproof the room"
+      ],
+      "text": "Why is 1/4 inch plywood underlayment (Lauan) often installed before laying sheet vinyl flooring?",
+      "correctIndex": 1,
+      "id": "floor02"
+    },
+    {
+      "reasoning": "Screws have superior holding power and won't pop out like nails. Drywall screws are brittle and can shear; deck screws are for outdoors. Construction screws (like Spax/GRK) are rated for structural shear and withdrawal.",
+      "options": [
+        "Drywall screws",
+        "Box nails",
+        "Construction screws (e.g., GRK/Spax)",
+        "Brad nails"
+      ],
+      "text": "When installing upper kitchen cabinets, which fastener is required for hanging them on the rail?",
+      "correctIndex": 2,
+      "id": "cab01"
+    },
+    {
+      "reasoning": "The scribe tool transfers the irregularities of the wall onto the filler strip. You cut along this line to make the cabinet fit perfectly against a crooked wall.",
+      "options": [
+        "Caulk the gap",
+        "Scribe the filler strip to match the wall contour",
+        "Force the cabinet back",
+        "Ignore the gap"
+      ],
+      "text": "You are installing a cabinet next to a wavy wall, leaving a gap. How do you fix this using a filler strip?",
+      "correctIndex": 1,
+      "id": "cab02"
+    },
+    {
+      "reasoning": "Upside down and backwards (nested) is the standard way to cut crown on a miter saw. The fence acts as the wall and the table acts as the ceiling, allowing you to use simple 45-degree miter settings.",
+      "options": [
+        "Flat on the table",
+        "Upside down and backwards (nested)",
+        "Right side up",
+        "Vertical against the fence"
+      ],
+      "text": "What is the standard orientation for cutting crown molding on a miter saw to avoid compound angle calculations?",
+      "correctIndex": 1,
+      "id": "trim01"
+    },
+    {
+      "reasoning": "A 16-gauge nailer is slightly thicker than 18-gauge and has better holding power for thick casings/baseboards, but is smaller than a 15-gauge nailer.",
+      "options": [
+        "Framing nailer",
+        "16 gauge finish nailer",
+        "23 gauge pin nailer",
+        "Palm nailer"
+      ],
+      "text": "Which tool is the 'Goldilocks' choice for hanging standard door casing (stronger than a brad, smaller than a heavy finish nail)?",
+      "correctIndex": 1,
+      "id": "tool02"
+    },
+    {
+      "reasoning": "Wet lumber shrinks as it dries. If framing with wet wood, the vertical shrinkage can be significant, causing drywall cracks or siding issues later.",
+      "options": [
+        "It expands",
+        "It shrinks",
+        "It twists only",
+        "It stays the same"
+      ],
+      "text": "What happens to 'Green' (wet) lumber as it dries inside a finished wall?",
+      "correctIndex": 1,
+      "id": "mat01"
+    },
+    {
+      "reasoning": "The bevel on a chisel must face down (against the wood) to act as a fulcrum for controlling the depth of cut. If bevel is up, it dives deep.",
+      "options": [
+        "Bevel up",
+        "Bevel down",
+        "Sideways",
+        "Vertical"
+      ],
+      "text": "When using a chisel to pare out a hinge mortise, which way should the bevel face for controlled shaving?",
+      "correctIndex": 1,
+      "id": "tool03"
+    },
+    {
+      "reasoning": "A sliding bevel gauge locks in any angle from a real-world corner, allowing you to transfer that exact angle to a saw without knowing the degree number.",
+      "options": [
+        "Speed square",
+        "Sliding bevel gauge (T-Bevel)",
+        "Chalk line",
+        "Tape measure"
+      ],
+      "text": "You need to duplicate a non-standard angle (e.g., 93 degrees) from a wall to a board. Which tool is best?",
+      "correctIndex": 1,
+      "id": "tool04"
+    },
+    {
+      "reasoning": "Setting the nail means driving the head slightly below the surface using a nail set, allowing the hole to be filled with putty for a seamless finish.",
+      "options": [
+        "Bending it over",
+        "Driving the head below the surface",
+        "Removing it",
+        "Gluing it"
+      ],
+      "text": "What does it mean to 'set' a finish nail?",
+      "correctIndex": 1,
+      "id": "fin01"
+    },
+    {
+      "reasoning": "Wood glue (PVA) needs a clean, porous surface to penetrate. Stain seals the pores, preventing the glue from bonding. It will likely fail.",
+      "options": [
+        "It will bond stronger",
+        "It will fail because stain seals the wood pores",
+        "It will change color",
+        "It will dry faster"
+      ],
+      "text": "What happens if you apply wood glue to a surface that has already been stained?",
+      "correctIndex": 1,
+      "id": "glue01"
+    },
+    {
+      "reasoning": "A cat's paw (nail puller) is designed to be hammered into the wood around the nail head to dig it out. A flat bar is for prying; a hammer claw can't grip flush nails.",
+      "options": [
+        "Flat pry bar",
+        "Cat's paw (Nail puller)",
+        "Screwdriver",
+        "Pliers"
+      ],
+      "text": "Which tool is specifically designed to dig out driven nails that are flush with the wood surface?",
+      "correctIndex": 1,
+      "id": "tool05"
+    },
+    {
+      "reasoning": "Composite decking expands lengthwise with heat. If butt joints are tight, they will buckle up. Gaps are required for drainage and expansion.",
+      "options": [
+        "Tight to prevent weeds",
+        "Gapped to allow for thermal expansion and drainage",
+        "Overlapped",
+        "Glued"
+      ],
+      "text": "When installing composite decking, how should butt joints be treated?",
+      "correctIndex": 1,
+      "id": "deck01"
+    },
+    {
+      "reasoning": "Ledger boards attach the deck to the house. They must be bolted (lag screws/bolts) into the house rim joist. Nails can pull out (withdrawal) and cause collapse.",
+      "options": [
+        "Nails",
+        "Lag screws or through-bolts",
+        "Drywall screws",
+        "Construction adhesive only"
+      ],
+      "text": "What fastener is required to attach a deck ledger board to the house rim joist?",
+      "correctIndex": 1,
+      "id": "deck02"
+    },
+    {
+      "reasoning": "Standard residential guardrail height is minimum 36 inches. 42 inches is common for commercial. 30 is too low.",
+      "options": [
+        "30 inches",
+        "36 inches",
+        "42 inches",
+        "48 inches"
+      ],
+      "text": "What is the minimum guardrail height for a residential deck >30 inches off the ground?",
+      "correctIndex": 1,
+      "id": "deck03"
+    },
+    {
+      "reasoning": "Pilot holes remove excess wood, preventing the pressure of the screw shank from splitting the wood grain, especially near ends of boards.",
+      "options": [
+        "To make the screw go in faster",
+        "To prevent the wood from splitting",
+        "To heat up the screw",
+        "To mark the location"
+      ],
+      "text": "Why is it important to drill a pilot hole before driving a large screw near the end of a board?",
+      "correctIndex": 1,
+      "id": "fast01"
+    },
+    {
+      "reasoning": "Standard interior doors are 80 inches (6'8\"). 72\" is short; 96\" is an 8ft door (upgrade).",
+      "options": [
+        "72 inches",
+        "80 inches (6'8\")",
+        "84 inches",
+        "96 inches"
+      ],
+      "text": "What is the standard height of a residential interior door slab?",
+      "correctIndex": 1,
+      "id": "door01"
+    },
+    {
+      "reasoning": "When framing an opening, the rough opening is typically 2 inches wider and 2 inches taller than the door slab to accommodate the jambs and shims.",
+      "options": [
+        "Exact size of door",
+        "1 inch wider",
+        "2 inches wider",
+        "4 inches wider"
+      ],
+      "text": "If a door is 32 inches wide, how wide should the rough opening (RO) generally be?",
+      "correctIndex": 2,
+      "id": "door02"
+    },
+    {
+      "reasoning": "Usually 3 studs. 1 at the corner, and 2 supporting the header (jack studs). Sometimes 2 if using hangers, but 3 is a solid rule of thumb for standard headers.",
+      "options": [
+        "1 stud",
+        "2 studs",
+        "3 or more studs (King + Jack)",
+        "No studs"
+      ],
+      "text": "When framing a window header for a 4-foot opening, how many studs are typically in the 'pack' on each side (King + Jack)?",
+      "correctIndex": 2,
+      "id": "frame08"
+    },
+    {
+      "reasoning": "Vapor retarders (like Kraft paper or poly) go on the 'warm-in-winter' side (inside in cold climates). This prevents warm, moist interior air from condensing inside the cold wall cavity.",
+      "options": [
+        "Cold side (Exterior)",
+        "Warm side (Interior in cold climates)",
+        "In the middle",
+        "It doesn't matter"
+      ],
+      "text": "In a cold climate, on which side of the wall insulation should the vapor retarder be installed?",
+      "correctIndex": 1,
+      "id": "ins01"
+    },
+    {
+      "reasoning": "Plywood has a strength axis (grain of surface plies). It is strongest when installed perpendicular to joists. Installing parallel is much weaker.",
+      "options": [
+        "Parallel to joists",
+        "Perpendicular to joists",
+        "Diagonal",
+        "Any direction"
+      ],
+      "text": "For maximum strength, how should plywood subflooring be oriented relative to the floor joists?",
+      "correctIndex": 1,
+      "id": "sheet01"
+    },
+    {
+      "reasoning": "A 4-foot level creates a long reference line. If you hold it against studs, it will bridge low spots. If you see gaps, the studs aren't aligned. It's the standard tool for wall straightening.",
+      "options": [
+        "Tape measure",
+        "4-foot or 6-foot level",
+        "Chalk line",
+        "Speed square"
+      ],
+      "text": "Which tool is best for checking if a wall is straight (flat) before installing drywall?",
+      "correctIndex": 1,
+      "id": "tool06"
+    },
+    {
+      "reasoning": "Rough-in dimensions for toilets are measured from the finished wall to the center of the drain. Standard is 12 inches.",
+      "options": [
+        "10 inches",
+        "12 inches",
+        "14 inches",
+        "16 inches"
+      ],
+      "text": "What is the standard rough-in distance for a toilet drain from the finished wall?",
+      "correctIndex": 1,
+      "id": "plumb01"
+    },
+    {
+      "reasoning": "The fence must be parallel to the blade (and miter slot). If it toes in (angles toward the back of the blade), it pinches the wood, causing burning and kickback.",
+      "options": [
+        "Perpendicular to the blade",
+        "Parallel to the blade",
+        "Angled toward the back of the blade",
+        "Loose"
+      ],
+      "text": "To prevent kickback on a table saw, how must the rip fence be aligned?",
+      "correctIndex": 1,
+      "id": "safe05"
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "icon": "settings",
+  "title": "Machinist",
+  "desc": "CNC & Manual",
+  "id": "machinist",
+  "questions": [
+    {
+      "reasoning": "Parallels are precision-ground hardened steel bars used to raise the workpiece in the vise so that the cutter clears the vise jaws, while keeping the part perfectly parallel to the machine table.",
+      "options": [
+        "Precision ground parallels",
+        "Wooden blocks",
+        "Washers",
+        "Scrap aluminum"
+      ],
+      "text": "You are setting up a workpiece in a vise. You need to raise the part so you can machine a step on the top edge, but the bottom must remain perfectly parallel to the bed. What do you place under the part?",
+      "correctIndex": 0,
+      "id": "0N17KNs5HTQQKc6qiXq2"
+    },
+    {
+      "reasoning": "A ball nose end mill has a full radius at the tip, allowing it to machine complex 3D contours and curves (like molds) without leaving sharp steps, unlike a flat end mill.",
+      "options": [
+        "Ball nose end mill",
+        "Flat end mill",
+        "Chamfer mill",
+        "Fly cutter"
+      ],
+      "text": "You need to machine a 3D contoured surface, such as a mold cavity with complex compound curves. Which end mill geometry is specifically designed for this finishing operation?",
+      "correctIndex": 0,
+      "id": "0UFktdRSM51tAtQDK5S9"
+    },
+    {
+      "reasoning": "A blind hole has a specific depth and does not break through to the other side of the workpiece. Chips can pack at the bottom, making tapping difficult.",
+      "options": [
+        "Blind hole",
+        "Through hole",
+        "Counterbore",
+        "Spotface"
+      ],
+      "text": "The blueprint calls for a 1/2-13 thread, 1.0 inch deep, but the hole must not go all the way through the block. What is this type of hole called?",
+      "correctIndex": 0,
+      "id": "0XxdQz2IFEhNPVf03YHr"
+    },
+    {
+      "reasoning": "Carbide is much harder and more heat-resistant than High Speed Steel (HSS), allowing it to cut harder materials (like tool steel) and run at significantly higher speeds/feeds.",
+      "options": [
+        "Carbide is harder and withstands higher heat/speeds",
+        "Carbide is flexible and resists vibration",
+        "Carbide is cheaper than HSS",
+        "Carbide creates a better finish on soft plastics only"
+      ],
+      "text": "You are machining hardened D2 tool steel (60 HRC). Why would you choose a Carbide end mill over a High Speed Steel (HSS) tool?",
+      "correctIndex": 0,
+      "id": "1TRCH6O7aQ9AtF5HgN3E"
+    },
+    {
+      "reasoning": "A plug tap has a moderate chamfer (3-5 threads), making it the standard general-purpose tap for through holes or deep blind holes where threading to the very bottom isn't required.",
+      "options": [
+        "Plug tap",
+        "Bottoming tap",
+        "Taper tap",
+        "Pipe tap"
+      ],
+      "text": "You are hand tapping a through-hole in mild steel. Which type of tap is the standard general-purpose choice, featuring a 3-5 thread chamfer to assist in starting?",
+      "correctIndex": 0,
+      "id": "2BQeBOGNIZPptCHhdGnU"
+    },
+    {
+      "reasoning": "A Dial Test Indicator (finger indicator) uses a pivoting lever tip, making it ideal for checking runout on cylindrical parts or sweep-indicating a bore, whereas a plunger indicator is for linear height.",
+      "options": [
+        "Dial Test Indicator (Finger style)",
+        "Dial Caliper",
+        "Plunger Indicator (Drop style)",
+        "Micrometer"
+      ],
+      "text": "You need to center a round part in a four-jaw chuck to within 0.0005 inches. Which instrument with a pivoting lever tip is best suited for checking the runout?",
+      "correctIndex": 0,
+      "id": "2XYWdRKDhGpTO5EScm0L"
+    },
+    {
+      "reasoning": "Chip load (Feed Per Tooth) is the actual thickness of material removed by each cutting edge during one revolution. It is critical for tool life and preventing breakage.",
+      "options": [
+        "The thickness of material removed by each tooth per revolution",
+        "The total volume of chips in the bin",
+        "The weight of the tool",
+        "The maximum load on the spindle motor"
+      ],
+      "text": "When calculating feeds and speeds for a milling operation, what does the term 'Chip Load' specifically refer to?",
+      "correctIndex": 0,
+      "id": "4iC1OzurWR7XIXQ5Kv2U"
+    },
+    {
+      "reasoning": "If the tool is set below the centerline of the part, it will leave a small uncut 'nub' or 'pip' at the very center of the face because the tool passes under the material instead of cutting it to zero.",
+      "options": [
+        "The tool tip is set below the centerline",
+        "The tool tip is set above the centerline",
+        "The spindle speed is too high",
+        "The carriage feed is too slow"
+      ],
+      "text": "While facing a part on a manual lathe, you notice a small uncut 'nub' remains at the very center of the face. What is the most likely cause?",
+      "correctIndex": 0,
+      "id": "6eMxYqxeDv3xAbIUTLnd"
+    },
+    {
+      "reasoning": "A four-jaw chuck has independently adjustable jaws. This allows you to hold irregular shapes (rectangular, eccentric) or dial in a round part to near-zero runout.",
+      "options": [
+        "Holding irregular shapes and precise centering",
+        "Rapid loading and unloading of round stock",
+        "Self-centering action",
+        "Holding very small drill bits"
+      ],
+      "text": "You have a rectangular casting that needs a round bore machined in the center. Which lathe chuck allows you to adjust each jaw independently to hold this odd shape?",
+      "correctIndex": 0,
+      "id": "8Tf6HyNwn7uOTdGgUmQp"
+    },
+    {
+      "reasoning": "Gauge blocks (Jo blocks) are precision-ground standards accurate to millionths of an inch. They are the primary reference used to calibrate micrometers and set sine bars.",
+      "options": [
+        "Gauge blocks (Jo blocks)",
+        "1-2-3 blocks",
+        "A steel ruler",
+        "A digital caliper"
+      ],
+      "text": "You need to verify the accuracy of a 1-inch micrometer. What precision master standard should you measure to calibrate it?",
+      "correctIndex": 0,
+      "id": "AFrOEWZqFWqWDV7pG1zU"
+    },
+    {
+      "reasoning": "DRO stands for Digital Read Out. It provides a precise digital display of the machine's axis positions, replacing the need to count handwheel revolutions.",
+      "options": [
+        "Digital Read Out",
+        "Direct Rotary Option",
+        "Drill Rate Override",
+        "Digital Run Out"
+      ],
+      "text": "On a manual milling machine, the electronic display that shows the precise X, Y, and Z axis positions is known as a:",
+      "correctIndex": 0,
+      "id": "AYLHvuw1VcN4sK07YCte"
+    },
+    {
+      "reasoning": "A chamfer mill has an angled cutting edge (usually 45 degrees) designed specifically to deburr or bevel the sharp edges of a workpiece.",
+      "options": [
+        "Chamfer mill",
+        "Ball nose end mill",
+        "Slotting saw",
+        "Roughing end mill"
+      ],
+      "text": "The print requires a 0.020\" x 45-degree edge break on all sharp corners of the part. Which tool is specifically designed for this operation?",
+      "correctIndex": 0,
+      "id": "B0ApWdtyKptb7tqrVTlF"
+    },
+    {
+      "reasoning": "G00 is the command for Rapid Positioning. It moves the machine axes at maximum speed to the target coordinate, strictly for non-cutting travel.",
+      "options": [
+        "Linear cutting feed",
+        "Rapid positioning (non-cutting)",
+        "Clockwise circular interpolation",
+        "Dwell"
+      ],
+      "text": "In a CNC program, you see the line 'G00 X2.0 Y3.0'. How will the machine move to this location?",
+      "correctIndex": 1,
+      "id": "BGA5ZsGb1lqZyW4YqTar"
+    },
+    {
+      "reasoning": "A three-jaw chuck (scroll chuck) moves all jaws simultaneously, making it self-centering. This is ideal for quickly holding round or hex stock where high concentricity precision is not the priority.",
+      "options": [
+        "Self-centering action for speed",
+        "Independent jaw adjustment",
+        "Holding rectangular parts",
+        "Maximum gripping force"
+      ],
+      "text": "You need to quickly load and unload round stock for a low-tolerance facing operation. Which lathe chuck offers self-centering jaws for efficiency?",
+      "correctIndex": 0,
+      "id": "C7wL0XXreVksucZYsrBz"
+    },
+    {
+      "reasoning": "A taper tap has a long, gradual chamfer (7-10 threads). This allows it to enter the hole easily and align itself straight, making it perfect for starting new threads manually.",
+      "options": [
+        "Taper tap",
+        "Bottoming tap",
+        "Plug tap",
+        "Pipe tap"
+      ],
+      "text": "You are manually starting a thread in a tough material and need maximum help keeping the tap straight and reducing torque. Which tap style has the most gradual chamfer (7-10 threads)?",
+      "correctIndex": 0,
+      "id": "CmZiqQMCnzeaCxCU4ZHO"
+    },
+    {
+      "reasoning": "While cooling is important, in deep hole drilling, the pressurized fluid creates a stream that flushes chips out of the hole. Without this, chips pack and break the drill.",
+      "options": [
+        "Preventing rust",
+        "Heat removal and chip evacuation",
+        "Lubricating the ways",
+        "Cleaning the floor"
+      ],
+      "text": "You are drilling a deep hole in aluminum. Aside from reducing heat, what is the critical mechanical function of flood coolant in this operation?",
+      "correctIndex": 1,
+      "id": "DA0atkml4qPo8t0F5FXf"
+    },
+    {
+      "reasoning": "In metric threads (e.g., M10x1.5), the second number is the Pitch, defined as the distance in millimeters between one thread crest and the next.",
+      "options": [
+        "The distance between thread crests in millimeters",
+        "The number of threads per inch",
+        "The number of threads per centimeter",
+        "The minor diameter"
+      ],
+      "text": "A bolt is labeled 'M10 x 1.5'. What does the '1.5' represent?",
+      "correctIndex": 0,
+      "id": "FiNwRzyU6rfGhoz9Ebfy"
+    },
+    {
+      "reasoning": "Backlash is the clearance or 'slop' between the lead screw and the nut. When reversing direction, the screw turns slightly before engaging the nut, causing lost motion.",
+      "options": [
+        "Flex in the tool",
+        "Lost motion in the axis screw when reversing direction",
+        "The cutter pulling the part out of the vise",
+        "Spindle runout"
+      ],
+      "text": "On a manual machine, you turn the handwheel clockwise, stop, and then turn it counter-clockwise. The dial moves 0.005\" before the table actually moves. What is this error called?",
+      "correctIndex": 1,
+      "id": "Gk0p7qGR1Rt6Jl6HBGCt"
+    },
+    {
+      "reasoning": "A follower rest mounts to the carriage and moves with the tool, supporting the work directly opposite the cutting forces. This prevents long, slender parts from deflecting (bending) away from the tool.",
+      "options": [
+        "Follower rest",
+        "Steady rest",
+        "Tailstock",
+        "Dead center"
+      ],
+      "text": "You are turning a long, slender shaft (Length/Diameter ratio > 10). To prevent it from deflecting away from the tool *directly opposite the cutter*, what support device should you use?",
+      "correctIndex": 0,
+      "id": "GuwH2ZARvKvgiYOehliU"
+    },
+    {
+      "reasoning": "An edge finder typically has a spinning tip that 'kicks out' sideways when it makes contact with the edge of the part, allowing precise location of the edge relative to the spindle center.",
+      "options": [
+        "Edge finder",
+        "Center drill",
+        "Dial indicator",
+        "Scriber"
+      ],
+      "text": "You need to locate the exact edge of a workpiece on a mill to set your X0, Y0 work offsets. Which rotating tool is designed to 'kick out' when it touches the edge?",
+      "correctIndex": 0,
+      "id": "HkfKaBTgUhtPvCaYexDG"
+    },
+    {
+      "reasoning": "Tapping creates high friction and heat. Tapping fluid (like Moly-D or specialized oil) provides extreme pressure lubrication to prevent the tap from seizing (galling) and breaking.",
+      "options": [
+        "Tapping fluid / Cutting oil",
+        "Water",
+        "Compressed air",
+        "WD-40"
+      ],
+      "text": "You are tapping 304 Stainless Steel, which is prone to work hardening. To prevent the tap from seizing and breaking, what must be applied?",
+      "correctIndex": 0,
+      "id": "JMy0sbLalEjyJf38sN4l"
+    },
+    {
+      "reasoning": "A standard imperial micrometer has a main scale (0.001) and often a vernier scale on the sleeve that allows reading to the ten-thousandth (0.0001) of an inch.",
+      "options": [
+        "0.010 inch",
+        "0.001 inch",
+        "0.0001 inch",
+        "1.000 inch"
+      ],
+      "text": "A standard imperial micrometer with a vernier scale typically allows you to read precision measurements down to what resolution?",
+      "correctIndex": 2,
+      "id": "KOHO9CPosXErIcI7ruu5"
+    },
+    {
+      "reasoning": "Twist drills are flexible and can 'walk' off position. A center drill (or spotting drill) is short and rigid, creating a precise dimple to guide the twist drill.",
+      "options": [
+        "Drill deep holes",
+        "Create a rigid starting dimple for a twist drill",
+        "Counterbore a hole",
+        "Ream a hole"
+      ],
+      "text": "Before using a long twist drill to create a hole, you use a short, stiff drill to create a starting dimple. What is this tool called?",
+      "correctIndex": 1,
+      "id": "LOZuavxPD3aWHfsbHhV0"
+    },
+    {
+      "reasoning": "Peck drilling involves drilling a short distance, then retracting the drill to break the chip string and allow coolant to flush chips out, preventing packing and breakage.",
+      "options": [
+        "Peck drilling",
+        "Reaming",
+        "Boring",
+        "Spot drilling"
+      ],
+      "text": "You are drilling a hole 5 times deeper than the drill diameter. You program the drill to retract periodically to clear chips and introduce coolant. What is this cycle called?",
+      "correctIndex": 0,
+      "id": "MUpTvHqQadqBd47YOTrY"
+    },
+    {
+      "reasoning": "If the tailstock is not aligned with the headstock center, the part will be turned on a slight diagonal, resulting in a taper (one end smaller than the other).",
+      "options": [
+        "The tailstock is offset (misaligned) from the headstock",
+        "The lathe tool is dull",
+        "The spindle speed is too fast",
+        "The chuck is loose"
+      ],
+      "text": "You are turning a long cylinder between centers. After cutting, you measure that the diameter at the tailstock end is 0.005\" smaller than at the headstock end. What is the likely problem?",
+      "correctIndex": 0,
+      "id": "MpFJTm1YvkB0YE8wZrs5"
+    },
+    {
+      "reasoning": "The Rockwell C (HRC) scale is the standard industry scale for measuring the hardness of hardened steels (like tool steel).",
+      "options": [
+        "Rockwell C (HRC)",
+        "Richter Scale",
+        "Mohs Scale",
+        "pH Scale"
+      ],
+      "text": "When specifying the heat treatment for a D2 tool steel part, which hardness scale is most commonly used in the machine shop?",
+      "correctIndex": 0,
+      "id": "TB4JOahGWpBAYCUuD5zD"
+    },
+    {
+      "reasoning": "A spot drill has a thinner web than a center drill and typically matches the angle of the twist drill (or chamfer). It doesn't have the pilot tip of a center drill.",
+      "options": [
+        "Spot drill",
+        "End mill",
+        "Reamer",
+        "Tap"
+      ],
+      "text": "Unlike a center drill which has a pilot tip, this short rigid drill is pointed to 90 or 120 degrees and is used to start holes and leave a chamfer. What is it?",
+      "correctIndex": 0,
+      "id": "Vr3fVUqu0fd6sOLMPQIb"
+    },
+    {
+      "reasoning": "A scriber has a hardened steel or carbide tip used to scratch thin, precise layout lines into metal (often coated with blue layout fluid/Dykem).",
+      "options": [
+        "Scriber",
+        "Center punch",
+        "Divider",
+        "Hermaphrodite caliper"
+      ],
+      "text": "You are laying out lines on a metal surface coated with Dykem layout fluid. What sharp, hardened tool is used to scratch precise lines into the dye?",
+      "correctIndex": 0,
+      "id": "WezKV2m9gNVCxnAT7Sgu"
+    },
+    {
+      "reasoning": "A steady rest is clamped to the lathe bed and has 3 adjustable fingers that support the workpiece. It allows machining on the end of a long shaft where a tailstock cannot be used.",
+      "options": [
+        "Steady rest",
+        "Follower rest",
+        "Live center",
+        "Drive dog"
+      ],
+      "text": "You need to face and bore the end of a long shaft that extends far from the chuck, preventing the use of a tailstock. Which stationary support device should be mounted to the bed ways?",
+      "correctIndex": 0,
+      "id": "XFPMkuRtDHshBtzJjIAg"
+    },
+    {
+      "reasoning": "In Imperial threads (e.g., 1/2-13), the second number indicates the number of Threads Per Inch (TPI).",
+      "options": [
+        "Threads Per Inch (TPI)",
+        "The pitch in millimeters",
+        "The length of the bolt",
+        "The minor diameter"
+      ],
+      "text": "A standard 1/2-13 bolt is listed on the blueprint. What does the '13' represent?",
+      "correctIndex": 0,
+      "id": "aRsNb3LP1SaNWDq2y4VP"
+    },
+    {
+      "reasoning": "M03 is the standard G-code command to start the spindle rotating in the Clockwise (Forward) direction.",
+      "options": [
+        "Stop Program",
+        "Start Spindle Clockwise",
+        "Turn Coolant On",
+        "Tool Change"
+      ],
+      "text": "In a CNC program, you need to turn the spindle on in the standard forward (clockwise) direction. Which M-code do you use?",
+      "correctIndex": 1,
+      "id": "aTbOu87po8aT4m8zUolq"
+    },
+    {
+      "reasoning": "Tramming is the process of adjusting the head of the mill so the spindle axis is perfectly perpendicular to the table. If it's off, facing cuts will leave ridges or 'steps'.",
+      "options": [
+        "Tramming the head",
+        "Indicating the vise",
+        "Zeroing the DRO",
+        "Adjusting the backlash"
+      ],
+      "text": "You notice a 'step' or ridge when fly cutting a large surface on the vertical mill. This indicates the head is not perpendicular to the table. What procedure fixes this?",
+      "correctIndex": 0,
+      "id": "acRmK14jEuEWPnH0aZiu"
+    },
+    {
+      "reasoning": "A reamer is designed to remove a small amount of material (typically 2-3% of diameter) to bring a pre-drilled hole to exact size with tight tolerance and high surface finish.",
+      "options": [
+        "Rough out a hole quickly",
+        "Finish a pre-drilled hole to exact size and finish",
+        "Cut threads in a hole",
+        "Countersink a hole"
+      ],
+      "text": "You drill a hole 1/64\" undersize and need to bring it to exact dimension with a high surface finish. Which tool should follow the drill?",
+      "correctIndex": 1,
+      "id": "bcixuu6BYrii5KYImKyg"
+    },
+    {
+      "reasoning": "A burr is the thin, sharp ridge of material left on the edge of a part after a cutting operation (like drilling, milling, or turning). It must be removed for safety and fit.",
+      "options": [
+        "Chip",
+        "Burr",
+        "Fillet",
+        "Chamfer"
+      ],
+      "text": "After a machining operation, you feel a jagged, sharp raised edge on the part where the tool exited. What is this defect called?",
+      "correctIndex": 1,
+      "id": "d9wxzFxTzwSdrsFZPsgd"
+    },
+    {
+      "reasoning": "A Live Center contains internal bearings that allow the tip to rotate with the workpiece. A Dead Center is solid and requires grease; high RPMs would burn it up due to friction.",
+      "options": [
+        "A Live Center rotates with the part; a Dead Center does not",
+        "A Live Center is powered by a motor",
+        "A Dead Center is for wood only",
+        "There is no difference"
+      ],
+      "text": "You are turning a shaft at 2000 RPM. Why would you choose a Live Center over a Dead Center for the tailstock support?",
+      "correctIndex": 0,
+      "id": "dJkw2z1zUiIZDr3jhr38"
+    },
+    {
+      "reasoning": "A V-block has a precision V-shaped groove that automatically centers cylindrical parts when clamped, allowing for operations like drilling through the center.",
+      "options": [
+        "V-Block",
+        "Angle plate",
+        "Parallels",
+        "Toe clamp"
+      ],
+      "text": "You need to drill a hole exactly through the center of a round shaft on the mill. What work-holding device ensures the cylinder is firmly clamped and centered?",
+      "correctIndex": 0,
+      "id": "eHKTcBUs5hQI4ZO0W7El"
+    },
+    {
+      "reasoning": "End mills have cutting edges on the side (periphery) and the bottom. Standard twist drills only have cutting lips on the tip and cannot cut sideways.",
+      "options": [
+        "An end mill has cutting edges on the sides; a drill does not",
+        "An end mill spins faster",
+        "A drill is made of carbide",
+        "An end mill is for wood"
+      ],
+      "text": "Why can an end mill cut a slot sideways (peripherally) while a standard twist drill cannot?",
+      "correctIndex": 0,
+      "id": "fkXfcOq1oe59MRVlGnP1"
+    },
+    {
+      "reasoning": "In Climb Milling (Down Milling), the cutter rotates *with* the feed direction. This forces the chip to start thick and end thin, reducing heat rubbing and improving finish (on rigid CNCs).",
+      "options": [
+        "Cutter rotates with the feed direction (Thick-to-Thin chip)",
+        "Cutter rotates against the feed direction (Thin-to-Thick chip)",
+        "The spindle moves up and down",
+        "Used only for drilling"
+      ],
+      "text": "You are CNC milling a pocket and choose a toolpath where the cutter rotates *with* the direction of travel. What is this milling method called?",
+      "correctIndex": 0,
+      "id": "gBTFZoXDbY5TukCM6bQc"
+    },
+    {
+      "reasoning": "A Surface Plate is a heavy granite block lapped to extreme flatness. It serves as the reference plane (datum) for all precision height measurements.",
+      "options": [
+        "Surface plate",
+        "Anvil",
+        "Machine table",
+        "Drafting table"
+      ],
+      "text": "In the inspection room, what is the massive, ultra-flat granite table used as the baseline reference for height gauges called?",
+      "correctIndex": 0,
+      "id": "gXcPfKjZSdjPO13yhT0v"
+    },
+    {
+      "reasoning": "Knurling is a forming process where hardened rollers are pressed into the work to displace material, creating a diamond or straight pattern for grip.",
+      "options": [
+        "Knurling",
+        "Threading",
+        "Grooving",
+        "Reaming"
+      ],
+      "text": "You need to create a textured diamond pattern on a tool handle to improve grip. What lathe operation creates this by displacing metal without cutting chips?",
+      "correctIndex": 0,
+      "id": "kFgBRP0tWhbFVvUsKXub"
+    },
+    {
+      "reasoning": "A boring bar is a single-point cutting tool used on a lathe to enlarge an internal hole. Because it is single-point, it can create any diameter and corrects the hole's concentricity.",
+      "options": [
+        "Boring bar",
+        "Twist drill",
+        "Reamer",
+        "Tap"
+      ],
+      "text": "You need to enlarge an existing hole to a precise non-standard diameter and ensure it is perfectly concentric with the OD. Which lathe tool should you use?",
+      "correctIndex": 0,
+      "id": "kotstNiMueS8lwwkAaSn"
+    },
+    {
+      "reasoning": "A fly cutter acts as a single-point tool swinging in a large circle. This geometry creates a very flat, sweeping cut with an excellent surface finish, ideal for large flat areas.",
+      "options": [
+        "Fly cutter",
+        "Roughing end mill",
+        "Drill",
+        "Ball nose end mill"
+      ],
+      "text": "You need to surface a large area of aluminum on a manual mill to achieve a mirror-like finish. Which tool, holding a single tool bit, is best suited for this?",
+      "correctIndex": 0,
+      "id": "lwrfOQgG0lbmdcAqm3AA"
+    },
+    {
+      "reasoning": "A bottoming tap has almost no chamfer (only 1-1.5 threads). It is used after a plug tap to cut threads all the way to the bottom of a blind hole.",
+      "options": [
+        "Bottoming tap",
+        "Plug tap",
+        "Taper tap",
+        "Spiral point tap"
+      ],
+      "text": "You are tapping a blind hole and need the threads to reach as close to the bottom as possible. After starting with a plug tap, which tap do you use to finish?",
+      "correctIndex": 0,
+      "id": "mIrP8Lzw06wLUgy1criE"
+    },
+    {
+      "reasoning": "Hermaphrodite (or odd-leg) calipers have one bent leg (to hook over an edge) and one pointed leg (to scribe). They are used to scribe lines parallel to an edge.",
+      "options": [
+        "Hermaphrodite calipers",
+        "Outside calipers",
+        "Inside calipers",
+        "Dividers"
+      ],
+      "text": "You need to scribe a layout line exactly 0.5 inches parallel to the edge of a block. Which layout tool, featuring one bent leg and one pointed leg, is designed for this?",
+      "correctIndex": 0,
+      "id": "mygO8isUDz0Nhfzkn5T3"
+    },
+    {
+      "reasoning": "Facing is the operation of cutting across the end of the workpiece to create a flat surface and establish the length zero point.",
+      "options": [
+        "Turning",
+        "Facing",
+        "Parting",
+        "Knurling"
+      ],
+      "text": "What is the first operation typically performed on a raw piece of lathe stock to establish a clean, flat reference surface at the end?",
+      "correctIndex": 1,
+      "id": "pvD1EY2sURBGApkCDcGh"
+    },
+    {
+      "reasoning": "Indicating the vise ensures the fixed jaw (the reference jaw) is perfectly parallel to the machine's X-axis travel, ensuring square cuts.",
+      "options": [
+        "Checking clamping pressure",
+        "Aligning the fixed jaw parallel to the machine axis",
+        "Checking for chips",
+        "Measuring the vise opening"
+      ],
+      "text": "Before machining, you run a dial indicator along the fixed jaw of the mill vise while moving the X-axis. What is the purpose of this setup step?",
+      "correctIndex": 1,
+      "id": "vCbbqA0BU84ET4TtaXlh"
+    },
+    {
+      "reasoning": "A collet is a slotted sleeve that compresses evenly around the tool shank when tightened. This provides better concentricity (less runout) than a drill chuck or set-screw holder.",
+      "options": [
+        "Three-jaw chuck",
+        "Collet chuck",
+        "Vise",
+        "Toe clamp"
+      ],
+      "text": "You need to hold a small, precise end mill with minimal runout. Which tool holder uses a slotted sleeve to grip the shank evenly?",
+      "correctIndex": 1,
+      "id": "wJGS2mOj77KaAcSmNEAI"
+    },
+    {
+      "reasoning": "A sine bar uses two cylinders at a precise distance. By building a stack of gauge blocks under one cylinder, trigonometry (Sine) is used to set a very precise angle.",
+      "options": [
+        "Sine bar",
+        "Protractor",
+        "Combination square",
+        "Machinist's level"
+      ],
+      "text": "You need to set a part at an angle of exactly 30.00 degrees for inspection. Which tool requires the use of trigonometry and gauge blocks to establish the angle?",
+      "correctIndex": 0,
+      "id": "y3KdqRJI5sFKo5Hq8WQT"
+    },
+    {
+      "reasoning": "The tap drill must be smaller than the tap's major diameter (specifically, the minor diameter of the thread) to leave material for the tap to cut into threads.",
+      "options": [
+        "Larger than the tap major diameter",
+        "Smaller than the tap major diameter",
+        "The same size as the tap",
+        "It doesn't matter"
+      ],
+      "text": "Before tapping a 1/4-20 hole, you must select the correct drill bit. How does the drill size compare to the tap's size?",
+      "correctIndex": 1,
+      "id": "y5oWdhCjxht5yDQ5htyf"
+    },
+    {
+      "reasoning": "Cutting speed (SFM) is determined by the machinability of the material and the tool material (Carbide vs HSS). Harder materials require lower SFM.",
+      "options": [
+        "The diameter of the tool",
+        "The material hardness and tool type",
+        "The length of the cut",
+        "The machine horsepower"
+      ],
+      "text": "You are looking up the correct RPM for a cut. The chart lists 'Cutting Speed' in SFM (Surface Feet per Minute). This value is primarily determined by:",
+      "correctIndex": 1,
+      "id": "zSyOBmTzKFZxupiaQM6h"
+    },
+    {
+      "id": "q_051",
+      "text": "You are calculating the RPM for a 1/2 inch HSS drill in mild steel (SFM = 100). Using the formula (RPM = 3.82 * SFM / Dia), what is the target RPM?",
+      "options": [
+        "382 RPM",
+        "764 RPM",
+        "1000 RPM",
+        "200 RPM"
+      ],
+      "correctIndex": 1,
+      "reasoning": "RPM = (3.82 * 100) / 0.5 = 382 / 0.5 = 764 RPM. (Simplified formula 4*SFM/Dia gives 800, which is close)."
+    },
+    {
+      "id": "q_052",
+      "text": "Why should you NEVER wear gloves while operating a manual lathe or drill press?",
+      "options": [
+        "They reduce tactile feel",
+        "They can get caught in rotating machinery and pull your hand in",
+        "They make the controls slippery",
+        "They ruin the surface finish"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gloves are a major entrapment hazard. If the fabric catches on the rotating spindle or part, it can de-glove or mangle the operator's hand instantly."
+    },
+    {
+      "id": "q_053",
+      "text": "In Geometric Dimensioning and Tolerancing (GD&T), what does the symbol of a circle with a crosshair (target) inside represent?",
+      "options": [
+        "Flatness",
+        "Position (True Position)",
+        "Perpendicularity",
+        "Runout"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Position symbol (often called True Position) defines the allowable variance of a feature's center from its exact theoretical location."
+    },
+    {
+      "id": "q_054",
+      "text": "You need to set the Work Coordinate System on a CNC mill. Which offset register typically stores the X, Y, Z distance from the Machine Zero to the Part Zero?",
+      "options": [
+        "G54",
+        "G43",
+        "G01",
+        "M30"
+      ],
+      "correctIndex": 0,
+      "reasoning": "G54 (through G59) are the standard Work Offset registers used to tell the machine where the part is located."
+    },
+    {
+      "id": "q_055",
+      "text": "When turning 304 Stainless Steel, the material tends to 'work harden' if you:",
+      "options": [
+        "Use coolant",
+        "Dwell or feed too lightly",
+        "Run too slow",
+        "Use carbide"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stainless steel hardens instantly if rubbed or heated without cutting. You must maintain a positive, aggressive feed to cut *under* the hardened layer."
+    },
+    {
+      "id": "q_056",
+      "text": "What is the primary purpose of 'Dressing' a grinding wheel?",
+      "options": [
+        "To clean the machine",
+        "To expose fresh sharp abrasive grains and true the wheel surface",
+        "To lubricate the wheel",
+        "To check the hardness"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dressing removes the loaded (clogged) or dulled outer layer of the wheel, exposing sharp new grains and ensuring the wheel is perfectly concentric."
+    },
+    {
+      "id": "q_057",
+      "text": "In a CNC program, what does the code M06 command the machine to do?",
+      "options": [
+        "Stop the spindle",
+        "Perform a Tool Change",
+        "Turn on coolant",
+        "End the program"
+      ],
+      "correctIndex": 1,
+      "reasoning": "M06 is the standard command to swap the tool in the spindle (e.g., T1 M06)."
+    },
+    {
+      "id": "q_058",
+      "text": "You are cutting a keyway in a shaft. Which specialized machine tool pushes a toothed cutter bar through the hole to cut the slot in one pass?",
+      "options": [
+        "Broach",
+        "Reamer",
+        "Lathe",
+        "Surface Grinder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Broaching uses a long, toothed bar (broach) where each tooth is slightly higher than the last, shaving the profile (like a keyway or hex) in a single stroke."
+    },
+    {
+      "id": "q_059",
+      "text": "What is the function of G43 in a CNC mill program?",
+      "options": [
+        "Cutter Compensation",
+        "Tool Length Offset Compensation",
+        "Spindle Stop",
+        "Return to Home"
+      ],
+      "correctIndex": 1,
+      "reasoning": "G43 applies the Tool Length Offset (typically denoted by H code) to account for the different lengths of tools in the turret."
+    },
+    {
+      "id": "q_060",
+      "text": "Which thread type is tapered and commonly used for sealing fluid pipes?",
+      "options": [
+        "UNC (Unified Coarse)",
+        "NPT (National Pipe Taper)",
+        "Acme",
+        "Metric"
+      ],
+      "correctIndex": 1,
+      "reasoning": "NPT threads are tapered (3/4 inch per foot). As they are tightened, the flanks compress against each other to form a fluid-tight seal."
+    },
+    {
+      "id": "q_061",
+      "text": "You are using an Optical Comparator. What does this machine allow you to do?",
+      "options": [
+        "Drill micro-holes",
+        "Project a magnified shadow of the part onto a screen for measurement",
+        "Laser engrave part numbers",
+        "Test hardness"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An Optical Comparator (or Shadowgraph) projects a silhouette of the part profile to verify complex geometries against a template overlay."
+    },
+    {
+      "id": "q_062",
+      "text": "When using a magnetic chuck on a surface grinder, which material will NOT hold?",
+      "options": [
+        "Cast Iron",
+        "Mild Steel",
+        "Aluminum",
+        "Tool Steel"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Magnetic chucks only work on ferromagnetic materials. Aluminum, brass, and 300-series stainless steel will not stick."
+    },
+    {
+      "id": "q_063",
+      "text": "What is 'Built-Up Edge' (BUE) on a cutting tool?",
+      "options": [
+        "A manufacturing defect",
+        "Workpiece material welding to the cutting edge",
+        "A special coating",
+        "A chip breaker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "BUE occurs when the metal being cut (especially aluminum or low-carbon steel) pressure-welds to the tool tip, changing the geometry and degrading the finish."
+    },
+    {
+      "id": "q_064",
+      "text": "You need to cut a deep, narrow slot. Which milling cutter is essentially a circular saw blade on an arbor?",
+      "options": [
+        "Slitting Saw / Slotting Saw",
+        "End Mill",
+        "Face Mill",
+        "Fly Cutter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Slitting saws are thin, disc-like cutters used on milling machines to cut narrow slots or part off material."
+    },
+    {
+      "id": "q_065",
+      "text": "In GD&T, what does 'Datum A' typically refer to?",
+      "options": [
+        "The machine table",
+        "The primary reference plane or feature from which measurements are taken",
+        "The top of the part",
+        "The operator"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Datums are theoretical exact planes, axes, or points referenced in the drawing. Datum A is usually the primary surface used to locate the part."
+    },
+    {
+      "id": "q_066",
+      "text": "What is the purpose of 'Tempering' steel after it has been hardened?",
+      "options": [
+        "To make it harder",
+        "To relieve internal stresses and reduce brittleness",
+        "To change the color",
+        "To make it magnetic"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hardened steel is extremely brittle (like glass). Tempering involves reheating it to a lower temperature to trade a little hardness for toughness."
+    },
+    {
+      "id": "q_067",
+      "text": "When parting off (cutting off) on a lathe, what is the most common cause of tool chatter?",
+      "options": [
+        "Running too slow",
+        "Tool sticking out too far (lack of rigidity) or too high speed",
+        "Using coolant",
+        "Part is too soft"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Parting blades are thin and prone to vibration. Rigidity is key; excessive overhang or excessive speed causes chatter."
+    },
+    {
+      "id": "q_068",
+      "text": "Which G-code cycle is used for 'Canned Drilling' (standard drill cycle)?",
+      "options": [
+        "G81",
+        "G01",
+        "G02",
+        "G28"
+      ],
+      "correctIndex": 0,
+      "reasoning": "G81 is the standard canned cycle for spot drilling or simple drilling. G83 is for peck drilling."
+    },
+    {
+      "id": "q_069",
+      "text": "You are machining soft 6061 Aluminum. What type of cutting fluid is preferred?",
+      "options": [
+        "Dry air blast",
+        "Water-soluble coolant or WD-40",
+        "Sulfurized heavy oil",
+        "No coolant"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum gets sticky (gummy). Water-soluble coolant or light solvents like WD-40 prevent BUE and improve finish. Heavy sulfur oils stain aluminum."
+    },
+    {
+      "id": "q_070",
+      "text": "What does an 'Optional Stop' (M01) do in a CNC program?",
+      "options": [
+        "Stops the machine immediately in emergency",
+        "Pauses the program ONLY if the 'Optional Stop' switch is active on the control",
+        "Ends the program and rewinds",
+        "Changes the tool"
+      ],
+      "correctIndex": 1,
+      "reasoning": "M01 acts as a stop only when the operator has enabled the 'Op Stop' button. It's useful for checking dimensions mid-program."
+    },
+    {
+      "id": "q_071",
+      "text": "You need to measure the internal diameter of a bore that is 6 inches deep. Which tool transfers the measurement to a micrometer?",
+      "options": [
+        "Telescoping Gauge",
+        "Radius Gauge",
+        "Thread wire",
+        "Feeler gauge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Telescoping gauges expand inside the bore to match the diameter. You then lock them, pull them out, and measure the width with an outside micrometer."
+    },
+    {
+      "id": "q_072",
+      "text": "What is 'Quenching' in heat treating?",
+      "options": [
+        "Heating the metal slowly",
+        "Rapidly cooling the hot metal in oil, water, or air to harden it",
+        "Hammering the metal",
+        "Polishing the metal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Quenching freezes the grain structure of the steel (locking in Martensite) to create hardness."
+    },
+    {
+      "id": "q_073",
+      "text": "A 'Go/No-Go' plug gauge is used for:",
+      "options": [
+        "Measuring the exact size of a hole",
+        "Checking if a hole is within tolerance limits quickly",
+        "Deburring a hole",
+        "Aligning the vise"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'Go' end should fit; the 'No-Go' end should not. This quickly verifies parts on a production line without reading a measurement."
+    },
+    {
+      "id": "q_074",
+      "text": "When turning a thread on a manual lathe, what mechanism engages the carriage with the leadscrew?",
+      "options": [
+        "The Half-Nut Lever",
+        "The Cross Slide",
+        "The Spindle Clutch",
+        "The Chuck Key"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Half-Nut clamps onto the rotating leadscrew, driving the carriage at a precise ratio to cut threads."
+    },
+    {
+      "id": "q_075",
+      "text": "Why are 'Soft Jaws' used in a mill vise?",
+      "options": [
+        "To save money",
+        "To hold irregular shaped parts or prevent marring of finished surfaces",
+        "They are magnetic",
+        "They are harder than steel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Soft jaws (aluminum) can be machined to match the profile of the part, providing maximum gripping surface and protecting the part finish."
+    },
+    {
+      "id": "q_076",
+      "text": "What is the angle of the compound rest typically set to for cutting 60-degree threads?",
+      "options": [
+        "0 degrees",
+        "29 or 29.5 degrees",
+        "45 degrees",
+        "90 degrees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Setting the compound to 29.5 degrees allows the tool to feed in on just one flank of the thread, reducing cutting load and chatter."
+    },
+    {
+      "id": "q_077",
+      "text": "You are machining a T-slot. Which tool must be used *before* the T-slot cutter?",
+      "options": [
+        "A standard End Mill",
+        "A Drill",
+        "A Reamer",
+        "No tool needed"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A T-slot cutter cannot plunge. You must mill a straight vertical slot with an end mill first to provide clearance for the T-slot cutter's shank."
+    },
+    {
+      "id": "q_078",
+      "text": "Which file is designed to produce a smooth surface finish?",
+      "options": [
+        "Bastard file",
+        "Single-cut Mill file",
+        "Rasp",
+        "Double-cut file"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Single-cut files have one set of diagonal teeth, producing a shearing action for a smooth finish. Double-cut files remove material faster but rougher."
+    },
+    {
+      "id": "q_079",
+      "text": "What is 'Way Oil' used for?",
+      "options": [
+        "Cutting fluid",
+        "Lubricating the sliding guideways (ways) of the machine",
+        "Hydraulic power",
+        "Rust removal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Way oil is a tacky lubricant designed to stick to vertical and horizontal sliding surfaces (ways) to prevent stick-slip and wear."
+    },
+    {
+      "id": "q_080",
+      "text": "In CNC, what is 'Cutter Radius Compensation' (G41/G42)?",
+      "options": [
+        "Changing the tool length",
+        "Offsetting the toolpath by the radius of the cutter to maintain part dimensions",
+        "Drilling deeper",
+        "Running the spindle backwards"
+      ],
+      "correctIndex": 1,
+      "reasoning": "CNC machines follow the centerline of the tool. Radius comp shifts the path left or right so the edge of the tool cuts the correct dimension."
+    },
+    {
+      "id": "q_081",
+      "text": "What is the primary characteristic of Acme threads?",
+      "options": [
+        "Tapered for sealing",
+        "Trapezoidal shape, used for lead screws and power transmission",
+        "Round shape",
+        "Very fine pitch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Acme threads are thick and trapezoidal (29 degree angle), designed to handle heavy loads in lead screws (vises, lathe screws)."
+    },
+    {
+      "id": "q_082",
+      "text": "You need to drill holes on a bolt circle (BCD). Which math formula helps find the X/Y coordinates?",
+      "options": [
+        "Pythagorean Theorem",
+        "Trigonometry (Sine/Cosine)",
+        "Calculus",
+        "Pi * Diameter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "X = Radius * Cos(Angle), Y = Radius * Sin(Angle). Trigonometry is essential for finding hole locations on a circle."
+    },
+    {
+      "id": "q_083",
+      "text": "A 'Center Gauge' (or Fishtail) is used to:",
+      "options": [
+        "Check the angle of a lathe tool bit for threading (60 deg)",
+        "Find the center of a round bar",
+        "Measure drill depth",
+        "Check runout"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The center gauge helps align the threading tool perfectly square to the part and verifies the 60-degree point angle."
+    },
+    {
+      "id": "q_084",
+      "text": "Which material is hazardous to machine because its dust is flammable/explosive?",
+      "options": [
+        "Steel",
+        "Magnesium",
+        "Brass",
+        "Aluminum"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Magnesium chips and dust can ignite easily and burn at extreme temperatures. It requires Class D fire extinguishers."
+    },
+    {
+      "id": "q_085",
+      "text": "When milling a keyway in a shaft, how do you find the exact centerline?",
+      "options": [
+        "Eyeball it",
+        "Use an Edge Finder to locate both sides, then calculate the center",
+        "Guess",
+        "Use a center drill"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Touch off one side, zero. Touch off the other side. The center is the midpoint (Total Distance / 2)."
+    },
+    {
+      "id": "q_086",
+      "text": "What is the purpose of 'Refractometer' in a machine shop?",
+      "options": [
+        "Measuring light",
+        "Checking the concentration (Brix) of water-soluble coolant",
+        "Measuring hardness",
+        "Checking surface finish"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A refractometer measures the concentration of coolant in the water mix to ensure it's not too lean (rust) or too rich (waste/foam)."
+    },
+    {
+      "id": "q_087",
+      "text": "What does 'TIR' stand for in inspection?",
+      "options": [
+        "Total Indicated Runout",
+        "Tool In Radius",
+        "Total Inner Radius",
+        "Top Inverted Right"
+      ],
+      "correctIndex": 0,
+      "reasoning": "TIR is the difference between the maximum and minimum reading on a dial indicator when a part is rotated."
+    },
+    {
+      "id": "q_088",
+      "text": "Why should you never use compressed air to clean chips off a machine?",
+      "options": [
+        "It wastes air",
+        "It drives chips into the ways and bearings, causing damage",
+        "It is too loud",
+        "It cools the machine too much"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Compressed air forces fine chips under the way wipers and into precise bearing surfaces, ruining the machine's accuracy."
+    },
+    {
+      "id": "q_089",
+      "text": "A 'Toe Clamp' setup is used when:",
+      "options": [
+        "You need to machine the entire top surface of a part without vise jaws interfering",
+        "Holding round parts",
+        "The part is very small",
+        "Drilling holes"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Toe clamps grip the side of the part near the bottom, pushing it down and sideways, leaving the top surface completely open for machining."
+    },
+    {
+      "id": "q_090",
+      "text": "What is the advantage of a 'Tension-Compression' tapping head vs rigid tapping?",
+      "options": [
+        "It allows the tap to float slightly to compensate for spindle/feed synchronization errors",
+        "It spins faster",
+        "It uses more coolant",
+        "It breaks taps easier"
+      ],
+      "correctIndex": 0,
+      "reasoning": "On older machines without rigid tapping synchronization, the floating head absorbs the difference between the machine feed and the tap pitch."
+    },
+    {
+      "id": "q_091",
+      "text": "When turning, if the cut creates long, stringy chips that wrap around the part, you should:",
+      "options": [
+        "Grab them with your hand",
+        "Increase feed rate to break the chips or use a chip breaker",
+        "Run slower",
+        "Use more oil"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stringy chips are dangerous (bird's nests). Increasing the feed creates a thicker chip that snaps easier. Never grab moving chips."
+    },
+    {
+      "id": "q_092",
+      "text": "What is a 'Machinist's Jack' used for?",
+      "options": [
+        "Lifting the machine",
+        "Supporting odd-shaped parts or overhangs during setup",
+        "Tightening bolts",
+        "Leveling the floor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Small screw jacks are placed under overhanging or unsupported sections of a casting to prevent vibration or deflection during machining."
+    },
+    {
+      "id": "q_093",
+      "text": "In machining, 'Chatter' is caused by:",
+      "options": [
+        "Vibration due to lack of rigidity or incorrect speed/feed",
+        "The machine being too heavy",
+        "The coolant being too cold",
+        "The operator talking"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Chatter leaves a distinct pattern on the part. It is resonance caused by the tool or part vibrating."
+    },
+    {
+      "id": "q_094",
+      "text": "Which drill point angle is standard for general purpose drilling in steel?",
+      "options": [
+        "90 degrees",
+        "118 degrees",
+        "135 degrees",
+        "150 degrees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "118 degrees is the classic general-purpose point. 135 split-point is used for harder materials, and 90 is for spotting/chamfering."
+    },
+    {
+      "id": "q_095",
+      "text": "A 'Height Gauge' is typically used on a surface plate to:",
+      "options": [
+        "Weigh the part",
+        "Scribe layout lines or measure vertical distances with high precision",
+        "Check runout",
+        "Hold the part"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Height gauges are the standard tool for vertical layout and inspection from a datum surface."
+    },
+    {
+      "id": "q_096",
+      "text": "What does the term 'Runout' mean regarding a spindle?",
+      "options": [
+        "How fast it stops",
+        "The amount of wobble or deviation from the true axis of rotation",
+        "The noise it makes",
+        "The power output"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Runout is the error in rotation. If a tool runs out, it cuts oversize holes and breaks easily."
+    },
+    {
+      "id": "q_097",
+      "text": "You need to cut a gear. Which device allows you to rotate the part exactly 1/40th of a turn (or any precise division)?",
+      "options": [
+        "Dividing Head / Indexing Head",
+        "Vise",
+        "3-jaw chuck",
+        "Sine bar"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dividing heads use a worm gear (usually 40:1) and hole plates to divide a circle into precise equal segments for gears, splines, or bolt circles."
+    },
+    {
+      "id": "q_098",
+      "text": "Which metal is notoriously difficult to machine because it is abrasive and produces toxic dust?",
+      "options": [
+        "Aluminum",
+        "Beryllium Copper",
+        "Mild Steel",
+        "Brass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Beryllium is toxic when inhaled. Special ventilation and safety protocols are required when machining it."
+    },
+    {
+      "id": "q_099",
+      "text": "When pressing a bearing into a housing, you should apply pressure:",
+      "options": [
+        "To the inner race only",
+        "To the outer race (the ring being pressed)",
+        "To the seal",
+        "Anywhere"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Always apply force to the ring that has the interference fit. Pressing the inner race to seat the outer race transmits force through the balls/rollers, ruining the bearing."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the correct way to tighten a 4-bolt flange or chuck?",
+      "options": [
+        "One bolt all the way, then the next",
+        "In a Star or Criss-cross pattern, gradually",
+        "Clockwise circle",
+        "Counter-clockwise circle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tightening in a star pattern ensures even pressure distribution and prevents warping or misalignment."
+    }
+  ]
+}

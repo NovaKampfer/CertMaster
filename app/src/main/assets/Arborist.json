@@ -1,0 +1,1208 @@
+{
+  "icon": "forest",
+  "title": "Arborist",
+  "desc": "Tree Climbing & Safety",
+  "id": "arborist",
+  "questions": [
+    {
+      "reasoning": "According to ANSI Z133 standards, all workers involved in chainsaw operations must have access to a first-aid kit that includes materials to stop bleeding (tourniquet or hemostatic dressing) at the worksite.",
+      "options": [
+        "A first-aid kit with blood-borne pathogen controls",
+        "A spare chainsaw chain",
+        "A fire extinguisher",
+        "Extra drinking water"
+      ],
+      "text": "According to ANSI Z133, what emergency equipment must be immediately available on a job site where chainsaws are used?",
+      "correctIndex": 0,
+      "id": "0ySTtxVP7lS7m56mb8sZ"
+    },
+    {
+      "reasoning": "The Bowline is the industry standard for attaching a climbing line to a harness (though less common now with triple-action carabiners) or for rigging because it is a fixed loop that does not slip under load and is easy to untie after heavy loading.",
+      "options": [
+        "Bowline",
+        "Slip knot",
+        "Square knot",
+        "Timber hitch"
+      ],
+      "text": "You need to tie a fixed loop at the end of a rope that will not jam after bearing a heavy load. Which knot is most appropriate?",
+      "correctIndex": 0,
+      "id": "1qoa8VMOycaikXUYRELI"
+    },
+    {
+      "reasoning": "Soil compaction destroys macropores, which reduces the soil's ability to hold air (oxygen). Roots need oxygen for respiration. While water infiltration also decreases, the lack of oxygen is the immediate biological threat to root health.",
+      "options": [
+        "A reduction in soil oxygen levels due to crushed macropores",
+        "An increase in soil pH",
+        "A rapid increase in microorganism population",
+        "Improved water drainage"
+      ],
+      "text": "Heavy machinery traffic over a tree's root zone causes soil compaction. What is the primary negative biological impact on the roots?",
+      "correctIndex": 0,
+      "id": "2g0Pstjc94VafTkq7uKL"
+    },
+    {
+      "reasoning": "Meristems are undifferentiated tissues where active cell division occurs, allowing the tree to grow in height (apical) and girth (cambium). Heartwood and xylem are structural/transport tissues, not primary growth generators.",
+      "options": [
+        "Meristems",
+        "Heartwood",
+        "Xylem",
+        "Epidermis"
+      ],
+      "text": "What is the specific tissue responsible for cell division and growth in trees, found at shoot tips and root tips?",
+      "correctIndex": 0,
+      "id": "3GNqwRzRvPV4drh5oY2F"
+    },
+    {
+      "reasoning": "Included bark occurs when bark is trapped between two stems (codominant stems), preventing physical connection of the wood. This creates a weak union prone to failure under wind load or weight, unlike a U-shaped union which has a ridge of connecting wood.",
+      "options": [
+        "It indicates a weak union prone to failure",
+        "It indicates a strong, fused union",
+        "It is a sign of rapid, healthy growth",
+        "It protects the crotch from insect entry"
+      ],
+      "text": "You observe a 'V' shaped crotch between two codominant stems with a seam of bark turning inward. Why is this 'included bark' a concern?",
+      "correctIndex": 0,
+      "id": "3REHSdUYsEWL2irEvVhU"
+    },
+    {
+      "reasoning": "The 3-cut method prevents bark tearing. 1: Undercut (prevents peel). 2: Top cut (removes limb weight). 3: Final collar cut (leaves the collar intact for healing). Making a single top cut often results in the limb tearing bark down the trunk.",
+      "options": [
+        "Undercut, Top cut (further out), Final collar cut",
+        "Top cut, Undercut, Flush cut",
+        "Flush cut, Top cut, Undercut",
+        "Top cut all the way through"
+      ],
+      "text": "When removing a large heavy limb (>2 inches diameter), what is the correct order of the 3-cut method to prevent bark peeling?",
+      "correctIndex": 0,
+      "id": "3jVIq8EKeA4lDbrw6t3H"
+    },
+    {
+      "reasoning": "Shock loading occurs when a moving load is suddenly stopped (e.g., dropping a log into a slack rope). This multiplies the force exerted on the rope and rigging point, potentially exceeding the Working Load Limit (WLL) and causing catastrophic failure.",
+      "options": [
+        "Shock loading",
+        "Static loading",
+        "Cycles to failure",
+        "Creep"
+      ],
+      "text": "In rigging, allowing a heavy log to drop into slack rope before the rope catches it creates a dangerous force spike known as:",
+      "correctIndex": 0,
+      "id": "4ssQGvbd8RXXCBkkzKZG"
+    },
+    {
+      "reasoning": "The Phloem (inner bark) transports photosynthates (sugars/food) produced in the leaves downward to the rest of the tree. The Xylem transports water and minerals up.",
+      "options": [
+        "Transports sugars (photosynthates) from leaves downward",
+        "Transports water and minerals from roots upward",
+        "Provides structural support only",
+        "Protects the tree from physical damage"
+      ],
+      "text": "What is the primary physiological function of the Phloem layer?",
+      "correctIndex": 0,
+      "id": "52CtEzYiSgMJRHSIVdba"
+    },
+    {
+      "reasoning": "Cables should be installed at least 2/3 the distance from the crotch to the ends of the branches. Installing them lower (1/3 or 1/2) creates a fulcrum point that can snap the stem above the cable during high winds.",
+      "options": [
+        "Two-thirds (2/3) the distance from the crotch to the branch tips",
+        "Halfway (1/2) between the crotch and tips",
+        "One-third (1/3) the distance from the crotch",
+        "Directly at the crotch union"
+      ],
+      "text": "When installing a supplemental support cable in a tree, where should the anchors be placed for maximum leverage and stability?",
+      "correctIndex": 0,
+      "id": "56VnWEVIw1HgfM1ErPdv"
+    },
+    {
+      "reasoning": "Qualified Line Clearance Arborists have specific training to work closer, but non-qualified arborists (incidental line clearance) must maintain a minimum approach distance of 10 feet for voltages up to 50kV according to OSHA/ANSI Z133.",
+      "options": [
+        "10 feet",
+        "3 feet",
+        "6 feet",
+        "15 feet"
+      ],
+      "text": "According to OSHA and ANSI Z133, what is the Minimum Approach Distance (MAD) for a non-qualified arborist working near an energized conductor (up to 50kV)?",
+      "correctIndex": 0,
+      "id": "5nnW62gOv0oBmm77eoa5"
+    },
+    {
+      "reasoning": "A Running Bowline acts as a slip knot/noose. It is commonly used to tie off a limb for rigging because it chokes tight against the wood as weight is applied, preventing it from sliding.",
+      "options": [
+        "Running Bowline",
+        "Figure Eight",
+        "Sheet Bend",
+        "Square Knot"
+      ],
+      "text": "Which variation of the bowline is used to choke a branch (cinch tight) for lifting or lowering?",
+      "correctIndex": 0,
+      "id": "6CKRZqaOv2w5uv0yjUPA"
+    },
+    {
+      "reasoning": "The Timber Hitch is designed to grip cylindrical objects like logs or trunks. It holds securely under tension but falls apart easily when the tension is released, making it ideal for lowering butt logs.",
+      "options": [
+        "Timber Hitch",
+        "Clove Hitch",
+        "Taut-line Hitch",
+        "Blake's Hitch"
+      ],
+      "text": "Which knot is specifically designed for attaching a rope to a large log or trunk for lowering, relying on friction and tension to hold?",
+      "correctIndex": 0,
+      "id": "6hJTk3f27jxegbvkGM4A"
+    },
+    {
+      "reasoning": "Never push material into a chipper with hands or feet. If a jam occurs or short material needs to be fed, use a long wooden push stick or a tool handle to maintain a safe distance from the feed rollers.",
+      "options": [
+        "Use a wooden push stick or tool handle",
+        "Use your feet to kick it in",
+        "Reach in quickly with your hands",
+        "Use a metal shovel blade"
+      ],
+      "text": "Small branches are lodged in the chipper feed chute. How should you push them into the feed wheels?",
+      "correctIndex": 0,
+      "id": "6m9H9XBHcdA5pBzgimzC"
+    },
+    {
+      "reasoning": "CODIT (Compartmentalization of Decay in Trees) is the model formulated by Dr. Alex Shigo. It describes how trees create four 'walls' (1-4) to contain the spread of decay rather than healing like animal tissue.",
+      "options": [
+        "Compartmentalization of Decay in Trees",
+        "Code of Dendrology International Treaty",
+        "Cut Out Disease in Trunks",
+        "Central Organization of Deciduous Issues"
+      ],
+      "text": "Dr. Alex Shigo developed the 'CODIT' model. What does this acronym stand for?",
+      "correctIndex": 0,
+      "id": "6rgzZhEgfmqTc90MLeUM"
+    },
+    {
+      "reasoning": "The tie-in point must be strong enough to support the climber and gear. The ideal location is high and central, allowing the climber to access the entire canopy. A low tie-in limits reach and creates dangerous fall factors.",
+      "options": [
+        "High and central in the canopy",
+        "On the lowest sturdy branch",
+        "On a dead limb near the top",
+        "At the very tip of a lateral branch"
+      ],
+      "text": "When selecting a tie-in point (TIP) for a Moving Rope System (MRS), what is the ideal placement?",
+      "correctIndex": 0,
+      "id": "7AVffBBgcEJKjGqZQpWY"
+    },
+    {
+      "reasoning": "Double-locking (or triple-action) carabiners are required for life support to prevent accidental opening (roll-out). Screw gates can unscrew due to vibration or rubbing against the rope.",
+      "options": [
+        "Self-closing and double-locking (auto-locking)",
+        "Standard screw-gate",
+        "Non-locking accessory carabiner",
+        "Spring-gate paddle carabiner"
+      ],
+      "text": "For life-support climbing connections, ANSI Z133 requires carabiners to be:",
+      "correctIndex": 0,
+      "id": "7L16GvIcIt4oZ1SKusFm"
+    },
+    {
+      "reasoning": "The depth of the face notch (undercut) should generally be 1/4 to 1/3 of the tree's diameter. If it is too deep (e.g., 50%), it reduces the amount of space available for the hinge and can compromise steering.",
+      "options": [
+        "1/4 to 1/3 of the tree diameter",
+        "1/2 (50%) of the tree diameter",
+        "1 inch deep regardless of diameter",
+        "As deep as possible"
+      ],
+      "text": "When felling a tree, what is the recommended depth for the face notch (undercut)?",
+      "correctIndex": 0,
+      "id": "7zJbgK618f3Ij9Rr6oXt"
+    },
+    {
+      "reasoning": "Direct pressure is the immediate first step for uncontrolled bleeding. Tourniquets are for life-threatening limb bleeding where pressure fails. Elevating is secondary. CPR is for cardiac arrest, not bleeding.",
+      "options": [
+        "Apply direct pressure to the wound",
+        "Apply a tourniquet immediately",
+        "Begin CPR",
+        "Clean the wound with hydrogen peroxide"
+      ],
+      "text": "A ground worker suffers a deep chainsaw laceration to the arm. What is the immediate first aid priority?",
+      "correctIndex": 0,
+      "id": "81DLfZ6hqnxRkD2K8lLm"
+    },
+    {
+      "reasoning": "Static ropes have low elongation (stretch), making them efficient for ascending because energy isn't wasted stretching the rope. Dynamic ropes stretch significantly to absorb falls, which makes ascending bouncy and tiring.",
+      "options": [
+        "Static rope (low stretch)",
+        "Dynamic rope (high stretch)",
+        "Polypropylene utility rope",
+        "Steel cable"
+      ],
+      "text": "Which type of rope is generally preferred for Single Rope System (SRS) climbing because it minimizes bounce during ascent?",
+      "correctIndex": 0,
+      "id": "94SOhP7M32OTwK23yZ3u"
+    },
+    {
+      "reasoning": "Lightning protection systems (copper conductors) do not attract lightning; they provide a low-resistance path to ground, bypassing the tree's water-filled vascular system to prevent explosive damage.",
+      "options": [
+        "To provide a preferred path to ground, bypassing the tree",
+        "To attract lightning away from nearby houses",
+        "To prevent lightning from striking the tree entirely",
+        "To ground the tree for electrical utility work"
+      ],
+      "text": "What is the purpose of installing a lightning protection system in a high-value tree?",
+      "correctIndex": 0,
+      "id": "ADJtKiKWk318joBlh9lg"
+    },
+    {
+      "reasoning": "The Critical Root Zone (CRZ) is generally defined as the area within the dripline (canopy edge). Roots extend well beyond this (2-3x height), but the CRZ contains the highest density of absorbing roots and must be protected during construction.",
+      "options": [
+        "The area defined by the tree's dripline",
+        "The area within 3 feet of the trunk",
+        "The depth of the taproot",
+        "The area equal to the tree's height"
+      ],
+      "text": "For tree protection on construction sites, the 'Critical Root Zone' (CRZ) is typically approximated by:",
+      "correctIndex": 0,
+      "id": "AvCDo4jMR4eUtCIH5iCZ"
+    },
+    {
+      "reasoning": "IPM (Integrated Pest Management) emphasizes monitoring and thresholds. You only treat if pest levels exceed a damaging threshold. Calendar-based spraying is outdated and harmful to beneficial insects.",
+      "options": [
+        "Monitor and treat only when pest populations exceed a threshold",
+        "Spray pesticides on a strict monthly schedule",
+        "Remove any tree showing signs of insects",
+        "Apply systemic pesticides to all trees preventatively"
+      ],
+      "text": "What is the core principle of Integrated Pest Management (IPM)?",
+      "correctIndex": 0,
+      "id": "BaktKUjcy0jWlH2Ya2HJ"
+    },
+    {
+      "reasoning": "Toothed cam ascenders (like hand or chest ascenders) can strip the sheath of a rope if shock-loaded. They are designed for static loads during ascent, not for catching falls or dynamic loads.",
+      "options": [
+        "They can damage or strip the rope sheath",
+        "They will slide too fast",
+        "They will overheat the rope",
+        "They cannot be released"
+      ],
+      "text": "Why must toothed-cam ascenders NOT be shock-loaded or used as the primary attachment point for fall arrest?",
+      "correctIndex": 0,
+      "id": "BeeWc4LiIZW6BJyMNdqO"
+    },
+    {
+      "reasoning": "When reducing a branch, you should cut back to a lateral branch that is at least 1/3 the diameter of the stem being removed. This ensures the remaining lateral can assume apical dominance and sustain the limb.",
+      "options": [
+        "At least 1/3 the diameter of the parent stem",
+        "At least 1/10 the diameter of the parent stem",
+        "Any size lateral is acceptable",
+        "The same diameter as the parent stem"
+      ],
+      "text": "When making a reduction cut, the remaining lateral branch should be what size relative to the stem being removed?",
+      "correctIndex": 0,
+      "id": "CIjgLLJcsXC5r8I1k9fZ"
+    },
+    {
+      "reasoning": "Maple, Ash, and Dogwood (Remember the acronym MAD) have opposite branching/bud arrangement. Oaks, Elms, and most others have alternate branching. This is a primary identification feature.",
+      "options": [
+        "Maple",
+        "Oak",
+        "Elm",
+        "Birch"
+      ],
+      "text": "Which of the following tree genera features an 'opposite' bud and branch arrangement?",
+      "correctIndex": 0,
+      "id": "CS6tH7Xqbz105cPGriVw"
+    },
+    {
+      "reasoning": "Sunscald occurs in winter when the sun heats the bark of thin-barked trees (often on the southwest side), waking up cells. When the sun sets and temps drop freezing, these cells die. Wrapping trunks helps prevent this.",
+      "options": [
+        "Rapid temperature fluctuations in winter killing cambium cells",
+        "Excessive heat in summer burning the leaves",
+        "Fungal infection from high humidity",
+        "Insect damage to the bark"
+      ],
+      "text": "What causes 'Sunscald' or 'Southwest Injury' on the trunks of young, thin-barked trees?",
+      "correctIndex": 0,
+      "id": "Dd61GlWQLDQ5tnmleEyr"
+    },
+    {
+      "reasoning": "Armillaria (Shoestring Root Rot) produces rhizomorphs that look like black shoestrings under the bark and honey-colored mushrooms at the base. It causes wood decay and cambial death.",
+      "options": [
+        "Armillaria mellea",
+        "Verticillium wilt",
+        "Anthracnose",
+        "Powdery Mildew"
+      ],
+      "text": "You identify black, shoestring-like rhizomorphs under the bark of a declining Oak and honey-colored mushrooms at the base. What is the pathogen?",
+      "correctIndex": 0,
+      "id": "ElPyet8aZnwTI0iT4HiB"
+    },
+    {
+      "reasoning": "CEC (Cation Exchange Capacity) measures the soil's ability to hold positively charged nutrients (cations like Calcium, Magnesium, Potassium). Clay and organic matter have high CEC; sand has low CEC.",
+      "options": [
+        "The soil's ability to hold and exchange nutrient cations",
+        "The speed at which water drains through soil",
+        "The acidity or alkalinity of the soil",
+        "The amount of organic matter in the soil"
+      ],
+      "text": "In soil science, what does Cation Exchange Capacity (CEC) measure?",
+      "correctIndex": 0,
+      "id": "GTOPK6aOJdmQzzFM0s2N"
+    },
+    {
+      "reasoning": "Chainsaw chaps contain fibers that jam the drive sprocket, stopping the chain. They are not 'cut proof' but provide reaction time. They must meet ASTM F1897 standards. Loose clothing is a hazard.",
+      "options": [
+        "Chaps (meeting ASTM F1897), Helmet, Eye/Ear protection, Cut-resistant boots",
+        "Thick denim jeans, Helmet, Sunglasses",
+        "Shorts (for heat), Helmet, Ear plugs",
+        "Leather apron, Steel-toe shoes, Welding mask"
+      ],
+      "text": "Which combination of PPE is mandatory according to ANSI Z133 for a worker operating a chainsaw on the ground?",
+      "correctIndex": 0,
+      "id": "H9ijTJQs9nUKofE56oNI"
+    },
+    {
+      "reasoning": "Friction savers (like a ring-and-ring or pulley saver) reduce friction at the tie-in point, making ascent easier and protecting the tree bark from rope burn (cambium damage).",
+      "options": [
+        "Reduce friction for climbing and protect the tree cambium",
+        "Increase friction to slow the climber down",
+        "Lock the rope in place permanently",
+        "Look professional to the client"
+      ],
+      "text": "What is the primary benefit of using a friction saver (cambium saver) at the tie-in point?",
+      "correctIndex": 0,
+      "id": "HCAb6prwjh48C7oMtoeA"
+    },
+    {
+      "reasoning": "Work positioning lanyards (fliplines) must be used whenever the climber is cutting. They provide a second point of attachment (stability) and redundancy if the mainline is compromised.",
+      "options": [
+        "Whenever the climber is using a chainsaw or cutting tool",
+        "Only when ascending",
+        "Only when descending",
+        "Only when the climber is tired"
+      ],
+      "text": "When is a climber required to be 'secured' (using a second point of attachment like a lanyard)?",
+      "correctIndex": 0,
+      "id": "HCYqD9ZLlsZoew4Z4GOo"
+    },
+    {
+      "reasoning": "The back cut should be level and at least 1-2 inches *above* the apex of the notch (face cut). This creates a 'step' that prevents the tree from kicking back off the stump towards the faller.",
+      "options": [
+        "1 to 2 inches above the apex of the face cut",
+        "Directly in line with the face cut",
+        "2 inches below the face cut",
+        "At a 45 degree angle downward"
+      ],
+      "text": "To prevent the tree from kicking back off the stump, where should the back cut be placed relative to the face cut (notch)?",
+      "correctIndex": 0,
+      "id": "HGm8aApCjMxxAgMEm782"
+    },
+    {
+      "reasoning": "The ANSI standard signal for 'Stop' is one arm extended with palm down, moving horizontally (slashing throat is also common for emergency stop, but arm extended is standard stop).",
+      "options": [
+        "One arm extended, palm down, moving horizontally",
+        "Thumb pointed up",
+        "Index finger pointing up, making circles",
+        "Hands clasped together overhead"
+      ],
+      "text": "What is the standard hand signal for 'Stop' when directing a crane operator?",
+      "correctIndex": 0,
+      "id": "IVszalwXEJFpOxhGTclg"
+    },
+    {
+      "reasoning": "Sharpening files are specific to the chain pitch. A 3/8' pitch chain typically requires a 7/32' (5.5mm) or 13/64' file. A 5/32' file is for smaller 'picco' or 1/4' pitch chains.",
+      "options": [
+        "Check the chain manufacturer's specs (often 7/32 or 13/64 inch)",
+        "Use any file that fits loosely",
+        "Use a flat bastard file",
+        "Use a grinding wheel only"
+      ],
+      "text": "You are sharpening a standard 3/8' pitch chainsaw chain. How do you determine the correct file size?",
+      "correctIndex": 0,
+      "id": "IW9xJUUnYiQGe904uGhs"
+    },
+    {
+      "reasoning": "Blake's Hitch is a popular friction hitch used in MRS (Moving Rope Systems) because it does not bind easily and maintains friction reliably. The Bowline and Square knot are static knots, not friction hitches.",
+      "options": [
+        "Blake's Hitch",
+        "Bowline",
+        "Square Knot",
+        "Clove Hitch"
+      ],
+      "text": "Which knot is a 'friction hitch' commonly used for ascending and descending in a Moving Rope System?",
+      "correctIndex": 0,
+      "id": "IdZbbiSdh892mHxaU3GO"
+    },
+    {
+      "reasoning": "An open-face notch is 70-90 degrees. This wide opening allows the tree to fall completely to the ground before the notch closes. Conventional (45 deg) notches close early, breaking the hinge while the tree is still falling, reducing control.",
+      "options": [
+        "70 to 90 degrees",
+        "45 degrees",
+        "10 to 20 degrees",
+        "120 degrees"
+      ],
+      "text": "What is the recommended angle of the opening for an 'Open Face' notch?",
+      "correctIndex": 0,
+      "id": "IwdUFMfW1YnPcNem2tXF"
+    },
+    {
+      "reasoning": "The cambium is the thin layer of meristematic tissue between the bark (phloem) and the wood (xylem). It produces new phloem outward and new xylem inward, increasing the tree's trunk diameter.",
+      "options": [
+        "Produces new xylem and phloem cells (diameter growth)",
+        "Protects the tree from insects",
+        "Absorbs water from the air",
+        "Anchors the roots"
+      ],
+      "text": "What is the primary function of the vascular cambium layer?",
+      "correctIndex": 0,
+      "id": "Kpk73K0rac564AoiTitE"
+    },
+    {
+      "reasoning": "The upper quadrant of the bar tip (kickback zone) is dangerous. If this area contacts wood while the chain is moving, the cutters dig in and violently drive the bar upward and backward toward the operator.",
+      "options": [
+        "Upper quadrant of the guide bar tip",
+        "Lower quadrant of the guide bar tip",
+        "Top center of the bar",
+        "Bottom center of the bar"
+      ],
+      "text": "Which part of the chainsaw guide bar causes rotational kickback if it contacts an object?",
+      "correctIndex": 0,
+      "id": "L2mRr0BMkBAUkSj7xdrL"
+    },
+    {
+      "reasoning": "Push-back or linear kickback occurs when the chain on the *top* of the bar is pinched or hits an object. The reaction force pushes the saw straight back toward the operator.",
+      "options": [
+        "The chain is pinched on the top of the bar",
+        "The chain is pinched on the bottom of the bar",
+        "The tip touches a log",
+        "The engine stalls"
+      ],
+      "text": "What causes the chainsaw to react by pushing straight back toward the operator (Push-back)?",
+      "correctIndex": 0,
+      "id": "L5UZdPz5GuBCKkNXVuNv"
+    },
+    {
+      "reasoning": "Planting too deep (burying the root flare) causes the roots to suffocate (lack of oxygen) and can lead to stem girdling roots or trunk rot. The root flare should be visible at grade.",
+      "options": [
+        "The root flare is buried below grade",
+        "The root flare is visible at the surface",
+        "The hole is 2x the width of the root ball",
+        "Mulch is applied 2 inches deep"
+      ],
+      "text": "Which of the following is the most common cause of failure in newly planted trees?",
+      "correctIndex": 0,
+      "id": "LApLitrMAZY0Kdd716Wi"
+    },
+    {
+      "reasoning": "Volcano mulching (piling mulch high against the trunk) traps moisture against the bark, causing rot, and encourages girdling roots to grow in the mulch layer. Mulch should be 2-4 inches deep and kept off the trunk.",
+      "options": [
+        "Piling mulch high against the trunk (Volcano mulching)",
+        "Spreading mulch to the dripline",
+        "Keeping mulch 3 inches away from the trunk",
+        "Using 2-4 inches of wood chips"
+      ],
+      "text": "What is a common improper mulching technique that damages trees?",
+      "correctIndex": 0,
+      "id": "LIro0BfEmacfptrNcyzh"
+    },
+    {
+      "reasoning": "Infrequent, deep watering promotes deep root growth. Shallow, frequent sprinkling only wets the surface, encouraging shallow roots that are vulnerable to drought.",
+      "options": [
+        "Infrequent, deep watering (soaking)",
+        "Daily light sprinkling",
+        "Continuous flooding",
+        "Misting the leaves"
+      ],
+      "text": "Which watering strategy best encourages deep root establishment in trees?",
+      "correctIndex": 0,
+      "id": "Lgv0XSurbEVjAix6Eux1"
+    },
+    {
+      "reasoning": "Climbing spurs (gaffs) wound the tree, creating entry points for disease and insects. ANSI A300 prohibits their use on trees to be preserved. They are only permitted for removals or aerial rescues.",
+      "options": [
+        "Only during tree removals or aerial emergencies",
+        "Whenever pruning thick bark trees",
+        "Whenever the tree is wet",
+        "Any time the climber prefers"
+      ],
+      "text": "According to ANSI A300 standards, when is the use of climbing spurs (spikes) permitted?",
+      "correctIndex": 0,
+      "id": "NJlMxmFDXTkcrzZpsF9V"
+    },
+    {
+      "reasoning": "If lightning or thunder is detected, all work aloft must cease, and climbers must descend immediately. Tools and trees conduct electricity. The standard is to wait 30 minutes after the last thunder before resuming.",
+      "options": [
+        "Stop work immediately and seek shelter",
+        "Finish the current cut, then descend",
+        "Continue working if the storm is far away",
+        "Move to a shorter tree"
+      ],
+      "text": "What is the required safety response if you hear thunder while working in a tree?",
+      "correctIndex": 0,
+      "id": "NTCBqUaaXOjFZF0wCpAx"
+    },
+    {
+      "reasoning": "A Level 2 assessment (Basic) involves a 360-degree visual inspection from the ground. It may include using a mallet to sound for hollows. Level 3 (Advanced) involves drilling or aerial inspection.",
+      "options": [
+        "A 360-degree ground-based visual inspection",
+        "A drive-by windshield survey (Level 1)",
+        "Climbing and drilling the tree (Level 3)",
+        "Root excavation (Level 3)"
+      ],
+      "text": "In Tree Risk Assessment, what defines a 'Level 2' assessment?",
+      "correctIndex": 0,
+      "id": "NbAFIjBAa3l4TUGbOj8h"
+    },
+    {
+      "reasoning": "In an aerial rescue, the first step is always to assess the scene for hazards (e.g., is the wire still energized? is the tree unstable?). Rushing in creates a second victim. Then call 911.",
+      "options": [
+        "Assess the scene for hazards (electrical, stability)",
+        "Immediately climb to the victim",
+        "Cut the victim's rope",
+        "Begin CPR from the ground"
+      ],
+      "text": "What is the very first step in an aerial rescue procedure?",
+      "correctIndex": 0,
+      "id": "ObLIYB5Du2sZFr4wzzU6"
+    },
+    {
+      "reasoning": "Glazing (melted fibers) indicates the rope has been subjected to excessive heat from friction (e.g., sliding down too fast). This hardens the fibers and significantly weakens the rope, requiring retirement.",
+      "options": [
+        "Heat damage from friction (glazing)",
+        "Normal wear and tear",
+        "UV discoloration",
+        "Dirt accumulation"
+      ],
+      "text": "While inspecting a climbing rope, you notice shiny, fused fibers on the sheath. What does this indicate?",
+      "correctIndex": 0,
+      "id": "PumsaXNdDdS14zVpAY5d"
+    },
+    {
+      "reasoning": "Nitrogen is the nutrient most commonly limiting tree growth and is responsible for green vegetative growth (leaves). Yellowing leaves (chlorosis) often indicate a deficiency.",
+      "options": [
+        "Nitrogen",
+        "Calcium",
+        "Zinc",
+        "Chlorine"
+      ],
+      "text": "Which macronutrient is most commonly applied to trees to promote green leafy growth?",
+      "correctIndex": 0,
+      "id": "RGpD4n1YZmI0hBaMSfuI"
+    },
+    {
+      "reasoning": "Target pruning involves identifying the Branch Bark Ridge (BBR) and Branch Collar. The cut is made just outside these zones to minimize wound size and allow the tree's natural defense (callus/woundwood) to seal over.",
+      "options": [
+        "Just outside the branch collar",
+        "Flush against the trunk",
+        "Leaving a 6-inch stub",
+        "Behind the branch bark ridge"
+      ],
+      "text": "To ensure proper wound closure, where should a pruning cut be made?",
+      "correctIndex": 0,
+      "id": "SGP0EMlAyNHIm1YRH3Iv"
+    },
+    {
+      "reasoning": "Risk = Likelihood of Failure x Likelihood of Impact x Consequences. Without a target (people, property), a tree failure has no consequence, therefore there is no risk.",
+      "options": [
+        "A target (person or property)",
+        "A fungal infection",
+        "A lean",
+        "Deadwood"
+      ],
+      "text": "For a tree to be considered a 'Risk', what element must be present besides a structural defect?",
+      "correctIndex": 0,
+      "id": "SrMHLgnk85j3KjlD18cl"
+    },
+    {
+      "reasoning": "Oak Wilt is spread by beetles attracted to fresh sap from pruning wounds. Pruning should be avoided during the active vector season (Spring/Summer) to prevent infection.",
+      "options": [
+        "To prevent attraction of beetles that carry the fungus",
+        "Because oaks are dormant in summer",
+        "Because the wood is too hard to cut",
+        "To allow acorns to drop"
+      ],
+      "text": "Why is it recommended to avoid pruning Oak trees during the spring and summer in areas with Oak Wilt?",
+      "correctIndex": 0,
+      "id": "UrUaxfvRS8ByFOSvjpEP"
+    },
+    {
+      "reasoning": "Palms are monocots. Their terminal bud (heart) is the only growing point. If you top a palm or remove the bud, the tree dies. You cannot reduce a palm's height; you can only remove lower fronds.",
+      "options": [
+        "It kills the tree because the single terminal bud is removed",
+        "It causes the trunk to sprout too many branches",
+        "It makes the palm grow faster",
+        "It causes root rot"
+      ],
+      "text": "Why must you never 'top' or reduce the height of a palm tree?",
+      "correctIndex": 0,
+      "id": "UtzwOsYCq3DUiTs7IBjX"
+    },
+    {
+      "reasoning": "Flush cuts remove the branch collar, which contains the specialized cells needed to close the wound. This results in a much larger wound that cannot seal, leading to extensive decay in the main trunk.",
+      "options": [
+        "It removes the branch collar, preventing proper wound sealing",
+        "It looks ugly",
+        "It makes the branch grow back faster",
+        "It dulls the chainsaw chain"
+      ],
+      "text": "Why is a 'flush cut' (cutting flat against the trunk) considered malpractice in arboriculture?",
+      "correctIndex": 0,
+      "id": "V8PLwnkbHY4P7rNLfio4"
+    },
+    {
+      "reasoning": "Physical barriers (fencing) placed at the dripline (or CRZ) are the only effective way to stop heavy machinery from compacting soil and crushing roots.",
+      "options": [
+        "Install sturdy fencing around the Critical Root Zone",
+        "Wrap the trunk with burlap",
+        "Water the tree daily",
+        "Prune the tree heavily before construction"
+      ],
+      "text": "What is the most effective method to protect trees from construction damage?",
+      "correctIndex": 0,
+      "id": "WBe9AMsGWkMQ2anTKaHr"
+    },
+    {
+      "reasoning": "Emerald Ash Borer (EAB) is a devastating invasive pest that kills Ash trees (Fraxinus) by feeding on the cambium. It is responsible for the loss of millions of trees in North America.",
+      "options": [
+        "Emerald Ash Borer",
+        "Gypsy Moth",
+        "Japanese Beetle",
+        "Asian Longhorned Beetle"
+      ],
+      "text": "Which invasive insect is responsible for the widespread death of Fraxinus (Ash) species in North America?",
+      "correctIndex": 0,
+      "id": "Wb2rkdMV4DiE4hsW0Ya9"
+    },
+    {
+      "reasoning": "DBH is standardly measured at 4.5 feet (1.4m) above ground. On a slope, it should be measured from the *uphill* side of the tree to ensure consistency.",
+      "options": [
+        "From the ground on the uphill side",
+        "From the ground on the downhill side",
+        "From the average ground level",
+        "From the lowest branch"
+      ],
+      "text": "How should Diameter at Breast Height (DBH) be measured on a tree growing on a slope?",
+      "correctIndex": 0,
+      "id": "Wxk7uJMMZIGm2E7CNwZE"
+    },
+    {
+      "reasoning": "Lion tailing involves removing all interior foliage, leaving tufts at the ends. This shifts the center of gravity to the tips, increasing leverage and wind load, making limbs more likely to snap during storms.",
+      "options": [
+        "It increases the risk of branch failure due to end-weight",
+        "It improves tree health by increasing sunlight",
+        "It reduces the need for future pruning",
+        "It strengthens the branch taper"
+      ],
+      "text": "What is the negative structural consequence of 'Lion Tailing' (over-thinning interior branches)?",
+      "correctIndex": 0,
+      "id": "XLDiP7dI0JEKMDqsBRiO"
+    },
+    {
+      "reasoning": "Macronutrients are N, P, K. Micronutrients are needed in trace amounts. Iron (Fe) is a micronutrient, though deficiency often causes visible chlorosis (yellowing).",
+      "options": [
+        "Iron",
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium"
+      ],
+      "text": "Which of the following is considered a 'Micronutrient' for trees?",
+      "correctIndex": 0,
+      "id": "ayfFbqDa0cEKRnjJvT30"
+    },
+    {
+      "reasoning": "A Clinometer (or hypsometer/laser rangefinder) is the standard tool used to measure tree height using triangulation/angles.",
+      "options": [
+        "Clinometer",
+        "Refractometer",
+        "Penetrometer",
+        "Resistograph"
+      ],
+      "text": "Which instrument is commonly used to estimate the height of a tree?",
+      "correctIndex": 0,
+      "id": "azl8K2ooqCNNBS7CiEp4"
+    },
+    {
+      "reasoning": "Xylem is the wood of the tree. It is composed of tracheids and vessels (in hardwoods) that transport water and dissolved minerals from the roots to the canopy.",
+      "options": [
+        "Xylem",
+        "Phloem",
+        "Cambium",
+        "Cortex"
+      ],
+      "text": "Which tissue type constitutes the 'wood' of the tree and transports water upward?",
+      "correctIndex": 0,
+      "id": "ciqmZXWlUQhEjqGmR3kk"
+    },
+    {
+      "reasoning": "Negative rigging is used when the limb is cut *above* the rigging point (block). The load falls, shock-loading the system, before being caught. This generates the highest forces in rigging.",
+      "options": [
+        "Rigging a piece cut above the rigging block (load falls)",
+        "Lowering a branch from a higher rigging point",
+        "Lifting a branch with a crane",
+        "Pulling a log across the ground"
+      ],
+      "text": "What is 'Negative Rigging'?",
+      "correctIndex": 0,
+      "id": "cnwd3B7HfuJ6gs5O5uN9"
+    },
+    {
+      "reasoning": "Every knot reduces the breaking strength of a rope because the fibers are bent, creating stress points. A bowline, for example, retains about 60-65% of the rope's strength (reducing it by 35-40%).",
+      "options": [
+        "It reduces the rope's strength (typically by 30-50%)",
+        "It increases the rope's strength",
+        "It has no effect on strength",
+        "It increases the Working Load Limit"
+      ],
+      "text": "How does tying a knot affect the tensile strength of a rope?",
+      "correctIndex": 0,
+      "id": "dQYTJF8dsB54sVarMfFZ"
+    },
+    {
+      "reasoning": "In CODIT, Wall 4 (the Barrier Zone) is the new wood formed by the cambium *after* injury. It protects the new tissue from the old decay. It is the strongest wall against decay spread but structurally weak (prone to ring shake).",
+      "options": [
+        "Wall 4 (Barrier Zone)",
+        "Wall 1 (Plugging vessels)",
+        "Wall 2 (Latewood rings)",
+        "Wall 3 (Ray cells)"
+      ],
+      "text": "In the CODIT model, which wall is the strongest against the spread of decay but structurally the weakest?",
+      "correctIndex": 0,
+      "id": "eKps44YVCzxEfDjNu9s8"
+    },
+    {
+      "reasoning": "Hollow braid ropes (like Tenex) are easily spliceable and inspection is easy, making them ideal for slings and whoopie slings. They flatten out and grip wood well.",
+      "options": [
+        "Hollow Braid",
+        "Double Braid",
+        "Kernmantle",
+        "3-Strand"
+      ],
+      "text": "Which rope construction is commonly used for rigging slings because it is easy to splice and inspect?",
+      "correctIndex": 0,
+      "id": "ePYyrmLdyCCO2xqMhERJ"
+    },
+    {
+      "reasoning": "Root hairs are microscopic extensions of root epidermal cells. They vastly increase the surface area, performing the majority of water and nutrient absorption.",
+      "options": [
+        "Root hairs",
+        "Taproot",
+        "Lateral woody roots",
+        "Root cap"
+      ],
+      "text": "Which part of the root system is primarily responsible for the absorption of water and minerals?",
+      "correctIndex": 0,
+      "id": "eSDJNCAZUioY4iH8CkSC"
+    },
+    {
+      "reasoning": "ANSI A300 is the industry standard for *performance* (how to write specs). Best Management Practices (BMPs) are the *guides* on how to apply the standard (how to do the work).",
+      "options": [
+        "ANSI A300",
+        "ANSI Z133",
+        "OSHA 1910",
+        "ISA Code of Ethics"
+      ],
+      "text": "Which document serves as the U.S. industry consensus standard for writing tree care specifications (Pruning, Fertilization, etc.)?",
+      "correctIndex": 0,
+      "id": "ebFRhL9LI9uvTBQ3wf71"
+    },
+    {
+      "reasoning": "Heat stroke is life-threatening. Symptoms include confusion, lack of sweating (hot dry skin), and unconsciousness. Profuse sweating is typical of heat *exhaustion*, but cessation of sweating is the danger sign of stroke.",
+      "options": [
+        "Confusion, hot dry skin (no sweating), rapid pulse",
+        "Profuse sweating and cramps",
+        "Hunger and thirst",
+        "Shivering and pale skin"
+      ],
+      "text": "What are the symptoms of Heat Stroke, which requires immediate medical attention?",
+      "correctIndex": 0,
+      "id": "fufYwqVBhD8Athm6Sd60"
+    },
+    {
+      "reasoning": "Step potential occurs when current flows through the ground (e.g., from a downed wire). The voltage drops as it radiates out. If you walk, your feet are at different voltage potentials, causing electricity to flow up one leg and down the other. You must shuffle or hop.",
+      "options": [
+        "Voltage difference between feet causing current to flow through the body",
+        "Touching a wire with a pole",
+        "Touching a tree that is touching a wire",
+        "Arc flash from a transformer"
+      ],
+      "text": "What is 'Step Potential' in the context of an electrical hazard?",
+      "correctIndex": 0,
+      "id": "g5wXsnXgwbfA9TayXXrZ"
+    },
+    {
+      "reasoning": "A crack or seam indicates that the wood fibers have separated. If this is associated with a co-dominant stem or heavy limb, it indicates imminent failure potential.",
+      "options": [
+        "A crack or seam",
+        "A pruning cut",
+        "A lightning protection cable",
+        "A woodpecker hole"
+      ],
+      "text": "Which defect is characterized by a longitudinal separation of the wood fibers, often visible as a split in the bark?",
+      "correctIndex": 0,
+      "id": "gfrlscdMUY8ZIoO8ChED"
+    },
+    {
+      "reasoning": "The hinge is the most critical component of felling. It steers the tree. If you cut through it (bypass the cut), the tree can fall in any direction or spin off the stump unpredictably.",
+      "options": [
+        "It steers the tree and controls the direction of fall",
+        "It stops the tree from hitting the ground",
+        "It is used to pull the tree over",
+        "It prevents the saw from getting pinched"
+      ],
+      "text": "What is the primary function of the 'hinge' wood left between the face cut and back cut?",
+      "correctIndex": 0,
+      "id": "igVjnRyOD4bj0UGZ82dF"
+    },
+    {
+      "reasoning": "The Branch Bark Ridge (BBR) is the raised strip of bark where the branch and trunk tissues meet. It is the landmark that defines the top of the proper pruning cut.",
+      "options": [
+        "Branch Bark Ridge (BBR)",
+        "Branch Collar",
+        "Reaction Wood",
+        "Included Bark"
+      ],
+      "text": "What feature typically appears as a raised line of bark in the crotch union and serves as a guide for the top of a removal cut?",
+      "correctIndex": 0,
+      "id": "igeCCRrmHN3v3MKJrjoD"
+    },
+    {
+      "reasoning": "A correctly tensioned chain should pull up slightly from the bar but snap back into place. If it hangs, it's too loose (derail risk). If it doesn't move by hand, it's too tight (burns out tip/engine).",
+      "options": [
+        "It touches the bottom of the bar but pulls up easily and snaps back",
+        "It hangs 1 inch below the bar",
+        "It is so tight it cannot be moved by hand",
+        "It sags visibly"
+      ],
+      "text": "How do you determine if a chainsaw chain is properly tensioned (cold)?",
+      "correctIndex": 0,
+      "id": "isAPwfOKhzRhqL8Rfavm"
+    },
+    {
+      "reasoning": "SRS (Single Rope System) allows the climber to ascend a stationary rope. MRS (Moving Rope System/DdRT) involves the rope moving over the branch. SRS is often more efficient for long ascents.",
+      "options": [
+        "Single Rope System (Stationary Rope System)",
+        "Moving Rope System",
+        "Double Rope Technique",
+        "Free climbing"
+      ],
+      "text": "Which climbing system uses a stationary rope anchored at the top or bottom, with the climber moving along the rope?",
+      "correctIndex": 0,
+      "id": "jDF30obHdiTW08awyvW9"
+    },
+    {
+      "reasoning": "A tagline is used to guide a limb away from obstacles (house, wires) or to control its orientation as it is lowered. It does not bear the weight; the rigging line does.",
+      "options": [
+        "To guide the limb and control swing/orientation",
+        "To support the weight of the limb",
+        "To tie the limb to the trunk",
+        "To stop the limb from falling"
+      ],
+      "text": "What is the purpose of a 'tagline' in rigging operations?",
+      "correctIndex": 0,
+      "id": "jN4F4QjoRmQilneBYL8D"
+    },
+    {
+      "reasoning": "911 needs the physical address or nearest cross-street to dispatch aid. 'Under the big oak tree in the park' is insufficient. Knowing the address is part of the job briefing.",
+      "options": [
+        "The physical address or specific location coordinates",
+        "The name of the client",
+        "The species of tree being worked on",
+        "The foreman's phone number"
+      ],
+      "text": "During an emergency job-site briefing, what is the most critical piece of information every worker must know to tell 911?",
+      "correctIndex": 0,
+      "id": "lB61c7VPKaQvzC0NHAnq"
+    },
+    {
+      "reasoning": "Traffic cones guide traffic away from the work zone. They should be placed well in advance (taper) to give drivers time to react, not just immediately around the truck.",
+      "options": [
+        "Guide traffic gradually away from the work zone (Taper)",
+        "Reserve parking spots",
+        "Hold the chipper in place",
+        "Mark where branches should fall"
+      ],
+      "text": "In temporary traffic control, what is the purpose of the cone taper?",
+      "correctIndex": 0,
+      "id": "lGeG1edFmG19g3uEAqz9"
+    },
+    {
+      "reasoning": "Plastic helmets degrade with UV exposure and impact. Manufacturers generally recommend replacement every 3-5 years, or immediately after any significant impact.",
+      "options": [
+        "Every 3 to 5 years, or after an impact",
+        "Every 10 years",
+        "Only when they crack",
+        "Never, if they look clean"
+      ],
+      "text": "How often should a climber's safety helmet typically be replaced according to manufacturer guidelines?",
+      "correctIndex": 0,
+      "id": "mY9w9wAqpC5AKWH01a2f"
+    },
+    {
+      "reasoning": "Drop starting (holding the saw with one hand and dropping it to pull the cord) is prohibited because the saw can swing uncontrolled into the operator's leg. Always start on the ground or with a leg lock.",
+      "options": [
+        "Drop starting (holding saw with one hand and dropping it)",
+        "Ground starting",
+        "Leg lock starting",
+        "Starting with chain brake engaged"
+      ],
+      "text": "Which method of starting a chainsaw is prohibited by ANSI Z133 due to lack of control?",
+      "correctIndex": 0,
+      "id": "mgK7M5xvHH6MMix3R4xm"
+    },
+    {
+      "reasoning": "The pesticide label is a federal legal document. You must follow the 'Signal Word' (Caution, Warning, Danger) and PPE requirements. Ignoring the label is a violation of federal law.",
+      "options": [
+        "It is a legal document that must be followed strictly",
+        "It is a suggestion for application",
+        "It is only for agricultural use",
+        "It can be ignored if you are experienced"
+      ],
+      "text": "Why is the label on a pesticide container important?",
+      "correctIndex": 0,
+      "id": "mrmpQKzBf9XLxjqZn80n"
+    },
+    {
+      "reasoning": "Soil texture is determined by the percentage of Sand (large), Silt (medium), and Clay (small) particles. Loam is an ideal mix of all three.",
+      "options": [
+        "Sand, Silt, and Clay",
+        "Rocks, Water, and Air",
+        "Nitrogen, Phosphorus, Potassium",
+        "Organic matter and minerals"
+      ],
+      "text": "Soil texture is defined by the relative proportions of which three particle sizes?",
+      "correctIndex": 0,
+      "id": "neBrRDXS3vugjjNm4vTX"
+    },
+    {
+      "reasoning": "Topping (internodal cuts) creates stubs that decay. The tree reacts by producing rapid, weakly attached watersprouts (epicormic growth) to replace the lost photosynthetic area. It ruins the structure.",
+      "options": [
+        "Rapid production of weakly attached watersprouts",
+        "Slower growth",
+        "Stronger branch attachment",
+        "Deep root growth"
+      ],
+      "text": "What is the typical physiological response of a tree to 'Topping'?",
+      "correctIndex": 0,
+      "id": "nrwmhbMd5aie8AzzgQHC"
+    },
+    {
+      "reasoning": "Sapwood is the outer, living xylem that transports water. Heartwood is the inner, dead xylem that provides structural support and stores waste products/defensive compounds.",
+      "options": [
+        "Sapwood conducts water; Heartwood provides support",
+        "Heartwood conducts water; Sapwood provides support",
+        "Sapwood is dead; Heartwood is living",
+        "There is no difference"
+      ],
+      "text": "What is the difference between Sapwood and Heartwood?",
+      "correctIndex": 0,
+      "id": "oRrEaVGTiaKpTuxfRg0O"
+    },
+    {
+      "reasoning": "Guying is used for establishing new trees or uprighting tipped trees. The wires attach to ground anchors. Cabling and bracing are for support *within* the canopy.",
+      "options": [
+        "Guying",
+        "Cabling",
+        "Bracing",
+        "Propping"
+      ],
+      "text": "Which support system uses cables attached to ground anchors to stabilize a tree?",
+      "correctIndex": 0,
+      "id": "oSzbfGXKAFnjv4auA6VV"
+    },
+    {
+      "reasoning": "Research shows wound dressings (paint/tar) do not prevent decay or speed healing. They can actually trap moisture and promote fungal growth. They are only recommended for vector protection (e.g., Oak Wilt).",
+      "options": [
+        "They do not prevent decay and may trap moisture",
+        "They are required for all cuts",
+        "They help the tree grow faster",
+        "They are required by OSHA"
+      ],
+      "text": "Why are wound dressings (tree paint) generally not recommended for pruning cuts?",
+      "correctIndex": 0,
+      "id": "oqgGiolYy1pPq6FQIOZX"
+    },
+    {
+      "reasoning": "A tree inventory provides the baseline data (species, size, condition, location) needed to create a management plan, budget for maintenance, and assess canopy coverage.",
+      "options": [
+        "Tree Inventory",
+        "Risk Assessment",
+        "Plant Health Care",
+        "Removal Permit"
+      ],
+      "text": "What is the first step in developing an urban forest management plan?",
+      "correctIndex": 0,
+      "id": "oxt1zDSUDX1hdzRzUzfu"
+    },
+    {
+      "reasoning": "Watersprouts are epicormic shoots arising from dormant buds on old wood, usually in response to stress or pruning. Suckers arise from the roots.",
+      "options": [
+        "Watersprouts",
+        "Suckers",
+        "Lateral branches",
+        "Terminals"
+      ],
+      "text": "Fast-growing, upright shoots that develop from dormant buds on the trunk or branches are called:",
+      "correctIndex": 0,
+      "id": "qARqP6VMuLOYOnRR9y08"
+    },
+    {
+      "reasoning": "Leverage is Force x Distance. A weight further from the trunk exerts more force (bending moment) on the union than the same weight close to the trunk. Reducing end weight reduces the risk of failure.",
+      "options": [
+        "Force x Distance from the fulcrum (union)",
+        "Weight of the wood only",
+        "Wind speed only",
+        "The diameter of the branch"
+      ],
+      "text": "In tree biomechanics, the 'Lever Arm' increases the load on a branch union. How is this defined?",
+      "correctIndex": 0,
+      "id": "qyTzD4Ialg8otgxPI5Do"
+    },
+    {
+      "reasoning": "The Munter Hitch (Italian Hitch) allows a climber to control a load (belay) using just a carabiner and the rope friction. It is reversible and useful for light lowering.",
+      "options": [
+        "Munter Hitch",
+        "Clove Hitch",
+        "Bowline",
+        "Prusik"
+      ],
+      "text": "Which hitch allows for belaying or lowering a load using only a carabiner and friction?",
+      "correctIndex": 0,
+      "id": "sC27JcokrxRkXfUMUyWn"
+    },
+    {
+      "reasoning": "For rigging lines, a 10:1 safety factor is standard (some standards say 5:1 for generic, but 10:1 is safer for dynamic rigging). For climbing lines (life support), it is also 10:1.",
+      "options": [
+        "10:1",
+        "2:1",
+        "50:1",
+        "1:1"
+      ],
+      "text": "What is the general Design Factor (Safety Factor) for textile ropes used in arboricultural rigging?",
+      "correctIndex": 0,
+      "id": "sC3yOyFYsEEK3UrvhMUw"
+    },
+    {
+      "reasoning": "The Humboldt notch removes the wood from the *stump* side (bottom), leaving a flat top on the log. A conventional notch removes wood from the log side. Humboldt is preferred for saving lumber.",
+      "options": [
+        "Humboldt Notch",
+        "Conventional Notch",
+        "Open Face Notch",
+        "Domino Notch"
+      ],
+      "text": "Which felling notch type removes wood from the bottom (stump) side, leaving a flat top on the butt log?",
+      "correctIndex": 0,
+      "id": "sf2UwCUXAlEI90ARP65R"
+    },
+    {
+      "reasoning": "Gymnosperms (softwoods like Pine) rely on tracheids for water transport and support. Angiosperms (hardwoods) have specialized vessels for transport and fibers for support.",
+      "options": [
+        "Tracheids",
+        "Vessels",
+        "Fibers",
+        "Parenchyma"
+      ],
+      "text": "Softwoods (Gymnosperms) lack vessels. Which cell type performs water transport in these trees?",
+      "correctIndex": 0,
+      "id": "smsEOlRz3AuQjijiRpiR"
+    },
+    {
+      "reasoning": "Gaffs must be sharp to penetrate bark safely. If they are dull or shaped incorrectly, they can 'cut out' (slip), causing the climber to fall down the trunk.",
+      "options": [
+        "Sharpen them to the manufacturer's gauge profile",
+        "Paint them",
+        "File them completely flat",
+        "Heat them with a torch"
+      ],
+      "text": "How should climbing spur gaffs be maintained?",
+      "correctIndex": 0,
+      "id": "spjvItgx1TyNhIoVfQOm"
+    },
+    {
+      "reasoning": "A tree with a significant lean has a shifted center of gravity. If you remove limbs from the side opposite the lean, the center of gravity shifts further into the lean, increasing the risk of uprooting.",
+      "options": [
+        "It shifts the Center of Gravity further toward the lean",
+        "It corrects the lean",
+        "It makes the tree lighter and safer",
+        "It encourages root growth"
+      ],
+      "text": "Why is it dangerous to remove heavy limbs from the side *opposite* a tree's lean?",
+      "correctIndex": 0,
+      "id": "uswY81YYjrDWBvkCMe56"
+    },
+    {
+      "reasoning": "A split tail is a separate short piece of rope used to tie the friction hitch (e.g., Blake's hitch). This prevents the main climbing line from wearing out due to friction heat.",
+      "options": [
+        "To tie the friction hitch separate from the main line",
+        "To extend the lanyard",
+        "To rig branches",
+        "To tie the saddle to the rope"
+      ],
+      "text": "In a climbing system, what is the purpose of a 'Split Tail'?",
+      "correctIndex": 0,
+      "id": "x53zNz38tdFn7J1VW8nS"
+    },
+    {
+      "reasoning": "Force vectors determine the load on the anchor. A wide angle (120 deg) puts massive stress on the anchor. A narrow angle (0 deg, parallel) puts the least stress multiplier.",
+      "options": [
+        "The angle of the rope at the rigging block",
+        "The weight of the log",
+        "The speed of the drop",
+        "The wind direction"
+      ],
+      "text": "In rigging, what factor drastically increases the load on the anchor point besides the weight of the wood?",
+      "correctIndex": 0,
+      "id": "xIDBS4I7PJDgATm8Ep4M"
+    },
+    {
+      "reasoning": "Indirect contact occurs when a person touches an object (like a tree or tool) that is in contact with the energized conductor. You don't have to touch the wire directly to be electrocuted.",
+      "options": [
+        "Touching a conductive object (tree branch) that is touching a wire",
+        "Touching the wire with your hand",
+        "Standing near a wire",
+        "Looking at a wire"
+      ],
+      "text": "What constitutes 'Indirect Contact' in electrical safety?",
+      "correctIndex": 0,
+      "id": "yp4YVVjSDaUXd4IjbnbS"
+    },
+    {
+      "reasoning": "For mature trees, ANSI standards typically recommend removing no more than 25% of the live foliage in a single season. Excessive removal stresses the tree and causes watersprouts.",
+      "options": [
+        "25 percent",
+        "50 percent",
+        "10 percent",
+        "100 percent"
+      ],
+      "text": "Generally, no more than what percentage of live foliage should be removed from a mature tree in a single growing season?",
+      "correctIndex": 0,
+      "id": "yzxp0qyHsXLFqkcvmT7a"
+    },
+    {
+      "reasoning": "Respiration is the process of breaking down stored sugars (created during photosynthesis) to release energy for growth and metabolism. It uses Oxygen and releases CO2.",
+      "options": [
+        "Using stored sugars to generate energy",
+        "Creating sugars from sunlight",
+        "Absorbing water",
+        "Releasing oxygen"
+      ],
+      "text": "What is 'Respiration' in tree biology?",
+      "correctIndex": 0,
+      "id": "z2J8qSlCaM2ySpfyuJZp"
+    },
+    {
+      "reasoning": "A hinge width of 10% of the diameter is a standard rule of thumb. (e.g., a 20-inch tree needs a 2-inch thick hinge). This provides adequate wood fiber to steer the tree.",
+      "options": [
+        "10 percent",
+        "1 percent",
+        "50 percent",
+        "25 percent"
+      ],
+      "text": "As a general rule of thumb, how thick should the hinge be relative to the tree's Diameter at Breast Height (DBH)?",
+      "correctIndex": 0,
+      "id": "zRRaBbCGOzFHEnLnjU50"
+    },
+    {
+      "reasoning": "Tri-loading (loading a carabiner in 3 directions) creates cross-loading forces that pull the gate open or stress the weakest part of the carabiner (the minor axis/gate). Carabiners are designed to be loaded along the major axis (spine).",
+      "options": [
+        "Tri-loading (3-way loading)",
+        "Major axis loading",
+        "Locking the gate",
+        "Using a pulley"
+      ],
+      "text": "What dangerous carabiner loading scenario occurs when the rope, lanyard, and climber's D-ring pull the carabiner in three different directions?",
+      "correctIndex": 0,
+      "id": "zhnF5MmNKDIq3PwuPkyN"
+    }
+  ]
+}

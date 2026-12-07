@@ -1,0 +1,1232 @@
+{
+  "icon": "grass",
+  "title": "Landscaping Pro",
+  "desc": "Turf & Irrigation",
+  "id": "landscaping",
+  "questions": [
+    {
+      "reasoning": "Without a proper edge restraint (plastic, concrete, or metal) spiked into the base, the freeze/thaw cycle and traffic will cause the perimeter pavers to drift outward, leading to large gaps and structural failure.",
+      "options": [
+        "Use more sand in the joints",
+        "Install a rigid edge restraint spiked into the base",
+        "Apply a concrete sealer",
+        "Glue the outer bricks to each other"
+      ],
+      "text": "You are inspecting a paver patio installed two years ago. The perimeter bricks are drifting away from the main field, creating 1-inch gaps. What critical component was likely omitted during installation?",
+      "correctIndex": 1,
+      "id": "1Nww4F4C3EmUBGEupoLB"
+    },
+    {
+      "reasoning": "A pH of 7.0 is chemically neutral. Values below 7 are acidic, and values above 7 are alkaline. Most landscape plants prefer slightly acidic to neutral soil (6.0 - 7.0), making this a generally good reading.",
+      "options": [
+        "Highly Acidic",
+        "Highly Alkaline",
+        "Neutral",
+        "Toxic"
+      ],
+      "text": "You perform a soil test for a client's new garden bed, and the result is a pH of 7.0. How should you classify this soil regarding its acidity or alkalinity?",
+      "correctIndex": 2,
+      "id": "3MibfaDZREjpb6N9FQIt"
+    },
+    {
+      "reasoning": "Topiary is the horticultural practice of training perennial plants by clipping the foliage and twigs of trees and shrubs to develop and maintain clearly defined shapes, often geometric or fanciful.",
+      "options": [
+        "Pruning plants into artistic or geometric shapes",
+        "Planting trees on top of a berm",
+        "Removing the tops of trees to reduce height",
+        "Using chemical growth regulators"
+      ],
+      "text": "A client requests a formal English garden design featuring Boxwoods clipped into spheres and spirals. What is the technical term for this type of pruning?",
+      "correctIndex": 0,
+      "id": "3PqGBkXm5v9t0eZ8G9Wf"
+    },
+    {
+      "reasoning": "'Full Sun' is defined horticulturally as at least 6 hours of direct, unfiltered sunlight per day. Less than this is considered Part Sun or Part Shade, which affects plant blooming and density.",
+      "options": [
+        "2 hours of morning sun",
+        "4 hours of dappled light",
+        "6 or more hours of direct sunlight",
+        "12 hours of continuous light"
+      ],
+      "text": "You are selecting plants for a south-facing flower bed. The tag on a Coneflower states it requires 'Full Sun'. What is the minimum daily direct sunlight requirement for this plant?",
+      "correctIndex": 2,
+      "id": "3WB9IfSYfcmLhjkoJR1N"
+    },
+    {
+      "reasoning": "Topping is an indiscriminant pruning practice that removes leaf-bearing crown. It triggers rapid, weak growth (water sprouts) susceptible to breakage, causes decay in the trunk, and ruins the tree's natural structure. It is against industry standards (ANSI A300).",
+      "options": [
+        "An acceptable way to reduce tree height",
+        "A harmful practice that stresses the tree and creates weak hazards",
+        "Required by municipal codes",
+        "The best way to encourage fruit production"
+      ],
+      "text": "A homeowner asks you to cut the top 10 feet off a large Maple tree to improve their view. How should you respond regarding the practice of 'Topping'?",
+      "correctIndex": 1,
+      "id": "3mHxOsjZkKTzl5mQh27J"
+    },
+    {
+      "reasoning": "Screeding involves pulling a straight board (screed) across guides (pipes) to create a perfectly smooth, uniform layer of bedding sand. This ensures the pavers sit flat and at the correct final elevation.",
+      "options": [
+        "Leveling the bedding sand to a uniform thickness",
+        "Compacting the gravel base",
+        "Washing the pavers before installation",
+        "Applying polymeric sand to joints"
+      ],
+      "text": "Before laying pavers, you are dragging a straight aluminum board across two 1-inch pipes set in the sand. What is this process called?",
+      "correctIndex": 0,
+      "id": "3ougTxge1ceAipmunSD6"
+    },
+    {
+      "reasoning": "Guying is used to support a newly transplanted tree that is unstable or in a high-wind area. It prevents the root ball from rocking, which would break delicate new roots and prevent establishment.",
+      "options": [
+        "Wrapping the trunk to prevent sunscald",
+        "Staking and tethering the tree for stability",
+        "Pruning the lower branches",
+        "Applying fertilizer to the root zone"
+      ],
+      "text": "You have just planted a large 3-inch caliper tree in a windy open field. To prevent the root ball from rocking and breaking new roots, what installation step should you take?",
+      "correctIndex": 1,
+      "id": "42nZiAh8hAgSHep53CCL"
+    },
+    {
+      "reasoning": "Watering in the early morning (4am-8am) is ideal. Winds are usually calm (better coverage), evaporation is low, and the grass dries before evening, reducing the risk of fungal diseases associated with prolonged wetness overnight.",
+      "options": [
+        "High Noon",
+        "Early Morning",
+        "Late Evening",
+        "Midnight"
+      ],
+      "text": "A client complains that their lawn has developed a fungal disease. You discover they are watering at the wrong time. When is the optimal time to water a lawn?",
+      "correctIndex": 1,
+      "id": "4vza04yrSBesExHibzfZ"
+    },
+    {
+      "reasoning": "Perennials are plants that live for more than two years. In cooler climates, the top growth often dies back in winter, but the root system survives, and the plant regrows in the spring.",
+      "options": [
+        "It completes its life cycle in one year and dies",
+        "It lives for multiple years, returning each spring",
+        "It is a woody plant like an Oak tree",
+        "It is an invasive species"
+      ],
+      "text": "You are designing a flower bed and the client wants plants that come back every year without replanting. What type of plant should you select?",
+      "correctIndex": 1,
+      "id": "8LGh6YSikCOmtLIy22Ue"
+    },
+    {
+      "reasoning": "Pre-emergent herbicides form a chemical barrier in the soil that prevents weed seeds (like Crabgrass) from successfully germinating. They are ineffective against weeds that have already sprouted.",
+      "options": [
+        "Full grown weeds",
+        "Weed seeds before they germinate",
+        "Fungal diseases",
+        "Insect larvae"
+      ],
+      "text": "To prevent Crabgrass from taking over a lawn in the summer, you apply a herbicide in early spring before soil temperatures reach 55°F. What type of herbicide is this?",
+      "correctIndex": 1,
+      "id": "8M54AeAcSKUfQX4izO9H"
+    },
+    {
+      "reasoning": "Hydroseeding involves spraying a slurry of seed, mulch, fertilizer, and tackifiers. It is highly effective for large areas and slopes where laying sod is expensive or difficult, as the tackifier holds the mix in place.",
+      "options": [
+        "Installing rolled sod",
+        "Spraying a slurry of seed, mulch, and fertilizer",
+        "Hand-broadcasting dry seed",
+        "Planting plugs"
+      ],
+      "text": "You need to establish grass on a steep, large highway embankment where erosion is a concern. Which seeding method is most appropriate for stabilizing the soil quickly?",
+      "correctIndex": 1,
+      "id": "9AiZvVWp2yIc7vb1HxiJ"
+    },
+    {
+      "reasoning": "A pop-up emitter is installed at the end of a buried drainage pipe. Water pressure pushes the lid up to release water onto the lawn, and it closes when flow stops to prevent debris/rodents from entering.",
+      "options": [
+        "An irrigation spray head",
+        "A drainage termination device that opens with water pressure",
+        "A landscape lighting fixture",
+        "A tool for removing weeds"
+      ],
+      "text": "You are burying a downspout extension to move water away from a foundation. What device should you install at the termination point in the lawn to allow water to exit without an open hole?",
+      "correctIndex": 1,
+      "id": "9UF6vq0CxAAmO0ELYHG5"
+    },
+    {
+      "reasoning": "Zoysia and Bermuda are warm-season grasses. They thrive in heat but go dormant (turn brown) when temperatures drop in the fall/winter. Fescue and Bluegrass are cool-season grasses.",
+      "options": [
+        "Cool season grasses",
+        "Warm season grasses",
+        "Broadleaf weeds",
+        "Evergreen groundcovers"
+      ],
+      "text": "A client in a northern climate asks why their Zoysia lawn turns brown every winter while their neighbor's Fescue stays green. You explain that Zoysia is what type of grass?",
+      "correctIndex": 1,
+      "id": "Astf3cV2PVobbb1JDyHK"
+    },
+    {
+      "reasoning": "The USDA Plant Hardiness Zone Map divides regions by average minimum winter temperature. Landscapers must choose plants rated for their zone (or lower) to ensure they survive the winter.",
+      "options": [
+        "Average annual rainfall",
+        "Average minimum winter temperature",
+        "Average summer heat",
+        "Soil acidity levels"
+      ],
+      "text": "When ordering trees for a project in Zone 5, you check the nursery tags to ensure the plants can survive the winter. What does the USDA Hardiness Zone measure?",
+      "correctIndex": 1,
+      "id": "DTCkdrRYgoOL73rqmgJk"
+    },
+    {
+      "reasoning": "Contact herbicides (like vinegar or diquat) kill only the plant tissue they touch (leaves). They do not move through the plant to kill the root, making them good for annual weeds but poor for perennials.",
+      "options": [
+        "It translocates to the roots to kill the whole plant",
+        "It kills only the plant tissue it physically touches",
+        "It prevents seeds from germinating",
+        "It creates a barrier in the soil"
+      ],
+      "text": "You spray a weed with a herbicide that burns the leaves off within hours, but the weed grows back from the roots a week later. What type of herbicide was likely used?",
+      "correctIndex": 1,
+      "id": "HEqJzWPHIcqZFHtkXE0N"
+    },
+    {
+      "reasoning": "New sod has almost no root system. It must be kept consistently moist (not soggy) for the first 2 weeks to prevent the soil layer from drying out and shrinking, which would kill the grass.",
+      "options": [
+        "Wait a week before watering",
+        "Keep moist constantly until rooted (approx. 2 weeks)",
+        "Water once heavily, then stop",
+        "Rely on rainfall only"
+      ],
+      "text": "You have just finished laying 2,000 sq ft of sod. What are the immediate watering instructions for the homeowner?",
+      "correctIndex": 1,
+      "id": "HYkRqaIR8JN7dv8bU6eS"
+    },
+    {
+      "reasoning": "Sod seams should be staggered (like brickwork) to prevent long continuous lines that can dry out or allow water to channel and cause erosion.",
+      "options": [
+        "Line them up perfectly",
+        "Stagger them like brickwork",
+        "Leave a 1-inch gap between pieces",
+        "Overlap the edges"
+      ],
+      "text": "When installing sod on a slope, how should you arrange the seams between rolls to prevent washout?",
+      "correctIndex": 1,
+      "id": "IgHJ0Up48WemavJiDFdQ"
+    },
+    {
+      "reasoning": "Amending involves mixing organic matter (compost, peat moss) into the native soil to improve aeration, drainage, and nutrient-holding capacity. It is critical for heavy clay or sandy soils.",
+      "options": [
+        "Mixing organic matter or compost into the native soil",
+        "Removing all soil and replacing it with gravel",
+        "Compacting the soil to make it harder",
+        "Watering the soil heavily"
+      ],
+      "text": "You encounter heavy clay soil in a planting bed. To improve drainage and structure before planting, what process should you perform?",
+      "correctIndex": 0,
+      "id": "Jd3nbtfmCngRv6Z7VtGA"
+    },
+    {
+      "reasoning": "Xeriscaping is a landscaping philosophy that uses native, drought-tolerant plants and efficient irrigation to minimize water usage. It is not necessarily 'zero' water or just rocks.",
+      "options": [
+        "A style using only rocks and cactus",
+        "Landscaping designed to reduce or eliminate irrigation needs",
+        "Designing strictly for aesthetic appeal",
+        "High-maintenance tropical gardening"
+      ],
+      "text": "A client in an arid region requests a landscape design that conserves water. What is the industry term for this type of landscaping?",
+      "correctIndex": 1,
+      "id": "KHyvTEqu4QeU2TtxLVQC"
+    },
+    {
+      "reasoning": "Deadheading is the removal of spent blooms. This prevents the plant from expending energy on seed production and encourages it to produce more flowers.",
+      "options": [
+        "Removing spent flowers to encourage new blooms",
+        "Cutting the plant back to the ground in winter",
+        "Removing dead branches from a tree",
+        "Harvesting seeds for next year"
+      ],
+      "text": "To keep a bed of Marigolds blooming throughout the summer, what maintenance task should be performed regularly?",
+      "correctIndex": 0,
+      "id": "KJ3K09S4TbjChmPSPlBQ"
+    },
+    {
+      "reasoning": "Water accumulation behind a wall creates hydrostatic pressure, which is the leading cause of wall failure. Clean gravel and a perforated pipe allow water to escape.",
+      "options": [
+        "It is unnecessary if the wall is short",
+        "Clean gravel backfill and a drain pipe are critical to relieve hydrostatic pressure",
+        "Sand backfill is sufficient",
+        "Drilling holes in the front of the wall is the only method"
+      ],
+      "text": "You are building a 4-foot retaining wall. Why is it essential to install a perforated drain pipe and gravel backfill behind the wall?",
+      "correctIndex": 1,
+      "id": "Kh5wQNsvdtdTyyJwWl3D"
+    },
+    {
+      "reasoning": "Polymeric sand contains polymers that activate with water to harden/bind the sand particles. This locks the pavers together, prevents weed growth, and stops ants from mining the sand.",
+      "options": [
+        "Standard masonry sand",
+        "Sand mixed with polymers that hardens when wetted",
+        "Silica dust",
+        "Play sand"
+      ],
+      "text": "A client is tired of weeds growing in the joints of their brick walkway. What specific jointing material would you recommend to solve this problem?",
+      "correctIndex": 1,
+      "id": "N40nzN7P3gc0xCXhch4I"
+    },
+    {
+      "reasoning": "A rain sensor detects precipitation and interrupts the electrical signal to the irrigation valves, preventing the system from watering while it is raining. This saves water and prevents over-saturation.",
+      "options": [
+        "It measures soil moisture",
+        "It interrupts the irrigation cycle during precipitation",
+        "It predicts the weather forecast",
+        "It measures wind speed"
+      ],
+      "text": "Many municipalities require a specific device on all automatic irrigation systems to prevent water waste during storms. What is this device?",
+      "correctIndex": 1,
+      "id": "PC8oC0PnwPtUWfQ9kbjO"
+    },
+    {
+      "reasoning": "Core aeration pulls plugs of soil from the lawn. This relieves soil compaction, breaks up thatch, and allows oxygen, water, and nutrients to reach the root zone.",
+      "options": [
+        "It kills weeds",
+        "It relieves soil compaction and allows air/water to reach roots",
+        "It levels the lawn",
+        "It sharpens the grass blades"
+      ],
+      "text": "A lawn receives high foot traffic and the soil has become hard and compacted, causing the grass to thin. What mechanical service should be recommended?",
+      "correctIndex": 1,
+      "id": "PkSxeLHi3r0Jb5i531NK"
+    },
+    {
+      "reasoning": "Part Shade usually implies protection from the intense midday and afternoon sun, often receiving morning sun or dappled light (4-6 hours).",
+      "options": [
+        "Full exposure to hot afternoon sun",
+        "Protection from harsh afternoon sun, receiving 4-6 hours of light",
+        "Complete darkness",
+        "Indoor lighting only"
+      ],
+      "text": "A plant tag specifies 'Part Shade'. Which location in the garden is most appropriate for this plant?",
+      "correctIndex": 1,
+      "id": "SbAXWhoduow7b03ym3M4"
+    },
+    {
+      "reasoning": "The base needs to be a compactable aggregate (like dense grade, CR-6, or crusher run) that locks together. Clean stone or sand alone does not compact well enough to support heavy loads without shifting.",
+      "options": [
+        "Loose topsoil",
+        "Compacted crushed stone aggregate (e.g., crusher run)",
+        "Clean washed stone",
+        "Peat moss"
+      ],
+      "text": "Before laying a paver walkway, you excavate the soil. What material must be installed and compacted to form a stable structural base?",
+      "correctIndex": 1,
+      "id": "W9XqsP677q5yLEvUJqIM"
+    },
+    {
+      "reasoning": "Overseeding introduces new grass seed into an existing lawn. This thickens the turf, introduces disease-resistant varieties, and fills in bare spots without stripping the lawn.",
+      "options": [
+        "To kill the existing grass",
+        "To thicken the turf and fill bare spots",
+        "To change the soil pH",
+        "To fertilize the lawn"
+      ],
+      "text": "A client's lawn is thin and patchy but not dead. What service involves spreading grass seed over the existing turf to improve density?",
+      "correctIndex": 1,
+      "id": "XfIGQXkYKVb9vZYDc2ZY"
+    },
+    {
+      "reasoning": "Deciduous plants shed their leaves at the end of the growing season and go dormant in winter. Evergreen plants retain their foliage year-round.",
+      "options": [
+        "It keeps its leaves all year",
+        "It sheds its leaves annually (usually in autumn)",
+        "It has cones instead of flowers",
+        "It is a tropical plant"
+      ],
+      "text": "A client wants a privacy screen that provides coverage year-round. You explain that a Maple tree is 'Deciduous'. What does this mean?",
+      "correctIndex": 1,
+      "id": "ZmU43o6uzqulN9xYmUrq"
+    },
+    {
+      "reasoning": "A girdling root grows in a circle around the trunk, eventually choking the vascular system (cambium) and killing the tree. It must be carefully cut to save the tree.",
+      "options": [
+        "A root that anchors the tree deeply",
+        "A root circling the trunk that restricts water/nutrient flow",
+        "A root that gathers water",
+        "A dead root"
+      ],
+      "text": "While inspecting a declining Maple tree, you notice a root wrapping tightly around the base of the trunk. What is this called and why is it a problem?",
+      "correctIndex": 1,
+      "id": "aDZhhznZviLan3tAliC0"
+    },
+    {
+      "reasoning": "A Backflow Preventer (like a PVB or RPZ) is legally required to prevent contaminated water from the irrigation system (fertilizers, animal waste) from being siphoned back into the potable drinking water supply.",
+      "options": [
+        "To filter sediment out of the water",
+        "To prevent irrigation water from contaminating the drinking water supply",
+        "To increase water pressure",
+        "To measure water usage"
+      ],
+      "text": "What is the primary health and safety function of a Backflow Preventer on an irrigation system?",
+      "correctIndex": 1,
+      "id": "bxcEpt6aFFkQADbBNs08"
+    },
+    {
+      "reasoning": "The root flare (where trunk meets roots) must be visible. Planting too deep (creating a 'telephone pole' look) causes bark rot, suffocates roots, and often kills the tree.",
+      "options": [
+        "Buried 6 inches below grade",
+        "Visible at or slightly above the finished grade",
+        "Covered completely by mulch",
+        "Encased in concrete"
+      ],
+      "text": "A common cause of tree failure is planting too deep. When installing a tree, where should the 'Root Flare' be located?",
+      "correctIndex": 1,
+      "id": "eEFVXCEDz7J3etUt0tvk"
+    },
+    {
+      "reasoning": "Pruning during dormancy (late winter) minimizes sap loss, reduces the risk of insect/disease infestation at the wound site, and allows the structure of the tree to be seen clearly.",
+      "options": [
+        "During the spring bloom",
+        "In the heat of summer",
+        "During the dormant season (Late Winter)",
+        "Immediately after transplanting"
+      ],
+      "text": "For most deciduous trees, when is the ideal time to perform major structural pruning?",
+      "correctIndex": 2,
+      "id": "ffanendfKPy6exFA41Pd"
+    },
+    {
+      "reasoning": "Geogrid is a high-tensile synthetic mesh placed between layers of block and extending back into the soil. It uses the weight of the backfill to anchor the wall face, preventing it from tipping forward.",
+      "options": [
+        "Landscape fabric",
+        "Soil reinforcement mesh (Geogrid)",
+        "Chicken wire",
+        "Plastic sheeting"
+      ],
+      "text": "You are constructing a retaining wall over 4 feet tall. What structural reinforcement material should be installed between the block layers extending into the backfill?",
+      "correctIndex": 1,
+      "id": "hNIWmKOETYRUUxiEi3VU"
+    },
+    {
+      "reasoning": "Loam is the ideal agricultural/horticultural soil, roughly consisting of 40% sand, 40% silt, and 20% clay. It holds nutrients/water well but also drains well.",
+      "options": [
+        "100% Sand",
+        "100% Organic Compost",
+        "A balanced mixture of Sand, Silt, and Clay",
+        "Crushed rock"
+      ],
+      "text": "What is considered the ideal soil texture for most plants because it balances drainage and nutrient retention?",
+      "correctIndex": 2,
+      "id": "igGK1CP1Gtk7gu5fJmxQ"
+    },
+    {
+      "reasoning": "Thatch is a layer of living and dead organic matter (roots, crowns, shoots) between the green grass blades and the soil surface. Excessive thatch (>0.5 inch) blocks water/fertilizer and harbors pests.",
+      "options": [
+        "A layer of organic matter between the grass blades and soil",
+        "A type of fungal disease",
+        "The clippings left after mowing",
+        "A weed species"
+      ],
+      "text": "You have difficulty pushing a screwdriver into a lawn, and water seems to run off rather than soak in. You find a spongy 1-inch brown layer at the soil surface. What is this?",
+      "correctIndex": 0,
+      "id": "ik5nkBsFCybeZQtCOAUK"
+    },
+    {
+      "reasoning": "Valves are the heart of the system and will eventually need repair (solenoid replacement, diaphragm fix). A valve box protects them from dirt/damage while maintaining access.",
+      "options": [
+        "To store garden tools",
+        "To house and provide access to irrigation valves",
+        "To collect rainwater",
+        "To hold the irrigation controller"
+      ],
+      "text": "Why are irrigation valves typically installed inside a plastic box recessed in the ground?",
+      "correctIndex": 1,
+      "id": "k1YlOsOmXfLStSZDLNvh"
+    },
+    {
+      "reasoning": "Clump-forming perennials (like Hostas) eventually grow into a dense donut shape with a dead center. Digging them up and splitting the root ball rejuvenates the plant and creates new plants.",
+      "options": [
+        "Digging up the root clump and splitting it into smaller plants",
+        "Cutting the leaves in half",
+        "Moving the plant to a new location",
+        "Planting seeds next to the mother plant"
+      ],
+      "text": "A Hosta plant has become overgrown and the center is dying out. What maintenance practice will rejuvenate the plant and provide free new plants?",
+      "correctIndex": 0,
+      "id": "l3QQi3XFpYtrvszDMSkQ"
+    },
+    {
+      "reasoning": "Biennials have a 2-year cycle: Year 1 = vegetative growth (leaves/roots). Year 2 = flowers, seeds, and death (e.g., Foxglove, Hollyhock).",
+      "options": [
+        "It grows vegetatively in Year 1, blooms/seeds in Year 2, then dies",
+        "It blooms twice a year",
+        "It lives for exactly 20 years",
+        "It requires two people to plant"
+      ],
+      "text": "A client is confused why their Foxgloves grew leaves the first year but didn't bloom until the second year, and then died. You explain that Foxgloves are 'Biennials'. What does this mean?",
+      "correctIndex": 0,
+      "id": "lB9jgPciyLBlElKjMBrz"
+    },
+    {
+      "reasoning": "Drip irrigation applies water slowly directly to the soil. This prevents evaporation, keeps foliage dry (reducing disease), and minimizes weed growth between plants. It is ideal for non-turf areas.",
+      "options": [
+        "Large sports fields",
+        "Flower beds and shrub areas",
+        "Turfgrass",
+        "Dust control"
+      ],
+      "text": "You are installing irrigation for a narrow strip of shrubs along a driveway. To prevent overspray onto the pavement and reduce evaporation, which method is best?",
+      "correctIndex": 1,
+      "id": "nFvy542Flr9rDiH7qw4F"
+    },
+    {
+      "reasoning": "Systemic insecticides (like Imidacloprid) are applied to the soil or trunk and absorbed by the plant. The chemical moves through the vascular system, making the leaves/sap toxic to insects that feed on them.",
+      "options": [
+        "It kills insects on contact immediately",
+        "It is absorbed by the plant, making the tissues toxic to feeding insects",
+        "It repels insects by smell",
+        "It traps insects physically"
+      ],
+      "text": "You are treating a tree for borers (insects inside the wood). Why would a 'Systemic' insecticide be more effective than a contact spray?",
+      "correctIndex": 1,
+      "id": "nGhZIegNIOX5Qimxcby9"
+    },
+    {
+      "reasoning": "Sand particles are large, creating large pore spaces. Water drains through very quickly, carrying dissolved nutrients (leaching) away before plants can use them.",
+      "options": [
+        "It holds too much water (waterlogging)",
+        "It drains too quickly and leaches nutrients",
+        "It is too hard for roots to penetrate",
+        "It is prone to compaction"
+      ],
+      "text": "A client has very sandy soil. Their plants often look wilted even after rain, and they require frequent fertilization. What is the primary issue with sandy soil?",
+      "correctIndex": 1,
+      "id": "qmPQbO3Ai9zxsPBxC2VQ"
+    },
+    {
+      "reasoning": "When a plant grows in a pot too long, roots circle the edge. If planted this way, the roots will never spread into the native soil, leading to a stunted or unstable plant. The roots must be sliced or teased outward.",
+      "options": [
+        "The roots are circling the pot tightly and must be loosened",
+        "The roots are dead",
+        "The plant has no roots",
+        "The plant is ready to bloom"
+      ],
+      "text": "You pull a shrub out of its nursery pot and the roots are a solid, circling mass retaining the shape of the pot. What is this condition called?",
+      "correctIndex": 0,
+      "id": "s7sG1cfcfQmEDdWGcwq9"
+    },
+    {
+      "reasoning": "Clay particles are microscopic and flat, packing tightly together. This creates poor drainage (drowning roots) and makes it physically difficult for roots to penetrate.",
+      "options": [
+        "It drains too fast",
+        "Poor drainage and risk of root rot",
+        "It is too loose and creates dust",
+        "It cannot hold nutrients"
+      ],
+      "text": "You are assessing a site with heavy clay soil. After a rainstorm, puddles remain for days. What is the primary risk to plants in this soil?",
+      "correctIndex": 1,
+      "id": "shuJzhENcDCfJkMBKpHa"
+    },
+    {
+      "reasoning": "2-3 inches is the sweet spot. Less doesn't suppress weeds/retain moisture; more creates a barrier to water/air and can induce shallow rooting or rot.",
+      "options": [
+        "1/2 inch",
+        "2 to 3 inches",
+        "6 to 8 inches",
+        "12 inches"
+      ],
+      "text": "When applying mulch to a garden bed, what is the recommended depth to suppress weeds and retain moisture without suffocating roots?",
+      "correctIndex": 1,
+      "id": "snBhayiXHvfDG7LBMwRt"
+    },
+    {
+      "reasoning": "Hardscaping refers to the non-plant ('hard') elements of a landscape: patios, walls, walkways, pergolas, etc.",
+      "options": [
+        "Pruning tall trees",
+        "Constructing patios, walkways, and retaining walls",
+        "Planting shrubs in hard soil",
+        "Installing irrigation pipes"
+      ],
+      "text": "A client requests a quote for 'Hardscaping'. What services fall under this category?",
+      "correctIndex": 1,
+      "id": "vwLIZ4b3oyWvYNiVKLcQ"
+    },
+    {
+      "reasoning": "The three numbers on a fertilizer bag (e.g., 10-10-10) represent the percentage by weight of Nitrogen (N), Phosphorus (P), and Potassium (K).",
+      "options": [
+        "Nitrogen, Phosphorus, Potassium",
+        "Natural, Potent, Killer",
+        "Nitrate, Phosphate, Krypton",
+        "Nitrogen, Potassium, Calcium"
+      ],
+      "text": "You pick up a bag of fertilizer labeled 10-10-10. These numbers represent the percentages of N-P-K. What do these chemical symbols stand for?",
+      "correctIndex": 0,
+      "id": "xjRfPbKn9jrCz9Y9jEyB"
+    },
+    {
+      "reasoning": "Espalier is the ancient practice of controlling woody plant growth by pruning and tying branches to a frame or flat surface (like a wall), often in formal patterns.",
+      "options": [
+        "Letting a tree grow wild",
+        "Training a tree or shrub to grow flat against a wall or trellis",
+        "Cutting a tree down to a stump",
+        "Planting trees in a circle"
+      ],
+      "text": "A client has a small courtyard and wants a fruit tree growing flat against the brick wall to save space. What is this training technique called?",
+      "correctIndex": 1,
+      "id": "yreR5XfEnSMmSEgBg4iD"
+    },
+    {
+      "reasoning": "Coniferous trees (conifers) reproduce via cones and usually have needle-like or scale-like foliage. Most (but not all) are evergreen.",
+      "options": [
+        "Cone-bearing trees (often evergreens like Pines)",
+        "Trees that lose leaves in winter",
+        "Flowering shrubs",
+        "Water plants"
+      ],
+      "text": "You are identifying trees on a property. You find Pines, Spruces, and Firs. These belong to which botanical group?",
+      "correctIndex": 0,
+      "id": "zGu050VRsDlE2TdYlHta"
+    },
+    {
+      "reasoning": "A French drain consists of a perforated pipe buried in gravel. It intercepts sub-surface water (groundwater) and redirects it. It is distinct from a solid pipe used for downspouts.",
+      "options": [
+        "To carry roof water from a downspout",
+        "To intercept and redirect subsurface groundwater",
+        "To irrigate the lawn",
+        "To act as a decorative border"
+      ],
+      "text": "A backyard is swampy because groundwater seeps in from a nearby hill. What type of drainage system uses a gravel-filled trench and perforated pipe to collect this water?",
+      "correctIndex": 1,
+      "id": "zVhNxXecEAQp32tClHoi"
+    },
+    {
+      "reasoning": "Annuals complete their entire life cycle (germinate, bloom, seed, die) in one growing season. They must be replanted every year.",
+      "options": [
+        "It completes its life cycle in one season and dies",
+        "It returns every year",
+        "It lives for two years",
+        "It is a woody shrub"
+      ],
+      "text": "You plant Petunias in the spring, they bloom all summer, and die in the first frost. Petunias are an example of what type of plant?",
+      "correctIndex": 0,
+      "id": "zrBfke4OQL7VxVwVUWhB"
+    },
+    {
+      "id": "q_049",
+      "text": "You are designing a sprinkler layout. To ensure uniform water coverage and prevent dry spots, how far apart should the sprinkler heads be spaced?",
+      "options": [
+        "Distance equal to 50% of the spray radius",
+        "Distance equal to 100% of the spray radius (Head-to-Head)",
+        "Distance equal to 150% of the spray radius",
+        "Whatever fits the pipe length"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Head-to-Head coverage means the spray from one head should reach all the way to the adjacent heads. This overlap compensates for wind and uneven distribution close to the nozzle."
+    },
+    {
+      "id": "q_050",
+      "text": "When mowing a lawn, you should never remove more than what fraction of the grass blade length in a single cutting?",
+      "options": [
+        "1/2",
+        "1/3",
+        "3/4",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 1/3 Rule states removing more than 1/3 of the blade at once stresses the grass, stops root growth, and makes the lawn susceptible to disease and drought."
+    },
+    {
+      "id": "q_051",
+      "text": "You notice the tips of the grass blades are ragged, shredded, and brown a day after mowing. What is the most likely cause?",
+      "options": [
+        "Fungal disease",
+        "Dull mower blades",
+        "Lack of water",
+        "Too much fertilizer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dull blades tear the grass rather than slicing it cleanly. The shredded tips dry out quickly and turn brown, and the wound invites disease."
+    },
+    {
+      "id": "q_052",
+      "text": "Before digging any trench for irrigation or hardscaping, federal law requires you to call 811. What is the purpose of this call?",
+      "options": [
+        "To get a building permit",
+        "To have public utilities marked (gas, electric, etc.)",
+        "To hire a subcontractor",
+        "To check the weather"
+      ],
+      "correctIndex": 1,
+      "reasoning": "811 is the national 'Call Before You Dig' number. Utility companies will mark buried lines to prevent catastrophic strikes, injury, or fines."
+    },
+    {
+      "id": "q_053",
+      "text": "A client's irrigation system has low pressure. You suspect the pipes are too small for the amount of water flowing through them. What is this pressure reduction called?",
+      "options": [
+        "Static Pressure",
+        "Friction Loss",
+        "Backflow",
+        "Water Hammer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Friction Loss occurs as water moves through pipe and fittings. Smaller pipes or higher flow rates increase friction, resulting in lower pressure at the sprinkler heads."
+    },
+    {
+      "id": "q_054",
+      "text": "Which personal protective equipment (PPE) is most critical when operating a gas-powered backpack blower or string trimmer?",
+      "options": [
+        "Steel-toed boots only",
+        "Hearing protection and eye protection",
+        "Gloves only",
+        "A dust mask"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Landscaping equipment exceeds decibel levels that cause permanent hearing damage, and trimmers throw debris at high velocity. Eyes and ears are the primary vulnerability."
+    },
+    {
+      "id": "q_055",
+      "text": "You need to order bulk mulch for a bed that is 100 feet long and 10 feet wide, to a depth of 3 inches. Roughly how many Cubic Yards do you need?",
+      "options": [
+        "3 yards",
+        "9 yards",
+        "20 yards",
+        "50 yards"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Math: 100 x 10 = 1000 sq ft. 3 inches = 0.25 ft. 1000 x 0.25 = 250 cubic feet. 250 / 27 (cu ft per yard) ≈ 9.25 yards."
+    },
+    {
+      "id": "q_056",
+      "text": "When installing a paver patio, you compact the gravel base in 'lifts'. What is the maximum recommended thickness for each lift to ensure proper compaction?",
+      "options": [
+        "12 inches",
+        "4 to 6 inches",
+        "1 inch",
+        "24 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard plate compactors can typically only effectively compact 4-6 inches of gravel at a time. Thicker layers will remain loose at the bottom, leading to settling later."
+    },
+    {
+      "id": "q_057",
+      "text": "You encounter a solitary zone in an irrigation system that won't turn on. You verify the controller is sending power. You check the valve solenoid with a multimeter and read 'OL' (Open Loop). What does this mean?",
+      "options": [
+        "The solenoid is good",
+        "The solenoid coil is broken (cut wire inside) and needs replacing",
+        "The water pressure is too high",
+        "The common wire is disconnected at the controller"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An Open Loop (OL) or infinite resistance reading on a solenoid indicates the electrical circuit inside the magnet is broken. A good solenoid typically reads 20-60 Ohms."
+    },
+    {
+      "id": "q_058",
+      "text": "Integrated Pest Management (IPM) suggests that the first step in controlling a pest problem is:",
+      "options": [
+        "Spray the strongest chemical available",
+        "Monitor and identify the pest and determine acceptable thresholds",
+        "Remove all plants",
+        "Water more heavily"
+      ],
+      "correctIndex": 1,
+      "reasoning": "IPM prioritizes identification and monitoring. Chemicals are a last resort. Many pests are cosmetic and don't require treatment if below a damage threshold."
+    },
+    {
+      "id": "q_059",
+      "text": "A Pin Oak tree has yellow leaves with green veins. This specific symptom is usually caused by a deficiency of which micronutrient?",
+      "options": [
+        "Nitrogen",
+        "Iron (Chlorosis)",
+        "Phosphorus",
+        "Calcium"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is classic Iron Chlorosis. It often happens in high pH soils where iron is present but chemically unavailable to the tree."
+    },
+    {
+      "id": "q_060",
+      "text": "When pruning a large branch, you should make a cut just outside the 'Branch Collar'. Why?",
+      "options": [
+        "It is easier to cut there",
+        "The branch collar contains special cells that seal the wound",
+        "It looks better flush to the trunk",
+        "To prevent regrowth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The branch collar (the swollen area where branch meets trunk) contains meristematic tissue responsible for compartmentalizing (healing) the wound. Cutting into it (flush cut) causes decay in the main trunk."
+    },
+    {
+      "id": "q_061",
+      "text": "What is the primary visual difference between a 'Spray' irrigation nozzle and a 'Rotary' (e.g., MP Rotator) nozzle?",
+      "options": [
+        "Spray is a fixed mist; Rotary throws rotating streams",
+        "Spray is yellow; Rotary is green",
+        "Spray uses more pressure",
+        "Rotary goes underground"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Spray heads create a fixed fan of water. Rotators (multi-stream) emit moving streams. Rotators have a lower precipitation rate, reducing runoff."
+    },
+    {
+      "id": "q_062",
+      "text": "When building a retaining wall, every course of block should be set back slightly from the one below it. What is this setback called?",
+      "options": [
+        "Batter",
+        "Coping",
+        "Footer",
+        "Soldier course"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Batter is the backward inclination of a wall. It leans into the retained soil to improve stability against the pressure."
+    },
+    {
+      "id": "q_063",
+      "text": "You see a white, powdery substance on the surface of new concrete pavers. The manufacturer says it will wash off over time. What is this called?",
+      "options": [
+        "Mold",
+        "Efflorescence",
+        "Lime disease",
+        "Fertilizer stain"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Efflorescence is a natural occurrence where salts inside the concrete migrate to the surface with moisture and crystallize. It is cosmetic and temporary."
+    },
+    {
+      "id": "q_064",
+      "text": "To prevent 'Water Hammer' (loud banging in pipes) in an irrigation system, what design principle is most important?",
+      "options": [
+        "Use smaller pipes",
+        "Keep flow velocity below 5 feet per second",
+        "Install more valves",
+        "Use copper pipes only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water hammer is caused by fast-moving water stopping suddenly. Keeping velocity low (below 5 fps) minimizes the kinetic energy shock wave."
+    },
+    {
+      "id": "q_065",
+      "text": "Which of these is a 'Cool Season' grass type?",
+      "options": [
+        "Bermuda",
+        "Kentucky Bluegrass",
+        "Zoysia",
+        "St. Augustine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Kentucky Bluegrass (and Fescue/Rye) grows best in cool temps (60-75°F). The others are Warm Season grasses that thrive in 80°F+."
+    },
+    {
+      "id": "q_066",
+      "text": "You are applying fertilizer. The bag says 'Slow Release Nitrogen'. What is the benefit of this?",
+      "options": [
+        "It greens up the grass instantly",
+        "It provides steady feeding over weeks and reduces burn risk",
+        "It kills weeds",
+        "It is cheaper"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Slow release uses coated pellets or water-insoluble nitrogen to feed the turf gradually. This prevents rapid growth spikes (surge growth) and fertilizer burn."
+    },
+    {
+      "id": "q_067",
+      "text": "What is the standard voltage for landscape lighting systems (Low Voltage)?",
+      "options": [
+        "120 Volts",
+        "12 Volts",
+        "240 Volts",
+        "9 Volts"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Landscape lighting transformers step down house current (120V) to a safe 12 Volts. This reduces shock hazard and allows direct-burial wire."
+    },
+    {
+      "id": "q_068",
+      "text": "A 'Change Order' in a landscaping contract is used to:",
+      "options": [
+        "Tell the crew to take a break",
+        "Document and approve changes to the scope of work and price",
+        "Order new plants",
+        "Change the oil in the trucks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If a client wants extra work not in the original quote, a Change Order protects both parties by documenting the new work and the additional cost before it happens."
+    },
+    {
+      "id": "q_069",
+      "text": "When scaling a plan, you use an Engineer's Scale (e.g., 1\" = 20'). If you measure 3 inches on paper, how many feet is that in reality?",
+      "options": [
+        "20 feet",
+        "40 feet",
+        "60 feet",
+        "3 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "If 1 inch = 20 feet, then 3 inches = 3 * 20 = 60 feet."
+    },
+    {
+      "id": "q_070",
+      "text": "You pull up a patch of dying grass and find white, C-shaped larvae eating the roots. The turf peels back like a carpet. What is the pest?",
+      "options": [
+        "Chinch bugs",
+        "White Grubs",
+        "Armyworms",
+        "Ants"
+      ],
+      "correctIndex": 1,
+      "reasoning": "White grubs consume the root system, severing the connection to the soil. This allows the turf to be rolled up like a carpet."
+    },
+    {
+      "id": "q_071",
+      "text": "What is the primary function of a 'check valve' in a sprinkler head?",
+      "options": [
+        "To regulate pressure",
+        "To prevent low-head drainage (puddling) when the system shuts off",
+        "To filter dirt",
+        "To change the spray pattern"
+      ],
+      "correctIndex": 1,
+      "reasoning": "When a zone shuts off, water in the pipes flows to the lowest head. A check valve holds the water in the pipe, preventing it from draining out and causing erosion/puddles."
+    },
+    {
+      "id": "q_072",
+      "text": "When loading a skid steer or heavy mower onto a trailer, where should the heaviest weight be positioned relative to the trailer axles?",
+      "options": [
+        "All the way at the back",
+        "Just forward of the axles (60% weight on tongue)",
+        "On the tongue",
+        "It doesn't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Proper tongue weight (10-15%) is critical to prevent trailer sway (fishtailing). The load should be centered slightly forward of the axles."
+    },
+    {
+      "id": "q_073",
+      "text": "A 'Nutsedge' weed is difficult to control because:",
+      "options": [
+        "It is actually a tree",
+        "It is a sedge, not a grass or broadleaf, requiring specific herbicides",
+        "It grows only in winter",
+        "It is immune to RoundUp"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Nutsedge is biologically different (triangular stem). Standard broadleaf killers (2,4-D) and grass killers don't touch it. It needs Sedgehammer or similar specific products."
+    },
+    {
+      "id": "q_074",
+      "text": "When mixing 2-cycle fuel for handheld equipment, what two fluids are combined?",
+      "options": [
+        "Gasoline and Water",
+        "Gasoline and Oil",
+        "Diesel and Oil",
+        "Gasoline and Diesel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "2-cycle engines do not have an oil reservoir. The oil must be mixed into the gasoline to lubricate the piston cylinder."
+    },
+    {
+      "id": "q_075",
+      "text": "Why should you avoid using 'De-icing Salt' (Sodium Chloride) near landscape beds?",
+      "options": [
+        "It stains the concrete",
+        "It creates a toxic high-salt environment that burns roots and dehydrates plants",
+        "It attracts deer",
+        "It makes the plants grow too fast"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sodium Chloride is toxic to most plants. It draws water out of the roots (reverse osmosis), causing chemical burn and dehydration."
+    },
+    {
+      "id": "q_076",
+      "text": "In hardscape construction, what is the purpose of the 'bedding sand' layer directly under the pavers?",
+      "options": [
+        "To act as a structural foundation",
+        "To provide a smooth setting bed to seat the pavers",
+        "To drain water",
+        "To kill weeds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The bedding sand (usually 1 inch thick) is not structural. It provides a final smooth layer that allows the pavers to be tamped into place for a flat surface."
+    },
+    {
+      "id": "q_077",
+      "text": "Which plant symptom indicates 'Transplant Shock'?",
+      "options": [
+        "Rapid new growth",
+        "Wilting, leaf scorch, or leaf drop shortly after planting",
+        "Dark green leaves",
+        "Flowering"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Transplant shock occurs when roots are damaged or can't uptake enough water to support the leaves. The plant wilts or drops leaves to conserve moisture."
+    },
+    {
+      "id": "q_078",
+      "text": "What is the 'Common' wire in an irrigation system?",
+      "options": [
+        "The wire that carries high voltage",
+        "The neutral wire connected to every valve to complete the circuit",
+        "The spare wire",
+        "The ground wire for lightning"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Common (usually White) connects to all valves. The controller sends 24V hot down the zone wire, and it returns via the Common to complete the loop."
+    },
+    {
+      "id": "q_079",
+      "text": "What is a 'Rain Garden' designed to do?",
+      "options": [
+        "Grow tropical plants",
+        "Capture and absorb stormwater runoff",
+        "Look like a pond",
+        "Provide water for birds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rain gardens are depressed areas planted with natives designed to collect stormwater (from roofs/driveways) and allow it to infiltrate the soil rather than running into sewers."
+    },
+    {
+      "id": "q_080",
+      "text": "You check a lawn and see brown circular patches with a 'smoke ring' on the outer edge. The weather has been hot and humid. What is the diagnosis?",
+      "options": [
+        "Drought stress",
+        "Brown Patch fungus",
+        "Grub damage",
+        "Gasoline spill"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 'smoke ring' (darker, wilted outer ring) is a classic diagnostic sign of active Brown Patch fungus (Rhizoctonia) in humid conditions."
+    },
+    {
+      "id": "q_081",
+      "text": "When installing a new lawn, why is 'Starter Fertilizer' different from regular fertilizer?",
+      "options": [
+        "It has higher Phosphorus (P) to stimulate root growth",
+        "It has higher Nitrogen (N) for fast greening",
+        "It contains grass seed",
+        "It is liquid"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Phosphorus (the middle number) is key for root development. New grass needs roots more than shoots, so starter fertilizers are high in P (e.g., 18-24-12)."
+    },
+    {
+      "id": "q_082",
+      "text": "A 'Soldier Course' in paver installation refers to:",
+      "options": [
+        "The gravel base",
+        "A border of pavers laid side-by-side (perpendicular to the field)",
+        "The pattern in the center",
+        "The cutting tool"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A soldier course is a border treatment where rectangular pavers are laid with their long side perpendicular to the edge, standing like soldiers in a row."
+    },
+    {
+      "id": "q_083",
+      "text": "What is the main advantage of using 'native plants' in a landscape design?",
+      "options": [
+        "They are cheaper",
+        "They are adapted to the local climate and pests, requiring fewer inputs",
+        "They grow faster",
+        "They are always evergreen"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Natives have evolved in the local ecosystem. Once established, they typically need less water, fertilizer, and pesticides than exotics."
+    },
+    {
+      "id": "q_084",
+      "text": "When moving a Balled and Burlapped (B&B) tree, you should always lift it by:",
+      "options": [
+        "The trunk",
+        "The root ball",
+        "The branches",
+        "The foliage"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lifting by the trunk puts massive strain on the roots and can tear them away from the ball. Always support the weight of the ball."
+    },
+    {
+      "id": "q_085",
+      "text": "If you are installing low-voltage lights and the lights at the end of the run are dim, what is the problem?",
+      "options": [
+        "Voltage Drop",
+        "Bad bulb",
+        "Transformer is too big",
+        "Wire is too thick"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Voltage Drop occurs over long wire runs. The resistance of the wire lowers the voltage available at the end. The solution is thicker wire (lower gauge) or shorter runs."
+    },
+    {
+      "id": "q_086",
+      "text": "What is 'Winter Burn' on an evergreen shrub?",
+      "options": [
+        "Damage from fire",
+        "Desiccation (drying out) of leaves due to wind and frozen soil",
+        "Disease from snow mold",
+        "Damage from salt"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In winter, evergreens lose water through needles due to wind. If the ground is frozen, roots can't replace that water, causing the foliage to dry out and turn brown."
+    },
+    {
+      "id": "q_087",
+      "text": "In landscape design, 'Texture' refers to:",
+      "options": [
+        "The color of the flower",
+        "The visual surface quality (coarse, fine, medium) of foliage",
+        "How the plant feels to touch",
+        "The smell of the plant"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Visual texture (Coarse vs Fine) is a key design element. Large leaves (Hosta) are coarse; ferns or grasses are fine. Contrasting them creates interest."
+    },
+    {
+      "id": "q_088",
+      "text": "What is the function of a 'Gator Bag' or watering bag on a new tree?",
+      "options": [
+        "To protect the trunk from mowers",
+        "To slowly release water over several hours for deep soaking",
+        "To keep the tree warm",
+        "To hold fertilizer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gator bags hold 15-20 gallons and drip it slowly. This prevents runoff and ensures the water penetrates deep into the root ball."
+    },
+    {
+      "id": "q_089",
+      "text": "Why must you blow out an irrigation system with compressed air in freezing climates?",
+      "options": [
+        "To clean the pipes",
+        "To prevent expanding ice from cracking pipes and components",
+        "To check for leaks",
+        "To save water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water expands when it freezes. If water is left in rigid PVC pipes or brass valves, the expansion will shatter them. Air displaces the water."
+    },
+    {
+      "id": "q_090",
+      "text": "When grading a patio, what is the minimum standard slope to ensure drainage away from a building?",
+      "options": [
+        "Dead level (0%)",
+        "1/8 to 1/4 inch per foot (1-2%)",
+        "1 inch per foot (8%)",
+        "It should slope toward the house"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A slope of 1-2% is barely noticeable to the eye but sufficient to move water. Less than that risks puddling; more than that feels like a ramp."
+    },
+    {
+      "id": "q_091",
+      "text": "What is 'Codominant Stem' structure in a tree?",
+      "options": [
+        "A single straight trunk",
+        "Two or more main stems of equal size arising from the same point",
+        "A dead branch",
+        "A root sucker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Codominant stems often have included bark between them, making the union weak and prone to splitting during storms. Structural pruning aims to prevent this."
+    },
+    {
+      "id": "q_092",
+      "text": "Which of these materials is considered 'Permeable Hardscape'?",
+      "options": [
+        "Standard poured concrete",
+        "Permeable Pavers with open-graded stone joints",
+        "Asphalt",
+        "Glazed tile"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Permeable pavers allow stormwater to pass through the joints into a stone reservoir below, reducing runoff. Standard concrete and asphalt shed water."
+    },
+    {
+      "id": "q_093",
+      "text": "A 'Zone Map' or 'Station List' in an irrigation controller helps you:",
+      "options": [
+        "Know the weather",
+        "Identify which area of the property is watered by each valve",
+        "Calculate the water bill",
+        "Program the time"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A zone map is critical for maintenance. It tells the technician that Zone 1 is 'Front Flower Bed' and Zone 2 is 'Side Turf', speeding up troubleshooting."
+    },
+    {
+      "id": "q_094",
+      "text": "You are treating a lawn for 'Dollar Spot'. What does this disease look like?",
+      "options": [
+        "Large brown rings",
+        "Small, silver-dollar sized bleached spots",
+        "Red threads",
+        "Orange powder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dollar spot creates small, distinct bleached spots roughly the size of a silver dollar. It is common in nitrogen-deficient lawns."
+    },
+    {
+      "id": "q_095",
+      "text": "What is the purpose of 'Deadman' anchors in a timber retaining wall?",
+      "options": [
+        "Decoration",
+        "To anchor the wall face into the hillside soil behind it",
+        "To drain water",
+        "To mark the property line"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A deadman is a timber running perpendicular to the wall into the slope. It uses the weight of the soil to hold the wall back, similar to geogrid."
+    },
+    {
+      "id": "q_096",
+      "text": "Which of these is an example of an 'Invasive Species' often removed by landscapers?",
+      "options": [
+        "Oak Tree",
+        "English Ivy",
+        "Hydrangea",
+        "Fescue Grass"
+      ],
+      "correctIndex": 1,
+      "reasoning": "English Ivy (and Kudzu, Buckthorn, etc.) is aggressive, chokes out native plants, and damages trees. Removal is a common restoration task."
+    },
+    {
+      "id": "q_097",
+      "text": "When calibrating a spreader, what are you trying to determine?",
+      "options": [
+        "How heavy the machine is",
+        "How much product is applied per 1,000 square feet",
+        "How fast it goes",
+        "The tire pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Calibration ensures you are applying the correct rate. Too little is ineffective; too much burns the lawn and wastes money."
+    },
+    {
+      "id": "q_098",
+      "text": "What is the correct way to fix a cut irrigation wire underground?",
+      "options": [
+        "Twist them together and tape it",
+        "Use a waterproof splice connector (grease cap/DBY)",
+        "Use a regular wire nut",
+        "Tie a knot"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Underground wires are constantly wet. Regular wire nuts or tape will corrode and fail. Waterproof connectors with silicone grease are mandatory."
+    },
+    {
+      "id": "q_099",
+      "text": "A 'Soil Probe' is a tool used to:",
+      "options": [
+        "Plant seeds",
+        "Extract a core of soil to check moisture depth and root health",
+        "Kill weeds",
+        "Measure distance"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A probe pulls a small core. It lets you physically see how deep water has penetrated, if the soil is compacted, or if there are layers/thatch."
+    },
+    {
+      "id": "q_100",
+      "text": "Why is 'Volcano Mulching' (piling mulch high against the tree trunk) harmful?",
+      "options": [
+        "It looks ugly",
+        "It traps moisture against the bark, causing rot and encouraging girdling roots",
+        "It uses too much mulch",
+        "It attracts birds"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bark is meant to be dry. Constant moisture from mulch rot creates entry points for disease and insects, and encourages roots to grow in the mulch rather than soil."
+    }
+  ]
+}

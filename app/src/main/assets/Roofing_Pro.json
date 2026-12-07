@@ -1,0 +1,1220 @@
+{
+  "icon": "roofing",
+  "title": "Roofing Pro",
+  "desc": "Shingles & Flat Roof",
+  "id": "roofing",
+  "questions": [
+    {
+      "id": "1H6xK2nieJonH33QDjth",
+      "text": "A homeowner complains of water leaking into the walls near the eaves during freezing weather, despite having new shingles. What phenomenon is likely forcing water up under the shingles?",
+      "options": [
+        "Ice Damming",
+        "Thermal Shock",
+        "Granule Loss",
+        "Ridge Vent Failure"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ice dams form when attic heat melts snow on the roof, which runs down and refreezes at the cold eave. This ice barrier traps water, forcing it to back up under the shingles."
+    },
+    {
+      "id": "1HxnxMwZTNpGjr92Bgbq",
+      "text": "You are installing counter-flashing on a brick chimney. To ensure a watertight seal that allows for movement, how should the metal be secured to the masonry?",
+      "options": [
+        "Cut a reglet (groove) into the mortar joint, insert flashing, and seal",
+        "Face nail the flashing directly into the brick",
+        "Glue it with roofing cement only",
+        "Tuck it under the chimney cap"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Reglet flashing involves cutting a groove into the mortar, inserting the metal lip, and sealing it. This prevents water from running behind the flashing and allows thermal movement."
+    },
+    {
+      "id": "1mhyGhZg7TnKfhX8SrF4",
+      "text": "You are bidding on a commercial flat roof project for a restaurant that emits grease. Which roofing membrane is generally resistant to animal fats and grease?",
+      "options": [
+        "EPDM (Rubber)",
+        "PVC (Polyvinyl Chloride)",
+        "TPO (Thermoplastic Polyolefin)",
+        "Modified Bitumen"
+      ],
+      "correctIndex": 1,
+      "reasoning": "PVC is highly resistant to chemicals, grease, and animal fats, making it the preferred choice for restaurants with rooftop vents. EPDM and TPO can degrade when exposed to grease."
+    },
+    {
+      "id": "2cLw4mjW9Hyayc5qbjYK",
+      "text": "You are inspecting a historic home with a slate roof. The client asks how long they can expect the slate itself to last if properly maintained. What is the typical lifespan?",
+      "options": [
+        "20-30 years",
+        "40-50 years",
+        "100+ years",
+        "15 years"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Natural slate is one of the most durable roofing materials, often lasting over a century. Failures usually occur in the fasteners or flashing before the stone fails."
+    },
+    {
+      "id": "3YVwxrSHyoJXURyvtUeJ",
+      "text": "Why do roofers wear soft-sole shoes (like Cougar Paws) when walking on asphalt shingles on a hot day?",
+      "options": [
+        "To withstand the heat",
+        "To provide traction and prevent scuffing the granules",
+        "To look professional",
+        "To stop electrical shocks"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Soft soles provide maximum grip (traction) for safety and distribute weight evenly to prevent dislodging the hot, soft asphalt granules (scuffing)."
+    },
+    {
+      "id": "40GUsBxdAME5hQuo2qM7",
+      "text": "During an inspection, you see small circular pits on the shingles where the aggregate has popped out, revealing the asphalt. There are no impact marks. What is the likely cause?",
+      "options": [
+        "Blistering due to manufacturing defect or poor ventilation",
+        "Hail damage",
+        "Foot traffic",
+        "Wind damage"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Blisters form when moisture is trapped in the shingle during manufacturing or due to extreme attic heat. When they pop, they leave a pockmark. Hail leaves a 'bruise' or fracture."
+    },
+    {
+      "id": "44axbuAQNheMwbWMqxZn",
+      "text": "You are assessing a roof for an insurance claim. You find round divots where granules are crushed into the mat, and the mat is fractured on the backside. This confirms:",
+      "options": [
+        "Hail damage",
+        "Blistering",
+        "Thermal cracking",
+        "Mechanical damage from tools"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hail impact crushes the granules and often fractures the fiberglass mat underneath. This affects the long-term water resistance of the shingle."
+    },
+    {
+      "id": "5iu19T9DKF6em5Y8lNyp",
+      "text": "A client is deciding between 3-Tab and Architectural shingles. Besides aesthetics, what is a key performance advantage of Architectural shingles?",
+      "options": [
+        "They have a higher wind rating and are laminated",
+        "They are lighter weight",
+        "They are cheaper",
+        "They are easier to repair"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Architectural (dimensional) shingles are laminated (multi-layer), making them heavier and more durable, with significantly higher wind resistance ratings than single-layer 3-tabs."
+    },
+    {
+      "id": "64PcrIMI3b71NXbUNRwO",
+      "text": "You measure a roof slope by placing a 12-inch level horizontally against the roof. The vertical distance from the end of the level to the roof is 6 inches. What is the pitch?",
+      "options": [
+        "3/12",
+        "6/12",
+        "12/12",
+        "4/12"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pitch is Rise over Run. The run is the 12-inch level. The rise is the vertical measurement. 6 inches rise / 12 inches run = 6/12 pitch."
+    },
+    {
+      "id": "80bWtFbUCEXN7EK6Gxq1",
+      "text": "When installing roofing components at the eave, which item must be installed FIRST?",
+      "options": [
+        "Underlayment",
+        "Drip Edge",
+        "Starter Strip",
+        "Shingles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "At the eave, the Drip Edge goes on the deck first. Underlayment goes over the drip edge. This ensures water running off the underlayment flows onto the metal and away from the fascia."
+    },
+    {
+      "id": "9H3dcKl2Cg4MT2dZARCg",
+      "text": "Why have synthetic underlayments largely replaced traditional 15lb/30lb asphalt felt?",
+      "options": [
+        "They are tear-resistant, lighter, and do not wrinkle when wet",
+        "They are thicker",
+        "They are made of organic cotton",
+        "They melt to seal the deck"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Synthetics are woven polypropylene, making them incredibly strong (tear-resistant), safer to walk on, and immune to wrinkling/buckling when exposed to rain before shingling."
+    },
+    {
+      "id": "9mA8OLzmfIK9faJqwjG4",
+      "text": "You are performing a tear-off. Which tool is specifically designed to lift shingles and pull nails simultaneously with a serrated edge?",
+      "options": [
+        "Crowbar",
+        "Tear-off shovel (Roofing spade)",
+        "Claw hammer",
+        "Flat bar"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A tear-off shovel has a fulcrum and serrated teeth to slide under shingles, catch the nail heads, and leverage them out in one motion."
+    },
+    {
+      "id": "A0PeDYZDiNGWbh8ydcG0",
+      "text": "You are measuring a roof that has four sloping sides, each with a double slope (steep lower slope, flat upper slope). This style is called:",
+      "options": [
+        "Gable",
+        "Mansard",
+        "Gambrel",
+        "Hip"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Mansard roof is a four-sided hip roof characterized by two slopes on each of its sides, often creating extra living space in the attic."
+    },
+    {
+      "id": "CVj8wYlUTuRzDPIXDJHl",
+      "text": "When installing a temporary fall arrest anchor on a wood roof, where must the fasteners be driven?",
+      "options": [
+        "Into the plywood sheathing only",
+        "Into the center of a truss or rafter",
+        "Into the fascia board",
+        "Under the ridge cap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sheathing alone cannot withstand the 5,000lb load requirement for a fall arrest point. Anchors must be screwed/nailed securely into the structural framing (truss/rafter)."
+    },
+    {
+      "id": "DXqgTrPOjvC1ogi305Db",
+      "text": "A homeowner complains their house is hot despite having a new ridge vent. You check the soffits and find they are blocked by insulation. Why is the ridge vent failing?",
+      "options": [
+        "Ridge vents require intake air from the soffits to create a convection cycle",
+        "The ridge vent is clogged",
+        "The roof is too steep",
+        "There is too much intake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ventilation must be balanced (50% intake, 50% exhaust). Without cool air entering the soffits (intake), hot air cannot be pushed out the ridge (exhaust). The system stalls."
+    },
+    {
+      "id": "FMaJqAfr41r0u5i2qC8N",
+      "text": "You are selling a metal roof to a client concerned about leaks over time. Why is a Standing Seam system superior to an Exposed Fastener (Ag Panel) system?",
+      "options": [
+        "It is cheaper",
+        "Fasteners are hidden and allow for thermal expansion without loosening",
+        "It is easier to install",
+        "It comes in more colors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Exposed fastener roofs rely on rubber washers that degrade. Standing seam uses clips hidden under the panels, allowing the metal to expand/contract freely without creating holes."
+    },
+    {
+      "id": "J5wDm9pgtNksdL5ikrvt",
+      "text": "Attic ventilation relies on the 'Stack Effect'. What describes this physics principle?",
+      "options": [
+        "Cold air rises",
+        "Hot air rises, creating low pressure that draws in cool air at the bottom",
+        "Wind blows air down into the attic",
+        "Fans push air down"
+      ],
+      "correctIndex": 1,
+      "reasoning": "As hot air in the attic rises and exits the ridge, it creates a vacuum (negative pressure) that pulls fresh, cool air in through the soffit vents."
+    },
+    {
+      "id": "K6Nntz1pB6Gy1vK5i9pk",
+      "text": "You are estimating materials for a Hip roof versus a Gable roof of the same square footage. Why does the Hip roof require a higher waste factor?",
+      "options": [
+        "It requires cutting shingles at every hip/valley angle",
+        "It uses fewer ridge caps",
+        "It is flatter",
+        "It has no waste"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hip roofs have four sloping sides meeting at angles. This necessitates diagonal cuts on shingles at every hip and valley, generating significantly more scrap material."
+    },
+    {
+      "id": "KPPkXJlvirJlA9tj9Bjo",
+      "text": "To satisfy code and warranty, what is the correct installation order for Drip Edge and Underlayment?",
+      "options": [
+        "Underlayment OVER drip edge at Eaves; UNDER drip edge at Rakes",
+        "Drip edge over underlayment everywhere",
+        "Underlayment over drip edge everywhere",
+        "It does not matter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "At the Eave: Drip edge first, then paper over it (water runs off paper onto metal). At Rake: Paper first, then drip edge over it (prevents wind-driven rain from getting under paper)."
+    },
+    {
+      "id": "Kq4oRkA5VLOpdFz5BQUn",
+      "text": "You inspect a 10-year-old roof with curled shingles and excessive granule loss. The attic has no intake vents. What caused the premature failure?",
+      "options": [
+        "Defective shingles",
+        "Wind damage",
+        "Hail",
+        "Excessive heat buildup due to poor ventilation"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Lack of ventilation causes extreme attic temperatures, which 'cooks' the shingles from the underside, causing the volatiles to evaporate, leading to curling and granule loss."
+    },
+    {
+      "id": "LyPQ7BsmLnUSlMAvc8XI",
+      "text": "A client asks if their roof needs replacing. You find heavy sediment in the gutters and the shingles look 'shiny' or bald in spots. What is the recommendation?",
+      "options": [
+        "Clean the gutters",
+        "Replacement; the UV protection (granules) is gone",
+        "Paint the shingles",
+        "Wait 5 years"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Granules protect the asphalt from UV rays. Once granules are lost (bald spots), the sun rapidly destroys the asphalt layer, leading to leaks."
+    },
+    {
+      "id": "NuW0p3W0snM4xJFiCo0L",
+      "text": "During a blow-off inspection, you see nail heads have punched all the way through the shingle mat. What installation error caused this?",
+      "options": [
+        "Overdriven nails (pressure too high)",
+        "Underdriven nails",
+        "Wrong nail type",
+        "Hot weather"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the compressor pressure is too high, the nail head punches through the fiberglass mat, providing zero holding power. The shingle can simply slide off or blow away."
+    },
+    {
+      "id": "OtsnHRCbwJ2Tqlq0OVWH",
+      "text": "The most common source of roof leaks is NOT the field shingles, but rather:",
+      "options": [
+        "The ridge cap",
+        "Flashing points (Chimneys, Walls, Pipes, Valleys)",
+        "The rake edge",
+        "The starter strip"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roof planes generally shed water well. Leaks occur at interruptions (penetrations) or changes in direction where flashing is relied upon to seal the gap."
+    },
+    {
+      "id": "QNGeI6yuXEuydVrSHt8m",
+      "text": "For a roof valley that handles a high volume of water and debris, which installation method is generally considered most durable?",
+      "options": [
+        "Open Metal Valley (W-valley)",
+        "Woven Valley",
+        "Closed Cut Valley",
+        "No Valley"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Woven and closed-cut valleys can trap debris and wear out faster. An open metal valley allows water and debris to flow freely and uses metal (durable) as the wear surface."
+    },
+    {
+      "id": "QWEw2NgIIRMEADdL5Cfc",
+      "text": "You are identifying roof areas. What is the term for the intersection where two roof slopes meet at an internal angle, collecting water flow?",
+      "options": [
+        "Valley",
+        "Hip",
+        "Ridge",
+        "Rake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A valley is the trough created by the intersection of two roof slopes. It carries the highest concentration of water run-off."
+    },
+    {
+      "id": "TQ97J0WzICmpQCXDVpBY",
+      "text": "When setting up an extension ladder to access a roof, what is the OSHA-mandated safety ratio for the angle?",
+      "options": [
+        "1 foot out for every 1 foot up",
+        "1 foot out for every 4 feet of height (4:1)",
+        "Vertical",
+        "As flat as possible"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 4:1 rule ensures stability. If the ladder touches the roof 20 feet up, the base must be 5 feet away from the wall."
+    },
+    {
+      "id": "URNylzZ8FaJdxN06PCUO",
+      "text": "If a roofer installs shingles with a 6-inch exposure when the manufacturer calls for 5 inches, what is the risk?",
+      "options": [
+        "Better aesthetics",
+        "Wind uplift and leakage (headlap is reduced)",
+        "Saving money",
+        "Better ventilation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Increasing exposure reduces the 'headlap' (the overlap of shingles). This puts the nail line too close to the joint and reduces water resistance and wind uplift strength."
+    },
+    {
+      "id": "VVWAPQveCkmmfMVGRSNX",
+      "text": "You are ordering a dumpster for a tear-off. You have 30 squares of architectural shingles. Roughly how much weight is this?",
+      "options": [
+        "1 Ton",
+        "3.5 Tons (approx 230lbs/square)",
+        "10 Tons",
+        "500 lbs"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Architectural shingles typically weigh 200-240 lbs per square. 30 squares * 230 lbs = 6,900 lbs (approx 3.5 tons)."
+    },
+    {
+      "id": "WoUVcfdxUE3wzGKEuCVo",
+      "text": "You measure a roof surface as 2,500 square feet. How many 'squares' of material do you need to order (before waste)?",
+      "options": [
+        "2.5 squares",
+        "250 squares",
+        "25 squares",
+        "2500 squares"
+      ],
+      "correctIndex": 2,
+      "reasoning": "In roofing, one 'square' equals 100 square feet. 2,500 / 100 = 25 squares."
+    },
+    {
+      "id": "XTlznMMDZWs5dgYkUFpK",
+      "text": "Why must a 'Starter Strip' be installed along the eaves and rakes before the first course of shingles?",
+      "options": [
+        "To seal the edges against wind lift and provide water coverage at the joints",
+        "To make the roof look thicker",
+        "To provide a color accent",
+        "It is optional"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The starter strip has the adhesive seal needed to hold the first row of shingles down against wind. It also covers the butt joints of the first course to prevent leaks."
+    },
+    {
+      "id": "XnJ7rqyiWC6m1njb4qB8",
+      "text": "You are flashing a chimney with Copper flashing. You run out of copper nails and consider using aluminum nails. Why is this forbidden?",
+      "options": [
+        "Galvanic Reaction (Corrosion)",
+        "They are too short",
+        "They look different",
+        "Copper is harder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Copper and Aluminum are dissimilar metals. When wet, they create a battery effect (Galvanic corrosion), causing the aluminum nails to rapidly disintegrate."
+    },
+    {
+      "id": "YEa0vapaJgp63ZSaLCUc",
+      "text": "Standard 3-tab and most architectural shingles are packaged such that how many bundles equal one square?",
+      "options": [
+        "2 Bundles",
+        "3 Bundles",
+        "4 Bundles",
+        "5 Bundles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The industry standard is 3 bundles per square (approx 33.3 sq ft per bundle). However, some heavy designer shingles are 4 or 5 bundles per square."
+    },
+    {
+      "id": "ZENK4STmhCygHBQFomRl",
+      "text": "When nailing architectural shingles, you must place nails in the 'Common Bond' zone. Why?",
+      "options": [
+        "It is easier to hit",
+        "It penetrates both layers of the laminate shingle",
+        "It hides the nail",
+        "It uses fewer nails"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Laminated shingles are two pieces glued together. The nail zone is the overlap area. Nailing here mechanically locks both layers together; missing it can cause the bottom layer to delaminate."
+    },
+    {
+      "id": "av76PWQ1Zt4qw46lWZHs",
+      "text": "A customer with an Exposed Fastener metal roof complains of leaks 10 years after install. What is the most common maintenance item required?",
+      "options": [
+        "Tightening screws or replacing neoprene washers that have dried out",
+        "Painting the panels",
+        "Replacing the panels",
+        "Cleaning the gutters"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The rubber/neoprene washers on exposed screws degrade in the sun over time. They crack and shrink, creating thousands of potential leak points."
+    },
+    {
+      "id": "bM0KX8pxUV9EcjlIz5Yu",
+      "text": "When ordering trim metal, you need to distinguish the edge types. What is the sloping edge along the gable end called?",
+      "options": [
+        "The Rake",
+        "The Eave",
+        "The Ridge",
+        "The Hip"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The horizontal edge is the Eave. The sloping edge that runs from eave to ridge is the Rake."
+    },
+    {
+      "id": "emz4sVx5UJEvmDn2OkoF",
+      "text": "An inspector flags a roof for 'High Nailing'. What is the consequence of placing nails above the nail line?",
+      "options": [
+        "Better hold",
+        "Nothing",
+        "The nail misses the shingle below, reducing wind resistance and increasing blow-off risk",
+        "It saves nails"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Nails must penetrate the shingle being installed AND the top edge of the shingle below it. High nailing misses the bottom shingle, cutting the holding power in half."
+    },
+    {
+      "id": "gU00lBFI8Hag28g43EOU",
+      "text": "According to OSHA, at what height is fall protection required for construction work on a roof?",
+      "options": [
+        "4 feet",
+        "6 feet",
+        "10 feet",
+        "15 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "OSHA requires fall protection (guardrails, safety nets, or personal fall arrest systems) for construction workers at heights of 6 feet or greater."
+    },
+    {
+      "id": "hulScoAecVMBqdJEtTMu",
+      "text": "Why do roofers use a 'Hook Blade' in their utility knife when cutting shingles?",
+      "options": [
+        "To cut from the bottom side without dulling the tip on granules",
+        "To cut curves",
+        "To cut metal",
+        "To remove nails"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A hook blade allows the roofer to hook the edge and pull, cutting the mat from underneath. A straight blade would drag through the abrasive granules, dulling instantly."
+    },
+    {
+      "id": "jcH8SwRmj2l2BFHWd2P3",
+      "text": "In regions prone to snow, building code often requires Ice & Water Shield at the eaves. How far up the roof must it extend?",
+      "options": [
+        "6 inches",
+        "24 inches inside the exterior wall line",
+        "To the ridge",
+        "It is not required"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Code requires the self-sealing membrane to extend from the eave edge to a point 24 inches *inside* the warm wall line of the house to protect against ice dam backups."
+    },
+    {
+      "id": "kGJ29MlUaWU8sCscfCul",
+      "text": "You are flashing a chimney that is 40 inches wide. Why does code require a 'Cricket' (Saddle) behind it?",
+      "options": [
+        "To divert water around the chimney prevent pooling/snow buildup",
+        "To support the chimney",
+        "To look nice",
+        "To vent the chimney"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wide obstructions block water flow. A cricket is a small diverted roof built behind the chimney to split the water stream and direct it to the sides."
+    },
+    {
+      "id": "mzstZltMjk6JuZsjbbxS",
+      "text": "What does a roof slope of 4:12 mean?",
+      "options": [
+        "The roof rises 4 inches for every 12 inches of horizontal run",
+        "The roof is 4 feet high",
+        "The roof is 12 feet long",
+        "The roof has 4 sides"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Slope is expressed as Rise:Run. 4:12 means for every foot you go horizontally, the roof goes up 4 inches. This is the standard cutoff for 'low slope'."
+    },
+    {
+      "id": "pE09q2Ph8KWK6RFawcAd",
+      "text": "You are asked to shingle a porch with a 2.5:12 slope. What special precaution is required for asphalt shingles on this low slope?",
+      "options": [
+        "Use more nails",
+        "Double layer of underlayment or self-adhering membrane across the entire deck",
+        "Install shingles backwards",
+        "You cannot use shingles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard shingles are designed for 4:12+. Between 2:12 and 4:12, water drains slowly. Codes require a double layer of felt or a full peel-and-stick membrane to waterproof the deck."
+    },
+    {
+      "id": "sPPM3r3MDwmK8rQwLGFR",
+      "text": "While inspecting a roof, you lift a shingle tab and see a horizontal crease line across the top. The granules are missing along the crease. This indicates:",
+      "options": [
+        "Wind damage (flap fatigue)",
+        "Hail damage",
+        "Foot traffic",
+        "Manufacturing defect"
+      ],
+      "correctIndex": 0,
+      "reasoning": "High winds lift the tab, bending it back. Repeated lifting creates a crease where granules break off. This signals the shingle seal has failed."
+    },
+    {
+      "id": "srQajAbZXhCGo8m7sz13",
+      "text": "You are flashing a sidewall where the roof shingles meet a vertical wall. Why is continuous 'L-flashing' generally incorrect here?",
+      "options": [
+        "Step flashing is required to weave into each shingle course",
+        "L-flashing is too expensive",
+        "L-flashing looks bad",
+        "Step flashing is faster"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Continuous flashing relies on a single seal. Step flashing (one piece per shingle) directs water out on top of the shingle below it, creating a failsafe drainage path."
+    },
+    {
+      "id": "u6udvlboDgSZwfe2LTnt",
+      "text": "You find a water stain on the ceiling corner exactly where the roof eave meets the sidewall. You suspect missing 'Kickout Flashing'. What does this device do?",
+      "options": [
+        "Diverts water away from the wall and into the gutter",
+        "Ventilates the eave",
+        "Holds the gutter up",
+        "Seals the ridge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Without a kickout diverter at the bottom of the step flashing run, water runs down the wall, often getting behind the siding/stucco and rotting the wall sheathing."
+    },
+    {
+      "id": "vYKPykvx5Ftc6LC2Afxo",
+      "text": "A 'dried-in' roof refers to:",
+      "options": [
+        "The shingles are installed",
+        "The roof is painted",
+        "The underlayment (felt/synthetic) is installed, making it temporarily waterproof",
+        "The wood decking is dry"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dry-in is the stage where the deck is covered with underlayment. It protects the building from rain until the final roof covering is applied."
+    },
+    {
+      "id": "wRfMEy9HYRB9D2yw745z",
+      "text": "When installing a pipe boot flashing, how do you integrate it with the shingles?",
+      "options": [
+        "Shingle over the bottom flange",
+        "Set the boot on top of the shingles and caulk",
+        "Install shingles over the top and side flanges, but leave the bottom flange exposed on top of the lower shingles",
+        "Put it under the underlayment"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Water shedding principle: The top/sides must be covered to direct water over the boot. The bottom flange must sit ON TOP of the shingles so water exits onto the roof surface."
+    },
+    {
+      "id": "yAz4UERHAPLfM932Kppx",
+      "text": "In a 'California Cut' or 'Closed Cut' valley, how are the shingles installed?",
+      "options": [
+        "Shingles from both sides are woven together",
+        "Shingles from one side run through the valley; the other side is cut back 2 inches from the center",
+        "Metal is used in the center",
+        "No shingles overlap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "One slope is fully installed through the valley. The second slope overlaps it and is cut in a straight line parallel to the valley center, directing water onto the underlying layer."
+    },
+    {
+      "id": "yJWQCKcAj5NkCJckhG8u",
+      "text": "Code requires a cricket (saddle) if a chimney or penetration is wider than:",
+      "options": [
+        "12 inches",
+        "30 inches",
+        "48 inches",
+        "60 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Any obstruction wider than 30 inches perpendicular to the slope creates a significant dead spot for water/snow pooling. A cricket is mandatory to divert flow."
+    },
+    {
+      "id": "zug19FilPxaVmSY0JuhZ",
+      "text": "You are installing shingles in a High Wind Zone. How does the nailing pattern change from the standard?",
+      "options": [
+        "Use 2 nails",
+        "Use staples",
+        "Use 6 nails per shingle instead of 4",
+        "Glue only"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard installation is 4 nails. High wind warranties usually require 6 nails per shingle to secure the ends and center against higher uplift forces."
+    },
+    {
+      "id": "q_050",
+      "text": "When calculating Net Free Area (NFA) for ventilation, the 1/300 rule applies if:",
+      "options": [
+        "There is no vapor barrier",
+        "The roof is flat",
+        "There is a balanced system with 50% intake at soffits and 50% exhaust at ridge",
+        "There are only gable vents"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The standard code is 1 sq ft of vent for every 150 sq ft of attic (1/150). However, if the system is balanced (intake/exhaust) and has a vapor barrier, code allows a reduction to 1/300."
+    },
+    {
+      "id": "q_051",
+      "text": "You are inspecting a TPO flat roof seam. You insert a probe tool and it penetrates the seam overlap. What does this indicate?",
+      "options": [
+        "A good weld",
+        "A cold weld (false weld) requiring repair",
+        "Proper drainage",
+        "Expansion joint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A probe should not enter a properly welded TPO seam. If it does, the heat weld was insufficient (cold weld), and the seam is not watertight."
+    },
+    {
+      "id": "q_052",
+      "text": "When adhering EPDM rubber roofing, what is the 'mate test' for the contact adhesive?",
+      "options": [
+        "Apply immediately while wet",
+        "Wait until the glue is tacky and does not transfer to your finger when touched",
+        "Wait until it is completely dry and hard",
+        "Mix with water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Contact adhesive must flash off solvents before mating. It is ready when it is tacky but doesn't pull off onto your finger (push test). Mating too soon traps solvents/bubbles."
+    },
+    {
+      "id": "q_053",
+      "text": "When installing a skylight, why is 'step flashing' used on the sides rather than a single continuous piece?",
+      "options": [
+        "To save metal",
+        "To look better",
+        "To weave into each course of shingles, preventing water from running under the shingles",
+        "Skylights don't need flashing"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Just like a wall, skylight sides must be step flashed. This ensures that water exiting the flashing runs ON TOP of the shingle course below it."
+    },
+    {
+      "id": "q_054",
+      "text": "You are repairing a patch of missing shingles. To match the existing weathered look, what is the best strategy?",
+      "options": [
+        "Use brand new shingles",
+        "Paint the new shingles",
+        "Harvest shingles from a less visible area (like a back slope) and put new ones there",
+        "Use tar"
+      ],
+      "correctIndex": 2,
+      "reasoning": "New shingles will stand out like a sore thumb. 'Harvesting' weathered shingles from a hidden area ensures a perfect match for the highly visible repair."
+    },
+    {
+      "id": "q_055",
+      "text": "Cedar shakes are installed with 'felt interlay'. What is the purpose of this felt strip between courses?",
+      "options": [
+        "To make it waterproof",
+        "To prevent water from wind-driven rain entering the attic while allowing the wood to breathe",
+        "To stop insects",
+        "To add weight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cedar needs to breathe. Felt interlay (18-inch strips) sheds water that blows up between the shakes but doesn't seal the deck completely, allowing drying."
+    },
+    {
+      "id": "q_056",
+      "text": "When walking on a concrete tile roof to perform repairs, where should you step to avoid breaking tiles?",
+      "options": [
+        "In the center of the tile",
+        "On the bottom edge (butt) where it overlaps the tile below",
+        "On the corners",
+        "Slide down the roof"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The bottom edge (headlap area) is supported by the tile underneath and the batten. The center of the tile bridges a gap and will snap under weight."
+    },
+    {
+      "id": "q_057",
+      "text": "Why are long metal roof panels often installed with slotted holes or floating clips?",
+      "options": [
+        "To allow for thermal expansion and contraction",
+        "To save screws",
+        "To let water out",
+        "To make them removable"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Metal expands significantly with heat. If pinned rigidly at both ends, it will buckle or tear the fasteners out. Slotted holes allow movement."
+    },
+    {
+      "id": "q_058",
+      "text": "A 'square' of gutters is determined by roof surface area. A standard 5-inch K-style gutter can typically handle:",
+      "options": [
+        "Any amount of water",
+        "Only flat roofs",
+        "Approx 5,500 sq ft of roof area (depending on downspouts)",
+        "100 sq ft"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Gutter sizing depends on rainfall intensity and roof area. 5-inch is standard for residential; 6-inch is used for larger/steeper roofs."
+    },
+    {
+      "id": "q_059",
+      "text": "What is the primary danger of using a pneumatic nail gun set to too high of a pressure?",
+      "options": [
+        "It uses too much air",
+        "It drives the nail too deep (blow-through), cutting the mat and losing holding power",
+        "It jams the gun",
+        "It breaks the nail"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blow-through (overdriving) cuts the shingle. The nail head punches through, and the shingle is essentially held by nothing."
+    },
+    {
+      "id": "q_060",
+      "text": "Organic asphalt shingles (paper-based) were discontinued primarily because:",
+      "options": [
+        "They were too expensive",
+        "They absorbed moisture, curled, and failed prematurely",
+        "They were too heavy",
+        "They caught fire"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Organic mats absorb moisture over time, causing them to distort, curl, and lose granules. Fiberglass mats are dimensionally stable and water-resistant."
+    },
+    {
+      "id": "q_061",
+      "text": "Which flashing material is preferred for direct contact with masonry mortar because it resists alkali corrosion?",
+      "options": [
+        "Aluminum",
+        "Lead or Copper",
+        "Steel",
+        "Plastic"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fresh mortar is alkaline and eats aluminum. Lead and Copper are resistant to alkalis and are the standard for chimney flashing."
+    },
+    {
+      "id": "q_062",
+      "text": "What is 'Counter Flashing'?",
+      "options": [
+        "The bottom layer",
+        "Metal installed into a wall/chimney that hangs down over the step flashing to shed water",
+        "Flashing under the shingles",
+        "Flashing at the eave"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Step flashing (base flashing) goes under shingles and up the wall. Counter flashing goes into the wall and hangs *over* the step flashing to seal the top edge."
+    },
+    {
+      "id": "q_063",
+      "text": "During a roof deck inspection, you step on a spot that feels 'spongy'. What must be done?",
+      "options": [
+        "Shingle over it",
+        "Add an extra layer of felt",
+        "Cut out the rotten decking and replace it with new wood",
+        "Nail a metal plate over it"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Spongy decking indicates rot or delamination. It will not hold nails and is a safety hazard. It must be replaced before roofing."
+    },
+    {
+      "id": "q_064",
+      "text": "When installing plywood decking, what is the purpose of H-clips?",
+      "options": [
+        "To hold the insulation",
+        "To space the panels for expansion and support the edges between rafters",
+        "To look decorative",
+        "To ground the roof"
+      ],
+      "correctIndex": 1,
+      "reasoning": "H-clips fit between panel edges. They create the required 1/8\" expansion gap and stiffen the edge to prevent sagging between trusses."
+    },
+    {
+      "id": "q_065",
+      "text": "An 'Attic Bypass' is a major cause of ice dams. What is it?",
+      "options": [
+        "A shortcut through the attic",
+        "Air leaks from the living space (around lights, pipes, chimneys) into the attic",
+        "A type of vent",
+        "A window"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bypasses allow warm indoor air to leak into the attic, heating the roof deck and melting snow. Sealing these leaks is critical to stopping ice dams."
+    },
+    {
+      "id": "q_066",
+      "text": "Why is a 'Cool Roof' (high reflectivity) beneficial in hot climates?",
+      "options": [
+        "It looks cooler",
+        "It reflects sunlight, lowering roof temperature and cooling costs",
+        "It melts snow",
+        "It collects water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "High reflectivity reflects solar energy back into the atmosphere, keeping the building cooler and reducing the load on air conditioning systems."
+    },
+    {
+      "id": "q_067",
+      "text": "When using a Torch Down (Modified Bitumen) system, what safety protocol is mandatory?",
+      "options": [
+        "Wearing shorts",
+        "A 'Fire Watch' for at least an hour after work stops",
+        "Soaking the roof with water",
+        "Working alone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Open flames can ignite dust or insulation under the deck that smolders unnoticed. A fire watch ensures no smoldering fires erupt after the crew leaves."
+    },
+    {
+      "id": "q_068",
+      "text": "What is a 'Liquid Applied Roofing' system typically used for?",
+      "options": [
+        "New construction homes",
+        "Restoring aging flat roofs (coating over EPDM/TPO/Metal) to extend life",
+        "Building walls",
+        "Painting shingles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Liquid coatings (silicone/acrylic) are applied over old flat roofs to seal leaks and add reflectivity, extending the roof's life without a tear-off."
+    },
+    {
+      "id": "q_069",
+      "text": "When mechanically fastening insulation board on a flat roof, why is the fastener pattern important?",
+      "options": [
+        "To look symmetrical",
+        "To prevent wind uplift",
+        "To drain water",
+        "To hold shingles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wind creates negative pressure (suction) on flat roofs. The fastening pattern (density of screws/plates) is engineered to resist this uplift force."
+    },
+    {
+      "id": "q_070",
+      "text": "In a cathedral ceiling (no attic), where must the ventilation air flow?",
+      "options": [
+        "It doesn't need ventilation",
+        "Through the insulation",
+        "Through an air channel (baffle) between the insulation and the roof deck",
+        "Under the drywall"
+      ],
+      "correctIndex": 2,
+      "reasoning": "To prevent condensation and heat buildup, a clear air gap (maintained by baffles) must exist directly under the roof deck from eave to ridge."
+    },
+    {
+      "id": "q_071",
+      "text": "What is the difference between a Scupper and a Roof Drain?",
+      "options": [
+        "Scuppers are holes in the parapet wall; Drains are internal pipes in the roof field",
+        "They are the same",
+        "Scuppers are for shingles",
+        "Drains go out the wall"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Scuppers drain water through the perimeter wall (parapet). Internal drains are located in the low points of the roof field and pipe water down through the building."
+    },
+    {
+      "id": "q_072",
+      "text": "You are installing shingles and reach a penetrations (pipe). You cut a hole in the shingle. How much clearance should you leave around the pipe?",
+      "options": [
+        "None, tight fit",
+        "1/4 to 3/4 inch",
+        "5 inches",
+        "Use tape"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A small gap prevents the shingle from buckling if the pipe or deck shifts/expands. The gap is covered by the flashing boot."
+    },
+    {
+      "id": "q_073",
+      "text": "If a roof has a 'dead valley' (area where water pools because slopes oppose each other), what is the best solution?",
+      "options": [
+        "Shingle it",
+        "Install a membrane roof system (TPO/EPDM) or a soldered metal pan",
+        "Fill it with tar",
+        "Ignore it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Shingles are not waterproof, only water-shedding. Dead valleys collect standing water. They must be treated like a flat roof with a waterproof membrane."
+    },
+    {
+      "id": "q_074",
+      "text": "What is the purpose of 'rake edge' metal?",
+      "options": [
+        "To support the gutter",
+        "To prevent wind-driven rain from entering under the shingles at the gable edge",
+        "To ventilate",
+        "To hold snow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rake edge covers the exposed end of the decking and directs water away from the fascia, preventing rot and wind lift at the gable end."
+    },
+    {
+      "id": "q_075",
+      "text": "You are setting up a ladder. To prevent the base from slipping out, you should:",
+      "options": [
+        "Have someone hold it or tie it off/stake it",
+        "Put it on ice",
+        "Place it on a plastic drop cloth",
+        "Stand it vertically"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ladder kick-out is a major cause of injury. Securing the footing (staking or tying off) is critical."
+    },
+    {
+      "id": "q_076",
+      "text": "What is the function of the 'selvage edge' on roll roofing?",
+      "options": [
+        "It is the colored part",
+        "It is the granular-free lap area intended for overlapping and cementing",
+        "It is waste",
+        "It is for nailing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roll roofing relies on overlapping sheets. The selvage is the smooth strip designed to be glued/cemented to the sheet on top of it for a watertight seal."
+    },
+    {
+      "id": "q_077",
+      "text": "When flashing a plumbing vent pipe, why must the boot be sized correctly?",
+      "options": [
+        "To look good",
+        "To form a compression seal around the pipe preventing leaks",
+        "To allow air flow",
+        "To save money"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The rubber collar on the boot stretches to seal against the pipe. If too loose, water runs down the pipe. If too tight, it may split."
+    },
+    {
+      "id": "q_078",
+      "text": "You are stripping a roof and find multiple layers of shingles. Most building codes generally allow a maximum of how many layers?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Codes typically allow a max of 2 layers. Adding a 3rd adds too much weight for the trusses and prevents proper nail penetration into the deck."
+    },
+    {
+      "id": "q_079",
+      "text": "What is 'Sharkskin' in roofing terms?",
+      "options": [
+        "A type of fish",
+        "A brand of synthetic underlayment",
+        "A shingle texture",
+        "A tool"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sharkskin is a popular brand of synthetic roof underlayment known for its grip/traction."
+    },
+    {
+      "id": "q_080",
+      "text": "Why must you check the attic for 'daylight' before bidding a job?",
+      "options": [
+        "To see if the sun works",
+        "To identify rotted decking or bad flashing that needs replacing",
+        "To check insulation",
+        "To look for bats"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Daylight showing through the roof deck indicates holes, rot, or gaps that must be included in the repair estimate."
+    },
+    {
+      "id": "q_081",
+      "text": "When using a power ladder (ladder hoist) to lift shingles, what safety rule applies?",
+      "options": [
+        "Ride it to the top",
+        "Stand directly under it",
+        "Do not exceed the load limit and keep the area clear below",
+        "Use it for people"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Hoists are for material only. Overloading can cause collapse, and falling debris makes the area below a hard hat zone."
+    },
+    {
+      "id": "q_082",
+      "text": "What is a 'pitch pan' or 'pitch pocket'?",
+      "options": [
+        "A bucket for trash",
+        "A flanged metal box around a penetration filled with pourable sealer",
+        "A tool for measuring slope",
+        "A type of vent"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pitch pockets are used on flat roofs to seal awkward penetrations (like I-beams or conduit clusters) by filling a box with liquid sealant."
+    },
+    {
+      "id": "q_083",
+      "text": "How does 'algae resistant' (AR) shingle technology work?",
+      "options": [
+        "It uses slippery paint",
+        "Copper or Zinc granules release ions that inhibit algae growth",
+        "It uses bleach",
+        "It is made of plastic"
+      ],
+      "correctIndex": 1,
+      "reasoning": "AR shingles contain copper-coated granules. When it rains, copper ions wash over the roof, preventing the black streaks caused by Gloeocapsa magma algae."
+    },
+    {
+      "id": "q_084",
+      "text": "You are installing a ridge cap. Which direction should the laps face?",
+      "options": [
+        "Towards the prevailing wind",
+        "Away from the prevailing wind",
+        "Vertical",
+        "Randomly"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Laps should face away from the wind so that wind flows over the joint, not into it, reducing the risk of rain infiltration and uplift."
+    },
+    {
+      "id": "q_085",
+      "text": "What is the purpose of 'Cant Strips' on a flat roof?",
+      "options": [
+        "Decoration",
+        "To transition the membrane from horizontal to vertical at a 45-degree angle",
+        "To stop water",
+        "To add weight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roofing membranes can crack if forced into a sharp 90-degree corner. Cant strips provide a 45-degree ramp to ease the transition up the parapet wall."
+    },
+    {
+      "id": "q_086",
+      "text": "A 'Bird Stop' or 'Eave Riser' is used with which roof type?",
+      "options": [
+        "Asphalt Shingle",
+        "Clay/Concrete Tile",
+        "Flat TPO",
+        "Wood Shake"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Curved barrel tiles leave gaps at the eave. Bird stops (metal or clay) close these gaps to prevent birds/rodents from entering under the tiles."
+    },
+    {
+      "id": "q_087",
+      "text": "What is the correct fastener for installing aluminum flashing?",
+      "options": [
+        "Steel nails",
+        "Aluminum nails",
+        "Copper nails",
+        "Staples"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Use like metals. Aluminum nails with aluminum flashing prevents galvanic corrosion. Steel would rust; Copper would eat the aluminum."
+    },
+    {
+      "id": "q_088",
+      "text": "When installing a bathroom vent exhaust, where should it terminate?",
+      "options": [
+        "Inside the attic",
+        "Into the soffit",
+        "Through the roof to the outside",
+        "Into the chimney"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Vents must exit the building envelope. Venting moist bathroom air into the attic causes mold and rot. It must go fully outside via a roof or wall cap."
+    },
+    {
+      "id": "q_089",
+      "text": "Why do roofers 'snap lines' (chalk lines) horizontally up the roof?",
+      "options": [
+        "To draw pictures",
+        "To ensure the shingle courses remain straight and parallel to the ridge",
+        "To mark leaks",
+        "To cut shingles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roofs are rarely perfectly square. Snapping lines ensures the courses don't drift or look wavy, and that they meet the ridge parallel."
+    },
+    {
+      "id": "q_090",
+      "text": "You are inspecting a flat roof with ponding water. Water is considered 'standing' if it remains for more than:",
+      "options": [
+        "2 hours",
+        "24 hours",
+        "48 hours",
+        "1 week"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The industry standard (NRCA) defines ponding water as water that remains on the roof 48 hours after rainfall. It degrades the membrane and voids warranties."
+    },
+    {
+      "id": "q_091",
+      "text": "What is the primary visual difference between a 'gable' vent and a 'ridge' vent?",
+      "options": [
+        "Gable vents are on the wall triangle; Ridge vents are along the roof peak",
+        "They look the same",
+        "Ridge vents are round",
+        "Gable vents are on the floor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gable vents are louvered openings on the vertical sidewalls of the attic. Ridge vents run continuously along the horizontal peak of the roof."
+    },
+    {
+      "id": "q_092",
+      "text": "Which tool is best for finding moisture trapped under a flat roof membrane?",
+      "options": [
+        "Tape measure",
+        "Infrared (Thermal) Camera",
+        "Hammer",
+        "Flashlight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wet insulation retains heat longer than dry insulation. An infrared camera detects this temperature difference at night, highlighting wet areas."
+    },
+    {
+      "id": "q_093",
+      "text": "What does 'UL 2218 Class 4' rating refer to?",
+      "options": [
+        "Fire resistance",
+        "Impact (Hail) Resistance",
+        "Wind resistance",
+        "Color fastness"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Class 4 is the highest rating for impact resistance. A steel ball is dropped on the shingle; to pass, it must not crack. These provide insurance discounts."
+    },
+    {
+      "id": "q_094",
+      "text": "Why should you never mix intake vents (soffit) with gable vents when using a ridge vent?",
+      "options": [
+        "It looks ugly",
+        "It short-circuits the airflow",
+        "It costs too much",
+        "It works better"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The ridge vent should pull air from the soffits (sweeping the whole roof deck). If gable vents are open, the ridge pulls air from the gable (path of least resistance), leaving the lower roof unventilated."
+    },
+    {
+      "id": "q_095",
+      "text": "When flashing a dormer, the 'Apron Flashing' goes:",
+      "options": [
+        "On the front (bottom) side",
+        "On the sides",
+        "At the top",
+        "Under the window"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Apron flashing covers the transition where the dormer wall meets the roof slope on the downhill side."
+    },
+    {
+      "id": "q_096",
+      "text": "What is a 'Bundle' wrapper usually made of today?",
+      "options": [
+        "Metal",
+        "Paper",
+        "Plastic film",
+        "Fabric"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Modern shingles are wrapped in plastic film to protect them from moisture and keep them contained during transport."
+    },
+    {
+      "id": "q_097",
+      "text": "Why is 'offsetting' end joints (butt joints) between shingle courses necessary?",
+      "options": [
+        "To create a pattern and prevent water from finding a direct path to the deck",
+        "To save nails",
+        "To look random",
+        "To use more shingles"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If joints line up vertically, water travels straight through the gaps to the deck. Offsetting (usually 6 inches) forces water to run onto the shingle below."
+    },
+    {
+      "id": "q_098",
+      "text": "A 'parasitic' vent (like a bathroom fan) should never vent into:",
+      "options": [
+        "The outside air",
+        "A roof cap",
+        "The soffit intake",
+        "A wall cap"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Venting moist air into the soffit (intake) means the attic sucks that moisture right back in. It must be vented away from intake zones."
+    },
+    {
+      "id": "q_099",
+      "text": "When cutting metal roofing panels, why should you avoid using an abrasive chop saw?",
+      "options": [
+        "It is too slow",
+        "It generates heat that burns the paint and leaves hot burrs that rust",
+        "It is too quiet",
+        "It breaks the metal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Abrasive blades burn the protective coating (Galvalume/Paint) and embed hot steel particles into the panel face, leading to rust spots. Use cold-cutting shears or nibblers."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the 'Headlap' on a shingle?",
+      "options": [
+        "The part you see",
+        "The upper part of the shingle covered by the next course",
+        "The bottom edge",
+        "The nails"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The headlap is the portion of the shingle (usually 7 inches on a 12-inch shingle) that is covered by the succeeding courses. It provides the water seal."
+    }
+  ]
+}

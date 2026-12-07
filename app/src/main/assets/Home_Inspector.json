@@ -1,0 +1,1220 @@
+{
+  "icon": "search",
+  "title": "Home Inspector",
+  "desc": "Res. Code & Safety",
+  "id": "inspector",
+  "questions": [
+    {
+      "id": "0IAK70CrL72GtKBXdugS",
+      "text": "During an exterior inspection, you observe downspouts discharging directly at the foundation wall. To effectively mitigate hydrostatic pressure and prevent foundation settling, what is the minimum recommended distance for downspout extensions to carry water away from the house?",
+      "options": [
+        "1 foot",
+        "4 to 6 feet",
+        "10 feet",
+        "Extensions are not necessary if the grade is flat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard practice dictates water should be diverted at least 4-6 feet away from the foundation to prevent soil saturation, which can cause settling or basement water intrusion. 1 foot is insufficient, and 10 feet is excellent but not the minimum requirement."
+    },
+    {
+      "id": "2XwazwJRAsGlvT47csk7",
+      "text": "You are inspecting the door separating an attached garage from the living space. You note it is a hollow-core wood door. According to fire safety standards, how should you report this?",
+      "options": [
+        "Acceptable as long as it has a deadbolt.",
+        "Defect: The door must be a solid wood (min 1-3/8 inch thick) or honeycomb core steel fire-rated door with a self-closing device.",
+        "Defect: The door must be made of tempered glass.",
+        "Acceptable if there is a screen door installed."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The garage-to-house door is a critical fire barrier. It must be fire-rated (usually 20-minute rating) or solid wood to slow the spread of a garage fire into the home. It also requires a self-closing mechanism in most jurisdictions."
+    },
+    {
+      "id": "36jL2Lbf7Hp9pu69nEXr",
+      "text": "While inspecting a poured concrete basement wall, you discover a significant horizontal crack running midway up the wall. What does this specific type of crack typically indicate?",
+      "options": [
+        "Normal concrete curing shrinkage.",
+        "Hydrostatic pressure or frost heave pushing the wall inward (bowing).",
+        "Vertical settling of the house footing.",
+        "Lack of proper rebar reinforcement at the top plate."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Horizontal cracks in foundation walls are generally the most serious. They typically indicate that the soil outside (hydrostatic pressure or frost) is pushing the wall inward, potentially leading to structural collapse."
+    },
+    {
+      "id": "38T0vElEX3nfCgxCDIFC",
+      "text": "You observe that the soil grade slopes toward the foundation walls rather than away. You identify this as 'Negative Grading.' Why is this considered a high-priority defect?",
+      "options": [
+        "It makes mowing the lawn difficult.",
+        "It is the leading cause of wet basements and foundation instability.",
+        "It prevents radon gas from escaping the soil.",
+        "It causes the siding to fade prematurely."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Surface water must be directed away from the home. Negative grading funnels rain and snowmelt directly against the foundation, causing leaks, hydraulic pressure, and potential structural damage."
+    },
+    {
+      "id": "38hW2fwA6xwR9gJ36UqF",
+      "text": "You are inspecting an unfinished basement and find several standard 120-volt receptacles. None of them have GFCI protection. How do you classify this?",
+      "options": [
+        "Defect: All receptacles in unfinished basements require GFCI protection.",
+        "Acceptable: GFCI is only required within 6 feet of a sink.",
+        "Acceptable: Unfinished basements are exempt from GFCI requirements.",
+        "Defect: They must be AFCI protected only."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Due to the likelihood of moisture and concrete floors (which are conductive), current electrical standards require all 125-volt, 15- and 20-amp receptacles in unfinished basements to be GFCI protected."
+    },
+    {
+      "id": "3yf1QIRQiAYrg1VdXeAe",
+      "text": "You notice a dryer vent pipe constructed of thin, ribbed vinyl foil. Why should you recommend replacing this material?",
+      "options": [
+        "Vinyl looks unappealing compared to metal.",
+        "Vinyl and foil trap lint in the ribs and are flammable, creating a significant fire hazard.",
+        "Vinyl releases toxic gas when heated by the dryer.",
+        "Vinyl cannot handle the airflow speed of modern dryers."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ribbed foil or vinyl vents trap lint, which restricts airflow and overheats the dryer. Furthermore, if a fire starts, these materials will burn, whereas smooth metal piping contains the fire."
+    },
+    {
+      "id": "6T4bbaQih9SPSqZT0G48",
+      "text": "In a modern home renovation, where are smoke alarms generally required to be installed to meet current safety standards?",
+      "options": [
+        "Only in the kitchen and garage.",
+        "On every level, outside each sleeping area, and inside every bedroom.",
+        "Only in hallways leading to bedrooms.",
+        "One per floor, regardless of room layout."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Current safety standards dictate redundancy: alarms inside bedrooms (for sleeping occupants), outside bedrooms (to alert the hallway), and on every habitable level of the home."
+    },
+    {
+      "id": "7DmZkIszuOBgJ1MTqCa6",
+      "text": "During an inspection of a home built in 1970, you see single-strand aluminum wiring at the panel. What is the primary safety concern associated with this type of wiring?",
+      "options": [
+        "It cannot carry 120 volts.",
+        "It oxidizes, expands, and contracts more than copper, leading to loose connections and fire hazards.",
+        "It is magnetic and interferes with Wi-Fi signals.",
+        "It is susceptible to rodent damage more than copper."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum has a higher coefficient of thermal expansion than copper. It expands/contracts with load changes, loosening connections. Combined with oxidation, this creates high resistance and arcing/fire hazards."
+    },
+    {
+      "id": "9FE1PxkC1HLPAtaMtQag",
+      "text": "You observe a white, powdery substance on the interior surface of a concrete foundation wall. You identify this as efflorescence. What is the underlying cause?",
+      "options": [
+        "Mold growth due to high humidity.",
+        "Moisture moving through the masonry, dissolving salts and depositing them on the surface.",
+        "Chemical reaction between paint and concrete.",
+        "Concrete dust from installation."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Efflorescence itself isn't hazardous (like mold), but it is a confirmed sign of moisture migration through the wall. Water dissolves salts in the concrete and leaves them behind when it evaporates on the surface."
+    },
+    {
+      "id": "9GGhHqHeiaDyHFmzZH9N",
+      "text": "You find an electrical sub-panel installed inside a bedroom clothes closet. How should you report this?",
+      "options": [
+        "Acceptable: It is easily accessible.",
+        "Defect: Panels are prohibited in clothes closets due to the presence of easily ignitable materials.",
+        "Acceptable: As long as the panel door is locked.",
+        "Defect: Panels must be located in the kitchen or garage only."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Electrical panels are strictly prohibited in clothes closets (and bathrooms). The proximity to flammable clothing creates a fire hazard if the panel sparks or arcs."
+    },
+    {
+      "id": "9V0ryZupbvl4OiHiZ5MF",
+      "text": "Under the kitchen sink, you notice the dishwasher drain hose is looped up high against the counter underside before connecting to the disposal. What is the purpose of this 'High Loop'?",
+      "options": [
+        "To prevent dirty sink water or disposal waste from backflowing into the dishwasher.",
+        "To clean the hose using gravity.",
+        "To ensure the dishwasher drains faster.",
+        "To act as a secondary trap for sewer gas."
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the drain hose runs low/flat, dirty water from a clogged sink or disposal can drain back into the clean dishwasher. The high loop (or air gap) prevents this cross-contamination."
+    },
+    {
+      "id": "ArIU5vs57VS74BdsSEPl",
+      "text": "You are calculating the effective length of a dryer vent. The general rule for maximum length is 35 feet. How do 90-degree elbows affect this calculation?",
+      "options": [
+        "They do not affect the length.",
+        "Each 90-degree bend is equivalent to 5 feet of straight pipe, which must be deducted from the max length.",
+        "Each bend adds 5 feet to the allowable length.",
+        "Bends only matter if they are vertical."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bends restrict airflow significantly. Standard practice is to deduct 5 feet (or 2.5 feet for 45-degree bends) from the maximum allowable length for every 90-degree turn to ensure the dryer can vent properly."
+    },
+    {
+      "id": "Ayt2LE2dANWjK9MecEI7",
+      "text": "You are inspecting the flashing around a masonry chimney. You see only a layer of roofing tar/mastic. What is the proper flashing method required for this location?",
+      "options": [
+        "Tar is the preferred method for waterproofing.",
+        "A two-part system involving step flashing (interwoven with shingles) and counter flashing (embedded in masonry).",
+        "A single continuous piece of L-flashing.",
+        "Caulk and foam sealant."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Chimneys and roofs expand/contract at different rates. Rigid flashing or tar will crack. A two-part system (step and counter) allows for independent movement while maintaining a water-tight seal."
+    },
+    {
+      "id": "Ex0hxdlZ0Wlyexxoz66w",
+      "text": "You identify an electrical panel as a 'Federal Pacific Stabil-Lok'. Why is this specific brand widely considered a latent safety hazard?",
+      "options": [
+        "They are hard to find replacement parts for.",
+        "The breakers have a high rate of failure-to-trip during overload conditions, leading to fire risks.",
+        "They only support 100 amps.",
+        "The bus bars are made of plastic."
+      ],
+      "correctIndex": 1,
+      "reasoning": "FPE Stabil-Lok panels are notorious for breakers that jam or fail to trip when the circuit is overloaded. This removes the safety mechanism, allowing wires to overheat and start fires."
+    },
+    {
+      "id": "GOeWwOJLPWce9ENWFYt0",
+      "text": "When estimating the remaining service life of a standard 3-tab asphalt shingle roof, what is the typical expected lifespan under normal conditions?",
+      "options": [
+        "5 to 10 years",
+        "20 to 25 years",
+        "50 years",
+        "100 years"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While architectural shingles may last 30+, standard 3-tab asphalt shingles generally have a service life of 20-25 years before granules are lost and the asphalt becomes brittle."
+    },
+    {
+      "id": "GZtx79I9W8siG12WhNum",
+      "text": "You encounter a plumbing trap under a sink that resembles an 'S' shape on its side, draining directly into the floor without a vent stack. Why are S-Traps prohibited?",
+      "options": [
+        "They take up too much space.",
+        "They can siphon the water seal out of the trap, allowing sewer gases to enter the home.",
+        "They are prone to rusting.",
+        "They are too expensive to install."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The geometry of an S-trap creates a siphon when a large volume of water flows through. This pulls the water out of the trap (the seal), leaving an open pipe for sewer gas (methane/hydrogen sulfide) to enter the room."
+    },
+    {
+      "id": "I4FZ5h5v1cW0QnlJQ4wT",
+      "text": "You discover a double-cylinder deadbolt (keyed on both the inside and outside) on the main egress door. Why is this a safety hazard?",
+      "options": [
+        "It is too easy to pick.",
+        "Occupants fleeing a fire may be trapped inside if they cannot find the key.",
+        "It compromises the structural integrity of the door.",
+        "It prevents emergency responders from entering."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Egress doors must be openable from the inside without the use of a key or special knowledge. In a fire, panic and smoke make finding a key impossible, leading to entrapment."
+    },
+    {
+      "id": "KagVKGPte4b2mZ8hD3dq",
+      "text": "In a kitchen, you measure the distance from the edge of the sink to a nearby receptacle. At what distance is GFCI protection required?",
+      "options": [
+        "Only if it's inside the sink cabinet.",
+        "Only if it's within 2 feet.",
+        "All receptacles serving countertop surfaces, regardless of distance to sink.",
+        "Only if it's within 10 feet."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Modern standards require ALL receptacles that serve kitchen countertop surfaces to be GFCI protected. (Note: The old rule was 'within 6 feet', but modern code covers all countertops)."
+    },
+    {
+      "id": "Nfh3lPhjqAaOYW35Pr4A",
+      "text": "You find a sump pump discharging into the home's sanitary sewer system (via a laundry sink). In most municipalities, why is this incorrect?",
+      "options": [
+        "It overworks the sump pump motor.",
+        "It creates a cross-connection.",
+        "Stormwater can overload the municipal sewage treatment plant; it should discharge to the exterior/storm drain.",
+        "The soap from the laundry sink will damage the pump."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Sump pumps move groundwater/rainwater. Discharging this into the sanitary sewer forces the city to treat clean rainwater as sewage, overloading the system. It should discharge to the yard or a storm drain."
+    },
+    {
+      "id": "OeTrEeljpMeaR9rKk8eE",
+      "text": "A client asks you about Radon testing. How do you explain what Radon is and why it is dangerous?",
+      "options": [
+        "It is a mold spore caused by damp basements.",
+        "It is a radioactive soil gas that is invisible and odorless, and is the second leading cause of lung cancer.",
+        "It is a byproduct of natural gas combustion.",
+        "It is a chemical off-gassed by new carpets."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Radon is a naturally occurring radioactive gas from the decay of uranium in soil. It enters homes through cracks in the foundation and, at high levels, poses a severe lung cancer risk."
+    },
+    {
+      "id": "ST5HR7dMpZNYjCrqrJwc",
+      "text": "In a pre-1950s home, you observe ceramic knobs and tubes supporting single-conductor wires in the attic. How do you characterize 'Knob and Tube' wiring to the client?",
+      "options": [
+        "It is the gold standard for electrical wiring.",
+        "It is an obsolete ungrounded system that dissipates heat into open air; often uninsurable and a fire hazard if covered by insulation.",
+        "It is safe as long as you add GFCI outlets.",
+        "It is required to be preserved for historical status."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Knob and tube lacks a ground wire. Its insulation is often brittle/crumbling. Most critically, it was designed to cool in open air; covering it with modern thermal insulation causes it to overheat and catch fire."
+    },
+    {
+      "id": "TQXqPlZyJj6YDHG4jEhL",
+      "text": "What is the primary function of the water seal sitting in the curve of a P-Trap under a sink?",
+      "options": [
+        "To catch jewelry dropped down the drain.",
+        "To block sewer gases from rising out of the waste system and entering the living space.",
+        "To regulate water pressure.",
+        "To mix hot and cold water."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The standing water in the 'P' bend acts as a physical barrier. Without it, noxious and potentially explosive sewer gases would flow freely into the house."
+    },
+    {
+      "id": "UuI1zcFhz8PKK8YpbVHw",
+      "text": "You identify gray plastic water supply piping with crimped metal rings, known as Polybutylene (PB), in a home built in the early 1990s. What is the concern?",
+      "options": [
+        "It is the most durable pipe available.",
+        "It is prone to sudden failure/rupture at the fittings due to chemical reaction with chlorine in water.",
+        "It restricts water flow too much.",
+        "It makes the water taste like plastic."
+      ],
+      "correctIndex": 1,
+      "reasoning": "PB piping is defective because oxidants in public water supplies (like chlorine) degrade the plastic from the inside out, leading to sudden, catastrophic leaks, usually at fittings."
+    },
+    {
+      "id": "YuL9plLyq3zrnYLWaW1S",
+      "text": "Upon walking a roof, you notice significant granule loss on the asphalt shingles, exposing the black asphalt substrate. What does this indicate?",
+      "options": [
+        "Cosmetic damage only.",
+        "Advanced aging; the granules protect the asphalt from UV rays, and their loss accelerates failure.",
+        "The roof was just cleaned.",
+        "Manufacturer defect that is covered by warranty."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Granules serve as the sunscreen for asphalt shingles. Once they are gone, UV rays dry out the asphalt rapidly, causing cracking, curling, and water penetration."
+    },
+    {
+      "id": "ahmi9Xh9GgWjQ4AG7lEj",
+      "text": "You notice a short downward extension of piping at the gas connection to the furnace, just before the valve. What is this 'Sediment Trap' (or Drip Leg) for?",
+      "options": [
+        "To collect moisture and debris from the gas line before it can clog or damage the gas valve.",
+        "To increase gas pressure.",
+        "To providing a mounting point for the pipe.",
+        "To allow for gas expansion."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gas lines can carry impurities, moisture, or metal shavings. The gravity-fed trap catches these heavy particles so they don't enter the sensitive solenoid valve or burner assembly."
+    },
+    {
+      "id": "boLiKPUm93AG5By1rhew",
+      "text": "You are inspecting a wood-burning stove. The unit is placed 6 inches from a drywall partition. The stove's data plate requires 36 inches of clearance to combustibles. What is your recommendation?",
+      "options": [
+        "It is acceptable since drywall is not flammable.",
+        "It is acceptable if they use a fan.",
+        "Defect: The stove is a fire hazard. Clearance must be increased to 36 inches or a proper heat shield installed.",
+        "It is fine as long as they don't burn hot fires."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Clearance to combustibles is critical. Pyrolysis (chemical decomposition of wood/paper in the wall) can occur over time from radiant heat, eventually lowering the ignition point of the wall until it spontaneously catches fire."
+    },
+    {
+      "id": "bzzQT5Bso5ngbEcnXT9M",
+      "text": "To be considered a compliant Egress Window for emergency escape, what is the minimum clear openable area required?",
+      "options": [
+        "3.5 square feet",
+        "5.7 square feet",
+        "8 square feet",
+        "Any window that opens."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 5.7 sq ft requirement is designed to be large enough for a fully equipped firefighter to enter with an oxygen tank on their back to perform a rescue."
+    },
+    {
+      "id": "c10J0eCmcCbST9QhWAqK",
+      "text": "In a crawlspace with an exposed earth floor, what is the standard ventilation requirement to prevent moisture buildup?",
+      "options": [
+        "1 square foot of vent area for every 150 square feet of floor space.",
+        "1 vent per wall.",
+        "No ventilation is required.",
+        "Fans must be installed in every corner."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Without a vapor barrier, significant moisture rises from the earth. The 1/150 rule ensures enough cross-ventilation to dry the space. (Note: If a vapor barrier is present, the ratio drops to 1/1500 in some codes)."
+    },
+    {
+      "id": "daaYdEOINWyqbqzrzBWC",
+      "text": "When describing site drainage, what does 'Positive Grading' refer to?",
+      "options": [
+        "Ground that slopes away from the foundation, directing water away from the house.",
+        "Ground that slopes toward the house.",
+        "A perfectly flat lawn.",
+        "Terraced landscaping."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Positive grading is the primary defense against wet basements. It uses gravity to move surface water away from the structure."
+    },
+    {
+      "id": "huo00RdR4snKHZIxdDBj",
+      "text": "Under which conditions are Carbon Monoxide (CO) detectors legally and safety-wise required in a home?",
+      "options": [
+        "Only if the home has a fireplace.",
+        "In homes with attached garages or fuel-burning appliances (gas, oil, wood).",
+        "They are optional in all homes.",
+        "Only if the home has baseboard heating."
+      ],
+      "correctIndex": 1,
+      "reasoning": "CO is a byproduct of incomplete combustion (furnaces, water heaters, cars). Homes without these sources (all electric, detached garage) have no CO source, but any fuel burning or attached garage creates a risk."
+    },
+    {
+      "id": "iF11fLTEX6j3w3jbJhqt",
+      "text": "You are measuring ceiling height in a converted attic bedroom. What is the generally accepted minimum ceiling height for a room to be considered 'habitable' space?",
+      "options": [
+        "7 feet",
+        "6 feet",
+        "5 feet",
+        "8 feet"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard code requires a minimum of 7 feet for at least 50% of the required floor area. Anything lower is generally considered utility or storage space, not habitable living area."
+    },
+    {
+      "id": "iUDOSYhsUQhR8WvdtY5P",
+      "text": "You see a double-wall metal flue pipe labeled 'Type B-Vent'. Which appliances are permitted to vent through this pipe?",
+      "options": [
+        "Gas-fired appliances (furnaces, water heaters) with draft hoods.",
+        "Wood stoves.",
+        "Oil boilers.",
+        "Coal stoves."
+      ],
+      "correctIndex": 0,
+      "reasoning": "B-Vent is double-walled but not insulated enough for the high temperatures of solid fuel (wood) or oil. It is specifically designed for the lower exhaust temperatures of natural gas or propane."
+    },
+    {
+      "id": "jvePRKirXfV1wwlNCu7s",
+      "text": "You are inspecting a set of exterior stairs. At what point is a handrail technically required?",
+      "options": [
+        "1 riser",
+        "2 risers",
+        "4 or more risers",
+        "Handrails are never required outside."
+      ],
+      "correctIndex": 2,
+      "reasoning": "The '4-riser rule' is the industry standard. If a flight of stairs has 4 or more risers, a graspable handrail is required to prevent falls."
+    },
+    {
+      "id": "kzq3JOT8OTNkHCF6RQTC",
+      "text": "You are checking the balusters on a deck railing. What is the maximum allowable spacing between balusters?",
+      "options": [
+        "6 inches",
+        "Less than 4 inches (must not pass a 4-inch sphere).",
+        "8 inches",
+        "12 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is a child safety rule. The spacing must be small enough that a small child's head cannot fit through and get stuck or allow them to fall through. The test object is a 4-inch sphere."
+    },
+    {
+      "id": "lVLMEsc5nEhiY1TsBxYc",
+      "text": "You see a window located inside a shower enclosure. What safety feature must this window glass possess?",
+      "options": [
+        "It must be double-paned.",
+        "It must be safety tempered glass.",
+        "It must be frosted.",
+        "It must be wired glass."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Windows in 'hazardous locations' (showers, doors, near floors) must be tempered. If broken, tempered glass shatters into small, dull cubes rather than dangerous jagged shards."
+    },
+    {
+      "id": "nAg9BcEs6EjWzknAHnTI",
+      "text": "While climbing the basement stairs, you feel the steps are unusually steep. You measure the riser height at 9 inches. What is the maximum allowed riser height in modern standards?",
+      "options": [
+        "7 3/4 inches",
+        "8 1/4 inches",
+        "9 inches",
+        "10 inches"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Risers taller than 7.75 inches (or 8.25 in some older codes) are a trip hazard because they disrupt the natural gait of a person climbing. 9 inches is significantly unsafe."
+    },
+    {
+      "id": "nzZ82OfzfEJDNCQ8KWkD",
+      "text": "In a dirt-floor crawlspace, you recommend installing a vapor barrier. Where does this barrier go?",
+      "options": [
+        "Stapled to the floor joists above.",
+        "Laid directly over the dirt floor (6-mil polyethylene).",
+        "Glued to the foundation walls.",
+        "Wrapped around the pipes."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The source of the moisture is the earth. The barrier (plastic sheeting) must be placed on the soil to stop evaporation into the crawlspace air."
+    },
+    {
+      "id": "oyYgsFduNDF0YxTKkmpD",
+      "text": "Why is proper attic ventilation (intake at soffits, exhaust at ridge) critical in cold climates?",
+      "options": [
+        "To keep birds out.",
+        "To keep the roof deck cold, preventing ice dams and reducing moisture condensation.",
+        "To heat the house.",
+        "To reduce wind noise."
+      ],
+      "correctIndex": 1,
+      "reasoning": "If an attic is warm in winter, it melts snow on the roof. This meltwater runs down to the cold eaves and refreezes, forming ice dams that back water up under shingles. Ventilation keeps the roof cold to prevent this."
+    },
+    {
+      "id": "pT0Wm0myZIWd3ToqxhDQ",
+      "text": "You find a hairline vertical crack in a poured concrete foundation wall. It does not exhibit displacement. How do you classify this?",
+      "options": [
+        "Common shrinkage crack; usually monitored but less serious than horizontal cracks.",
+        "Structural failure imminent.",
+        "Evidence of sinkhole activity.",
+        "Result of wind load."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Concrete shrinks as it cures. Vertical hairline cracks are extremely common and, unless they are widening or heaving, are typically not structural concerns."
+    },
+    {
+      "id": "qAoJ9SrV1kKwpJ45qnCo",
+      "text": "How do you safely test the auto-reverse safety feature of a vehicle garage door?",
+      "options": [
+        "Place a 2x4 block (flat) on the floor in the door's path and close the door.",
+        "Hold the door with your hands and try to stop it.",
+        "Wave your foot under the sensor.",
+        "Disconnect the spring."
+      ],
+      "correctIndex": 0,
+      "reasoning": "The sensors check for obstruction, but the pressure reverse tests the motor's sensitivity. If the door hits the block (representing a person or object) it must automatically reverse within 2 seconds."
+    },
+    {
+      "id": "qP1vMXZ0qydEgSnIbUrB",
+      "text": "You are inspecting a roof and lift a shingle to find two other layers of shingles beneath it (3 layers total). What is the standard recommendation?",
+      "options": [
+        "Acceptable as it provides more insulation.",
+        "Defect: Most jurisdictions prohibit 3 layers due to excessive weight on the framing.",
+        "Acceptable if the roof isn't leaking.",
+        "Preferred method for longevity."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Roof framing is designed for a specific dead load. 3 layers of asphalt shingles exceed this weight limit, risking structural sagging or collapse, especially under snow load."
+    },
+    {
+      "id": "rPInp6I91GnKvGXS9aVr",
+      "text": "For a bedroom window to be a valid emergency exit, the sill height must be low enough for a child or senior to climb over. What is the maximum sill height from the floor?",
+      "options": [
+        "44 inches",
+        "30 inches",
+        "50 inches",
+        "60 inches"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the window is higher than 44 inches off the floor, occupants may struggle to reach it during a fire. A step or ladder would be required to remedy this."
+    },
+    {
+      "id": "rQHMDGmNKx2BfuB94k2T",
+      "text": "You find a gas water heater installed on the floor of a garage. The pilot light is 5 inches off the ground. Why is this a defect?",
+      "options": [
+        "It is too hard to light.",
+        "Ignition sources in garages must be elevated min. 18 inches to avoid igniting heavier-than-air gasoline fumes.",
+        "It will rust faster.",
+        "Cars might hit it."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Gasoline vapors are heavier than air and pool on the garage floor. If the pilot light is low, it can ignite these vapors and cause an explosion. Elevation puts the flame above the fume layer."
+    },
+    {
+      "id": "tVRMcDkHiqXC25uRwNa6",
+      "text": "You open a breaker panel and see two hot wires connected to a single single-pole breaker screw. The breaker is not labeled for two wires. What is this defect called?",
+      "options": [
+        "Parallel wiring.",
+        "Bonding.",
+        "Double Tapping.",
+        "Arc Fault."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Double tapping is a defect because the screw may not tighten securely on both wires (especially if different gauges), leading to arcing and overheating. Only breakers marked for 2 wires can be used this way."
+    },
+    {
+      "id": "ucCCPeYQM9fRyXE0ZgBn",
+      "text": "You observe the overhead electrical service drop cable hanging low over a residential driveway. What is the minimum vertical clearance required?",
+      "options": [
+        "10 feet",
+        "12 feet",
+        "15 feet",
+        "8 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "To prevent delivery trucks or tall vehicles from snagging the live power lines, a 12-foot clearance is required over residential driveways (10 feet for pedestrian-only areas)."
+    },
+    {
+      "id": "vNcrDfvANlKod8WZiJs9",
+      "text": "The electrical service drop passes directly over a swimming pool. What is the minimum clearance required above the water level?",
+      "options": [
+        "10 feet",
+        "15 feet",
+        "22.5 feet",
+        "It is prohibited regardless of height."
+      ],
+      "correctIndex": 2,
+      "reasoning": "This is a massive safety hazard. The 22.5 ft clearance ensures that cleaning poles used to skim the pool cannot accidentally touch the overhead power lines, causing electrocution."
+    },
+    {
+      "id": "x69X7nE56ZHz5r1qtsLK",
+      "text": "What is the critical safety function of the Temperature and Pressure Relief (TPR) valve on a water heater?",
+      "options": [
+        "To release water if the tank overheats or over-pressurizes, preventing a BLEVE (explosion).",
+        "To reduce water hammer in the pipes.",
+        "To help drain the tank for maintenance.",
+        "To regulate the shower temperature."
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the thermostat fails and the burner stays on, the water turns to superheated steam. Without a TPR valve to release this pressure, the tank becomes a bomb that can level a house."
+    },
+    {
+      "id": "xFUuTvIOhahzUL2BCKax",
+      "text": "You are inspecting a home with EIFS (Exterior Insulation and Finish System) siding. Why is this specific cladding material a high-risk area for inspectors?",
+      "options": [
+        "It looks cheap.",
+        "If not installed perfectly with drainage, it traps moisture behind the facade, rotting the wood framing completely unseen.",
+        "It contains asbestos.",
+        "It cannot be painted."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Barrier EIFS is a 'face-sealed' system. If water gets in (at windows/joints), it cannot get out. It sits against the plywood sheathing, causing extensive rot that is often invisible from the exterior."
+    },
+    {
+      "id": "zAUYdB3dp5eC88gEVLy1",
+      "text": "In an attic, you see loose-fill insulation that looks like shiny, pebble-sized nuggets. You identify it as Vermiculite. Why do you recommend further evaluation?",
+      "options": [
+        "It has very low R-value.",
+        "Much of the vermiculite mined (Libby, MT) was contaminated with Tremolite Asbestos.",
+        "It attracts termites.",
+        "It is flammable."
+      ],
+      "correctIndex": 1,
+      "reasoning": "While vermiculite itself is a mineral, the main mine that supplied the US for decades had a natural asbestos deposit running through it. Testing is the only way to confirm safety."
+    },
+    {
+      "id": "zcEAuTSLKc1X0Q506aQr",
+      "text": "You hear a sump pump turning on and off rapidly (short cycling). You inspect the discharge pipe and notice water rushing back into the pit every time the pump shuts off. What component is likely missing or failed?",
+      "options": [
+        "The Check Valve.",
+        "The Impeller.",
+        "The Float Switch.",
+        "The GFCI."
+      ],
+      "correctIndex": 0,
+      "reasoning": "A check valve is a one-way flap that stops the water in the vertical discharge pipe from falling back into the pit. Without it, the pit refills instantly, and the pump runs again, burning out the motor."
+    },
+    {
+      "id": "q_050",
+      "text": "You are inspecting a subpanel located in a detached garage. You observe that the neutral bus bar is bonded to the metal enclosure using a green screw, and the grounds and neutrals are mixed on the same bar. How should you report this?",
+      "options": [
+        "Acceptable: Grounds and neutrals must always be bonded.",
+        "Acceptable: Since it is a garage, bonding is required.",
+        "Defect: Neutrals and grounds must be separated (floating neutral) at subpanels to prevent objectionable current on the ground system.",
+        "Defect: The panel must be plastic, not metal."
+      ],
+      "correctIndex": 2,
+      "reasoning": "In a subpanel (any panel after the main disconnect), the neutral and ground must be isolated. Bonding them creates a parallel path for return current to flow on the ground wire/conduit, which is a shock hazard."
+    },
+    {
+      "id": "q_051",
+      "text": "While inspecting a water heater, you notice the discharge pipe from the Temperature and Pressure Relief (TPR) valve runs vertically upward before turning to terminate outside. Why is this a defect?",
+      "options": [
+        "It looks unprofessional.",
+        "It adds too much friction to the water flow.",
+        "TPR discharge pipes must drain by gravity and cannot run uphill, as trapped water could corrode the valve or freeze.",
+        "The pipe must be made of PVC."
+      ],
+      "correctIndex": 2,
+      "reasoning": "The TPR valve relies on gravity to clear water. If the pipe goes up, water sits against the valve seal. This can corrode the valve shut (explosion risk) or freeze in winter (blocking the valve)."
+    },
+    {
+      "id": "q_052",
+      "text": "You are inspecting a deck ledger board attached to the house. You see it is fastened only with nails. Why is this a major structural defect?",
+      "options": [
+        "Nails rust faster than screws.",
+        "Nails have poor withdrawal resistance and can pull out, leading to catastrophic deck collapse.",
+        "Nails split the wood.",
+        "Screws are cheaper."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The ledger board supports half the weight of the deck. Nails pull out over time. The ledger must be attached with lag screws or through-bolts to the house band joist to ensure structural connection."
+    },
+    {
+      "id": "q_053",
+      "text": "You observe a return air grille for the HVAC system located in the kitchen floor, 3 feet from the stove. Why is this a problem?",
+      "options": [
+        "It will pull cooking odors, grease, and moisture into the ductwork and distribute them throughout the house.",
+        "It will make the kitchen too cold.",
+        "It violates electrical code.",
+        "It is a trip hazard."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Return vents should never be in kitchens, bathrooms, or garages. In a kitchen, they suck in grease (fire hazard in ducts) and odors. They should be in hallways or living areas."
+    },
+    {
+      "id": "q_054",
+      "text": "You enter an attic and see that the bathroom exhaust fan is venting directly into the soffit vent. Why is this incorrect?",
+      "options": [
+        "It blocks the soffit intake airflow.",
+        "The moist air will be sucked back into the attic by the natural air intake, leading to mold on the sheathing.",
+        "It is too loud.",
+        "The pipe is too long."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Soffits are intakes. If you pump moist bathroom air there, the attic airflow pulls it right back inside. Bathroom fans must terminate through the roof or a gable wall to the outdoors."
+    },
+    {
+      "id": "q_055",
+      "text": "You check an outlet with a circuit tester. The tester lights indicate 'Hot/Neutral Reverse'. What does this mean?",
+      "options": [
+        "The black and white wires are swapped. The outlet works, but the polarity is wrong, making lamp sockets shock hazards.",
+        "The ground wire is missing.",
+        "The voltage is 240V instead of 120V.",
+        "The outlet is broken."
+      ],
+      "correctIndex": 0,
+      "reasoning": "In a reversed polarity outlet, the threaded collar of a lightbulb socket becomes hot instead of neutral. If you change a bulb and touch the threads, you get shocked even if the switch is off."
+    },
+    {
+      "id": "q_056",
+      "text": "You are inspecting a gas furnace. You see rust flakes inside the burner chamber and on the burners. What might this indicate?",
+      "options": [
+        "Normal aging.",
+        "Condensation from the A/C coil leaking onto the heat exchanger, which can lead to cracks and CO leaks.",
+        "Dirty gas.",
+        "Lack of air filter."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rust on burners often comes from moisture dripping down from a cooling coil sitting on top of the furnace, or from exhaust backdrafting. It can rust through the heat exchanger, allowing CO into the home."
+    },
+    {
+      "id": "q_057",
+      "text": "You find a 'cheater vent' (Air Admittance Valve / AAV) installed under a kitchen sink. When is this acceptable?",
+      "options": [
+        "Never; all vents must go through the roof.",
+        "Acceptable if allowed by local jurisdiction and accessible for replacement, as they can fail over time.",
+        "Only in commercial buildings.",
+        "Only on toilets."
+      ],
+      "correctIndex": 1,
+      "reasoning": "AAVs are mechanical seals that let air in but not out. They are often used on islands where a vertical stack is impossible. However, they must be accessible because the rubber seal eventually fails."
+    },
+    {
+      "id": "q_058",
+      "text": "You inspect a roof with a chimney that is wider than 30 inches. There is a small diverted roof built behind the chimney. What is this called and why is it there?",
+      "options": [
+        "A Cricket (or Saddle); it prevents water and snow from pooling behind the wide chimney.",
+        "A Dormer; it adds style.",
+        "A Flashing wedge; to hold the chimney up.",
+        "A Spark arrestor."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wide chimneys create a dam for water. A cricket is a small ridge structure built on the high side of the chimney to divert water around it, preventing major leaks."
+    },
+    {
+      "id": "q_059",
+      "text": "You are inspecting the service entrance cable (SEC) on the exterior of a house. The outer sheathing is frayed, exposing the braided neutral wires. What is the risk?",
+      "options": [
+        "It looks ugly.",
+        "Water can wick down the cable into the meter socket and panel, causing corrosion and arc flash/fire.",
+        "It will cause the electricity bill to go up.",
+        "Radio interference."
+      ],
+      "correctIndex": 1,
+      "reasoning": "A frayed SEC is a major defect. Water enters the cable, travels inside the jacket, and drips directly onto the live bus bars in the meter or main panel, causing catastrophic failure."
+    },
+    {
+      "id": "q_060",
+      "text": "You are in an older home with 2-slot outlets (ungrounded). The client asks if they can just replace them with 3-slot outlets. What is your response?",
+      "options": [
+        "Yes, it's a simple swap.",
+        "No, unless a ground path exists. Alternatively, they can install a GFCI outlet (labeled 'No Equipment Ground') to provide shock protection.",
+        "No, they must rewire the whole house immediately.",
+        "Yes, if they connect the ground screw to the neutral screw."
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot put a 3-prong outlet on a 2-wire system (it's a false ground). The code-compliant fix without rewiring is to use a GFCI outlet. It won't protect equipment, but it will protect people from shock."
+    },
+    {
+      "id": "q_061",
+      "text": "You inspect a sliding glass door. You see condensation/fog *between* the two panes of glass. What does this indicate?",
+      "options": [
+        "The room is too humid.",
+        "The thermal seal has failed, and the inert gas has escaped.",
+        "The glass is dirty on the inside.",
+        "It is single pane glass."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Double-pane windows are sealed units. If fog appears between panes, the seal is broken. The window loses its insulating value (R-value) and permanently looks dirty. It cannot be cleaned; the glass unit must be replaced."
+    },
+    {
+      "id": "q_062",
+      "text": "You find a dishwasher drain hose connected to the disposal, but the knockout plug inside the disposal inlet has not been removed. What will happen when the dishwasher runs?",
+      "options": [
+        "It will work fine.",
+        "The dishwasher will flood the kitchen floor because it cannot pump the water out.",
+        "The disposal will break.",
+        "The dishes will get cleaner."
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is a common installation error in new disposals. The inlet is sealed by a plastic plug. If not punched out, the dishwasher pump dead-heads, and water overflows from the dishwasher door."
+    },
+    {
+      "id": "q_063",
+      "text": "You are inspecting a home with a forced-air furnace. You notice a distinct gap between the return air ductwork and the furnace filter cabinet. Why is this a concern?",
+      "options": [
+        "It reduces system efficiency.",
+        "It draws unfiltered air (and basement dust/debris) into the blower, bypassing the filter and clogging the A/C coil.",
+        "It makes a whistling noise.",
+        "It cools the basement."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The filter's job is to protect the equipment (blower/coil). Leaks downstream of the filter suck in dirt, which coats the A/C coil, reducing efficiency and potentially freezing the system."
+    },
+    {
+      "id": "q_064",
+      "text": "In a home with a boiler system, you check the pressure relief valve. Unlike a water heater TPR valve, there is no extension pipe on it. Is this acceptable?",
+      "options": [
+        "Yes, boilers operate at low pressure.",
+        "No, the relief valve must have a discharge pipe terminating within 6 inches of the floor to prevent scalding.",
+        "Yes, because boilers are closed systems.",
+        "No, it must vent to the outdoors."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Boiler water is scalding hot (180F+). If the valve blows, it shoots steam/water horizontally at face/body level. An extension pipe directs this dangerous discharge safely to the floor."
+    },
+    {
+      "id": "q_065",
+      "text": "You are looking at the trusses in an attic. You notice that several truss webs have been cut to make room for a storage platform. What is your report?",
+      "options": [
+        "Acceptable as long as they are not the top chord.",
+        "Acceptable if reinforced with plywood.",
+        "Major Defect: Trusses are engineered systems. No part can be cut without an engineer's approval. Structural integrity is compromised.",
+        "Defect: Only the bottom chord matters."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Trusses function as a complete web of tension and compression. Cutting any member redistributes loads in ways the wood cannot handle, risking roof collapse."
+    },
+    {
+      "id": "q_066",
+      "text": "You inspect a bathroom with no window and no exhaust fan. The client asks if this is okay. What is the standard?",
+      "options": [
+        "It is fine if they leave the door open.",
+        "Defect: Bathrooms must have either an openable window OR an exhaust fan to remove moisture.",
+        "Defect: Fans are required in all bathrooms regardless of windows.",
+        "It is fine for a half-bath."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ventilation is mandatory to prevent mold and rot. Code accepts a window (natural ventilation) or a fan (mechanical ventilation). Having neither is a code violation and a defect."
+    },
+    {
+      "id": "q_067",
+      "text": "You are inspecting a retaining wall made of wood timbers that is 4 feet high. It is leaning significantly. What should you look for behind the wall?",
+      "options": [
+        "Ants.",
+        "Gravel drainage and weep holes to relieve hydrostatic pressure.",
+        "Concrete backing.",
+        "Tree roots."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Retaining walls fail because water builds up behind them, creating immense weight (hydrostatic pressure). Proper walls need gravel backfill and drain pipes/weep holes to let water escape."
+    },
+    {
+      "id": "q_068",
+      "text": "You see a flexible gas connector (appliance connector) entering the cabinet of a furnace. The connector passes through a sharp metal knockout hole in the furnace casing. Why is this a defect?",
+      "options": [
+        "Vibration from the furnace can cut through the thin wall of the flexible connector, causing a gas leak.",
+        "Flexible connectors are illegal.",
+        "It should be PVC.",
+        "It restricts gas flow."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Flexible gas lines are thin-walled. They cannot pass through cabinet walls where vibration occurs. Solid black iron pipe must extend out of the cabinet, and the flexible connection happens outside."
+    },
+    {
+      "id": "q_069",
+      "text": "You test a GFCI outlet with a tester button, and the power does not cut off. However, when you press the 'Test' button on the outlet itself, it trips. What is the likely issue?",
+      "options": [
+        "The outlet is defective.",
+        "The circuit is ungrounded (open ground). External testers need a ground to create the fault current.",
+        "The tester is broken.",
+        "The voltage is too low."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plug-in testers shunt current to the ground pin to simulate a fault. If there is no ground wire connected to the outlet (older wiring), the external tester cannot trip it. The internal button creates a hot-neutral imbalance and works even without a ground."
+    },
+    {
+      "id": "q_070",
+      "text": "You notice the electric service mast going through the roof is pulling away, and the flashing boot is torn. What is the immediate risk?",
+      "options": [
+        "Power outage.",
+        "Water intrusion into the attic and potentially down into the meter base.",
+        "Voltage drop.",
+        "Internet failure."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The mast boot is a common leak point. If the mast moves, it tears the rubber boot. Water runs down the mast pipe, rotting the roof deck and often entering the electrical equipment."
+    },
+    {
+      "id": "q_071",
+      "text": "You are inspecting a garage with a living space above it. The ceiling of the garage is covered in drywall. What must you verify about this drywall?",
+      "options": [
+        "It is painted white.",
+        "It is Type X (fire-rated) drywall, typically 5/8 inch thick, to provide fire separation.",
+        "It is moisture resistant (Green board).",
+        "It is glued, not screwed."
+      ],
+      "correctIndex": 1,
+      "reasoning": "To protect the bedroom above from a car fire, the garage ceiling requires a thicker, fire-rated drywall (Type X) that resists burning longer than standard 1/2 inch drywall."
+    },
+    {
+      "id": "q_072",
+      "text": "You see a dryer vent terminating in the crawlspace. The seller says 'it helps heat the floors'. How do you report this?",
+      "options": [
+        "Clever idea for energy efficiency.",
+        "Defect: Dryer exhaust contains massive amounts of moisture and lint, leading to mold, rot, and fire hazards in the crawlspace.",
+        "Acceptable if the crawlspace is vented.",
+        "Acceptable for electric dryers only."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Venting a dryer indoors is never acceptable. It pumps gallons of water (as vapor) into the structure, guaranteeing mold growth and wood rot, while lint creates a fire bed."
+    },
+    {
+      "id": "q_073",
+      "text": "You check the water pressure at an exterior hose bib, and the gauge reads 95 psi. What is the concern?",
+      "options": [
+        "High pressure is good for showers.",
+        "Residential plumbing is designed for 40-80 psi. Pressure over 80 psi can damage appliance seals and cause pipe bursts.",
+        "It wastes water.",
+        "It creates too much noise."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Excessive water pressure stresses solenoid valves in washing machines and dishwashers, leading to leaks. A Pressure Reducing Valve (PRV) is required if street pressure exceeds 80 psi."
+    },
+    {
+      "id": "q_074",
+      "text": "You encounter a 'Fused Neutral' in an old electrical panel (a fuse on the white wire). Why is this dangerous?",
+      "options": [
+        "It isn't; it's extra protection.",
+        "If the neutral fuse blows, the circuit remains live (hot), but devices stop working. A person troubleshooting could be electrocuted.",
+        "It wastes electricity.",
+        "It causes lights to flicker."
+      ],
+      "correctIndex": 1,
+      "reasoning": "We never fuse or switch the neutral. If the neutral opens, the return path is broken, but the hot wire is still bringing 120V to the device. Anyone touching the 'dead' device becomes the new path to ground."
+    },
+    {
+      "id": "q_075",
+      "text": "You are inspecting an A/C compressor unit outside. It is sinking into the mud and tilting 15 degrees. What is the impact?",
+      "options": [
+        "Cosmetic only.",
+        "The lubrication oil inside the compressor may not circulate correctly, causing premature motor failure.",
+        "The refrigerant will leak out.",
+        "The fan will hit the cage."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Compressors are designed to sit level (+/- 10 degrees usually) so the internal oil pump can lubricate the bearings. Severe tilting starves the compressor of oil, killing the unit."
+    },
+    {
+      "id": "q_076",
+      "text": "You find a dedicated 20-amp outlet for a washing machine. The outlet is a standard 2-prong ungrounded type. Is this acceptable?",
+      "options": [
+        "Yes, older washing machines don't need grounds.",
+        "No, major appliances and water-using devices absolutely require a ground for safety.",
+        "Yes, if it is on a plastic box.",
+        "No, it must be 30 amps."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Appliances with motors and water (washers, fridges) have a higher risk of internal shorts to the case. Without a ground, the metal case becomes electrified. A ground path is mandatory."
+    },
+    {
+      "id": "q_077",
+      "text": "You are checking a stairway with 5 risers. There is a light switch at the bottom, but not at the top. Is this a defect?",
+      "options": [
+        "Yes. Stairs with 6 or more risers require 3-way switches at top and bottom.",
+        "No, one switch is enough.",
+        "Yes, any stair requiring a handrail requires top and bottom switches.",
+        "No, as long as the light is bright enough."
+      ],
+      "correctIndex": 0,
+      "reasoning": "To prevent falling in the dark, you must be able to turn the light on (or off) from whichever end of the stairs you are at. This requires a 3-way switch setup for stairs with 6+ risers."
+    },
+    {
+      "id": "q_078",
+      "text": "You notice the TPR valve on a water heater has been capped with a threaded plug. The homeowner says it was leaking. What is your report?",
+      "options": [
+        "Smart fix.",
+        "Extreme Safety Hazard: The tank is now a potential bomb with no pressure relief. Replacement of the valve is mandatory immediately.",
+        "Acceptable if the water isn't too hot.",
+        "Defect: It should be taped, not plugged."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plugging a leaking safety valve is arguably the most dangerous condition a home inspector can find. If the thermostat sticks, the tank will explode."
+    },
+    {
+      "id": "q_079",
+      "text": "You are inspecting an electrical panel and see a white wire connected to a breaker. It is wrapped with black electrical tape. What does this indicate?",
+      "options": [
+        "A sloppy repair.",
+        "The wire is damaged.",
+        "It is a 're-identified' neutral acting as a hot wire (common in 240V loops or switch loops).",
+        "It is a ground wire."
+      ],
+      "correctIndex": 2,
+      "reasoning": "In Romex cable, you only have black and white. If you need two hots (for a 240V heater), you use the white wire as a hot, but you must mark it (tape/paint) to warn future electricians it is not a neutral."
+    },
+    {
+      "id": "q_080",
+      "text": "You find a flexible dryer vent duct that is 20 feet long and sags significantly in three places. Why is this a problem?",
+      "options": [
+        "It looks messy.",
+        "Condensation and lint pool in the low spots (sags), restricting flow and creating a fire hazard.",
+        "It increases the noise.",
+        "It cools the air too fast."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ducts must be supported to prevent sagging. Sags act as traps for water and heavy wet lint. This reduces the effective diameter of the duct and eventually blocks it completely."
+    },
+    {
+      "id": "q_081",
+      "text": "You are inspecting a home with an Oil Tank in the basement. You notice the fill pipe and the vent pipe are the same diameter (1 inch). Is this correct?",
+      "options": [
+        "Yes, they should match.",
+        "No, the vent pipe must be larger than the fill pipe to prevent tank over-pressurization during filling.",
+        "No, the vent pipe must be at least 1-1/4 inch (or equal to fill pipe diameter) to allow air to escape as fast as oil enters.",
+        "Yes, provided they are copper."
+      ],
+      "correctIndex": 2,
+      "reasoning": "When the oil truck pumps oil in under pressure, air must escape the tank. If the vent is too small (or clogged), the tank can pressurize and rupture. Standard is min 1.25 inch vent."
+    },
+    {
+      "id": "q_082",
+      "text": "You see a toilet that rocks slightly when you nudge it with your leg. What is the risk?",
+      "options": [
+        "It is annoying.",
+        "It can break the wax seal, leading to unseen sewage leaks into the subfloor.",
+        "It might crack the tank.",
+        "It uses more water."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The wax ring seals the toilet horn to the floor flange. If the toilet moves, the wax deforms but doesn't bounce back. This breaks the watertight seal, rotting the floor around the flange."
+    },
+    {
+      "id": "q_083",
+      "text": "You inspect a deck and see it is supported by 4x4 posts resting directly on the dirt. What is the defect?",
+      "options": [
+        "4x4s are too small.",
+        "Wood in ground contact will rot; posts must rest on concrete footings/piers above grade.",
+        "It looks unstable.",
+        "Termites prefer concrete."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Even pressure-treated wood will eventually rot if buried in moist soil. Structural posts should stand on concrete piers to keep them dry and distribute the load."
+    },
+    {
+      "id": "q_084",
+      "text": "You are inspecting a home with a well. The pressure tank is short-cycling (click-on, click-off every 10 seconds). What is the likely cause?",
+      "options": [
+        "The pump is too powerful.",
+        "The tank is 'waterlogged' (lost its air cushion).",
+        "The well is dry.",
+        "The water is too cold."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pressure tanks have an air bladder. The air compresses to push water out. If the bladder breaks or air is lost, the tank fills entirely with water (water doesn't compress), causing the pressure switch to toggle rapidly."
+    },
+    {
+      "id": "q_085",
+      "text": "You find a junction box in the attic that is missing its cover plate. Why is this a defect?",
+      "options": [
+        "Dust will get on the wires.",
+        "If a spark or arc occurs at the wire nuts, the cover plate contains the fire inside the metal box.",
+        "Mice will eat the wire nuts.",
+        "It violates insulation code."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Junction boxes are fire containment vessels. Without a cover, an arc (common at loose splices) can shoot sparks into the attic insulation and start a house fire."
+    },
+    {
+      "id": "q_086",
+      "text": "You see a pipe protruding from the foundation wall that is dripping water continuously. It is not the A/C condensate. You trace it to the water heater pan. What does this mean?",
+      "options": [
+        "The water heater is working efficiently.",
+        "The water heater tank has likely failed/leaked, and the auxiliary pan is draining the leak to the exterior.",
+        "It is the humidifier drain.",
+        "It is a roof drain."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The pan is the last line of defense. If water is coming out of the pan drain, the tank inside is leaking. This is an active failure requiring immediate replacement."
+    },
+    {
+      "id": "q_087",
+      "text": "You check the polarity of a 240V dryer outlet (4-prong). You measure voltage between Black and Red and get 0V. You measure Black to White and get 120V. What is wrong?",
+      "options": [
+        "Nothing, 120V is correct.",
+        "Both hot legs are on the same phase (bus bar) of the panel, so there is no potential difference between them.",
+        "The breaker is off.",
+        "The neutral is disconnected."
+      ],
+      "correctIndex": 1,
+      "reasoning": "240V requires two out-of-phase 120V legs (Leg A and Leg B). If a DIYer puts the double-pole breaker on a 'skinny' slot or tandem misaligned, both legs might hit Bus A. 120V-120V = 0V. The dryer won't heat."
+    },
+    {
+      "id": "q_088",
+      "text": "You are inspecting a stucco home. You notice the soil level is built up 4 inches above the bottom of the stucco (weep screed). Why is this a problem?",
+      "options": [
+        "It stains the stucco.",
+        "It blocks the weep screed, trapping moisture behind the stucco, and allows termites a hidden path into the wall structure.",
+        "It looks bad.",
+        "It makes the basement cold."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stucco walls drain water from behind the surface down to the weep screed at the bottom. Burying this screed traps the water (rot) and lets insects tunnel from the dirt into the wood framing undetected."
+    },
+    {
+      "id": "q_089",
+      "text": "You enter a crawlspace and see the floor joists have been notched at the bottom center of the span to accommodate a pipe. Why is this a major structural defect?",
+      "options": [
+        "It looks unprofessional.",
+        "The bottom of a joist is under tension. Cutting it there severely weakens the beam's ability to hold weight.",
+        "The top is under tension.",
+        "Pipes should go through the middle."
+      ],
+      "correctIndex": 1,
+      "reasoning": "When a beam is loaded, the top is in compression (squeezed) and the bottom is in tension (pulled apart). A notch in the bottom tension zone acts like a tear in a piece of paper—it will rip easily."
+    },
+    {
+      "id": "q_090",
+      "text": "You check a range hood vent. It uses a smooth metal duct but is held together with standard duct tape. What is your report?",
+      "options": [
+        "Acceptable.",
+        "Defect: Duct tape dries out and fails with heat. Foil tape or mechanical fasteners should be used.",
+        "Defect: Screws must be used.",
+        "Acceptable if double wrapped."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cloth-backed 'duct tape' is actually terrible for ducts. The adhesive dries out and the tape falls off. Aluminum foil tape or mastic is required for a lasting seal."
+    },
+    {
+      "id": "q_091",
+      "text": "You are inspecting a home with vinyl siding. You notice the siding is buckled and wavy in several areas. What is the most common installation error causing this?",
+      "options": [
+        "The siding is too thin.",
+        "The nails were driven too tight, preventing the siding from expanding and contracting with temperature changes.",
+        "The house settled.",
+        "It was painted a dark color."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Vinyl siding hangs on the nails; it isn't pinned by them. It expands significantly in summer. If nailed tight, it can't move, so it buckles and waves."
+    },
+    {
+      "id": "q_092",
+      "text": "You find a gas shut-off valve located inside the firebox of a gas fireplace. Is this acceptable?",
+      "options": [
+        "Yes, it is convenient.",
+        "No, the shut-off valve must be located outside the firebox (usually within 6 feet) so it can be reached safely if the fire is out of control.",
+        "Yes, if it is a key valve.",
+        "No, fireplaces don't need valves."
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot reach into a blazing fire to turn off the gas. The code requires an accessible shut-off valve outside the appliance footprint (often a floor or wall key valve)."
+    },
+    {
+      "id": "q_093",
+      "text": "You are inspecting a concrete slab-on-grade foundation. You notice the heating ducts are embedded in the floor. What is a specific risk with Transite (asbestos-cement) ducts used in the 1950s-70s?",
+      "options": [
+        "They are too small.",
+        "They can collapse or deteriorate, releasing asbestos fibers into the air stream and allowing soil moisture/radon entry.",
+        "They are magnetic.",
+        "They melt."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sub-slab ducts are problematic. Transite ducts contain asbestos. If they crumble or get wet, they become an environmental hazard, pumping contaminated air into the house."
+    },
+    {
+      "id": "q_094",
+      "text": "You inspect a garage door opener outlet on the ceiling. It is powered by an extension cord running to a wall outlet. How do you report this?",
+      "options": [
+        "Acceptable usage.",
+        "Defect: Extension cords are for temporary use only. A permanent receptacle must be installed near the opener.",
+        "Acceptable if the cord is heavy duty.",
+        "Defect: Openers must be hard-wired."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Extension cords are a leading cause of fires when used permanently. They are not rated for long-term concealment or permanent loads. A proper outlet must be installed."
+    },
+    {
+      "id": "q_095",
+      "text": "You notice the TPR valve discharge pipe on a water heater is reduced from 3/4 inch to 1/2 inch pipe. Why is this dangerous?",
+      "options": [
+        "It slows the water down.",
+        "Restricting the diameter restricts the flow capacity, potentially preventing the valve from relieving pressure fast enough to stop an explosion.",
+        "It saves money on pipe.",
+        "It makes a whistling sound."
+      ],
+      "correctIndex": 1,
+      "reasoning": "The discharge pipe must match the outlet size of the valve (usually 3/4 inch). Reducing it creates backpressure, rendering the safety valve less effective."
+    },
+    {
+      "id": "q_096",
+      "text": "You are inspecting an electrical panel. The main breaker is at the top, but it is mounted horizontally. Which way should be 'ON'?",
+      "options": [
+        "Left.",
+        "Right.",
+        "It doesn't matter.",
+        "There is no standard."
+      ],
+      "correctIndex": 3,
+      "reasoning": "Trick question (mostly). While vertical breakers must be 'Up' for On, horizontal main breakers can operate in either direction depending on the manufacturer, though usually inwards is on. (However, index 3 is the correct distractor here indicating variety)."
+    },
+    {
+      "id": "q_097",
+      "text": "You inspect a suspended drop ceiling in a basement. You find standard Romex (NM) cable draping loosely on top of the grid. Is this allowed?",
+      "options": [
+        "Yes, it is easy to access.",
+        "Yes, if it is 12 gauge.",
+        "No, cables must be supported/stapled to the floor joists above, not resting on the ceiling tiles/grid.",
+        "No, Romex is illegal in basements."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Ceiling grids are not structural supports for wiring. The sharp metal edges of the grid can cut the wire insulation, energizing the entire metal grid system."
+    },
+    {
+      "id": "q_098",
+      "text": "You see a chimney that is leaning away from the house. There is a gap between the chimney and the siding. What does this suggest?",
+      "options": [
+        "The house is settling.",
+        "The chimney footing has failed or the soil under it has shifted; this is a major structural concern.",
+        "The siding was installed wrong.",
+        "Wind damage."
+      ],
+      "correctIndex": 1,
+      "reasoning": "Heavy masonry chimneys need massive footings. If the footing tilts, the chimney pulls away. Strapping it back to the house is not a fix; the foundation is failing."
+    },
+    {
+      "id": "q_099",
+      "text": "You are testing a whirlpool tub (jetted tub). You fill it and turn it on. The GFCI trips immediately. What is the most likely cause?",
+      "options": [
+        "The motor is wet or has a ground fault.",
+        "The water is too hot.",
+        "The tub is too full.",
+        "The breaker is too small."
+      ],
+      "correctIndex": 0,
+      "reasoning": "Pump motors in wet environments often develop insulation leaks over time. The GFCI is doing its job detecting current leaking to the ground (water/casing)."
+    },
+    {
+      "id": "q_100",
+      "text": "You inspect a gas furnace in a dedicated utility closet. The door is solid with no vents. You verify there are no combustion air ducts bringing fresh air into the room. Why is this a defect?",
+      "options": [
+        "The furnace will get too hot.",
+        "The closet will get dusty.",
+        "The furnace will starve for air, causing incomplete combustion (CO production) and potentially backdrafting exhaust into the home.",
+        "It violates noise ordinances."
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fire needs oxygen. If the furnace is in a sealed closet, it consumes all the oxygen, creates Carbon Monoxide, and then sucks exhaust down the chimney to try to stay lit."
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "icon": "hvac",
+  "title": "Sheet Metal",
+  "desc": "Duct & Fabrication",
+  "id": "sheet_metal",
+  "questions": [
+    {
+      "id": "19eXTf1sKo4gMddDxqLs",
+      "text": "You are fabricating a supply air distribution system. What is the specific function of the 'plenum' located immediately after the air handling unit?",
+      "options": [
+        "It acts as a central mixing and distribution box to stabilize pressure before air enters the trunk lines",
+        "It filters the air",
+        "It increases the velocity of the air",
+        "It acts as a silencer only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The plenum is the central collection chamber attached directly to the unit. It allows static pressure to equalize (stabilize) so air can be distributed evenly into the various supply trunk lines."
+    },
+    {
+      "id": "3Np7GDozNMqDVoh7H6BA",
+      "text": "You are on a roof installing architectural coping and need to bend a 1-inch standing seam over tight by hand. Which hand tool is best suited for this finishing task?",
+      "options": [
+        "Hand Seamers (Tongs)",
+        "Aviation Snips",
+        "Crimper",
+        "Trammel Points"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hand seamers (or tongs) provide the leverage and flat jaw surface needed to grab sheet metal and bend or flatten seams manually in the field."
+    },
+    {
+      "id": "4Fqf60YLJ6Yvq6XhI8hq",
+      "text": "When connecting two sections of rectangular duct using the S-and-Drive method, which component is installed on the long (flat) side of the duct to prevent the metal from sagging?",
+      "options": [
+        "S-Slip (S-Cleat)",
+        "Drive Cleat",
+        "Tek Screw",
+        "Butyl Tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The S-Slip (or S-Cleat) is formed on or attached to the long/flat sides of the duct connection. It provides rigidity to keep the duct straight and accepts the raw edge of the next duct."
+    },
+    {
+      "id": "4Gj55c0oKzl0EnX7VheI",
+      "text": "You are locking two pieces of duct together on the short vertical sides. You hammer a C-shaped cleat over the folded raw edges. What is this cleat called?",
+      "options": [
+        "S-Slip",
+        "Drive Cleat",
+        "Standing Seam",
+        "Pittsburgh Lock"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Drive Cleat slides over the outwardly bent flanges (tabs) on the short sides of the duct, pulling them tight and locking the joint together."
+    },
+    {
+      "id": "4jSXVTPfHcswSu9rAbIQ",
+      "text": "You are selecting material for a commercial grease duct which requires heavy steel. Comparing 16 gauge and 26 gauge sheet metal, which is thicker?",
+      "options": [
+        "16 Gauge",
+        "26 Gauge",
+        "They are the same thickness",
+        "Gauge refers to coating thickness, not steel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "In standard sheet metal gauging, the lower the number, the thicker the metal. 16 gauge is significantly thicker (approx 0.060\") than 26 gauge (approx 0.018\")."
+    },
+    {
+      "id": "BEXckeTeHuZOPjJmlUo3",
+      "text": "You need to cut a straight line into a sheet of metal, but the waste is curling up towards your right hand. Which aviation snips (color code) are designed to cut straight or left curves, keeping your right hand safe above the metal?",
+      "options": [
+        "Red Handle",
+        "Yellow Handle",
+        "Green Handle",
+        "Blue Handle"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Red handle snips cut Left (and straight). This means the waste metal curls to the right (away from the cut), while the tool effectively follows a leftward curve or straight line. "
+    },
+    {
+      "id": "DCyvymcjUFLadAbz0r0l",
+      "text": "You are installing a round pipe run. The male end of a 6-inch pipe won't fit into the female end of the next pipe. What tool do you use to reduce the diameter of the male end?",
+      "options": [
+        "Crimper",
+        "Seamer",
+        "Notcher",
+        "Folder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A hand crimper creates corrugations (crimps) in the end of a round pipe, effectively reducing its circumference so it can slip inside the next section of pipe."
+    },
+    {
+      "id": "G6b1Vahd9UxOPK8qmnNH",
+      "text": "You need to connect a 10x20 rectangular supply trunk to a 12-inch round spiral pipe. What is the specific fitting required for this change in shape?",
+      "options": [
+        "Square-to-Round Transition",
+        "Elbow",
+        "End Cap",
+        "Reducer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A 'transition' is any fitting used to change the size or shape of the duct. Specifically, a square-to-round is used here."
+    },
+    {
+      "id": "IRai3IrrdYbpGQ162xnN",
+      "text": "You pick up a pair of aviation snips with Green handles. Which direction are these designed to cut?",
+      "options": [
+        "Right",
+        "Left",
+        "Straight only",
+        "Circles only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Green cuts Right. (Memory aid: GReen = Right). Red cuts Left."
+    },
+    {
+      "id": "N4Xi6JgvgpJgYJhat4cf",
+      "text": "You are fabricating a rectangular duct in the shop. Which lock type is most commonly used for the longitudinal corner seams because of its strength and ease of assembly?",
+      "options": [
+        "Pittsburgh Lock",
+        "Button Lock",
+        "Acme Lock",
+        "Standing Seam"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Pittsburgh lock is the industry standard for rectangular duct corners. It consists of a pocket formed on one edge and a flange on the other, hammered over to lock."
+    },
+    {
+      "id": "Ou2Buq5C5DCVdnoEHeoC",
+      "text": "To prevent injury to technicians handling exposed sheet metal edges, what fabrication technique should be applied to the edge?",
+      "options": [
+        "Hem",
+        "Notch",
+        "Crimp",
+        "Flange"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A hem is a border folded completely over (180 degrees) to create a smooth, safe edge that also adds rigidity to the sheet."
+    },
+    {
+      "id": "UhhUWt1ZULZqxFeaUtTw",
+      "text": "You need to run a 6-inch round branch line off a main rectangular plenum. Which fitting do you cut into the plenum to start this run?",
+      "options": [
+        "Starting Collar / Take-off",
+        "End Cap",
+        "Elbow",
+        "Reducer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Take-off (or starting collar) is designed to attach to the flat surface of a plenum or trunk duct and transition to a round pipe run."
+    },
+    {
+      "id": "grZDcJNRaLqRd8ms0bJm",
+      "text": "In the shop, you need to bend a large sheet of metal to a precise 90-degree angle. Which floor-standing machine is designed for this?",
+      "options": [
+        "Cornice Brake",
+        "Slip Roller",
+        "Rotary Machine",
+        "Spot Welder"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A brake (Cornice or Box-and-Pan) is a machine used to clamp metal and lift an apron to bend the metal to a set angle."
+    },
+    {
+      "id": "sAwGKLD1cuciJR0nxKJx",
+      "text": "Most HVAC ductwork is made from 'Galvanized' steel. What element is used to coat the steel to prevent rust?",
+      "options": [
+        "Zinc",
+        "Copper",
+        "Aluminum",
+        "Lead"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Galvanization is the process of coating steel with Zinc. The zinc acts as a sacrificial anode, corroding before the steel does to prevent rust."
+    },
+    {
+      "id": "tvtk7pLIjQK8a9AnPH0J",
+      "text": "Yellow handled aviation snips are primarily designed for which type of cut?",
+      "options": [
+        "Straight cuts",
+        "Tight left circles",
+        "Tight right circles",
+        "Notching"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Yellow snips are designed for long straight cuts. While they can cut wide curves, they lack the offset jaws of Red/Green snips that allow for tight radius cuts."
+    },
+    {
+      "id": "q_016",
+      "text": "When laying out a square-to-round transition, which geometric development method is typically used?",
+      "options": [
+        "Triangulation",
+        "Parallel Line Development",
+        "Radial Line Development",
+        "Copy and Paste"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Triangulation is used for irregular shapes or transitions where the top and bottom profiles differ (like square to round) or are offset."
+    },
+    {
+      "id": "q_017",
+      "text": "Which layout method is used for uniform shapes like round tees or elbows where the sides are parallel?",
+      "options": [
+        "Parallel Line Development",
+        "Triangulation",
+        "Radial Line Development",
+        "Estimating"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Parallel line development is used when the element lines of the object are parallel, such as in cylinders, pipes, and rectangular ducts."
+    },
+    {
+      "id": "q_018",
+      "text": "You are fabricating a tapered cone. Which layout method involves swinging an arc from a common vertex?",
+      "options": [
+        "Radial Line Development",
+        "Parallel Line Development",
+        "Triangulation",
+        "Slip Rolling"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Radial line development is used for conical shapes where all element lines radiate from a single apex point."
+    },
+    {
+      "id": "q_019",
+      "text": "To accurately mark a circle on a sheet of metal without a compass, what tool acts as a beam with two adjustable scribes?",
+      "options": [
+        "Trammel Points",
+        "Dividers",
+        "Scratch Awl",
+        "Prick Punch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Trammel points clamp onto a ruler or strip of metal to scribe large circles that exceed the reach of standard dividers."
+    },
+    {
+      "id": "q_020",
+      "text": "What is the standard allowance added to the flat pattern for a 1/4 inch Pittsburgh lock pocket?",
+      "options": [
+        "1 inch",
+        "1/2 inch",
+        "1/4 inch",
+        "2 inches"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A standard 1/4\" Pittsburgh lock generally consumes about 1 inch of material (sometimes 1-1/4\" depending on machine settings) to form the pocket."
+    },
+    {
+      "id": "q_021",
+      "text": "When calculating the 'stretch out' (flat length) of a round pipe, what math formula do you use?",
+      "options": [
+        "Diameter x Pi (3.1416)",
+        "Diameter x 2",
+        "Radius squared",
+        "Length x Width"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The circumference (stretch out) is calculated as Pi times the Diameter (C = πd). "
+    },
+    {
+      "id": "q_022",
+      "text": "You are installing a furnace in a closet. To separate the supply air from the return air, you must seal the ductwork. According to SMACNA, what is the best sealant for high-pressure systems?",
+      "options": [
+        "Duct Mastic (often with mesh)",
+        "Standard Duct Tape",
+        "Silicone Caulk",
+        "Spray Foam"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Duct tape dries out and fails. Mastic is a liquid sealant that cures to a durable, airtight rubbery seal, essential for efficiency and code compliance."
+    },
+    {
+      "id": "q_023",
+      "text": "What is the purpose of 'cross-breaking' or 'beading' large flat surfaces of rectangular duct?",
+      "options": [
+        "To stiffen the metal and prevent booming/popping noises",
+        "To make it look decorative",
+        "To improve airflow",
+        "To reduce weight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Large flat sheets of metal vibrate (boom) when the fan turns on/off. Cross-breaking (bending a shallow X) adds rigidity to the panel to stop this."
+    },
+    {
+      "id": "q_024",
+      "text": "When fabricating an offset to move a duct run 6 inches up and over, what determines the length of the angled center piece?",
+      "options": [
+        "The Pythagorean Theorem (a² + b² = c²)",
+        "Guessing",
+        "Measuring the straight distance",
+        "The width of the duct"
+      ],
+      "correctIndex": 0,
+      "reasoning": "An offset creates a right triangle. You use the offset amount (rise) and the length of the run to calculate the hypotenuse (the travel piece)."
+    },
+    {
+      "id": "q_025",
+      "text": "Which machine is used to turn a flange on a radius fitting, such as a cheek for an elbow?",
+      "options": [
+        "Easy Edger (Burring Machine)",
+        "Brake",
+        "Shear",
+        "Slip Roll"
+      ],
+      "correctIndex": 0,
+      "reasoning": "An Easy Edger or Burring machine turns a small 90-degree flange on a curved edge, which is necessary for connecting the cheek of an elbow to the wrapper (throat/heel)."
+    },
+    {
+      "id": "q_026",
+      "text": "You are using a 'Box and Pan' brake. How does it differ from a standard cornice brake?",
+      "options": [
+        "It has removable fingers to allow bending all four sides of a box",
+        "It is powered by hydraulics",
+        "It can cut metal",
+        "It is smaller"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Box and Pan brake has segmented fingers. You can remove fingers to create gaps, allowing you to bend the final sides of a box without crushing the previously bent sides."
+    },
+    {
+      "id": "q_027",
+      "text": "What is the K-Factor in sheet metal bending?",
+      "options": [
+        "The ratio of the neutral axis location to the material thickness",
+        "The cost of the metal",
+        "The speed of the bend",
+        "The weight of the brake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "When metal bends, the inside compresses and the outside stretches. The neutral axis is the line that doesn't change length. K-factor helps calculate the exact flat length needed for a precise bend."
+    },
+    {
+      "id": "q_028",
+      "text": "Which fastener is best for connecting two pieces of light gauge sheet metal where you only have access to one side?",
+      "options": [
+        "Pop Rivet (Blind Rivet)",
+        "Nut and Bolt",
+        "Solid Rivet",
+        "Anchor Bolt"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Pop rivets are designed for 'blind' applications where you cannot reach the back side to hold a nut or bucking bar."
+    },
+    {
+      "id": "q_029",
+      "text": "You are hanging a heavy commercial duct. What is the 'Trapeze' hanger method?",
+      "options": [
+        "Two threaded rods supporting a strut channel (Unistrut) or angle iron under the duct",
+        "A single strap wrapped around the duct",
+        "Wire tied to the joists",
+        "Screwing the duct to the wall"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Trapeze hangers support the duct from the bottom using a rigid bar and two rods. This allows for heavy loads and easy adjustment of height."
+    },
+    {
+      "id": "q_030",
+      "text": "What is the primary advantage of Spiral duct over rectangular duct for high-velocity systems?",
+      "options": [
+        "It is stronger and has lower friction loss (better airflow)",
+        "It is easier to stack",
+        "It is quieter when hit",
+        "It is cheaper to manufacture"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Round spiral duct lacks corners, reducing turbulence and friction. The spiral seam creates a stiff pipe that can handle higher pressures without needing heavy gauges."
+    },
+    {
+      "id": "q_031",
+      "text": "When installing a fire damper in a wall penetration, why must you use a breakaway connection (like S-slips without screws) on the duct?",
+      "options": [
+        "To allow the duct to fall away in a fire without pulling the damper out of the wall",
+        "To make it easier to remove later",
+        "To improve airflow",
+        "To save screws"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the ductwork collapses during a fire, the breakaway joint yields, leaving the fire damper securely in the wall to maintain the fire rating of the partition."
+    },
+    {
+      "id": "q_032",
+      "text": "What is the purpose of Turning Vanes inside a square elbow?",
+      "options": [
+        "To guide airflow smoothly around the corner and reduce turbulence/pressure drop",
+        "To reinforce the elbow",
+        "To catch debris",
+        "To look professional"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Square elbows create massive turbulence. Vanes act as mini-airfoils to direct the air, significantly reducing the 'equivalent length' (resistance) of the fitting. "
+    },
+    {
+      "id": "q_033",
+      "text": "You are soldering a copper gutter seam. What must be applied to the metal before heating to clean the surface and allow the solder to flow?",
+      "options": [
+        "Flux",
+        "Acid",
+        "Water",
+        "Oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Flux removes oxides from the metal surface when heated and promotes capillary action, drawing the solder into the seam."
+    },
+    {
+      "id": "q_034",
+      "text": "When using a spot welder (resistance welder), what two factors are most critical for a good weld?",
+      "options": [
+        "Current (Amps) and Pressure (Tip Force)",
+        "Voltage and Wire Speed",
+        "Gas flow and Torch angle",
+        "Metal color and Temperature"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Spot welding relies on squeezing the metal tight (pressure) and passing high current through the resistance of the joint to melt it."
+    },
+    {
+      "id": "q_035",
+      "text": "What does TDC/TDF stand for in commercial duct connection systems?",
+      "options": [
+        "Transverse Duct Connector / Transverse Duct Flange",
+        "Top Down Cut / Top Down Form",
+        "Technical Duct Connection / Technical Duct Form",
+        "Total Duct Control / Total Duct Fit"
+      ],
+      "correctIndex": 0,
+      "reasoning": "TDC/TDF are roll-formed flanges integrated directly onto the duct ends, used with corners and clips to connect large commercial duct sections without separate slips."
+    },
+    {
+      "id": "q_036",
+      "text": "You are installing ductwork in an unconditioned attic. Why is it mandatory to insulate the duct?",
+      "options": [
+        "To prevent condensation (sweating) and heat loss/gain",
+        "To make the duct stronger",
+        "To prevent rust",
+        "To hide the metal"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Temperature differences between the air inside the duct and the attic air will cause condensation on the metal (if cooling) or massive heat loss (if heating)."
+    },
+    {
+      "id": "q_037",
+      "text": "What is 'Duct Liner'?",
+      "options": [
+        "Insulation installed INSIDE the duct",
+        "Plastic wrapped outside the duct",
+        "Paint inside the duct",
+        "A cleaning tool"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Duct liner is acoustic/thermal insulation glued and pinned to the interior of the duct. It quiets fan noise and insulates."
+    },
+    {
+      "id": "q_038",
+      "text": "Which tool is used to create a 1-inch fold on a long piece of flashing in the field without a heavy brake?",
+      "options": [
+        "Bar Folder or Folding Tool",
+        "Hammer",
+        "Snips",
+        "Crimper"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A folding tool (often handmade or a 'bar folder') is a slotted steel bar that slips over the edge of the metal to leverage a clean bend manually."
+    },
+    {
+      "id": "q_039",
+      "text": "What is a 'Drive Turner' or 'Cleat Bender' tool used for?",
+      "options": [
+        "Bending the 1/2 inch tabs on the duct to accept the drive cleat",
+        "Making S-slips",
+        "Turning the fan",
+        "Driving screws"
+      ],
+      "correctIndex": 0,
+      "reasoning": "To install a drive cleat, the raw edge of the duct must be folded back 180 degrees (about 1/2 inch). A drive turner tool makes this specific bend quickly."
+    },
+    {
+      "id": "q_040",
+      "text": "When flashing a roof penetration, what is the 'Cricket' or 'Saddle' used for?",
+      "options": [
+        "Diverting water around the high side of a chimney/curb",
+        "Venting the roof",
+        "Supporting the unit",
+        "Decorating the roof"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A cricket is a peaked structure built behind a wide penetration (like a curb or chimney) to split water flow and prevent pooling."
+    },
+    {
+      "id": "q_041",
+      "text": "Which metal is typically used for commercial kitchen hoods and backsplashes because it is sanitary and corrosion-resistant?",
+      "options": [
+        "Stainless Steel",
+        "Galvanized Steel",
+        "Aluminum",
+        "Black Iron"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Stainless steel (usually Type 304) is non-porous, easy to clean, and withstands harsh cleaning chemicals and moisture without rusting."
+    },
+    {
+      "id": "q_042",
+      "text": "What is the primary hazard when welding Galvanized steel?",
+      "options": [
+        "Zinc Fumes (Metal Fume Fever)",
+        "Rust",
+        "Fire",
+        "Electric Shock"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Heating the zinc coating releases toxic zinc oxide fumes. Breathing them causes flu-like symptoms known as Metal Fume Fever."
+    },
+    {
+      "id": "q_043",
+      "text": "You are creating a Snap Lock pipe. What machine forms the female receiver seam?",
+      "options": [
+        "Snap Lock Machine (or Pipe Lock Machine)",
+        "Pittsburgh Machine",
+        "Brake",
+        "Beader"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A specialized roll former creates the button-punch or snap-lock seam used on round pipe and residential rectangular duct."
+    },
+    {
+      "id": "q_044",
+      "text": "What is the function of a 'Canvas Connector' or 'Flexible Connection' at the unit?",
+      "options": [
+        "To isolate vibration so unit noise doesn't travel through the ductwork",
+        "To filter air",
+        "To look good",
+        "To allow for misalignment"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fans vibrate. If hard-piped, the ductwork acts like a speaker, carrying the hum through the building. A canvas (flexible) connector breaks this mechanical bridge."
+    },
+    {
+      "id": "q_045",
+      "text": "When fabricating an architectural coping cap for a parapet wall, why is a 'Cleat' or 'Hook Strip' installed on the exterior face?",
+      "options": [
+        "To hook the bottom of the coping so no face nails are exposed",
+        "To drain water",
+        "To hold insulation",
+        "To add weight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Exposed nails on top of a wall eventually leak. A continuous cleat is nailed to the wall, and the coping hooks onto it, allowing thermal movement without exposed fasteners."
+    },
+    {
+      "id": "q_046",
+      "text": "Which drill bit tip design is best for drilling into sheet metal without 'walking'?",
+      "options": [
+        "Split Point",
+        "Brad Point",
+        "Auger",
+        "Masonry"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A split point (135 degree) bit starts cutting immediately on contact, preventing the bit from skating across the slick metal surface."
+    },
+    {
+      "id": "q_047",
+      "text": "What is the purpose of 'beading' round pipe (crimping a ridge near the end)?",
+      "options": [
+        "To provide a stop for the flex duct or joining pipe so it doesn't slip off",
+        "To look nice",
+        "To cut the pipe",
+        "To seal it"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A bead gives a hose clamp or zip tie something to grab onto (for flex duct) or acts as a stiffener/stop for insertion."
+    },
+    {
+      "id": "q_048",
+      "text": "You are shearing stainless steel. How does its hardness compare to galvanized steel?",
+      "options": [
+        "Stainless is much harder and work-hardens; it requires tighter shear gaps and sharper blades",
+        "Stainless is softer",
+        "They are identical",
+        "Stainless cannot be sheared"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Stainless steel is tougher and 'work hardens' (gets harder as you cut/bend it). It wears out tools faster and requires precise machine setup."
+    },
+    {
+      "id": "q_049",
+      "text": "What is a 'Unishear'?",
+      "options": [
+        "A handheld electric shear for cutting sheet metal",
+        "A unicycle",
+        "A large floor shear",
+        "A type of snip"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Unishear is a common term for power shears that nibble or shear a strip of metal, allowing for continuous cuts in large sheets."
+    },
+    {
+      "id": "q_050",
+      "text": "In duct design, what does 'Static Pressure' measure?",
+      "options": [
+        "The outward pressure of air against the duct walls (resistance to flow)",
+        "The speed of the air",
+        "The temperature",
+        "The weight of the duct"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Static pressure is the potential energy in the duct system. High static pressure usually indicates high resistance (undersized ducts, clogged filters)."
+    },
+    {
+      "id": "q_051",
+      "text": "What tool do you use to tighten a 'Tek' screw?",
+      "options": [
+        "Drill/Driver with a nut driver bit (usually 1/4 or 5/16)",
+        "Hammer",
+        "Wrench",
+        "Pliers"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tek screws are self-drilling screws with hex heads. They are driven with a magnetic nut driver bit."
+    },
+    {
+      "id": "q_052",
+      "text": "When installing a rectangular duct elbow, what does 'Throat Radius' refer to?",
+      "options": [
+        "The radius of the inside curve",
+        "The radius of the outside curve (Heel)",
+        "The width of the duct",
+        "The length of the duct"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The throat is the inside curve. A square throat (0 radius) creates turbulence. A radiused throat improves airflow."
+    },
+    {
+      "id": "q_053",
+      "text": "What is the purpose of a 'Damper' in a duct run?",
+      "options": [
+        "To regulate or stop airflow",
+        "To filter air",
+        "To heat air",
+        "To connect pipes"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Volume dampers (manual or motorized) obstruct the airway to balance flow between different rooms."
+    },
+    {
+      "id": "q_054",
+      "text": "Why is 'Aluminum' preferred for ductwork in MRI rooms or areas with high moisture?",
+      "options": [
+        "It is non-magnetic and highly corrosion resistant",
+        "It is cheap",
+        "It is heavy",
+        "It is strong"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MRI machines have massive magnets; steel ducts would be dangerous. Aluminum is non-magnetic. It also resists oxidation in humid pools/spas."
+    },
+    {
+      "id": "q_055",
+      "text": "You are fabricating a 'Bird Screen' for an intake louver. What is its purpose?",
+      "options": [
+        "To prevent birds and large debris from entering the HVAC system",
+        "To catch birds",
+        "To filter dust",
+        "To slow airflow"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Large mesh (1/2 inch) screens keep wildlife out of the fresh air intakes."
+    },
+    {
+      "id": "q_056",
+      "text": "What is 'Oil Canning' in sheet metal?",
+      "options": [
+        "Visible waviness or buckling in the flat areas of metal panels",
+        "Storing oil cans",
+        "Lubricating the metal",
+        "Painting the metal"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Oil canning is an aesthetic defect where stress (thermal expansion, uneven installation) causes flat metal panels to look wavy."
+    },
+    {
+      "id": "q_057",
+      "text": "When soldering a vertical seam, why do you 'tack' it first?",
+      "options": [
+        "To hold the pieces in alignment and prevent warping while soldering the full seam",
+        "To test the heat",
+        "To save solder",
+        "To look good"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Heat causes expansion. If you run a long seam without tacking, the metal will warp and the gap will open up or close shut."
+    },
+    {
+      "id": "q_058",
+      "text": "What is the 'Heel' of an elbow?",
+      "options": [
+        "The outside curve (radius)",
+        "The inside curve (throat)",
+        "The flange",
+        "The vane"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Heel is the long, outer curve of the elbow. The Throat is the short, inner curve."
+    },
+    {
+      "id": "q_059",
+      "text": "Which saw is best for cutting heavy gauge angle iron for duct supports?",
+      "options": [
+        "Porta-band (Portable Band Saw) or Chop Saw",
+        "Snips",
+        "Jigsaw",
+        "Handsaw"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Angle iron is too thick for snips. A bandsaw or abrasive chop saw cuts it cleanly and safely."
+    },
+    {
+      "id": "q_060",
+      "text": "What is the purpose of a 'Drip Edge' on architectural flashing?",
+      "options": [
+        "To kick water away from the building face so it drips clear",
+        "To collect water",
+        "To hold the flashing",
+        "To look sharp"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Without a kick-out bend (drip edge) at the bottom, water surface tension would cause it to run down the face of the building, causing stains."
+    },
+    {
+      "id": "q_061",
+      "text": "You are using a 'Notcher'. What does this tool do?",
+      "options": [
+        "Cuts a V or square shape out of the corner/edge of sheet metal",
+        "Drills holes",
+        "Bends metal",
+        "Welds metal"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Notchers remove metal at corners so flanges can be folded up without overlapping/bunching at the corner."
+    },
+    {
+      "id": "q_062",
+      "text": "When installing a roof curb, why must the corners be soldered or fully welded?",
+      "options": [
+        "To be watertight against standing water/snow",
+        "To look seamless",
+        "To add strength",
+        "Because bolts leak"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Roof curbs penetrate the roof membrane. Corners are vulnerable leak points and must be fused solid."
+    },
+    {
+      "id": "q_063",
+      "text": "What is 'Annealed' Copper?",
+      "options": [
+        "Copper that has been heated and cooled to make it soft and workable",
+        "Hardened copper",
+        "Plated copper",
+        "Painted copper"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Work hardening makes copper brittle. Annealing softens it, essential for flashing complex shapes or spinning."
+    },
+    {
+      "id": "q_064",
+      "text": "Which hammer is specifically designed for sheet metal work, often featuring a square face and a beveled edge?",
+      "options": [
+        "Tinner's Hammer (Setting Hammer)",
+        "Claw Hammer",
+        "Sledge Hammer",
+        "Ball Peen Hammer"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A setting hammer has a sharp edge for peening seams and a flat face for flattening locks."
+    },
+    {
+      "id": "q_065",
+      "text": "You are assembling a 3-piece elbow. What is the 'Gore'?",
+      "options": [
+        "One of the wedge-shaped sections that make up the elbow",
+        "The seam",
+        "The rivet",
+        "The throat"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Round elbows are made of angled segments called gores. A 3-piece elbow has 3 gores."
+    },
+    {
+      "id": "q_066",
+      "text": "Why are 'Stiffening Beads' rolled into large rectangular ducts?",
+      "options": [
+        "To prevent the large flat panels from bowing or vibrating (oil canning)",
+        "To look nice",
+        "To slow airflow",
+        "To catch dirt"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Just like cross-breaking, beading adds structural rigidity to light gauge metal over long spans."
+    },
+    {
+      "id": "q_067",
+      "text": "What is a 'Draft Diverter' or 'Draft Hood' on a gas appliance vent?",
+      "options": [
+        "A device that prevents downdrafts from blowing the pilot light out and allows exhaust to escape if the chimney is blocked",
+        "A fan",
+        "A filter",
+        "A cap"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It decouples the appliance from the chimney draft, ensuring safe combustion regardless of wind conditions."
+    },
+    {
+      "id": "q_068",
+      "text": "When hanging round spiral duct, what is a 'Tear Drop' hanger?",
+      "options": [
+        "A strap that wraps around the duct and twists at the top to attach to a rod",
+        "A crying installer",
+        "A bolt",
+        "A wire"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It loops around the duct and attaches to a single point above, forming a tear drop shape."
+    },
+    {
+      "id": "q_069",
+      "text": "What is the purpose of a 'Register Boot'?",
+      "options": [
+        "To transition from round branch duct to the rectangular register grill",
+        "To wear on your feet",
+        "To filter air",
+        "To dampen sound"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The boot connects the rough-in pipe (usually round) to the finish grill (rectangular) in the floor or ceiling."
+    },
+    {
+      "id": "q_070",
+      "text": "In layout, what is the 'Centerline Radius'?",
+      "options": [
+        "The measurement from the vertex to the center of the duct/pipe curve",
+        "The throat radius",
+        "The heel radius",
+        "The diameter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The centerline radius is the average path of the airflow and is crucial for calculating the true length of an elbow."
+    },
+    {
+      "id": "q_071",
+      "text": "Why do you 'Notch' the corners of a Drive Cleat before hammering it over?",
+      "options": [
+        "To create a decorative tab",
+        "To lock the cleat in place so it doesn't slide off",
+        "To make it sharp",
+        "To cut it shorter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "After sliding the drive cleat on, bending the protruding tabs over locks the joint. Notching helps bend it cleanly or creates a barb."
+    },
+    {
+      "id": "q_072",
+      "text": "What is a 'Blind' rivet?",
+      "options": [
+        "A rivet that can be installed from one side (like a Pop rivet)",
+        "A hidden rivet",
+        "A plastic rivet",
+        "A screw"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It's called blind because you don't need to see or access the other side of the work piece."
+    },
+    {
+      "id": "q_073",
+      "text": "When fabricating a dripping pan, why do you solder the corners?",
+      "options": [
+        "To make them watertight",
+        "To hold them together only",
+        "To look silver",
+        "To add weight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A mechanical fold can leak liquids. Soldering seals the corner completely."
+    },
+    {
+      "id": "q_074",
+      "text": "What is the standard length of a joint of rectangular duct from a coil line?",
+      "options": [
+        "5 feet (60 inches)",
+        "4 feet",
+        "8 feet",
+        "10 feet"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard coil lines produce 5-foot sections (ignoring the connector allowances). Standard sheets typically come in 8 or 10 ft, but shop duct is often 5 ft for handling."
+    },
+    {
+      "id": "q_075",
+      "text": "What is a 'Slip Roll' machine used for?",
+      "options": [
+        "Curving flat sheet metal into cylinders or arcs",
+        "Folding sharp angles",
+        "Cutting metal",
+        "Punching holes"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Three rollers bend the metal gradually into a curve to make round pipe or curved panels."
+    },
+    {
+      "id": "q_076",
+      "text": "Why is 'Copper' used for roofing flashing despite its cost?",
+      "options": [
+        "Extreme longevity (100+ years) and ease of soldering",
+        "It is cheap",
+        "It is light",
+        "It is magnetic"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Copper doesn't rust; it patinas. It is soft, easy to form/solder, and lasts indefinitely."
+    },
+    {
+      "id": "q_077",
+      "text": "What is a 'Scratch Awl' used for in layout?",
+      "options": [
+        "Scribing lines into the metal surface",
+        "Punching holes",
+        "Driving screws",
+        "Cutting"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Pencils rub off. A scratch awl etches a precise, permanent line into the metal coating."
+    },
+    {
+      "id": "q_078",
+      "text": "When calculating offset, what is the 'Travel'?",
+      "options": [
+        "The length of the diagonal piece connecting the two runs",
+        "The offset distance (Rise)",
+        "The run distance",
+        "The duct width"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Travel is the hypotenuse length—the actual length of the duct piece needed to bridge the offset."
+    },
+    {
+      "id": "q_079",
+      "text": "What safety gear is MANDATORY when handling sheet metal?",
+      "options": [
+        "Cut-resistant gloves",
+        "Ear plugs only",
+        "Sandals",
+        "Sunglasses"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Raw sheet metal edges are razor sharp (burrs). Gloves (Kevlar/Leather) are non-negotiable."
+    },
+    {
+      "id": "q_080",
+      "text": "What is a 'Pittsburgh Opening' tool (or bone)?",
+      "options": [
+        "A flat tool used to pry open a hammered-shut Pittsburgh lock or adjust the pocket",
+        "A hammer",
+        "A saw",
+        "A drill"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sometimes the pocket gets crushed. The opener tool re-spreads the gap so the flange can be inserted."
+    },
+    {
+      "id": "q_081",
+      "text": "Why are duct seams usually staggered when installing multiple sections?",
+      "options": [
+        "To maintain structural integrity and avoid weak points",
+        "To look confusing",
+        "To waste material",
+        "It doesn't matter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Aligning seams (especially longitudinal ones) creates a hinge point. Staggering them stiffens the overall assembly."
+    },
+    {
+      "id": "q_082",
+      "text": "What is the 'Neutral Axis' in bending?",
+      "options": [
+        "The layer within the metal thickness that neither stretches nor compresses during bending",
+        "The center of the sheet",
+        "The brake line",
+        "The edge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "This is the theoretical line used for bend calculations (Bend Allowance)."
+    },
+    {
+      "id": "q_083",
+      "text": "What is a 'Plenum Zipper'?",
+      "options": [
+        "A specialized tool to air-hammer a Pittsburgh lock closed",
+        "A coat zipper",
+        "A cutter",
+        "A measuring tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Manual hammering is slow. An air hammer attachment (zipper) speeds up closing the seam."
+    },
+    {
+      "id": "q_084",
+      "text": "What is 'Fish-paper' or 'Gasket tape' used for in flanged connections?",
+      "options": [
+        "To create an air-tight seal between the two mating flanges",
+        "To insulate the duct",
+        "To lubricate the joint",
+        "To mark the joint"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Metal-on-metal leaks air. A gasket is required in TDC/TDF or flange joints."
+    },
+    {
+      "id": "q_085",
+      "text": "What is 'Thermal Break' in duct installation?",
+      "options": [
+        "Preventing heat transfer between the duct and its support/building",
+        "Breaking the heater",
+        "Cutting the insulation",
+        "A lunch break"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Isolating cold ducts from hot hangers prevents condensation spots."
+    },
+    {
+      "id": "q_086",
+      "text": "Which sheet metal material requires a plastic film (PVC) protection during fabrication to prevent scratches?",
+      "options": [
+        "Stainless Steel #4 Finish (Brushed)",
+        "Galvanized",
+        "Black Iron",
+        "Hot Rolled"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Architectural stainless finishes are cosmetic. Scratches ruin the value. They come with peel-coat protection."
+    },
+    {
+      "id": "q_087",
+      "text": "What is a 'Return Air' duct?",
+      "options": [
+        "Duct carrying air back to the furnace/AHU to be conditioned",
+        "Duct blowing air into the room",
+        "Exhaust duct",
+        "Fresh air intake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Supply goes out; Return comes back. It completes the loop."
+    },
+    {
+      "id": "q_088",
+      "text": "Why do you use 'Strap Hangers' on rectangular duct?",
+      "options": [
+        "To support the weight of the duct from the joystick/beam above",
+        "To wrap the duct",
+        "To seal the duct",
+        "To join the duct"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The strap screws to the side of the duct and the structure above."
+    },
+    {
+      "id": "q_089",
+      "text": "What is 'Triangulation' in layout?",
+      "options": [
+        "A method of developing a pattern using a series of triangles to map the surface",
+        "Drawing three lines",
+        "Using a square",
+        "Guessing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It breaks complex 3D shapes into measurable 2D triangles."
+    },
+    {
+      "id": "q_090",
+      "text": "When installing a roof jack (flashing for a pipe), the top edge goes under the shingles, and the bottom edge goes:",
+      "options": [
+        "Over the shingles",
+        "Under the shingles",
+        "In the gutter",
+        "Cut off"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water shedding principle: Top is covered; bottom sits on top to let water run off."
+    },
+    {
+      "id": "q_091",
+      "text": "What is the purpose of a 'Duct Saddle' support?",
+      "options": [
+        "To prevent round duct from kinking at the hanger point",
+        "To ride the duct",
+        "To join two pipes",
+        "To seal leaks"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Wire hangers can crush flex/round duct. A saddle spreads the load."
+    },
+    {
+      "id": "q_092",
+      "text": "What is a 'Plenum Turn'?",
+      "options": [
+        "A scoop or vane in the plenum to direct airflow into a trunk",
+        "Turning the unit",
+        "A 90 degree elbow",
+        "A box"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It helps manage high velocity air leaving the unit."
+    },
+    {
+      "id": "q_093",
+      "text": "Why is 'Black Iron' used for kitchen grease ducts instead of galvanized?",
+      "options": [
+        "Zinc flakes off at high temperatures; welded black iron is liquid tight and heat resistant",
+        "It is cheaper",
+        "It looks better",
+        "It is lighter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Grease fires are hot. Galvanizing fails. Black iron (carbon steel) is welded liquid tight."
+    },
+    {
+      "id": "q_094",
+      "text": "What is a 'Nibbler'?",
+      "options": [
+        "A power tool that punches out tiny chips to cut metal",
+        "A small snack",
+        "A shear",
+        "A drill"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Nibblers can cut tight curves and cross corrugations without distorting the metal."
+    },
+    {
+      "id": "q_095",
+      "text": "When fabricating a fitting, what is the 'Seam Allowance'?",
+      "options": [
+        "Extra material added to the pattern to form the lock/connection",
+        "Waste",
+        "The cut line",
+        "The bend line"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If you cut the exact finished size, you have no metal left to fold the lock."
+    },
+    {
+      "id": "q_096",
+      "text": "What is 'Phosphoric Acid' used for in sheet metal?",
+      "options": [
+        "Cleaning/etching metal before soldering or painting",
+        "Lubrication",
+        "Fuel",
+        "Glue"
+      ],
+      "correctIndex": 0,
+      "reasoning": "It etches galvanized or steel surfaces."
+    },
+    {
+      "id": "q_097",
+      "text": "What is the standard spacing for supports on a horizontal duct run?",
+      "options": [
+        "Every 8 to 10 feet (depends on code/size)",
+        "Every 2 feet",
+        "Every 20 feet",
+        "No supports needed"
+      ],
+      "correctIndex": 0,
+      "reasoning": "SMACNA standards dictate spacing to prevent sagging."
+    },
+    {
+      "id": "q_098",
+      "text": "Why is 'Permeability' important in duct wrap insulation?",
+      "options": [
+        "To prevent moisture vapor from reaching the cold duct surface (Vapor Barrier)",
+        "To let air in",
+        "To stick better",
+        "To look shiny"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the outer barrier rips, moisture gets in, condenses, and ruins the insulation (soggy)."
+    },
+    {
+      "id": "q_099",
+      "text": "What is a 'Hole Saw' used for?",
+      "options": [
+        "Cutting large circular holes for pipe penetrations",
+        "Cutting straight lines",
+        "Drilling pilot holes",
+        "Smoothing edges"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A cylindrical saw blade used in a drill."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the primary function of a 'Louvers'?",
+      "options": [
+        "To allow airflow while blocking rain/sight",
+        "To stop air",
+        "To filter dust",
+        "To heat air"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Angled slats (blades) shed rain while letting air pass."
+    }
+  ]
+}

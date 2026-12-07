@@ -1,0 +1,1169 @@
+{
+  "icon": "format_paint",
+  "title": "Drywall Finisher",
+  "desc": "Taping & Mudding",
+  "id": "drywall",
+  "questions": [
+    {
+      "text": "You are finishing a wall longer than 12 feet where two cut (non-tapered) ends of drywall meet. To successfully hide this 'butt joint' and prevent a visible hump, what is the best finishing strategy?",
+      "options": [
+        "Treat it exactly like a tapered joint with a 4-inch width",
+        "Feather the compound out 12 to 24 inches wide to disguise the hump",
+        "Sand the paper face down to the gypsum core before taping",
+        "Use a heavy texture to hide it without feathering"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Butt joints have no recessed taper, so the tape and mud sit on top of the board surface. To create the illusion of flatness, you must feather the mud out very wide (12-24 inches). Sanding into the core ruins the board's integrity, and standard narrow taping will leave a visible ridge.",
+      "id": "0cXuU8JvftQ4c89l78Pw"
+    },
+    {
+      "text": "When sanding a large ceiling, you opt to use a pole sander instead of a hand block on a ladder. Beyond speed, what is the primary ergonomic and safety benefit of this tool?",
+      "options": [
+        "It eliminates the need for dust masks",
+        "It significantly reduces operator fatigue and ladder fall risks",
+        "It allows you to apply more pressure than a hand block",
+        "It polishes the paint better"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pole sanders allow the finisher to work from the floor, eliminating the constant climbing up and down ladders (fall risk) and reducing the strain on shoulders and arms (fatigue). It does not eliminate dust or the need for PPE.",
+      "id": "2UiZEyjOtLmf18hrQtQZ"
+    },
+    {
+      "text": "A client requests a 'Old World' or uneven, artistic finish. You decide to apply a Skip Trowel texture. How is this typically applied?",
+      "options": [
+        "Sprayed on with a hopper and left alone",
+        "Applied by hand, keeping the knife at a low angle to 'skip' over the surface",
+        "Rolled on with a paint roller",
+        "Sanded into the wall after the mud dries"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Skip trowel is a hand-applied texture where the knife is held at a specific angle to allow the mud to skip across the surface, creating irregular peaks and valleys. It is not a spray texture.",
+      "id": "75XoY6ShuUptbvzrW4Tf"
+    },
+    {
+      "text": "You need to fill a deep gap in a corner bead before applying the finish coat. Which compound provides the minimal shrinkage and highest hardness for this pre-fill?",
+      "options": [
+        "Topping Compound",
+        "All-Purpose Joint Compound",
+        "Hot Mud (Setting-Type Compound)",
+        "Lightweight Spackle"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Setting-type compounds (Hot Mud) harden via a chemical reaction rather than evaporation. They shrink very little and dry extremely hard, making them ideal for pre-filling deep gaps where standard mud would shrink and crack.",
+      "id": "8TTM3nrpJcxynS4iKG3Q"
+    },
+    {
+      "text": "A contract specifies a Level 4 finish for a residential living room to be painted with flat latex. What specific steps are required to achieve this?",
+      "options": [
+        "Tape embedded in mud, plus two separate coats over joints/fasteners, sanded smooth",
+        "A thin skim coat over the entire surface of the wall",
+        "Tape embedded in mud with just one coat over fasteners",
+        "No tape, just mud over the screw heads"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Level 4 is the standard residential smooth wall finish. It requires taping (embedding) followed by two separate coats of compound over all flat joints and angles, and three coats over fasteners, all sanded smooth. Skim coating is Level 5.",
+      "id": "9Y0p12ZZ8lhMBoeHMX35"
+    },
+    {
+      "text": "You are installing outside corners in a high-traffic hallway. Why might you choose a paper-faced metal bead (like No-Coat) over a standard nail-on metal bead?",
+      "options": [
+        "It is cheaper to purchase",
+        "The paper flanges resist cracking and edge chipping better than metal",
+        "It does not require any compound to install",
+        "It creates a sharp, dangerous edge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Paper-faced beads are installed with compound. The mud bonds to the paper flanges much stronger than it bonds to bare metal, significantly reducing the chance of cracks appearing along the bead edge if the wall is bumped.",
+      "id": "A4VO9DLbn6hNHuitXMHQ"
+    },
+    {
+      "text": "You have finished a wall to Level 4, but the architect is concerned about 'joint banding' showing through the gloss paint. What product can be applied to equalize the porosity and texture between the paper and the mud?",
+      "options": [
+        "Standard PVA primer",
+        "High-build Primer Surfacer",
+        "Watered-down joint compound",
+        "Oil-based stain blocker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Primer Surfacer (or 'Level 5 Primer') is a thick, high-build paint applied wet. It helps equalize the difference in texture and suction between the smooth drywall face paper and the sanded joint compound, mimicking a Level 5 skim coat.",
+      "id": "AkA9csOzzPH9h8zEknA9"
+    },
+    {
+      "text": "Before starting to roll paint on a finished drywall ceiling, you mix all the separate cans of paint into one large container. This process is called 'boxing'. Why is this critical?",
+      "options": [
+        "To make the paint dry faster",
+        "To ensure color consistency and prevent shade variations between cans",
+        "To remove lumps from the paint",
+        "To warm up the paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Even within the same batch, paint cans can vary slightly in color. 'Boxing' ensures that the entire project has a uniform color and sheen by blending the gallons together before application.",
+      "id": "BT4VNdQtpBXbL9P8dfXQ"
+    },
+    {
+      "text": "You are performing a final quality check on a Level 5 wall. You hold a high-lumen light against the wall surface and shine it parallel to the wall. What is this inspection method called?",
+      "options": [
+        "Candling or Raking Light test",
+        "Flash photography test",
+        "Infrared scanning",
+        "Blue light inspection"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Raking light (or candling) involves placing a light against the wall to cast long shadows. This reveals even the slightest humps, dips, or scratches that wouldn't be visible under normal lighting.",
+      "id": "CvLjvJpuXOulHSq9XW9w"
+    },
+    {
+      "text": "What is the primary function of a metal corner bead on an outside wall corner?",
+      "options": [
+        "To hold the drywall sheets to the studs",
+        "To protect the gypsum core from impact damage and define a straight line",
+        "To insulate the corner",
+        "To provide a ground for electrical wires"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Outside corners are vulnerable to impact. Corner bead provides a durable edge (metal or plastic) that protects the soft gypsum core and provides a straight edge for the finisher to trowel against.",
+      "id": "FqYbAIqAvfUyFgYQGIjq"
+    },
+    {
+      "text": "A customer complains that they can see the drywall joints in the hallway only when the morning sun hits the wall from the side window. This phenomenon is known as:",
+      "options": [
+        "Critical Lighting (or Glancing Light)",
+        "Poor paint coverage",
+        "Chemical reaction",
+        "Framing shrinkage"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Critical or glancing light hits the surface at a steep angle (less than 15 degrees), exaggerating very minor surface irregularities. Even a good finish can look bad under glancing light without a Level 5 finish.",
+      "id": "G112oD9KmDw4xWGz1yol"
+    },
+    {
+      "text": "You encounter a gap of 1/2 inch between sheets before taping. Why must you pre-fill this gap with setting compound before applying tape?",
+      "options": [
+        "It isn't necessary; tape bridges all gaps",
+        "To create a solid backing for the tape and prevent the void from causing blisters or cracks",
+        "To make the wall waterproof",
+        "To use up extra material"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you tape over a hollow gap, the tape has no support. It will likely blister or crack as the compound dries. Pre-filling creates a continuous solid surface for the tape to bond to.",
+      "id": "HfxfNpICuYC0HAjNvWDo"
+    },
+    {
+      "text": "While inspecting a hanger's work, you notice the screws on the edge of the drywall sheets are spaced very far apart. What is the maximum recommended spacing for edge screws on standard drywall installation?",
+      "options": [
+        "4 inches",
+        "8 inches",
+        "16 inches",
+        "24 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Code typically requires screws to be spaced no more than 8 inches apart on the edges of the sheet (and usually 12 inches in the field/center) to ensure the board is tight against the framing and to prevent popping.",
+      "id": "Hi5Ml6VGp4FWQVlLPTkX"
+    },
+    {
+      "text": "You are finishing drywall that terminates directly against a suspended ceiling grid or a finished masonry wall. Which trim bead creates a clean, finished edge without requiring tape?",
+      "options": [
+        "L-Trim (J-Bead)",
+        "Bullnose",
+        "Paper tape",
+        "Flex tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "L-Trim (often called J-Bead) caps the raw edge of the drywall board. It is used when the drywall butts up against a dissimilar material (like brick or ceiling grid) where you cannot float mud over the transition.",
+      "id": "HmDjTsYYYeizhMTYX76Q"
+    },
+    {
+      "text": "You are mixing 'Easy Sand 45' for a repair patch. What does the number '45' indicate?",
+      "options": [
+        "The approximate working time in minutes before the mix sets hard",
+        "The grit of sandpaper required to finish it",
+        "The weight of the bag in pounds",
+        "The percentage of glue in the mix"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The number on setting compounds (20, 45, 90) indicates the approximate minutes of working time you have before the chemical reaction causes the mud to harden (set).",
+      "id": "I3t22dOVL33iD6pFwz7S"
+    },
+    {
+      "text": "When using automatic taping tools, what is the specific function of the 'Angle Box' (or Angle Head/Glazer)?",
+      "options": [
+        "It pumps mud into the corner",
+        "It feathers and finishes the mud in 90-degree inside corners after the roller",
+        "It cuts the tape to length",
+        "It sands the corner"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Angle Head is a finishing tool. After the corner roller beds the tape, the Angle Head is run over the corner to distribute the mud evenly and feather the edges in one pass.",
+      "id": "ILYKuerTMaGBnQFasDWK"
+    },
+    {
+      "text": "In the context of the trade, what does the term 'Taping' strictly refer to?",
+      "options": [
+        "Applying blue painters tape to trim",
+        "The process of embedding joint tape into wet compound over seams",
+        "Applying the final skim coat",
+        "Measuring the room dimensions"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Taping is the specific stage where paper or mesh tape is embedded into the initial coat of mud to bond two sheets together. Subsequent coats are 'blocking', 'skimming', or 'finishing'.",
+      "id": "Jb44d3jSNIwinpEAyLAm"
+    },
+    {
+      "text": "You are finishing a butt joint (end-to-end). Why is it common practice to build the joint up slightly higher than the wall surface and feather it wide?",
+      "options": [
+        "Because butt joints are recessed",
+        "Because there is no recess, so you must ramp the mud to hide the thickness of the tape",
+        "To make the wall stronger",
+        "It is a mistake; it should be flat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Unlike tapered edges, butt joints add the thickness of the tape on top of the board. To hide this hump, the finisher must create a very gradual slope (ramp) over a wide area so the eye cannot detect the rise.",
+      "id": "Jg8RjTNLB4SgcH46kHZI"
+    },
+    {
+      "text": "After applying a coat of mud, you notice 'ridges' or 'lap marks' running parallel to your knife stroke. What is the most likely cause?",
+      "options": [
+        "The mud is too thin",
+        "Failure to apply pressure to the outer edge of the knife to feather the edge",
+        "The wall is too dry",
+        "You are using a stainless steel knife"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ridges (or lap marks) occur when the finisher does not press hard enough on the leading edge of the knife/trowel to wipe the mud tight to the drywall, leaving a step of excess mud.",
+      "id": "KEuv87yZtQLfdgmw6umG"
+    },
+    {
+      "text": "When hanging drywall, one side has a smoother paper face (usually white or grey) and the other is rougher (usually brown). Which side must face out?",
+      "options": [
+        "The brown side",
+        "The smooth white/grey side",
+        "It doesn't matter",
+        "The side with the most writing on it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The white/grey face is the finished paper designed to accept paint and compound. The brown back paper is rougher and not designed for finishing.",
+      "id": "KdubaBvca8ZAfIAPI6Aj"
+    },
+    {
+      "text": "You are repairing a stress crack using fiberglass mesh tape. Which type of compound MUST be used for the first coat over the mesh?",
+      "options": [
+        "All-Purpose Joint Compound",
+        "Setting-Type (Hot Mud) Compound",
+        "Topping Compound",
+        "Spackle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mesh tape is self-adhesive but stretchy and has no paper fibers to bind. It relies entirely on the strength of the compound. Standard drying muds are too weak and will allow the crack to reappear. Hot mud (setting type) is required to lock the mesh in place.",
+      "id": "Kvy3qvKQdW3CZKtDabln"
+    },
+    {
+      "text": "While finishing a patch, you use a wet sponge to wipe the outer edges of the mud before it fully dries. What is the purpose of this 'wet sanding' technique?",
+      "options": [
+        "To remove all the mud",
+        "To feather the edge into the painted surface without creating dust",
+        "To make the mud dry faster",
+        "To add texture"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wet sanding or sponging dissolves the thin outer edge of the compound, blending it seamlessly into the existing wall texture without creating airborne silica dust, which is ideal for inhabited repairs.",
+      "id": "MlUsS7RcWn8vc0kfLL5V"
+    },
+    {
+      "text": "OSHA regulations strictly control exposure to silica dust. Besides wearing a respirator, what is the most effective engineering control when sanding drywall?",
+      "options": [
+        "Opening a window",
+        "Using a vacuum-assist sander (dustless sanding system)",
+        "Sweeping immediately after",
+        "Using a box fan"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Vacuum-assist sanders capture dust at the source (the sanding head) before it becomes airborne. This is an engineering control, which is preferred over PPE alone.",
+      "id": "OTsI2PZvGDEPBwxbb4rc"
+    },
+    {
+      "text": "You are verifying materials for a commercial garage firewall. The plans call for 'Type X' drywall. What distinguishes Type X from standard drywall?",
+      "options": [
+        "It is waterproof",
+        "It has a fire-resistant core reinforced with glass fibers",
+        "It is half the weight of standard board",
+        "It is flexible for curved walls"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Type X is fire-rated drywall. It is usually 5/8\" thick and contains glass fibers and additives in the gypsum core that resist disintegration during a fire, slowing the spread of heat.",
+      "id": "RTyowqRTfSbjLmF6c0U8"
+    },
+    {
+      "text": "A client requests 'Bullnose' corners for their home. What is the defining characteristic of this bead?",
+      "options": [
+        "It is perfectly square",
+        "It has a rounded radius rather than a sharp 90-degree angle",
+        "It has a decorative pattern stamped into it",
+        "It is made of wood"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bullnose bead creates a soft, rounded corner. It requires special attention when installing baseboards and paint transitions because it lacks a sharp termination point.",
+      "id": "RXOoqWdy51Vy4F1Dqg7s"
+    },
+    {
+      "text": "You are sanding the final coat of a Level 4 finish. Which grit sandpaper is most appropriate to avoid leaving visible scratches?",
+      "options": [
+        "60 to 80 grit",
+        "150 to 220 grit",
+        "30 to 40 grit",
+        "400 to 600 grit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Final sanding requires fine grit (150-220) to smooth the compound without leaving deep scratches that paint will reveal. Coarse grits like 80 are for rough shaping only.",
+      "id": "VKuML1Z6x3NjF0ksSaED"
+    },
+    {
+      "text": "A new apprentice asks about the difference between a 'Hawk and Trowel' vs 'Pan and Knife'. Which statement is accurate?",
+      "options": [
+        "A trowel is generally better for skimming large areas flat, while a knife follows the wall contours more",
+        "A hawk holds less mud than a pan",
+        "Trowels are only for plaster, not drywall",
+        "Pans are illegal in commercial work"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The trowel is a rigid, flat tool ideal for flattening humps and skimming. The taping knife (used with a pan) has more flex, allowing it to follow the slight contours of the wall. Both are standard tools.",
+      "id": "WS0ZNwxug8zCAjORk9D0"
+    },
+    {
+      "text": "After running the automatic taper (bazooka) in the corners, you immediately use a 'Corner Roller'. What is the purpose of this tool?",
+      "options": [
+        "To apply more mud",
+        "To firmly bed the tape into the corner angle and remove excess mud from behind the tape",
+        "To texture the corner",
+        "To cut the tape"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The bazooka applies the tape and mud, but the tape is often loose or rounded. The corner roller pushes the tape tight into the sharp 90-degree angle, ensuring a good bond and sharp corner.",
+      "id": "X7RsOYLTJSMIVq71vSn0"
+    },
+    {
+      "text": "A specification calls for a Level 3 finish. Where is this finish level typically used?",
+      "options": [
+        "High-end foyers with gloss paint",
+        "Areas that will receive a heavy to medium texture (spray or hand applied)",
+        "Garages only",
+        "Behind cabinetry"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Level 3 involves taping and one coat of mud over screws and joints. It is smooth enough for heavy textures (like knockdown or popcorn) to hide the tool marks, but not smooth enough for flat paint.",
+      "id": "Z8zMr5EDAibyyraCH7GK"
+    },
+    {
+      "text": "What is the standard size of a residential drywall sheet?",
+      "options": [
+        "4 feet by 4 feet",
+        "4 feet by 8 feet",
+        "2 feet by 8 feet",
+        "3 feet by 6 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "4x8 is the industry standard, designed to span 16-inch or 24-inch stud centers efficiently.",
+      "id": "dk31UxLS1ecqdYFI1XpB"
+    },
+    {
+      "text": "On a small job where an automatic taper isn't feasible, you might use a 'Banjo'. What does this tool do?",
+      "options": [
+        "It mixes the mud",
+        "It holds a roll of tape and mud, dispensing them simultaneously by hand",
+        "It sands the wall",
+        "It cuts drywall circles"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A banjo is a dry-taping tool. You load a roll of tape and mud into the hopper. As you pull the tape out, it passes through the mud, speeding up the hand-taping process.",
+      "id": "e1d6aTNOcSCc1fCn7rmc"
+    },
+    {
+      "text": "What is the primary advantage of using an 'Automatic Taper' (Bazooka) over hand taping?",
+      "options": [
+        "It is lighter",
+        "It applies the correct amount of compound and tape to the wall simultaneously, drastically increasing speed",
+        "It sands as it tapes",
+        "It requires no cleaning"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Bazooka is the workhorse of production drywall. It automates the application of mud and tape to flats and corners, allowing a finisher to tape significantly more footage per day.",
+      "id": "eG0p7yz6YTCvpJyzI0cN"
+    },
+    {
+      "text": "You are using a 'Nail Spotter' on an extension handle. What task is this tool designed to automate?",
+      "options": [
+        "Driving screws",
+        "Filling and finishing rows of screw/nail depressions",
+        "Painting the ceiling",
+        "Finding studs"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A nail spotter is a small box that runs over fastener lines. It fills the depression and wipes it clean in one pass, much faster than spotting nails by hand with a knife.",
+      "id": "eSzMo6yDhEMrqus8JCiH"
+    },
+    {
+      "text": "You are finishing a bathroom shower area that will be tiled. The hanger used 'Green Board' (or moisture-resistant board). How does this differ from regular drywall?",
+      "options": [
+        "It is fireproof",
+        "The face paper is treated with wax/chemicals to resist moisture penetration",
+        "It is made of concrete",
+        "It is self-adhesive"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Green board (or purple board) has moisture-resistant additives in the paper and core. It delays water damage but is not waterproof. It is standard for damp areas like bathrooms (outside the direct shower spray zone usually).",
+      "id": "hxJyW4QqMb2tpKf5CIna"
+    },
+    {
+      "text": "After the final coat dries, you see small round craters in the mud surface. These are called 'pock marks' or 'fish eyes'. What is the primary cause?",
+      "options": [
+        "Air entrapment in the mud due to over-mixing or insufficient pressure",
+        "The mud was too old",
+        "The wall was too hot",
+        "Using paper tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Mixing compound too fast whips air bubbles into the mix. If the finisher doesn't press hard enough to pop these bubbles during application, they surface as pock marks when the mud dries.",
+      "id": "iDqua04jbi9eg2VfGHge"
+    },
+    {
+      "text": "Why would a finisher choose a 'Sanding Screen' over standard sandpaper?",
+      "options": [
+        "It is cheaper",
+        "The open mesh design prevents clogging (loading up) with dust",
+        "It leaves a smoother finish",
+        "It creates no dust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard sandpaper clogs quickly with drywall dust. Sanding screens have an open weave that allows dust to pass through, lasting longer. However, they can leave deeper scratches if not used carefully.",
+      "id": "jMTMPuC1Dl6IM1GMxFBx"
+    },
+    {
+      "text": "You are applying a 'Knockdown' texture. What is the process?",
+      "options": [
+        "Spray blobs of mud, wait for them to firm up slightly, then flatten the tops with a wide knife",
+        "Spray a fine mist and leave it",
+        "Use a sponge to dab the wall",
+        "Mix sand into the paint"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Knockdown is characterized by flattened plateaus of texture. It is achieved by spraying a splatter pattern, allowing it to set briefly (tack up), and then 'knocking down' the peaks with a wide blade.",
+      "id": "lJPdsUOaS2Tkct01nTf0"
+    },
+    {
+      "text": "You are filling your automatic taper using a loading pump. What is the 'Goose Neck'?",
+      "options": [
+        "A type of light",
+        "The curved metal pipe that connects the pump to the tool's filler valve",
+        "The handle of the bazooka",
+        "A safety strap"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The goose neck is the curved attachment for the loading pump. It curves upward and down to fit into the filler nozzle of the automatic taper (bazooka).",
+      "id": "nL7I6ljYQm0fQBWdamvL"
+    },
+    {
+      "text": "The next day after taping, you see a bubble under the paper tape. You cut it open and find it is dry underneath. What caused this 'blister'?",
+      "options": [
+        "Too much mud under the tape",
+        "Lack of compound under the tape (starved joint) or the mud dried before the tape was embedded",
+        "The tape was too wet",
+        "The screws were loose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blisters occur when the tape lifts from the wall. This happens if there wasn't enough mud applied initially (starved joint) or if the mud skinned over before the tape was pressed into it, preventing a bond.",
+      "id": "o8AMfkAp2EcRNEoZuYm7"
+    },
+    {
+      "text": "You are selecting a compound for the final finish coat on a smooth wall. Why would you choose 'Topping Compound'?",
+      "options": [
+        "It is the strongest compound",
+        "It has low shrinkage, spreads easily, and is very easy to sand",
+        "It creates a waterproof seal",
+        "It can be used for taping"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Topping compound is formulated without the heavy glues needed for taping. This makes it smooth, easy to feather out, and very easy to sand, making it perfect for the top cosmetic coat.",
+      "id": "oVs2N1Mbw2yOfh1N5kAX"
+    },
+    {
+      "text": "Six months after finishing a house, the homeowner reports round protrusions appearing on the walls. This is a 'Nail Pop'. What is the most common structural cause?",
+      "options": [
+        "The paint is peeling",
+        "Lumber shrinkage causing the drywall to pull away from the stud, pushing the screw head out",
+        "The drywall is expanding",
+        "The house is sinking"
+      ],
+      "correctIndex": 1,
+      "reasoning": "As framing lumber dries, it shrinks. If the drywall isn't held tight, a gap forms. When someone leans on the wall, the board moves back, popping the solidified mud cap off the screw head.",
+      "id": "q3uNKmSBjLK3bwiklihP"
+    },
+    {
+      "text": "In drywall finishing, what does the technique of 'feathering' achieve?",
+      "options": [
+        "It adds texture to the wall",
+        "It gradually reduces the thickness of the mud at the edges to blend seamlessly with the drywall face",
+        "It cleans the tools",
+        "It removes the paper from the drywall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Feathering is the art of applying pressure to the edge of the knife to ramp the mud down to zero thickness. This eliminates harsh ridges and makes the repair invisible under paint.",
+      "id": "q6d3GDaCRUDaU8g3dJyH"
+    },
+    {
+      "text": "A luxury hotel lobby has large windows and will be painted with high-gloss enamel. The specs call for a Level 5 finish. What defines Level 5?",
+      "options": [
+        "A skim coat of joint compound applied over the entire surface to create a uniform texture",
+        "Three coats of paint",
+        "Heavy orange peel texture",
+        "Using blue board only"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gloss paint and harsh light highlight the difference between paper and mud. Level 5 covers the *entire* wall (paper and joints) in a thin film of mud (skim coat) so the surface is 100% uniform.",
+      "id": "sxd8avU56McU7uPsw6QC"
+    },
+    {
+      "text": "You are using a 10-inch Flat Box. What is this tool specifically designed to do?",
+      "options": [
+        "Mix mud",
+        "Dispense a precise, crowned layer of mud over flat joints",
+        "Apply mud to corners",
+        "Sand the wall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The flat box runs over the flat seams (tapered or butt). It dispenses a consistent layer of mud and feathers the edges simultaneously, vastly speeding up the blocking and skimming process.",
+      "id": "t7oS7oOf40tEhaWh35Vg"
+    },
+    {
+      "text": "You are repairing a plaster wall or a heavy damage area and choose 'Durabond' (brown bag). What is a key characteristic of this product?",
+      "options": [
+        "It sands very easily",
+        "It is extremely hard and almost impossible to sand once dry",
+        "It is a pre-mixed topping compound",
+        "It is soluble in water after drying"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Durabond is a high-strength setting compound. Unlike Easy Sand, Durabond dries concrete-hard. It is great for structural repairs but must be smoothed perfectly while wet because it does not sand well.",
+      "id": "uwce8CGZUUsyLRocvyZ1"
+    },
+    {
+      "text": "You arrive at a job site to bid on 'finishing'. You see the drywall is hung but no tape has been applied. What level of finish is this currently?",
+      "options": [
+        "Level 0",
+        "Level 1",
+        "Level 2",
+        "Ready for Paint"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Level 0 is defined as drywall hung and fastened to the framing, with no taping or accessory installation performed. It is essentially 'unfinished'.",
+      "id": "v6Y0P9jukpZRKr1NfkaA"
+    },
+    {
+      "text": "To achieve a Level 5 finish efficiently on a large commercial project, which method is most common?",
+      "options": [
+        "Hand troweling every inch",
+        "Spray-applying a high-solids primer surfacer (Tuff-Hide, etc.)",
+        "Applying 5 coats of paint",
+        "Sanding the paper off"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While hand-skimming is traditional, large commercial jobs use spray-applied primer surfacers. These high-build products go on thick and self-level to achieve the Level 5 standard in one spray pass.",
+      "id": "x9ccwCPoNvSK1Is0I0sq"
+    },
+    {
+      "text": "An attic or service corridor requires a 'Fire Tape' finish (Level 1). What does this entail?",
+      "options": [
+        "Tape embedded in compound with no further coating",
+        "Tape plus two coats of mud",
+        "Just caulk in the gaps",
+        "Painting the drywall red"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Level 1 (Fire Tape) is purely for smoke and fire control, not aesthetics. It requires the tape to be embedded in mud to seal the seams, but no top coats or sanding are needed.",
+      "id": "yP4KyzMGfRANx7NRfcSQ"
+    },
+    {
+      "text": "You are finishing drywall up against a vinyl window frame and want to ensure no mud gets on the window. You use 'Tear-Away Bead'. How does it work?",
+      "options": [
+        "It dissolves in water",
+        "It has a plastic strip that protects the adjacent surface and is ripped off after finishing",
+        "It is made of paper",
+        "It is a liquid mask"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tear-away bead has a removable flange. You mud up to the flange, and once dry, you tear the strip away, leaving a crisp, clean finished edge with no mess on the window frame.",
+      "id": "zf2Wm7QM8WbwDR0AAJm7"
+    },
+    {
+      "text": "A garage is scheduled to be tiled. The code requires a Level 2 finish. What is the standard for Level 2?",
+      "options": [
+        "Tape embedded in mud, plus one thin coat over tape and screws",
+        "A perfect smooth wall",
+        "Just tape, no mud over screws",
+        "Three coats of mud"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Level 2 is for areas where appearance is not critical or where tile/paneling will cover the wall. It requires embedding the tape and applying one separate coat of compound over tape and fastener heads.",
+      "id": "zhocBFSmi6StpD0OdwbR"
+    },
+    {
+      "text": "You are using a 'Bazooka' (Automatic Taper). The tape is dragging and not advancing properly. What is the first thing you should check?",
+      "options": [
+        "If the tape roll is installed backwards",
+        "If the needle valve or gooser needle is clogged with paper debris",
+        "If the mud is too thin",
+        "If the wall is crooked"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The gooser needle advances the tape. If a piece of paper or dried mud jams this mechanism, the tape won't feed. It is the most common field issue with the tool."
+    },
+    {
+      "text": "When mixing joint compound for use in automatic tools (boxes/tapers), how should the consistency compare to hand-taping mud?",
+      "options": [
+        "It should be much thicker",
+        "It should be slightly thinner (creamy, like pancake batter) to flow through the mechanics",
+        "It should be exactly the same",
+        "It should be mixed with sand"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Auto tools require the mud to be pushed through pumps and small nozzles. If the mud is too thick, it causes excessive drag, hard pushing, and tool jams. It must be thinned with water."
+    },
+    {
+      "text": "You are working on stilts. You drop your taping knife. What is the correct safety procedure?",
+      "options": [
+        "Bend over at the waist to pick it up",
+        "Squat down deeply to pick it up",
+        "Do not attempt to pick it up while on stilts; ask a ground man or wait until you dismount",
+        "Hop on one stilt to reach it"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Bending or deep squatting on stilts shifts the center of gravity dangerously, leading to falls. You should never pick up items from the floor while on stilts."
+    },
+    {
+      "text": "When running a 10-inch box, you notice the box is leaving a hollow area in the center of the joint (not enough mud). How do you adjust the 'Crown' setting?",
+      "options": [
+        "Increase the tension/crown setting",
+        "Decrease the tension/crown setting to flatten the blade",
+        "Change the handle length",
+        "Add more water to the mud"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The crown setting curves the blade. If it's leaving a hollow, the blade is curved too much (concave). You need to reduce the crown to make the blade flatter and leave more mud in the center."
+    },
+    {
+      "text": "What is 'flashing' in the context of a painted drywall surface?",
+      "options": [
+        "The use of metal roof flashing",
+        "A difference in sheen (gloss) between the drywall paper and the joint compound, visible after painting",
+        "Using a camera flash",
+        "A type of quick-drying mud"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Flashing is a paint defect where the joints look dull or shiny compared to the field of the board. It is caused by the difference in suction (porosity) between the paper and the mud. A primer surfacer fixes this."
+    },
+    {
+      "text": "You are sanding a wall and the sandpaper keeps clogging (loading up) immediately. What is the most likely cause?",
+      "options": [
+        "The mud is not fully dry",
+        "You are sanding too fast",
+        "The sandpaper is too coarse",
+        "The room is too dark"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If compound contains any moisture, it will roll up into gummy balls and clog the sandpaper instantly. The mud must be bone dry before sanding."
+    },
+    {
+      "text": "What is the primary risk of using propane heaters to dry drywall mud in a closed room?",
+      "options": [
+        "It makes the mud dry too slowly",
+        "It introduces moisture into the air and can cause 'yellowing' of the compound",
+        "It makes the mud too hard",
+        "Propane heaters are illegal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Combusting propane releases significant amounts of water vapor. In a closed room, this high humidity prevents the mud from drying and can cause chemical yellowing."
+    },
+    {
+      "text": "When installing corner bead, you must ensure the bead is 'plumb'. What does this mean?",
+      "options": [
+        "It is perfectly vertical (up and down)",
+        "It is perfectly horizontal",
+        "It is attached tightly",
+        "It is made of lead"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Plumb refers to vertical accuracy. If a corner bead is not plumb, it will look crooked against door frames, cabinetry, and tile work."
+    },
+    {
+      "text": "You are skimming a wall and air bubbles appear in the wet mud. What technique helps remove them?",
+      "options": [
+        "Blow on the wall",
+        "Wait for it to dry and sand them out",
+        "Back-trowel (pass over the mud again) immediately to pop the bubbles",
+        "Add soap to the mud"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Back-troweling involves running the knife over the applied mud a second time. This pressure bursts the entrained air bubbles and smooths the surface."
+    },
+    {
+      "text": "Why must the factory edge (tapered edge) of two drywall sheets be butted together?",
+      "options": [
+        "It looks better unpainted",
+        "The recess created by the tapers allows the tape and mud to sit flush with the wall surface",
+        "It is legally required",
+        "It saves screws"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The tapered edge is thinner than the rest of the sheet. When two tapers meet, they form a shallow valley. The tape and mud fill this valley, resulting in a flat joint. Butt joints (no taper) result in a hump."
+    },
+    {
+      "text": "What is a 'control joint' (or expansion joint) used for in long drywall runs?",
+      "options": [
+        "To look decorative",
+        "To allow the building to move/expand/contract without cracking the drywall",
+        "To save money on board",
+        "To mark where the studs are"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In large ceilings or long walls (usually over 30 feet), building movement causes stress cracks. A control joint is a flexible gap (often vinyl) that absorbs this movement."
+    },
+    {
+      "text": "You are repairing a hole where a doorknob punched through the wall. You place a metal patch or backer board inside. Why?",
+      "options": [
+        "To prevent the new mud from falling into the wall cavity",
+        "To add weight to the wall",
+        "To magnetic door stops work",
+        "It is not necessary"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Drywall mud is soft paste. It cannot span a large hole without backing. A patch providing rigid backing allows you to fill the hole flush."
+    },
+    {
+      "text": "When using a 'Texture Hopper' gun, what controls the size of the texture droplets?",
+      "options": [
+        "The color of the paint",
+        "The size of the orifice (nozzle tip) and the air pressure setting",
+        "The length of the hose",
+        "The brand of the gun"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A smaller orifice and higher air pressure create a fine mist (fog). A larger orifice and lower pressure create large blobs (knockdown or popcorn)."
+    },
+    {
+      "text": "What is the purpose of 'glazing' or 'skimming' the fastener heads a second or third time?",
+      "options": [
+        "To clean them",
+        "Because the compound shrinks as it dries, leaving a dimple that needs filling",
+        "To make them shiny",
+        "To waterproof them"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Joint compound is water-based. As the water evaporates, the volume decreases (shrinkage). A single coat over a screw will shrink back into the hole, leaving a depression. Multiple coats are required to fill it flat."
+    },
+    {
+      "text": "Which PPE is essential when mixing dry powder compounds?",
+      "options": [
+        "Ear plugs",
+        "NIOSH-approved particulate respirator (N95 or better)",
+        "Steel toe boots",
+        "High-vis vest"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pouring dry powder creates a dust cloud containing silica, mica, and talc. Inhaling this is hazardous. Respiratory protection is critical during mixing."
+    },
+    {
+      "text": "You notice a 'crowned' joint after sanding. What does this mean?",
+      "options": [
+        "The joint is perfectly flat",
+        "The joint has a high center (hump) that is higher than the surrounding wall",
+        "The joint is concave (dished)",
+        "The joint is gold colored"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A crowned joint has too much mud in the center, creating a bump. It will be very visible under baseboards or trim. It needs to be sanded down or feathered out wider."
+    },
+    {
+      "text": "What is the correct way to store ready-mix joint compound in freezing temperatures?",
+      "options": [
+        "Leave it in the truck",
+        "Store it in a heated area above freezing",
+        "Add antifreeze to it",
+        "Freeze it to preserve it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Freezing ruins ready-mix compound. The water separates from the binders, and it turns into a cottage-cheese consistency that cannot be recovered. It must be kept from freezing."
+    },
+    {
+      "text": "When applying the second coat to a tapered joint, how wide should the feathering be relative to the first coat?",
+      "options": [
+        "Narrower than the first coat",
+        "The exact same width",
+        "Approximately 2-4 inches wider on each side",
+        "Cover the whole wall"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Each successive coat must be wider than the previous one to blend the added thickness into the wall. If you stop at the same point, you create a steep ridge."
+    },
+    {
+      "text": "You are hand-taping an inside corner. You apply mud to both sides, crease the tape, and push it in. What is the critical next step?",
+      "options": [
+        "Apply the top coat immediately",
+        "Wipe down one side, then the other, removing excess mud to ensure a sharp 90-degree angle",
+        "Leave the mud thick for strength",
+        "Sand it immediately"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Inside corners must be sharp. You must wipe tightly with the knife to remove excess mud from behind the tape and define the straight line. Leaving it thick results in a rounded, messy corner."
+    },
+    {
+      "text": "What causes 'delayed shrinkage' (mud shrinking days after painting)?",
+      "options": [
+        "Painting before the compound was 100% dry",
+        "Using too much paint",
+        "The paint was too hot",
+        "Using fiberglass tape"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the bottom layers of deep fills aren't dry when painted, they will continue to dry and shrink *under* the paint. This pulls the paint in, revealing the repair map days or weeks later."
+    },
+    {
+      "text": "Why is 'FibaFuse' (glass mat tape) becoming popular compared to paper tape?",
+      "options": [
+        "It is cheaper",
+        "It is porous, allowing mud to flow through it for a stronger bond and it resists mold better",
+        "It doesn't require mud",
+        "It is self-stick"
+      ],
+      "correctIndex": 1,
+      "reasoning": "FibaFuse is a porous glass mat. Unlike paper, the mud penetrates *through* the tape, creating a unified layer. It is also naturally mold-resistant and lies flatter than paper."
+    },
+    {
+      "text": "When repairing a water-damaged ceiling stain, what must be done before applying mud?",
+      "options": [
+        "Just paint over it",
+        "Seal the stain with an oil-based or shellac-based primer (like BIN or KILZ)",
+        "Wash it with soap",
+        "Apply thick mud immediately"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water stains (tannins) will bleed right through standard drywall mud and latex paint forever. You must block the stain with a solvent-based sealer before patching."
+    },
+    {
+      "text": "What is the primary maintenance requirement for automatic taping tool gaskets?",
+      "options": [
+        "They never need maintenance",
+        "Keep them lubricated with tool oil to maintain suction and seal",
+        "Wash them with gasoline",
+        "Paint them"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The rubber gaskets inside the bazooka and pumps rely on a tight seal to create vacuum/pressure. If they dry out, the tool leaks or won't pump. Regular lubrication is essential."
+    },
+    {
+      "text": "When skimming a large wall, why is it important to keep a 'wet edge'?",
+      "options": [
+        "To wash the wall",
+        "To avoid lap marks where dry mud meets fresh mud",
+        "To save water",
+        "It is not important"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you let one section dry before starting the adjacent section, you will create a buildup where they overlap. Working wet-to-wet allows the sections to blend seamlessly."
+    },
+    {
+      "text": "What is a 'blowout' patch (or California patch)?",
+      "options": [
+        "Using dynamite to make a hole",
+        "A patch made from a piece of drywall where the face paper is left larger than the core to act as the tape",
+        "A plastic stick-on patch",
+        "filling a hole with paper towels"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A blowout patch (hot patch) uses the face paper of the replacement gypsum piece as the taping flange. It eliminates the need for separate tape and keeps the repair very flat."
+    },
+    {
+      "text": "You are sanding a ceiling and your shoulders are burning. What is the most efficient stance?",
+      "options": [
+        "Standing directly under the sander looking up",
+        "Standing with feet wide apart, holding the pole at a 45-degree angle, using your legs/core to move the sander",
+        "Standing on one leg",
+        "Kneeling on the floor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standing directly under the sander puts all the strain on the deltoids. Angling the pole allows you to use your body weight and larger muscle groups to push and pull the sander."
+    },
+    {
+      "text": "What does the term 'mud checking' refer to?",
+      "options": [
+        "Inspecting the mud",
+        "Small cracks appearing in the thick mud surface as it dries (like a dried mud puddle)",
+        "Writing a check for materials",
+        "Mixing colors"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Checking (or crazing) happens when mud is applied too thickly. The surface dries faster than the underlying layer, causing a network of fine cracks. It usually requires a skim coat to fix."
+    },
+    {
+      "text": "Why should you avoid using 'Hot Mud' (setting compound) for the final skim coat?",
+      "options": [
+        "It is too expensive",
+        "It is very difficult to sand smooth and has a different texture than drying compounds",
+        "It doesn't stick to walls",
+        "It turns pink when dry"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hot mud dries extremely hard and grainy. Using it for a final coat makes sanding nearly impossible and often results in a rough texture difference compared to easy-sand topping compounds."
+    },
+    {
+      "text": "You are finishing a curved wall (barrel vault). Which bead is best suited for the archway?",
+      "options": [
+        "Standard metal corner bead",
+        "Vinyl archway bead (notched flange)",
+        "Wood molding",
+        "No bead"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Rigid metal bead will kink if bent. Archway bead is made of vinyl with notched flanges that allow it to flex and conform to the curve of the arch."
+    },
+    {
+      "text": "What is the function of the 'creaser wheel' on a Bazooka?",
+      "options": [
+        "To steer the tool",
+        "To fold the tape in half precisely before it hits the corner",
+        "To cut the tape",
+        "To mix the mud"
+      ],
+      "correctIndex": 1,
+      "reasoning": "When taping internal corners, the tape must be creased. The wheel inside the head creates a pre-fold in the paper so it pushes into the 90-degree angle easily."
+    },
+    {
+      "text": "A 'starved joint' is a common defect. What does it look like?",
+      "options": [
+        "The joint is too fat",
+        "The tape is visible through the dried mud because the bedding coat was too thin",
+        "The joint is hungry",
+        "The mud is falling off"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If you squeeze too much mud out from behind the tape during the wipe-down, there is no mud left to cover the tape pattern. The tape texture shows through, requiring more finish coats to hide."
+    },
+    {
+      "text": "When using a 'Pump' to fill tools, why is it critical to clean it daily?",
+      "options": [
+        "To keep it shiny",
+        "Dried mud inside the pump cylinder will score the walls and ruin the vacuum seal",
+        "It smells bad",
+        "The handle will break"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pumps have tight tolerances. If mud dries inside, pumping it breaks the hardened chunks which then scratch the cylinder walls, destroying the suction capability of the pump."
+    },
+    {
+      "text": "For a Level 5 finish, you are spraying 'Tuff-Hide'. What is the recommended tip size for the airless sprayer?",
+      "options": [
+        "Small tip (.015)",
+        "Large orifice tip (.027 to .031)",
+        "Garden hose nozzle",
+        "Fine finish tip (.008)"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Level 5 surfacers are very thick (high viscosity). You need a powerful pump and a large tip opening (like a 531) to atomize the material without clogging."
+    },
+    {
+      "text": "What is the result of adding water to 'Hot Mud' after it has already started to set (stiffen)?",
+      "options": [
+        "It refreshes the mud perfectly",
+        "It breaks the chemical bond, resulting in a weak, crumbly finish",
+        "It makes it dry faster",
+        "It makes it stronger"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Once the crystallization process (setting) begins, you cannot reverse it. Adding water breaks the crystal structure. The mud might look spreadable, but it will dry powdery and weak."
+    },
+    {
+      "text": "You are patching a hole in a textured ceiling (Popcorn). How do you blend the new texture with the old?",
+      "options": [
+        "Spray the whole ceiling",
+        "Scrape back the old texture 6 inches around the hole, patch, texture, and then feather the spray slightly over the old edge",
+        "Paint over it",
+        "Use a sponge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "You cannot patch directly up to old texture. You must clear a perimeter to tape and mud flat. Then, when spraying new texture, you fade it into the existing texture to hide the transition line."
+    },
+    {
+      "text": "Why do professionals often carry a 'trouble light' (clamped work light) while sanding?",
+      "options": [
+        "Because job sites are dark",
+        "To simulate glancing light conditions and find defects before the painter does",
+        "To keep warm",
+        "To charge their phone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Overhead lighting hides defects. A trouble light held against the wall casts shadows (raking light), allowing the finisher to see scratches and pock marks that need attention."
+    },
+    {
+      "text": "What is 'tri-sodium phosphate' (TSP) used for in repair work?",
+      "options": [
+        "Mixing with mud",
+        "Cleaning grease or smoke residue off walls before patching to ensure adhesion",
+        "Painting",
+        "Eating"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Kitchens and smoking rooms have oily films on the walls. Mud won't stick to oil. TSP is a degreaser used to wash the wall clean before starting repairs."
+    },
+    {
+      "text": "When drywalling a soffit (a boxed-beam), you need a bead that adjusts to angles other than 90 degrees. What is the best choice?",
+      "options": [
+        "Bullnose",
+        "Adjustable angle bead (No-Coat Ultraflex or similar)",
+        "Standard square bead",
+        "Wooden trim"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Soffits often have off-angles (135 degrees, etc.). Adjustable beads have a flexible hinge reinforced with plastic/paper that can be folded to match any angle perfectly."
+    },
+    {
+      "text": "You are operating a drywall lift. What is the safety rule regarding the load?",
+      "options": [
+        "Overload it to save time",
+        "Never exceed the weight limit and always ensure the sheet is balanced and locked before raising",
+        "Ride the lift yourself",
+        "Use it as a ladder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Drywall lifts can tip over if unbalanced. The sheet must be centered, and the hooks engaged. Never use a material lift for personnel."
+    },
+    {
+      "text": "What is the difference between 'embedding' and 'skimming'?",
+      "options": [
+        "They are the same",
+        "Embedding is gluing the tape to the wall; skimming is applying top coats to smooth it out",
+        "Embedding is for screws; skimming is for tape",
+        "Embedding uses paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Embedding is the structural step (Taping). Skimming is the aesthetic step (Finishing). You cannot skim until the tape is properly embedded."
+    },
+    {
+      "text": "Why is 'dust control compound' (low dust mud) preferred in renovation work?",
+      "options": [
+        "It is cheaper",
+        "The dust particles are heavier and fall straight to the floor rather than floating in the air",
+        "It doesn't need sanding",
+        "It smells like flowers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Low-dust formulas use additives that cause dust particles to agglomerate (clump). Gravity pulls them down immediately, preventing the fine cloud that travels through HVAC systems in occupied homes."
+    },
+    {
+      "text": "You are texturing a bathroom. Why should you avoid using 'Popcorn' (acoustic) texture?",
+      "options": [
+        "It looks ugly",
+        "It absorbs moisture and is very difficult to clean/paint, leading to mold issues",
+        "It falls off",
+        "It is illegal"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Popcorn texture is highly porous. In a damp bathroom, it traps moisture and dust, becoming a breeding ground for mildew. Smooth or knockdown textures are preferred for hygiene."
+    },
+    {
+      "text": "What is the purpose of 'scuff sanding' a painted wall before skimming it?",
+      "options": [
+        "To remove the paint",
+        "To scratch the glossy surface to give the new mud a 'tooth' (mechanical bond) to stick to",
+        "To make it smooth",
+        "To clean it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "New mud struggles to bond to glossy, cured paint. Scuffing it with 80-grit paper scratches the surface, increasing surface area and mechanical adhesion for the patch."
+    },
+    {
+      "text": "When using a 'Continuous Flow' system (bazooka attached to a pump hose), what is the main benefit?",
+      "options": [
+        "It is wireless",
+        "It eliminates the downtime of walking back to the pump to refill the tool",
+        "It is quieter",
+        "It uses less mud"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard tools need refilling every few minutes. Continuous flow systems feed mud constantly through a hose, allowing the finisher to tape non-stop until the job is done."
+    },
+    {
+      "text": "You are sanding a patch and you 'burn through' the paper tape. What must you do?",
+      "options": [
+        "Leave it",
+        "Paint over it",
+        "You must re-mud that spot to cover the exposed tape fibers",
+        "Pull the tape off"
+      ],
+      "correctIndex": 2,
+      "reasoning": "If you sand down to the tape, the fibrous paper will fuzz up when painted (felting). You must apply a tight skim of mud to seal the fibers back down before painting."
+    },
+    {
+      "text": "What is the 'working edge' of a taping knife?",
+      "options": [
+        "The handle",
+        "The center of the blade",
+        "The very edge that contacts the wall",
+        "The side"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The working edge must be kept perfectly straight and free of dried mud nicks. Even a tiny nick in the working edge will leave a scratch line in the mud across the entire wall."
+    },
+    {
+      "text": "Why do finishers usually prefer 'blue steel' knives over stainless steel for the final skim?",
+      "options": [
+        "Blue steel is cheaper",
+        "Blue steel is more flexible and provides better 'feel' for feathering",
+        "Stainless steel rusts",
+        "Blue steel looks cooler"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blue steel is thinner and more flexible than stainless. This flex allows for tighter feathers and better sensitivity to the wall contours during the final finish."
+    },
+    {
+      "text": "What is the definition of a 'holiday' in drywall finishing?",
+      "options": [
+        "A day off",
+        "A spot that was missed (skipped) during coating or sanding",
+        "A bonus payment",
+        "A party"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A holiday is trade slang for a missed spot. For example, a section of wall that didn't get sanded or a spot where the paint roller didn't cover."
+    },
+    {
+      "text": "You are repairing a crack that keeps coming back every winter. What is the likely cause?",
+      "options": [
+        "Bad mud",
+        "Seasonal truss uplift (structural movement)",
+        "Ghosts",
+        "Bad paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In winter, the bottom cord of roof trusses stays warm (buried in insulation) while the top cord freezes. This differential causes the truss to bow up, pulling the ceiling drywall with it and cracking the corner."
+    },
+    {
+      "text": "When applying 'Corner Bead', why is it important to keep the mud back from the nose (edge) of the bead?",
+      "options": [
+        "To save mud",
+        "The nose acts as a screed guide for the knife; mud on the nose ruins the straight line",
+        "The nose is decorative",
+        "Paint won't stick to the nose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The metal nose is the guide. You run your knife on the drywall and the nose. If you cover the nose with mud, you lose your reference point and the corner will be wavy."
+    },
+    {
+      "text": "What is the correct consistency for 'texture mud'?",
+      "options": [
+        "Thick like peanut butter",
+        "Pourable, like thick pancake batter or heavy cream",
+        "Watery like milk",
+        "Solid"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Texture mud must be thin enough to be atomized by the spray gun air pressure, but thick enough to hold its shape on the wall without running down."
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "icon": "format_paint",
+  "title": "Professional Painter",
+  "desc": "Prep & Finish",
+  "id": "painter",
+  "questions": [
+    {
+      "id": "0dt30Ga4srU8iS2am4Y2",
+      "text": "You are preparing a smooth-troweled concrete garage floor for an epoxy coating. If you apply the epoxy directly, it may peel. What preparation step is critical to ensure a mechanical bond?",
+      "options": [
+        "Washing with dish soap",
+        "Acid etching or diamond grinding",
+        "Sweeping thoroughly",
+        "Applying a latex primer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Smooth concrete has closed pores. Acid etching or diamond grinding opens the 'pores' of the concrete (creating a profile similar to 100-grit sandpaper), allowing the epoxy to penetrate and bond mechanically."
+    },
+    {
+      "id": "1N3X9LeHyQ5qIliR2A3j",
+      "text": "You notice white, powdery deposits pushing the paint film off a masonry retaining wall. This is caused by moisture migrating through the block. What is this condition called?",
+      "options": [
+        "Mildew",
+        "Efflorescence",
+        "Laitance",
+        "Chalking"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Efflorescence is the migration of salts to the surface of a porous material, where it forms a coating. It indicates a moisture issue behind the coating that must be solved before repainting."
+    },
+    {
+      "id": "1fhAsvus73HHkWi6TBhv",
+      "text": "You are hired to repaint the interior of a home built in 1965. Under EPA regulations, which certification must your firm possess to disturb more than 6 square feet of painted surface?",
+      "options": [
+        "OSHA 30",
+        "EPA RRP (Renovation, Repair and Painting)",
+        "Lead Abatement Supervisor",
+        "HAZWOPER"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The EPA RRP Rule requires that firms performing renovation, repair, and painting projects that disturb lead-based paint in homes built before 1978 be certified and use certified renovators."
+    },
+    {
+      "id": "3v31xWo1BO9JSyIJxjYd",
+      "text": "A client wants a wall finish for their living room that has a soft, velvety appearance with a slight glow, but is more washable than flat paint. Which sheen is the best recommendation?",
+      "options": [
+        "High Gloss",
+        "Semi-Gloss",
+        "Eggshell",
+        "Flat"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Eggshell sits between matte and satin. It offers a low-luster finish (like an eggshell) that hides imperfections better than gloss but is more washable than flat."
+    },
+    {
+      "id": "4R935i7boJL6eaudDWwq",
+      "text": "You are painting a raw cinder block wall. To create a smooth, water-resistant surface that doesn't soak up expensive topcoat, what product should be applied first?",
+      "options": [
+        "Standard Latex Primer",
+        "Stain Killer",
+        "Block Filler",
+        "Clear Sealer"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Block filler is a heavy-bodied paint material used to fill the open pores and pinholes of concrete block, creating a smooth, sealed surface for the finish coats."
+    },
+    {
+      "id": "4xRBOkHfrniNMCu8iobk",
+      "text": "You need to mask a window that gets direct sunlight, and the tape will be up for 5 days. Why should you use blue painter's tape instead of standard beige masking tape?",
+      "options": [
+        "It sticks harder",
+        "It is UV resistant and removes without leaving residue",
+        "It is cheaper",
+        "It is waterproof"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard masking tape adhesive bakes onto glass/frames in sunlight, leaving a hard-to-remove residue. Blue tape is UV resistant and designed for clean removal after several days."
+    },
+    {
+      "id": "7wTv9tiKVahDg3Suyhcj",
+      "text": "You are bidding on a hospital project that requires 'Low VOC' paints. What does VOC stand for, and why is it a concern?",
+      "options": [
+        "Visual Opacity Count - coverage",
+        "Vinyl Oil Content - durability",
+        "Volatile Organic Compounds - off-gassing chemicals",
+        "Variable Oil Consistency - mixing"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Volatile Organic Compounds (VOCs) are solvents that release into the air as paint dries, causing odors and potential health issues. Hospitals require low-VOC to protect air quality."
+    },
+    {
+      "id": "9KPv9TbaccK2kJph5caE",
+      "text": "A client wants to protect their new cedar deck but wants to see the natural grain and texture of the wood. Which product should you apply?",
+      "options": [
+        "Semi-transparent Stain",
+        "Solid Color Stain",
+        "Exterior Acrylic Paint",
+        "Elastomeric Coating"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Semi-transparent stain penetrates the wood and provides color while allowing the grain and texture to show through. Paint and solid stain are opaque and would hide the grain."
+    },
+    {
+      "id": "B85W1TTD0tTglFkQB7FT",
+      "text": "You are painting exterior wood siding that expands and contracts with the weather. Why is 100% Acrylic Latex preferred over Oil-based paint for this application?",
+      "options": [
+        "It remains flexible and breathable",
+        "It gets harder and more brittle",
+        "It is cheaper",
+        "It has a higher shine"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Acrylic latex stays flexible, allowing it to expand and contract with the siding without cracking. Oil-based paints become brittle over time and are prone to cracking on exterior wood."
+    },
+    {
+      "id": "BYM3CprYJuBTbohptlLA",
+      "text": "You are rolling a heavy knockdown texture or rough stucco wall. Which roller nap size will ensure proper coverage in the crevices?",
+      "options": [
+        "1/4 inch",
+        "3/8 inch",
+        "1/2 inch",
+        "3/4 to 1 inch"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Rough surfaces require a thick nap (high pile), such as 3/4\" or 1\", to hold enough paint to reach into the deep texture crevices. Short naps will only hit the high spots."
+    },
+    {
+      "id": "EERjQ4Z60dmUzU3Gfkux",
+      "text": "When working on an extension ladder to paint the eaves, why do professional painters use a 'cut bucket' (pot) with a ladder hook?",
+      "options": [
+        "To mix paint",
+        "To maintain three-point contact while working",
+        "To store brushes overnight",
+        "To catch drips"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A cut bucket hangs on the ladder rung, freeing up the painter's hands. This allows the painter to maintain safe contact with the ladder while grabbing the brush or stabilizing themselves."
+    },
+    {
+      "id": "HAZL0ga6AtVPaEURMD9M",
+      "text": "You are painting a bathroom with poor ventilation that has a history of mold issues. Besides cleaning the surface, what additive should be mixed into the paint?",
+      "options": [
+        "Floetrol",
+        "Mildewcide",
+        "Thinner",
+        "Hardener"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mildewcide is a chemical additive that inhibits the growth of mold and mildew on the paint film. While some bath paints have it, adding extra offers insurance in high-humidity areas."
+    },
+    {
+      "id": "HapOGalUk58CmuhxewLA",
+      "text": "The spec sheet requires a Dry Film Thickness (DFT) of 4 mils. If the paint is 50% solids by volume, what Wet Film Thickness (WFT) must you apply to achieve this?",
+      "options": [
+        "8 mils",
+        "4 mils",
+        "2 mils",
+        "10 mils"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If paint is 50% solids, half the volume (the solvents) will evaporate. To get 4 mils dry, you must apply 8 mils wet. (Formula: DFT = WFT x %Solids)."
+    },
+    {
+      "id": "Ig4j338ip8GJyqkSM4I1",
+      "text": "You are painting baseboards and door casings that will face frequent scuffing and cleaning. Which sheen provides the best durability and scrubbability?",
+      "options": [
+        "Flat",
+        "Eggshell",
+        "Semi-Gloss",
+        "Matte"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Semi-gloss has a higher resin content, creating a harder, smoother finish that resists moisture, dirt, and scrubbing better than lower sheens like flat or eggshell."
+    },
+    {
+      "id": "JJ6ZTMdqs0xzyHwbPdIM",
+      "text": "You have just finished applying an oil-based primer to water stains. Which solvent is required to clean your brushes?",
+      "options": [
+        "Warm soapy water",
+        "Mineral Spirits / Paint Thinner",
+        "Vinegar",
+        "Denatured Alcohol"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Oil-based (alkyd) products are not water-soluble. They require a petroleum-based solvent like mineral spirits or paint thinner for cleanup."
+    },
+    {
+      "id": "JoY8lTDq7cd3DnudYA3z",
+      "text": "You are cutting in a sharp line against a ceiling or painting window muntins. Which brush style gives you the most control?",
+      "options": [
+        "Wall brush (Flat cut)",
+        "Sash brush (Angled cut)",
+        "Chip brush",
+        "Artist brush"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An angled sash brush is designed for cutting in. The angle allows the painter to direct the bristles into corners and along lines with precision."
+    },
+    {
+      "id": "KDEV1mamPs2itZiTgiVs",
+      "text": "Before painting a kitchen, you notice the walls are covered in a thin layer of cooking grease. Which cleaner is most effective for degreasing the walls to ensure adhesion?",
+      "options": [
+        "Water only",
+        "TSP (Trisodium Phosphate)",
+        "Bleach",
+        "Paint Thinner"
+      ],
+      "correctIndex": 1,
+      "reasoning": "TSP is a heavy-duty cleaner and degreaser that etches the surface slightly, removing grease, smoke, and grime to ensure the new paint bonds properly."
+    },
+    {
+      "id": "NN022u8su5BTA2kGcFzt",
+      "text": "You are applying a high-gloss varnish to a tabletop. After sanding, you need to remove every speck of dust. What is the final step before applying the varnish?",
+      "options": [
+        "Blow on it",
+        "Wipe with a tack cloth",
+        "Use a wet rag",
+        "Vacuum only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A tack cloth is a sticky, resin-impregnated cheesecloth used to pick up fine dust particles that vacuums miss, ensuring a glass-smooth finish."
+    },
+    {
+      "id": "NluDbV6G7SFJdbvaduJp",
+      "text": "You are spraying a car door or a metal cabinet. If you apply the second coat too soon before the solvents from the first coat evaporate, what happens?",
+      "options": [
+        "Solvent pop or wrinkling",
+        "Better adhesion",
+        "Faster drying",
+        "Glossier finish"
+      ],
+      "correctIndex": 0,
+      "reasoning": "'Flash time' is the necessary wait for solvents to vent. Recoating too soon traps solvents, causing bubbles (pop) or causing the paint to lift and wrinkle."
+    },
+    {
+      "id": "OcW9MoWRJyv8HKy9uk2X",
+      "text": "A client wants their kitchen cabinets painted with a finish that levels perfectly smooth and dries very hard. Which paint type is traditionally best for this (though slower drying)?",
+      "options": [
+        "Standard Latex",
+        "Alkyd (Oil-based)",
+        "Chalk Paint",
+        "Flat Ceiling Paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Alkyd paints have a longer open time, allowing brush marks to flow out (level) before setting. They cure to a very hard, durable finish ideal for cabinetry."
+    },
+    {
+      "id": "R3OvfQCqsjTcSjvXr6ry",
+      "text": "During a final walkthrough, the inspector points out 'holidays' on the wall. What are they referring to?",
+      "options": [
+        "Days the painters didn't work",
+        "Areas where the paint was missed or is too thin",
+        "Areas with too much paint",
+        "Celebrations"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In the coating industry, a 'holiday' is a skip, missed spot, or area of insufficient film thickness that exposes the substrate or primer."
+    },
+    {
+      "id": "SsGu6T4gl2jXCvCPDoBO",
+      "text": "You are painting an old ceiling with uneven drywall and visible joints. Which sheen will best hide these imperfections?",
+      "options": [
+        "Flat / Matte",
+        "Satin",
+        "Semi-Gloss",
+        "High Gloss"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Flat paint is non-reflective. Because it doesn't reflect light, it doesn't highlight surface waves, bumps, or bad taping joints, making it the standard for ceilings."
+    },
+    {
+      "id": "UDg8WXqEi3ZOcFdvNVgg",
+      "text": "You have 5 single gallons of custom-mixed paint. To ensure the color doesn't shift slightly from can to can, what should you do?",
+      "options": [
+        "Use them one by one",
+        "Box the paint (mix them all together)",
+        "Shake them vigorously",
+        "Add water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Boxing involves dumping all individual cans into a larger bucket and mixing them. This averages out any slight tinting discrepancies, ensuring uniform color."
+    },
+    {
+      "id": "UlFgThiBt0VxRMYm5X41",
+      "text": "Lead-based paint is a major health hazard. In the US, residential use of lead paint was banned in which year?",
+      "options": [
+        "1950",
+        "1978",
+        "1990",
+        "2010"
+      ],
+      "correctIndex": 1,
+      "reasoning": "1978 is the cutoff year. Homes built prior to 1978 are presumed to contain lead paint unless tested otherwise."
+    },
+    {
+      "id": "ZbhwPb831SaE3OQwkaAX",
+      "text": "You paint over a pine knot with white latex paint, and an hour later, a yellow-brown spot appears. You paint it again, and it reappears. What is happening?",
+      "options": [
+        "The paint is too thin",
+        "Bleeding (tannins/resins seeping through)",
+        "The wood is wet",
+        "Mold growth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is 'bleeding'. Knots contain resins/tannins that are soluble in water and bleed through latex. You must use a shellac or oil-based stain-blocking primer to seal it."
+    },
+    {
+      "id": "bWnPLYrCGECrVj1DkPWg",
+      "text": "When climbing an extension ladder to reach a second-story window, what safety rule regarding contact must you follow?",
+      "options": [
+        "Three-point contact",
+        "One-hand carry",
+        "Jump step",
+        "Lean back"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Always maintain three points of contact (two hands and one foot, or two feet and one hand) to maintain stability and prevent falls."
+    },
+    {
+      "id": "eNDTixLUuu0o6mGplMqU",
+      "text": "You are painting a room with finished hardwood floors. To protect the floor from impact and spills without creating a slip hazard, you tape down:",
+      "options": [
+        "Plastic sheeting",
+        "Red Rosin Paper or Builder's Board",
+        "Newspaper",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Plastic is slippery and traps moisture. Rosin paper or heavy cardboard (Builder's Board) protects against paint drips and minor impacts while providing safe footing."
+    },
+    {
+      "id": "fIwg07W2Rji4bEwiT91n",
+      "text": "You see a paint finish that has cracked into a pattern resembling reptile skin. This usually happens when a hard coating (like oil) is applied over a soft one (like latex). What is this called?",
+      "options": [
+        "Blistering",
+        "Alligatoring",
+        "Checking",
+        "Peeling"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Alligatoring occurs when the topcoat dries harder and faster than the undercoat, or when a rigid paint is applied over a flexible one. As the undercoat shifts, the topcoat cracks."
+    },
+    {
+      "id": "fTPqG39dkhbeerxI81Rk",
+      "text": "Why do professional painters prefer canvas drop cloths over plastic for covering furniture and carpet?",
+      "options": [
+        "They are disposable",
+        "They absorb spills and are less slippery",
+        "They are cheaper",
+        "They are transparent"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Canvas absorbs small spills (preventing tracking) and conforms to surfaces without being slippery. Plastic is a slip hazard and paint puddles on it."
+    },
+    {
+      "id": "fo8UsSXRjoLjvYReEl29",
+      "text": "To achieve a seamless professional look on trim, when should you apply caulk to gaps between the baseboard and the wall?",
+      "options": [
+        "After the finish coat",
+        "Before painting (after priming if bare wood)",
+        "You should not caulk trim",
+        "While the paint is wet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Caulk should be applied before the final paint coats so it can be painted over. Unpainted caulk attracts dust and discolors over time."
+    },
+    {
+      "id": "gPrx306Qdeei2n7e4oqy",
+      "text": "You are using an airless sprayer and notice heavy lines of paint at the top and bottom edges of the spray pattern. What is this defect called, and how do you fix it?",
+      "options": [
+        "Tails; increase pressure",
+        "Fingers; decrease pressure",
+        "Holidays; move slower",
+        "Orange peel; add thinner"
+      ],
+      "correctIndex": 0,
+      "reasoning": "'Tails' appear when pressure is too low to fully atomize the paint at the edges of the fan. Increasing the pump pressure typically solves this."
+    },
+    {
+      "id": "i5Qx1NOJhp4Lb07czvPR",
+      "text": "When setting up an extension ladder against a wall, what is the proper safety ratio for the angle?",
+      "options": [
+        "1 foot out for every 1 foot up",
+        "1 foot out for every 4 feet up",
+        "Vertical (90 degrees)",
+        "As flat as possible"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 4:1 rule (75 degrees) ensures stability. If the base is 1 foot out for every 4 feet of height, the ladder won't slide out (too shallow) or tip backward (too steep)."
+    },
+    {
+      "id": "jNg3NC8djSzV6xpDRUtw",
+      "text": "You are comparing two paints. Paint A is $30/gal with 25% volume solids. Paint B is $50/gal with 45% volume solids. Which paint likely provides better coverage and value?",
+      "options": [
+        "Paint A",
+        "Paint B",
+        "They are the same",
+        "Solids don't matter"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Volume solids represent the material left on the wall after drying. Higher solids mean a thicker film, better hiding, and more coverage per gallon."
+    },
+    {
+      "id": "k9xqdOI37Futsw2GYTDQ",
+      "text": "You are selecting a spray tip for an airless gun. The tip is marked '517'. What does the first digit '5' represent?",
+      "options": [
+        "A 5-inch fan width",
+        "A 10-inch fan width (5 x 2)",
+        "The hole size is 0.005",
+        "5 gallons per minute"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The first digit represents the fan width radius in inches. Multiply by 2 to get the actual fan width (5 x 2 = 10 inches) when spraying 12 inches from the surface."
+    },
+    {
+      "id": "mKlY6F2PAdKMxH2ODwRp",
+      "text": "Why must new drywall be primed with a PVA or dedicated drywall primer before painting?",
+      "options": [
+        "To add texture",
+        "To seal the paper and joint compound so the topcoat absorbs evenly",
+        "To clean the wall",
+        "To allow the paint to peel later"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Joint compound and face paper absorb paint at different rates, leading to 'flashing' (uneven sheen). Primer seals the surface to a uniform porosity."
+    },
+    {
+      "id": "n5CMeI7ei9CFIUVJiJMW",
+      "text": "You are painting kitchen cabinets and need a fine finish with minimal overspray. Which spray system is best suited for this?",
+      "options": [
+        "HVLP (High Volume Low Pressure)",
+        "Airless Sprayer",
+        "Garden Sprayer",
+        "Texture Hopper"
+      ],
+      "correctIndex": 0,
+      "reasoning": "HVLP systems use high air volume at low pressure to atomize paint softly. This results in high transfer efficiency (less waste) and a fine finish, perfect for trim and cabinets."
+    },
+    {
+      "id": "oM9mwiPDcXPl5GbRu9hY",
+      "text": "When spraying rough exterior stucco, why is it necessary to have a second person 'backroll' immediately after spraying?",
+      "options": [
+        "To remove the paint",
+        "To push the paint into pores and crevices that the spray missed",
+        "To add texture",
+        "To dry the paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sprayers lay paint on the surface. On rough surfaces, the spray bridges over holes. Backrolling forces the paint physically into the texture for a watertight seal."
+    },
+    {
+      "id": "p1TW8s73ExcxKOfAxJKU",
+      "text": "You are spraying a solvent-based lacquer. Which type of respirator cartridge is required to protect your lungs from fumes?",
+      "options": [
+        "N95 Dust Mask",
+        "Organic Vapor (Black/Pink combo)",
+        "Surgical Mask",
+        "Cotton Bandana"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Solvents release organic vapors. An Organic Vapor (OV) cartridge (often with a P100 pre-filter) contains activated charcoal to adsorb harmful fumes."
+    },
+    {
+      "id": "pqLqt2JGJOPjwXisJYqr",
+      "text": "After the first coat of paint dries on trim, it feels rough due to dust and raised grain. What should you do before the second coat?",
+      "options": [
+        "Apply the second coat immediately",
+        "Pole sand or scuff sand lightly",
+        "Wash it with soap",
+        "Strip the paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sanding between coats ('de-nibbing') removes dust bumps and promotes mechanical adhesion for the next coat, ensuring a smooth professional feel."
+    },
+    {
+      "id": "qjWkKGcE259G4T5qWN3J",
+      "text": "You are painting a stucco building with many hairline cracks. Which type of paint is designed to bridge these cracks and waterproof the building?",
+      "options": [
+        "Standard Flat Latex",
+        "Elastomeric Paint",
+        "Oil Stain",
+        "Chalk Paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Elastomeric paint forms a thick, rubber-like membrane that can stretch up to 300%. It bridges cracks and waterproofs masonry surfaces."
+    },
+    {
+      "id": "s3cYtvHFtbMmZjf762wv",
+      "text": "A customer wants a wall sheen that is durable enough for a hallway but not as shiny as semi-gloss. What is the standard recommendation?",
+      "options": [
+        "Flat",
+        "Satin",
+        "High Gloss",
+        "Ceiling Paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Satin offers a silky, pearl-like finish. It is more durable and washable than flat/eggshell but hides imperfections better than semi-gloss."
+    },
+    {
+      "id": "s4onwHLqevpgPre3f1Jy",
+      "text": "Why do painters avoid using High Gloss paint on standard drywall walls?",
+      "options": [
+        "It is not washable",
+        "It reflects light, highlighting every bump, joint, and imperfection",
+        "It doesn't stick",
+        "It smells bad"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The higher the sheen, the more light it reflects. This creates a 'mirror' effect that makes even minor drywall defects glaringly obvious."
+    },
+    {
+      "id": "spfDcCVMW3dzbnU4aAQ9",
+      "text": "In the painting workflow, what does 'cutting in' refer to?",
+      "options": [
+        "Opening the paint cans",
+        "Using a brush to paint corners and edges where a roller can't reach",
+        "Taking a break",
+        "Diluting the paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cutting in is the process of outlining the wall/ceiling/trim with a brush to create a sharp line before filling in the large areas with a roller."
+    },
+    {
+      "id": "uYPzsp1lPWSVWD0iAOWw",
+      "text": "You mix a two-part epoxy floor coating. The can says it has a 'pot life' of 2 hours. What does this mean?",
+      "options": [
+        "It will dry on the floor in 2 hours",
+        "You must apply it within 2 hours, or it will harden in the bucket",
+        "It is safe to touch in 2 hours",
+        "You must wait 2 hours to use it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pot life is the time window you have to apply a catalyzed product after mixing. Once the chemical reaction starts, the product will cure even in the container."
+    },
+    {
+      "id": "vAAn0BnNrMoqrrvLxtB1",
+      "text": "One of the main advantages of Water-based Latex paint over Oil-based is:",
+      "options": [
+        "It smells stronger",
+        "It requires thinner for cleanup",
+        "It cleans up with soap and water",
+        "It takes longer to dry"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Convenience is key. Latex paints are water-soluble when wet, making cleanup easy with just soap and warm water, avoiding harsh solvents."
+    },
+    {
+      "id": "vCoxU1qZLJNYvOdJiQdu",
+      "text": "You rub your hand on old aluminum siding and it comes away covered in white powder. What is this, and how do you prep it?",
+      "options": [
+        "Mold; use bleach",
+        "Chalking; power wash to remove it",
+        "Lead dust; evacuate",
+        "Fading; paint over it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Chalking is the degradation of the paint binder due to UV exposure, leaving loose pigment. It must be washed off, or the new paint will adhere to the dust and peel."
+    },
+    {
+      "id": "vHTBSYquAt9lN5FpW7cy",
+      "text": "Airless sprayers are dangerous because they operate at extremely high pressures. What is a typical operating pressure range?",
+      "options": [
+        "40 - 60 psi",
+        "100 - 200 psi",
+        "2,000 - 3,000 psi",
+        "10,000 psi"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Airless pumps force paint through a tiny tip at massive pressure (often 3000 psi) to atomize it. This pressure can inject paint into skin (injection injury), requiring emergency surgery."
+    },
+    {
+      "id": "wfb7bb7YVcJVGyMAwLsH",
+      "text": "You are painting the exposed ceiling of a warehouse filled with inventory. You choose 'Dryfall' paint. Why?",
+      "options": [
+        "It dries to a powder before hitting the ground, allowing easy sweeping",
+        "It never dries",
+        "It is invisible",
+        "It sticks to everything"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dryfall is formulated with fast-evaporating solvents. Overspray falling from a height (usually 10ft+) dries to a dust before landing, preventing damage to items below."
+    },
+    {
+      "id": "xPNPugCZzpXjNGOm3uwf",
+      "text": "Which multi-use painter's tool has a scraper, a roller cleaner, a point for opening cracks, and a nail setter?",
+      "options": [
+        "Putty knife",
+        "5-in-1 Tool",
+        "Screwdriver",
+        "Utility knife"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The 5-in-1 (or 6-in-1) tool is the painter's essential multitool for cleaning rollers, opening cans, scraping, and gouging out cracks."
+    },
+    {
+      "id": "yXQnuOxRoiXAlbB9a63B",
+      "text": "How do you verify you are applying the correct amount of paint while it is still wet?",
+      "options": [
+        "Guess",
+        "Use a Wet Film Thickness (WFT) comb gauge",
+        "Wait until it dries",
+        "Weigh the can"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A WFT comb is dipped into the wet paint. The teeth marks indicate the depth of the coating (in mils), ensuring you meet the manufacturer's coverage specs."
+    },
+    {
+      "id": "q_051",
+      "text": "You cut in a room in the morning and roll it in the afternoon. After it dries, the cut-in lines appear darker and glossier than the walls. What is this defect called?",
+      "options": [
+        "Picture Framing (Hatbanding)",
+        "Ghosting",
+        "Flashing",
+        "Bleeding"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Picture framing occurs when the brushed edges dry before the rolled center is applied, creating a double layer or texture difference. Maintaining a 'wet edge' prevents this."
+    },
+    {
+      "id": "q_052",
+      "text": "You are repainting a door that currently has a high-gloss oil enamel finish. If you apply latex directly over it, it will peel. What is the mandatory prep step?",
+      "options": [
+        "Wash with water",
+        "De-gloss by sanding or using a liquid deglosser",
+        "Apply wax",
+        "Heat it up"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glossy surfaces are smooth and non-porous. You must scuff sand or chemically degloss the old finish to create 'tooth' for the new paint to adhere."
+    },
+    {
+      "id": "q_053",
+      "text": "You are choosing a color for vinyl siding. Why must you select a color with a Light Reflectance Value (LRV) similar to or lighter than the original siding?",
+      "options": [
+        "Darker colors absorb heat and will warp the vinyl",
+        "It uses less paint",
+        "Lighter colors peel faster",
+        "Vinyl cannot be painted"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Vinyl is thermoplastic. Painting it a dark color causes it to absorb excessive solar heat, leading to irreversible warping and buckling."
+    },
+    {
+      "id": "q_054",
+      "text": "You are painting an apartment heavily stained by cigarette smoke. Standard primer fails to block the smell and stain. What is the ultimate stain-blocking primer?",
+      "options": [
+        "PVA Primer",
+        "Shellac-based Primer (BIN)",
+        "Clear Caulk",
+        "Flat Paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Shellac (alcohol-based) is the gold standard for sealing odors and severe stains (smoke, soot, nicotine) that bleed through other primers."
+    },
+    {
+      "id": "q_055",
+      "text": "New galvanized metal has an oily coating that prevents paint adhesion. How should it be prepped?",
+      "options": [
+        "Sand it",
+        "Clean with an acid etch or vinegar solution",
+        "Paint immediately",
+        "Let it rust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Galvanized metal is often passivated with oil. Etching it with vinegar or a specialized cleaner removes the oil and etches the zinc for adhesion."
+    },
+    {
+      "id": "q_056",
+      "text": "A customer complains of sticky brown streaks running down their bathroom walls after a shower. The paint is new. What is this?",
+      "options": [
+        "Dirt",
+        "Surfactant Leaching",
+        "Rust",
+        "Bad drywall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Surfactants are water-soluble ingredients in latex paint. In high humidity, they can separate and float to the surface, appearing as amber streaks. They usually wash off."
+    },
+    {
+      "id": "q_057",
+      "text": "For smooth Level 5 drywall, which roller nap size should be used to minimize texture (stipple)?",
+      "options": [
+        "1/4 inch or 3/8 inch",
+        "3/4 inch",
+        "1 inch",
+        "1.5 inch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The shorter the nap, the smoother the finish. A 3/8\" (or even 1/4\" microfiber) nap is standard for smooth walls to avoid creating an 'orange peel' texture."
+    },
+    {
+      "id": "q_058",
+      "text": "Your airless sprayer loses pressure while spraying. You check the tip and it's not clogged. What is the next most common maintenance item to check?",
+      "options": [
+        "The power cord",
+        "The gun filter and manifold filter",
+        "The wheels",
+        "The handle"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Clogged filters restrict flow, causing pressure drops. Airless sprayers typically have a filter in the gun handle and a main filter at the pump manifold."
+    },
+    {
+      "id": "q_059",
+      "text": "What is 'Pressure Rolling'?",
+      "options": [
+        "Pushing hard on the roller",
+        "Using a roller attachment fed continuously by an airless pump",
+        "Rolling fast",
+        "Rolling under stress"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Pressure rolling involves feeding paint directly to the roller nap via a hose and trigger valve, eliminating the need to dip the roller in a tray."
+    },
+    {
+      "id": "q_060",
+      "text": "You are moving an aluminum extension ladder around the exterior of a house. What is the single biggest electrocution hazard?",
+      "options": [
+        "Lightning",
+        "Overhead power lines (Service drops)",
+        "Extension cords",
+        "Electric drills"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aluminum conducts electricity. Contacting the service drop (power line) coming into the house is a common and often fatal accident for painters."
+    },
+    {
+      "id": "q_061",
+      "text": "When sanding lead-based paint under RRP rules, which tool attachment is mandatory?",
+      "options": [
+        "A fan",
+        "A HEPA vacuum dust collection system",
+        "A wet sponge",
+        "A bright light"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dry sanding generates lead dust. RRP requires power sanders to be shrouded and connected to a HEPA vacuum to capture the dust at the source."
+    },
+    {
+      "id": "q_062",
+      "text": "You splash a chemical solvent in your eye. Where do you immediately find the First Aid instructions for that specific product?",
+      "options": [
+        "Google it",
+        "The Safety Data Sheet (SDS / MSDS)",
+        "Call your boss",
+        "Ask the client"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The SDS (Safety Data Sheet) contains specific first aid, storage, and spill containment procedures for every chemical on the jobsite. It must be accessible."
+    },
+    {
+      "id": "q_063",
+      "text": "You are painting structural steel in a commercial building. The specs call for 'Intumescent' paint. What does this paint do?",
+      "options": [
+        "It glows in the dark",
+        "It expands when heated to insulate steel from fire",
+        "It changes color when dry",
+        "It prevents rust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Intumescent coatings swell up into a thick foam char when exposed to fire, insulating the steel beam and preventing it from warping/collapsing for a rated time."
+    },
+    {
+      "id": "q_064",
+      "text": "Why is 'Cedar Bleed' a common problem when painting light colors over cedar siding?",
+      "options": [
+        "Cedar is red",
+        "Water-soluble tannins migrate through latex paint",
+        "Cedar repels paint",
+        "It is actually rust"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cedar and Redwood contain dark tannins. Water-based paints activate these tannins, which bleed through the film. An oil-based stain-blocking primer is required."
+    },
+    {
+      "id": "q_065",
+      "text": "Before painting exterior wood after rain, you use a moisture meter. Ideally, the moisture content should be below what percentage?",
+      "options": [
+        "0%",
+        "15%",
+        "50%",
+        "100%"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Painting wood with moisture content above 15% often leads to blistering and peeling as the water vapor tries to escape."
+    },
+    {
+      "id": "q_066",
+      "text": "What is the general minimum air temperature for applying standard latex exterior paint?",
+      "options": [
+        "32°F",
+        "50°F",
+        "70°F",
+        "90°F"
+      ],
+      "correctIndex": 1,
+      "reasoning": "While some 'low-temp' paints exist, standard latex requires 50°F (and rising) to coalesce (cure) properly. Freezing destroys the paint film."
+    },
+    {
+      "id": "q_067",
+      "text": "It is a hot, dry day, and your acrylic paint is drying too fast on the brush (dragging). What additive can extends the 'open time'?",
+      "options": [
+        "Water",
+        "Floetrol / Extender",
+        "Mineral Spirits",
+        "Sand"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Conditioners like Floetrol retard the drying process, allowing the paint to flow out smoothly without brush marks, even in hot weather."
+    },
+    {
+      "id": "q_068",
+      "text": "You are painting steam radiators. Why must you use a heat-resistant metal paint?",
+      "options": [
+        "Standard paint will peel and discolor yellow",
+        "It conducts heat better",
+        "It prevents leaks",
+        "It dries faster"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard wall paints cannot withstand the heat cycling of a radiator. They will yellow quickly and eventually crack or peel."
+    },
+    {
+      "id": "q_069",
+      "text": "After stripping wallpaper, why is it critical to scrub off all the old paste before painting?",
+      "options": [
+        "It smells bad",
+        "The moisture in the paint will reactivate the paste, causing the paint to crackle and flake",
+        "It adds weight",
+        "It contains lead"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wallpaper paste is water-soluble. Painting over it reactivates the glue, leading to a crazed, crackled finish or peeling paint."
+    },
+    {
+      "id": "q_070",
+      "text": "When sanding a large wall area, why is a pole sander preferred over a hand block?",
+      "options": [
+        "It is heavier",
+        "It keeps the sanding head flat, preventing divots/finger marks",
+        "It is cheaper",
+        "It uses less paper"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A pole sander pivots to stay flat against the wall, ensuring an even sand. Hand sanding often applies uneven pressure, creating grooves."
+    },
+    {
+      "id": "q_071",
+      "text": "You open an old can of paint and see dried chunks/skins. Before using it, you must:",
+      "options": [
+        "Stir it well",
+        "Pour it through a paint strainer",
+        "Add water",
+        "Throw it away"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Straining removes the debris. If you don't strain it, the dried chunks will end up on the wall or clog your spray gun."
+    },
+    {
+      "id": "q_072",
+      "text": "While spraying, the gun tip clogs. What is the reversible tip designed to do?",
+      "options": [
+        "Nothing, you must buy a new one",
+        "Rotate 180 degrees so you can blow the clog out into a bucket",
+        "Increase pressure",
+        "Change the fan width"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Reversible tips allow you to turn the handle 180 degrees, reversing the fluid flow to blow the blockage out the back of the tip, clearing it instantly."
+    },
+    {
+      "id": "q_073",
+      "text": "Paint is leaking from the top of your airless pump piston rod. What part needs replacing?",
+      "options": [
+        "The Tip",
+        "The Packings (Seals)",
+        "The Motor",
+        "The Hose"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The piston moves up and down through 'packings' (leather or plastic seals). When these wear out, paint leaks past them, causing loss of pressure and mess."
+    },
+    {
+      "id": "q_074",
+      "text": "When spraying fine finish enamels, you should use a gun filter with which mesh size?",
+      "options": [
+        "30 mesh (Coarse)",
+        "60 mesh (Standard)",
+        "100 mesh (Fine)",
+        "No filter"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Finer paints and smaller spray tips require finer filtration (100 mesh) to prevent tip clogs. 60 mesh is for latex wall paint."
+    },
+    {
+      "id": "q_075",
+      "text": "Direct-to-Metal (DTM) acrylics are popular, but what must be removed from ferrous metal before application?",
+      "options": [
+        "Loose rust and mill scale",
+        "The gray color",
+        "The shine",
+        "The magnetism"
+      ],
+      "correctIndex": 0,
+      "reasoning": "While DTMs inhibit rust, they cannot bond to loose rust or scale. The surface must be wire brushed or sanded to sound metal."
+    },
+    {
+      "id": "q_076",
+      "text": "Before painting fresh concrete/stucco, you test the pH. Paint manufacturers typically require a pH below:",
+      "options": [
+        "3 (Acidic)",
+        "7 (Neutral)",
+        "10-12",
+        "14 (Caustic)"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fresh masonry is highly alkaline (pH 13+). Most paints will burn out (alkali burn) if applied before the pH drops below 10-12 (curing usually takes 30 days)."
+    },
+    {
+      "id": "q_077",
+      "text": "When applying stain to a deck with a sprayer, why must you 'back-brush'?",
+      "options": [
+        "To remove the stain",
+        "To work the stain into the wood fibers for penetration",
+        "To make it dry faster",
+        "To mix the color"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Stain must penetrate to work. Spraying sits on top. Brushing drives the liquid into the wood cells, ensuring longevity and even color."
+    },
+    {
+      "id": "q_078",
+      "text": "Which exterior finish lasts longest on wood?",
+      "options": [
+        "Clear Sealer",
+        "Semi-transparent Stain",
+        "Solid Color Stain / Paint",
+        "Oil"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Pigment protects against UV degradation. Solid stains/paints have the most pigment and form a film, typically lasting 5-10 years, whereas clears/semis last 1-4 years."
+    },
+    {
+      "id": "q_079",
+      "text": "You are painting peeling exterior wood that cannot be sanded perfectly smooth. What type of primer is best for locking down edges?",
+      "options": [
+        "Peel Bond / High Build Bonding Primer",
+        "Standard PVA",
+        "Clear Sealer",
+        "Shellac"
+      ],
+      "correctIndex": 0,
+      "reasoning": "High-build 'Peel Bond' primers are glue-like and thick. They fill the gap between the bare wood and the old paint edge, smoothing the transition and gluing down lifting edges."
+    },
+    {
+      "id": "q_080",
+      "text": "How do you test if old paint is bonded well enough to paint over?",
+      "options": [
+        "Look at it",
+        "X-Cut Tape Test",
+        "Hit it with a hammer",
+        "Wet it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cut an X through the paint film, apply duct tape, and rip it off. If paint comes off with the tape, the adhesion is failing, and it must be stripped."
+    },
+    {
+      "id": "q_081",
+      "text": "What causes paint to 'wrinkle' (look like a prune) after drying?",
+      "options": [
+        "Applying the coat too thick",
+        "Applying it too thin",
+        "Using the wrong brush",
+        "Painting in the morning"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If paint is applied too thick, the surface skins over while the paint underneath is still wet. As the wet paint eventually cures and shrinks, it pulls the skin into wrinkles."
+    },
+    {
+      "id": "q_082",
+      "text": "Bubbles or blisters in exterior paint are usually caused by:",
+      "options": [
+        "Wind",
+        "Moisture trapped behind the paint film",
+        "Using a roller",
+        "Using blue tape"
+      ],
+      "correctIndex": 1,
+      "reasoning": "When the sun heats the wall, trapped moisture turns to vapor and pushes the paint film out, forming a blister."
+    },
+    {
+      "id": "q_083",
+      "text": "You apply paint and it immediately separates into small dimples, revealing the surface below. This 'fisheye' or 'cratering' is caused by:",
+      "options": [
+        "Old paint",
+        "Silicone or wax contamination",
+        "High humidity",
+        "Low temperature"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Silicone (like Armor All or furniture polish) repels paint incredibly well. Even invisible traces cause the paint to pull back, forming crater-like defects."
+    },
+    {
+      "id": "q_084",
+      "text": "To avoid 'lap marks' when rolling a large wall, you should:",
+      "options": [
+        "Let each section dry first",
+        "Maintain a 'wet edge' by rolling into the previous wet section",
+        "Roll vertically then horizontally",
+        "Use a hair dryer"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lap marks happen when you roll over paint that has already started to set. Keeping a wet edge ensures the new paint blends seamlessly with the previous pass."
+    },
+    {
+      "id": "q_085",
+      "text": "You are painting acoustic ceiling tiles. Why must you be careful not to use thick paint or too many coats?",
+      "options": [
+        "It will fall down",
+        "It will bridge the noise-canceling holes, ruining the acoustic properties",
+        "It looks bad",
+        "It costs too much"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Acoustic tiles absorb sound through their porous surface. Filling these holes with paint turns the tile into a reflective surface, increasing room echo."
+    },
+    {
+      "id": "q_086",
+      "text": "What does 'DTM' stand for on a paint label?",
+      "options": [
+        "Don't Touch Me",
+        "Direct To Metal",
+        "Dry Time Max",
+        "Deep Tint Medium"
+      ],
+      "correctIndex": 1,
+      "reasoning": "DTM coatings are formulated to be applied directly to metal without a separate primer (though prep is still required)."
+    },
+    {
+      "id": "q_087",
+      "text": "Some epoxies require an 'induction time' after mixing. What is this?",
+      "options": [
+        "A resting period (e.g., 15 mins) to allow chemical compatibility before applying",
+        "Application time",
+        "Drying time",
+        "Cleanup time"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Induction time allows the two components (resin and hardener) to react and equilibrate. Skipping this can lead to sticky, uncured spots in the floor."
+    },
+    {
+      "id": "q_088",
+      "text": "Why must oil-soaked rags be stored in a metal container with water or laid flat to dry outside?",
+      "options": [
+        "They smell bad",
+        "Spontaneous combustion (they can catch fire by themselves)",
+        "They stain the floor",
+        "Recycling rules"
+      ],
+      "correctIndex": 1,
+      "reasoning": "As drying oils (like linseed) oxidize, they generate heat. In a pile, this heat cannot escape and can ignite the rags without a spark."
+    },
+    {
+      "id": "q_089",
+      "text": "On a commercial job, a Red Tag on a scaffold means:",
+      "options": [
+        "It is safe to use",
+        "Do Not Use (Unsafe)",
+        "Use with harness",
+        "Almost finished"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Scaffold tags are universal: Green = Safe, Yellow = Caution (Hazard present), Red = Danger (Do Not Use)."
+    },
+    {
+      "id": "q_090",
+      "text": "OSHA requires a 'Fit Test' for painters using respirators. This ensures:",
+      "options": [
+        "The painter is strong enough",
+        "The mask seals correctly to the face without leaking",
+        "The painter knows the color code",
+        "The cartridge is new"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A respirator is useless if contaminated air leaks in around the edges. Fit testing verifies the seal is tight for the specific user's face shape."
+    },
+    {
+      "id": "q_091",
+      "text": "Painting directly onto glass usually fails. What step ensures adhesion?",
+      "options": [
+        "Sanding the glass",
+        "Using a bonding primer meant for slick surfaces",
+        "Using water",
+        "Using thick paint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Glass is non-porous. A specialized bonding primer (often alcohol or epoxy based) is required to stick to it."
+    },
+    {
+      "id": "q_092",
+      "text": "A 'liquid masking' product is sprayed onto window glass before painting frames. How is it removed?",
+      "options": [
+        "It dissolves",
+        "It is peeled off or scraped off with a razor after painting",
+        "Sandpaper",
+        "Water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Liquid mask dries to a film. You score the edge along the frame and peel/scrape the film off the glass, leaving a clean painted edge."
+    },
+    {
+      "id": "q_093",
+      "text": "You are repainting cabinets but don't know if the old paint is Oil or Latex. You rub it with a rag dipped in Denatured Alcohol. If paint comes off onto the rag:",
+      "options": [
+        "It is Oil Base",
+        "It is Latex (Water Base)",
+        "It is Epoxy",
+        "It is Lead"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Alcohol softens and dissolves latex paint. It typically does not affect cured oil paint. This is the standard field test."
+    },
+    {
+      "id": "q_094",
+      "text": "What is the theoretical coverage of a standard gallon of wall paint?",
+      "options": [
+        "100 - 150 sq ft",
+        "350 - 400 sq ft",
+        "800 sq ft",
+        "50 sq ft"
+      ],
+      "correctIndex": 1,
+      "reasoning": "350-400 sq ft per gallon is the industry standard for estimating coverage on smooth, primed walls."
+    },
+    {
+      "id": "q_095",
+      "text": "How should you dispose of leftover latex paint in residential cans?",
+      "options": [
+        "Pour it down the storm drain",
+        "Dry it out with kitty litter or sawdust, then trash it",
+        "Burn it",
+        "Bury it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Liquid paint cannot go in the landfill. Dried latex paint is considered solid waste in most municipalities. (Oil paint usually requires hazardous waste drop-off)."
+    },
+    {
+      "id": "q_096",
+      "text": "Tiny, irregular cracks on an exterior paint surface are often checked. What is usually the cause?",
+      "options": [
+        "Paint was too expensive",
+        "Film was applied too thin",
+        "The surface is flexible",
+        "Wind"
+      ],
+      "correctIndex": 1,
+      "reasoning": "If paint is applied too thin, it cannot form a cohesive film strong enough to withstand thermal expansion, leading to micro-cracking."
+    },
+    {
+      "id": "q_097",
+      "text": "For exterior accents that resist fading from the sun, which pigment type is preferred?",
+      "options": [
+        "Organic Pigments (Bright Yellows/Reds)",
+        "Inorganic/Earth Oxide Pigments (Browns/Tans)",
+        "Dye",
+        "Ink"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Earth tones (oxides) are inorganic and highly resistant to UV fading. Bright organic pigments (reds/yellows) fade much faster."
+    },
+    {
+      "id": "q_098",
+      "text": "When touching up a spot in the middle of a wall, how should you apply the paint to blend it?",
+      "options": [
+        "Brush it in a square",
+        "Stipple (dab) it to mimic the roller texture",
+        "Spray it",
+        "Rub it with a finger"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brushing a touch-up leaves smooth streaks that stand out against the roller texture. Stippling mimics the roller stipple, helping it blend."
+    },
+    {
+      "id": "q_099",
+      "text": "You are painting a handrail. What is the most important property of the paint?",
+      "options": [
+        "Flat finish",
+        "Blocking Resistance (Resistance to sticking)",
+        "Low cost",
+        "High build"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hand oils soften paint. Handrails (and doors/windows) need 'block resistance' so they don't feel sticky (tacky) even after curing."
+    },
+    {
+      "id": "q_100",
+      "text": "A client is upset that the touch-ups you did yesterday 'flashed' (look different). What is the likely cause?",
+      "options": [
+        "You used the same bucket",
+        "The sheen hasn't fully cured yet, or the touch-up is a different thickness",
+        "The wall is broken",
+        "It is too dark"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sheen can take weeks to fully cure. Also, touching up adds a layer, changing the texture. Touch-ups are rarely invisible in critical light."
+    }
+  ]
+}

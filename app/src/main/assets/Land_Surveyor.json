@@ -1,0 +1,1340 @@
+{
+  "icon": "map",
+  "title": "Land Surveyor",
+  "desc": "Geomatics & GPS",
+  "id": "surveyor",
+  "questions": [
+    {
+      "reasoning": "WGS84 is the geocentric datum used by the NAVSTAR GPS constellation. While NAD83 is tied to the North American plate and is often used for local control, raw satellite data is native to WGS84. Surveyors must transform this data to match local control.",
+      "options": [
+        "World Geodetic System 1984",
+        "North American Datum 1927",
+        "Geodetic Reference System 1980",
+        "International Terrestrial Frame"
+      ],
+      "text": "You are initializing a GPS receiver to collect raw satellite data. Which coordinate system is the native reference frame for the GPS satellite constellation itself?",
+      "correctIndex": 0,
+      "id": "0HAwhQZ5SBwovVrQCCEI"
+    },
+    {
+      "reasoning": "A Total Station combines an Electronic Theodolite (for measuring angles) and an Electronic Distance Meter (EDM). This allows for simultaneous collection of horizontal angle, vertical angle, and slope distance to calculate 3D coordinates.",
+      "options": [
+        "A Laser Level and a Barometer",
+        "An Electronic Theodolite and an EDM",
+        "A Gyroscope and a GPS Receiver",
+        "A Sextant and a Chronometer"
+      ],
+      "text": "You are explaining the function of a Total Station to a new apprentice. You explain that this single instrument integrates two historical technologies to measure 3D coordinates. What are they?",
+      "correctIndex": 1,
+      "id": "0mUq7BbaBzR9G3dFMqrs"
+    },
+    {
+      "reasoning": "In a plane coordinate system (like State Plane), the 'Y' axis corresponds to North-South (Northing) and the 'X' axis corresponds to East-West (Easting). Z refers to elevation.",
+      "options": [
+        "Northing (Y) and Easting (X)",
+        "Latitude (Phi) and Longitude (Lambda)",
+        "Elevation (Z) and Scale (S)",
+        "Range (R) and Township (T)"
+      ],
+      "text": "When reviewing a State Plane Coordinate list in a CSV file, you see columns labeled 'N' and 'E'. In a standard Cartesian grid used for surveying, these correspond to which axes?",
+      "correctIndex": 0,
+      "id": "21UUOOYpiwUPFHX1tMO1"
+    },
+    {
+      "reasoning": "Riparian rights refer to the rights of a landowner whose property borders a flowing body of water (river or stream). Littoral rights generally refer to standing bodies of water (lakes/oceans).",
+      "options": [
+        "Subsurface mineral extraction",
+        "Airspace above the lot",
+        "Access to a flowing river or stream",
+        "Building a fence on the property line"
+      ],
+      "text": "A client owns a parcel of land that borders a flowing river and wants to know if they can legally use the water for irrigation. Which legal concept governs rights associated with flowing water bodies?",
+      "correctIndex": 2,
+      "id": "34H2tiBmP0WBWO2phFZQ"
+    },
+    {
+      "reasoning": "An encroachment is an unauthorized intrusion of a physical structure (fence, shed, driveway) onto another person's real property. This creates a cloud on the title that often requires a survey to resolve.",
+      "options": [
+        "A shed built 2 feet over the property line",
+        "A legally recorded utility easement",
+        "A pedestrian walking on the sidewalk",
+        "A tree branch hanging over a public road"
+      ],
+      "text": "During a boundary survey, you discover the neighbor's newly built garage extends 0.5 feet across your client's property line. How would you classify this issue on your survey report?",
+      "correctIndex": 0,
+      "id": "3CX0Cc6gXXbyI6enebQT"
+    },
+    {
+      "reasoning": "GIS (Geographic Information System) is designed to capture, store, manipulate, analyze, manage, and present spatial or geographic data. It differs from CAD, which is primarily for design and drafting.",
+      "options": [
+        "Global Internet Synchronization",
+        "Geodetic International Standard",
+        "Geographic Information System",
+        "Ground Imaging Sensor"
+      ],
+      "text": "A municipality hires you to integrate your survey data into their city-wide database for tax assessment and zoning analysis. They ask for the data in a format compatible with their GIS. What does GIS stand for?",
+      "correctIndex": 2,
+      "id": "3aNC4ragxzXQbGV6zjMi"
+    },
+    {
+      "reasoning": "Multipath error occurs when the GPS signal bounces off reflective surfaces (buildings, metal fences, water) before reaching the receiver antenna, causing the signal to travel a longer path and introducing error in the position solution.",
+      "options": [
+        "Signals bouncing off nearby buildings or trees",
+        "Poor satellite geometry (High PDOP)",
+        "Atmospheric ionospheric delay",
+        "Clock errors in the satellite"
+      ],
+      "text": "You are performing a GPS static session in a dense urban environment with glass skyscrapers. Your resulting data shows high variance and position drift. What is the most likely source of this error?",
+      "correctIndex": 0,
+      "id": "3efLNCtZlFdxA1YiJWqg"
+    },
+    {
+      "reasoning": "The Geoid is the equipotential surface of the Earth's gravity field that best fits global mean sea level. It is 'lumpy' because gravity varies with Earth's density. GPS measures Height above Ellipsoid (HAE), so the Geoid separation is needed to calculate Orthometric Height (Elevation).",
+      "options": [
+        "A perfect geometric sphere",
+        "The equipotential surface of gravity (approx. Mean Sea Level)",
+        "The physical surface of the ground",
+        "A flat plane used for small surveys"
+      ],
+      "text": "GPS receivers natively measure height relative to a mathematical ellipsoid. To convert this to a usable 'Mean Sea Level' elevation, you must apply a model that accounts for irregularities in Earth's gravity. What is this model called?",
+      "correctIndex": 1,
+      "id": "3f3QJVPPcC6jDzdpDIuy"
+    },
+    {
+      "reasoning": "PDOP (Positional Dilution of Precision) reflects the geometric strength of the satellite configuration. A lower value (e.g., < 3) indicates satellites are spread out, providing a strong fix. High PDOP means satellites are clustered, yielding poor triangulation.",
+      "options": [
+        "The satellites are clustered close together in the sky",
+        "The satellites are well-distributed across the sky",
+        "The receiver battery is low",
+        "The base station is too far away"
+      ],
+      "text": "Your data collector displays a PDOP value of 1.8. What does this indicate regarding the satellite geometry?",
+      "correctIndex": 1,
+      "id": "5RGh7jnPpnoE6X8Tz5I1"
+    },
+    {
+      "reasoning": "In RTK (Real-Time Kinematic) surveying, the Base Station is set on a known control point and transmits corrections via radio/cell to the moving 'Rover' unit, allowing for centimeter-level accuracy in real-time.",
+      "options": [
+        "Primary and Secondary",
+        "Master and Slave",
+        "Base and Rover",
+        "Control and Target"
+      ],
+      "text": "You are setting up an RTK job. One GPS receiver is set up on a known control point to broadcast corrections, while you carry the second receiver to measure points. What are these two units called?",
+      "correctIndex": 2,
+      "id": "5SDKxBgyZ2Hjp92Qrymb"
+    },
+    {
+      "reasoning": "In the PLSS (Public Land Survey System), Range lines run North-South and measure distance East or West of the Principal Meridian. Township lines run East-West.",
+      "options": [
+        "North-South",
+        "East-West",
+        "Diagonally",
+        "In concentric circles"
+      ],
+      "text": "When reading a PLSS legal description, you note the 'Range' designation. In which direction do Range lines theoretically run?",
+      "correctIndex": 0,
+      "id": "7GHkvioIvnBVuhGZUOG6"
+    },
+    {
+      "reasoning": "LiDAR (Light Detection and Ranging) emits laser pulses and measures the reflection time to create a dense collection of 3D coordinates known as a Point Cloud. This can be processed to create surface models.",
+      "options": [
+        "Raster Image",
+        "Vector Diagram",
+        "Point Cloud",
+        "Contour Map"
+      ],
+      "text": "After conducting a terrestrial laser scan of a historic building façade, you import the raw data into processing software. What is the technical term for the millions of raw 3D coordinates generated by the scanner?",
+      "correctIndex": 2,
+      "id": "8AoDz6CnsDXtezBJiFtw"
+    },
+    {
+      "reasoning": "The general hierarchy of evidence for boundaries is: 1. Natural Monuments, 2. Artificial Monuments (pins/posts), 3. Calls for Adjoiners, 4. Courses (Bearings) & Distances, 5. Area. Original monuments usually control over measurements.",
+      "options": [
+        "Area > Distance > Monuments",
+        "Bearings > Distance > Monuments",
+        "Coordinates > Monuments > Adjoiners",
+        "Natural Monuments > Artificial Monuments > Bearings/Distance"
+      ],
+      "text": "There is a conflict between the measured distance in the deed and the physical stone monument found in the ground. According to general legal principles of boundary evidence, which hierarchy is correct?",
+      "correctIndex": 3,
+      "id": "8Qud6V0XUQrhB5vG01R7"
+    },
+    {
+      "reasoning": "Differential leveling is the process of finding the vertical difference between two points. By adding backsights and subtracting foresights, the elevation of new points is transferred from a known benchmark.",
+      "options": [
+        "Determining horizontal coordinates of property corners",
+        "Measuring the magnetic bearing of a line",
+        "Transferring vertical elevation from a known benchmark",
+        "Calculating the area of a closed traverse"
+      ],
+      "text": "You are tasked with establishing a temporary benchmark (TBM) on a construction site using an optical level and a rod. What is the specific name of this procedure?",
+      "correctIndex": 2,
+      "id": "90zETbPBIs1agTBqannx"
+    },
+    {
+      "reasoning": "An easement is a non-possessory interest in land owned by another. It grants the right to use the land for a specific purpose (utility lines, access road) but does not transfer ownership (fee title).",
+      "options": [
+        "A transfer of full property ownership",
+        "The right to use another's land for a specific purpose",
+        "A government restriction on building height",
+        "A zoning variance for commercial use"
+      ],
+      "text": "A title report shows a 'Utility Easement' across the rear 10 feet of your client's property. What does this legally imply for the client?",
+      "correctIndex": 1,
+      "id": "96TXwgvqTE8cNkCGuZU7"
+    },
+    {
+      "reasoning": "A fence that is not on the property line but is treated as the boundary by both parties for a long period may lead to an encroachment or adverse possession claim. It is a physical intrusion.",
+      "options": [
+        "Encroachment",
+        "Easement Appurtenant",
+        "Covenant",
+        "Dedication"
+      ],
+      "text": "During a survey, you find a neighbor's fence is built 3 feet onto your client's property. The fence is a physical intrusion on the land. What is the legal term for this intrusion?",
+      "correctIndex": 0,
+      "id": "98W0pqkx6ehIpYHU5ReW"
+    },
+    {
+      "reasoning": "In the Public Land Survey System (PLSS), a standard Section is 1 mile by 1 mile, which contains 640 acres.",
+      "options": [
+        "160 acres",
+        "320 acres",
+        "640 acres",
+        "43,560 acres"
+      ],
+      "text": "Under the Public Land Survey System (PLSS), a standard Township is divided into 36 Sections. What is the theoretical area of a single standard Section?",
+      "correctIndex": 2,
+      "id": "9NHBJTNLqqO0rcIkuPNe"
+    },
+    {
+      "reasoning": "Topographic maps use contour lines to represent vertical relief (elevation changes) on a 2D plane. Closely spaced lines indicate steep slopes; widely spaced lines indicate flat areas.",
+      "options": [
+        "Subsurface utilities only",
+        "Property boundaries only",
+        "Vertical relief and elevation via contour lines",
+        "Traffic flow density"
+      ],
+      "text": "An architect requests a map that details the slope, drainage patterns, and elevation changes of a site. Which type of survey map is required?",
+      "correctIndex": 2,
+      "id": "CVTov4bTot8DMtMWvEVq"
+    },
+    {
+      "reasoning": "Orthometric Height (Elevation) = Ellipsoid Height - Geoid Height (H = h - N). The Geoid is the gravity model. If you ignore the geoid separation, your elevations will not match local sea-level benchmarks.",
+      "options": [
+        "Geoid Height",
+        "Magnetic Declination",
+        "Grid Factor",
+        "Prism Constant"
+      ],
+      "text": "You have a GPS elevation (Ellipsoid Height) but need to report 'Mean Sea Level' (Orthometric Height). What value must you subtract from the Ellipsoid Height to get the correct elevation?",
+      "correctIndex": 0,
+      "id": "DGloiGQzBJFQ3gLLZtdF"
+    },
+    {
+      "reasoning": "To reduce multipath (signals bouncing off objects), surveyors increase the 'Elevation Mask' (or cut-off angle), typically to 10 or 15 degrees. This forces the receiver to ignore satellites low on the horizon that are most likely to be blocked or reflected by ground obstacles.",
+      "options": [
+        "Lower the mask to 0 degrees",
+        "Increase the Elevation Mask (e.g., to 15 degrees)",
+        "Turn off the glonass constellation",
+        "Use a shorter rod"
+      ],
+      "text": "You are surveying near a chain-link fence and are concerned about multipath errors from low-angle satellites. What setting on the GPS receiver can you adjust to ignore satellites near the horizon?",
+      "correctIndex": 1,
+      "id": "DSncTiWdT9vpctRyjgAn"
+    },
+    {
+      "reasoning": "Photogrammetry is the science of making measurements from photographs (often aerial). By overlapping images (stereoscopy), 3D models and orthomosaics can be generated.",
+      "options": [
+        "Hydrography",
+        "Photogrammetry",
+        "Astronomy",
+        "Cartography"
+      ],
+      "text": "You are using a drone to take hundreds of overlapping aerial photos of a quarry to calculate the volume of a stockpile. What is the science of extracting 3D measurements from 2D images called?",
+      "correctIndex": 1,
+      "id": "FZQEF3osbkcroQTygE5V"
+    },
+    {
+      "reasoning": "HI (Height of Instrument) in leveling is calculated by adding the Backsight (BS) reading to the elevation of the known point (Benchmark). HI = Elev + BS.",
+      "options": [
+        "Elevation of BM + Backsight",
+        "Elevation of BM - Foresight",
+        "Backsight - Foresight",
+        "Elevation of BM + Foresight"
+      ],
+      "text": "In a differential leveling loop, you start at a Benchmark with an elevation of 100.00' and read a Backsight of 5.25'. How do you calculate the Height of Instrument (HI)?",
+      "correctIndex": 0,
+      "id": "H5nGBwP4Ncfq3j2SJGub"
+    },
+    {
+      "reasoning": "The prism constant accounts for the distance between the physical center of the prism and the optical center of reflection. If the instrument is set to -30mm but you use a 0mm prism, every distance measured will be wrong by 30mm.",
+      "options": [
+        "Prism Constant (Offset)",
+        "Rod Height",
+        "Temperature Correction",
+        "Curvature and Refraction"
+      ],
+      "text": "You switch from a standard round prism to a mini-prism during a traverse but forget to change the settings in the gun. Your distances are consistently off by 30mm. What setting did you fail to update?",
+      "correctIndex": 0,
+      "id": "Hlz0zho937mepqztCrtI"
+    },
+    {
+      "reasoning": "A 'peg test' (or two-peg test) is the standard field procedure to check if the line of sight of an optical level is parallel to the axis of the bubble tube (i.e., truly horizontal).",
+      "options": [
+        "To check the battery life",
+        "To calibrate the collimation error (ensure line of sight is level)",
+        "To measure the distance to the rod",
+        "To test the tripod stability"
+      ],
+      "text": "You perform a 'Two-Peg Test' on your automatic level. What is the specific purpose of this field calibration procedure?",
+      "correctIndex": 1,
+      "id": "Hr0rWTVqcv5Q7y6CgpnP"
+    },
+    {
+      "reasoning": "While riparian rights deal with the water itself, the boundary line for navigable waters is often the 'Mean High Water Mark' or 'Ordinary High Water Mark'. The bed of navigable waters is usually owned by the state.",
+      "options": [
+        "The center of the river (Thalweg)",
+        "The Ordinary High Water Mark (OHWM)",
+        "The Ordinary Low Water Mark",
+        "The edge of the water at the time of survey"
+      ],
+      "text": "You are surveying a property along a navigable tidal river. In most jurisdictions, where is the legal boundary line between private property and the state-owned riverbed located?",
+      "correctIndex": 1,
+      "id": "IvOOtzZiWwoX2XWU5hG1"
+    },
+    {
+      "reasoning": "The Rodman's primary role is to hold the prism or leveling rod on the point being measured. They must ensure it is plumb (level vertically) using a bullseye bubble to ensure accurate positioning.",
+      "options": [
+        "Take the notes in the field book",
+        "Operate the instrument",
+        "Hold the target (prism or rod) plumb on the point",
+        "Clear brush only"
+      ],
+      "text": "In a traditional two-person survey crew using a Total Station, what is the primary responsibility of the person classified as the 'Rodman'?",
+      "correctIndex": 2,
+      "id": "L10id4YvQe0W8KCQxvCH"
+    },
+    {
+      "reasoning": "A Gunter's Chain is 66 feet long. This unit is significant because 80 chains equal 1 mile, and 10 square chains equal 1 acre.",
+      "options": [
+        "100 feet",
+        "50 feet",
+        "66 feet",
+        "33 feet"
+      ],
+      "text": "You are reading an old deed from the 1800s that describes distances in 'Chains'. What is the standard length of one Gunter's Chain?",
+      "correctIndex": 2,
+      "id": "LoxbQZLMkRoUOEXBPxBs"
+    },
+    {
+      "reasoning": "A Gunter's Chain (66ft) comprises 100 links. Therefore, 1 link = 66 feet / 100 = 0.66 feet, or exactly 7.92 inches.",
+      "options": [
+        "1 foot",
+        "0.66 feet (7.92 inches)",
+        "1 inch",
+        "1 yard"
+      ],
+      "text": "The deed describes a distance as '4 chains and 50 links'. To convert this to feet, you need the length of a single 'Link'. How long is one link?",
+      "correctIndex": 1,
+      "id": "MKxLAPFap25aJl0ioigl"
+    },
+    {
+      "reasoning": "An azimuth is an angle between 0 and 360 degrees measured clockwise from a reference meridian (usually North). A bearing is measured from North or South, not exceeding 90 degrees (e.g., N 45 E).",
+      "options": [
+        "0 to 90 degrees from North or South",
+        "0 to 360 degrees clockwise from North",
+        "0 to 180 degrees from East",
+        "Vertical angle from the horizon"
+      ],
+      "text": "You need to convert a Bearing of N 45° E into an Azimuth for your calculations. How is a standard Azimuth defined?",
+      "correctIndex": 1,
+      "id": "MtSpnfAkodo8xALcRRSd"
+    },
+    {
+      "reasoning": "Section 1 represents the Northeast corner of the township. Numbering proceeds West to Section 6, drops down to Section 7, and goes East to 12. This is the 'Boustrophedon' pattern.",
+      "options": [
+        "Southeast corner",
+        "Northwest corner",
+        "Northeast corner",
+        "Southwest corner"
+      ],
+      "text": "In a standard PLSS Township, the sections are numbered 1 through 36 in a specific snake-like pattern. Where is Section 1 located within the Township?",
+      "correctIndex": 2,
+      "id": "NCx2bKGUR8GvwdIwb4sL"
+    },
+    {
+      "reasoning": "10 square chains = 1 acre. 1 chain = 66ft. 66 x 660 = 43,560 sq ft. This convenient math is why Gunter's chain was so popular for land division.",
+      "options": [
+        "5 square chains",
+        "8 square chains",
+        "10 square chains",
+        "100 square chains"
+      ],
+      "text": "Using Gunter's Chain for area calculation is convenient because 1 Acre is exactly equal to how many Square Chains?",
+      "correctIndex": 2,
+      "id": "O10K2duuy2xLOvBr2Lg7"
+    },
+    {
+      "reasoning": "An orthomosaic is a stitch of aerial photos that has been geometrically corrected (orthorectified) such that the scale is uniform: the photo has the same lack of distortion as a map.",
+      "options": [
+        "Point Cloud",
+        "Orthomosaic",
+        "Contour Line",
+        "Topography"
+      ],
+      "text": "After processing drone imagery using photogrammetry software, you produce a single, scale-corrected image map of the entire site. What is this image called?",
+      "correctIndex": 1,
+      "id": "OWA3p9OqDxGVsTOGkqrB"
+    },
+    {
+      "reasoning": "Adverse Possession is a legal doctrine where a person who occupies land belonging to another may acquire valid title if the possession is Actual, Open/Notorious, Exclusive, Hostile, and Continuous for a statutory period.",
+      "options": [
+        "Eminent Domain",
+        "Easement by Necessity",
+        "Adverse Possession",
+        "Quitclaim Deed"
+      ],
+      "text": "A neighbor has maintained a garden on your client's property for 20 years, openly and without permission. The neighbor is now claiming ownership of that strip. What legal doctrine are they invoking?",
+      "correctIndex": 2,
+      "id": "Oct5T1zkFTgOXOqBxYPU"
+    },
+    {
+      "reasoning": "A Theodolite measures angles (Horizontal and Vertical). It does not measure distance (that requires an EDM or tape). A Total Station is a Theodolite + EDM.",
+      "options": [
+        "Slope Distance",
+        "GPS Coordinates",
+        "Horizontal and Vertical Angles",
+        "Barometric Pressure"
+      ],
+      "text": "You find an antique 'Theodolite' in the office storage. Unlike a modern Total Station, this instrument is strictly capable of measuring what?",
+      "correctIndex": 2,
+      "id": "PdMyADdak3u67asYjpMp"
+    },
+    {
+      "reasoning": "1 Acre = 43,560 square feet. This is a fundamental constant every surveyor must memorize.",
+      "options": [
+        "20,000 sq ft",
+        "40,000 sq ft",
+        "43,560 sq ft",
+        "50,000 sq ft"
+      ],
+      "text": "A developer asks you how many square feet are in a 2.5-acre lot. To answer, you need the conversion factor. How many square feet are in one Acre?",
+      "correctIndex": 2,
+      "id": "QNBvp5XbBtMd1OcGXMjw"
+    },
+    {
+      "reasoning": "Bearings are quadrant-based (NE, SE, SW, NW) and never exceed 90 degrees. Azimuths are circle-based (0-360).",
+      "options": [
+        "Are measured 0-360 degrees clockwise from North",
+        "Are measured in Radians",
+        "Never exceed 90 degrees (measured from North or South)",
+        "Are always vertical angles"
+      ],
+      "text": "You are converting Azimuths to Bearings. Which of the following is true regarding a Bearing?",
+      "correctIndex": 2,
+      "id": "QyYim9TdFPzPzS0zgAqy"
+    },
+    {
+      "reasoning": "Geometrics deals with satellite configuration. While PDOP (Positional) is the most common, VDOP refers specifically to Vertical accuracy, and HDOP to Horizontal. Generally, Vertical GPS accuracy is 1.5x to 2x worse than horizontal.",
+      "options": [
+        "HDOP (Horizontal)",
+        "VDOP (Vertical)",
+        "TDOP (Time)",
+        "GDOP (Geometric)"
+      ],
+      "text": "When assessing GPS accuracy, which Dilution of Precision (DOP) value is typically the highest (worst) due to the inability to track satellites below the horizon?",
+      "correctIndex": 1,
+      "id": "R5NuL8aUrxlUf8KYQnR5"
+    },
+    {
+      "reasoning": "GPS works by measuring the time it takes for signals to travel from satellites to the receiver to calculate distance. The intersection of these distance spheres (trilateration) determines the position. It does not measure angles (triangulation).",
+      "options": [
+        "Triangulation (Measuring angles)",
+        "Trilateration (Measuring distances)",
+        "Levelling (Measuring height)",
+        "Dead Reckoning (Measuring speed)"
+      ],
+      "text": "A client asks how GPS determines position. You explain that unlike traditional surveying which uses angles, GPS calculates position using the intersection of multiple distance spheres. What is this mathematical method called?",
+      "correctIndex": 1,
+      "id": "Rgly5RSkDwcdar39KlWV"
+    },
+    {
+      "reasoning": "Littoral rights apply to owners of land bordering static/tidal water (Lakes, Seas). Riparian rights apply to flowing water (Rivers).",
+      "options": [
+        "Underground water (Aquifers)",
+        "Static bodies of water (Lakes/Oceans)",
+        "Flowing bodies of water (Rivers)",
+        "Rainwater collection"
+      ],
+      "text": "A property is located on the shores of a large, non-flowing lake. Which type of water rights apply to this property?",
+      "correctIndex": 1,
+      "id": "SJMYOvcDRHTx4mkTLca5"
+    },
+    {
+      "reasoning": "Prescriptive Easements are similar to adverse possession (use must be open, notorious, continuous, hostile) but result in the *right to use* (easement) rather than ownership of the land.",
+      "options": [
+        "Adverse Possession",
+        "Easement by Prescription",
+        "Easement by Necessity",
+        "Eminent Domain"
+      ],
+      "text": "The public has used a private dirt road to access a beach for 50 years. The owner tries to block it, but the court rules the public has earned the right to use the road, though they don't own the land. What is this called?",
+      "correctIndex": 1,
+      "id": "UkJJjqDBragtn7Fgqtot"
+    },
+    {
+      "reasoning": "Conventional total stations measure angles. Trilateration networks (like GPS) measure distances to determine geometry.",
+      "options": [
+        "Intersection",
+        "Resection",
+        "Trilateration",
+        "Traversing"
+      ],
+      "text": "What geometry technique relies solely on distance measurements to three or more known points to determine a position, without measuring any angles?",
+      "correctIndex": 2,
+      "id": "UpRnIBExh5kqUCzhtbAr"
+    },
+    {
+      "reasoning": "EDM stands for Electronic Distance Measurement. It uses a laser or infrared beam and measures the phase shift or time of flight to calculate distance.",
+      "options": [
+        "Electronic Distance Measurement",
+        "Elevation Datum Model",
+        "Error Detection Mode",
+        "Energy Distribution Map"
+      ],
+      "text": "The 'Gun' (Total Station) sends a laser beam to the prism to measure how far away it is. What does the acronym EDM stand for?",
+      "correctIndex": 0,
+      "id": "VphzacJoXRCbfKadM8Lm"
+    },
+    {
+      "reasoning": "In leveling, a Foresight (FS) is a reading taken to a point of unknown elevation to determine its elevation. Elev (New Point) = HI - FS.",
+      "options": [
+        "A reading taken to a point of known elevation (Backsight)",
+        "A reading taken to a point of unknown elevation (Foresight)",
+        "The height of the instrument",
+        "The distance to the rod"
+      ],
+      "text": "You have established your Height of Instrument (HI). You now take a rod reading on a new ground stake to calculate its elevation. What is this specific reading called?",
+      "correctIndex": 1,
+      "id": "Wev3TTM8cad3MOTXCMhn"
+    },
+    {
+      "reasoning": "If a rod is not plumb, the reading will be higher than the true reading (the hypotenuse is longer than the vertical side). The surveyor 'rocks' the rod; the lowest reading observed is the true vertical measurement.",
+      "options": [
+        "Take the average reading",
+        "Take the highest reading",
+        "Take the lowest reading",
+        "Take the first reading seen"
+      ],
+      "text": "When reading a level rod that does not have a bubble level, the rodman slowly waves (rocks) the rod back and forth. To get the correct perpendicular vertical height, which value does the instrument operator record?",
+      "correctIndex": 2,
+      "id": "Xhktq95t2AJqpKWzy1qZ"
+    },
+    {
+      "reasoning": "Metes (measurements/bearings) and Bounds (boundaries/descriptions) is a system that describes a perimeter by walking it. e.g., 'Thence N 30 deg E, 100 feet to the large Oak tree'.",
+      "options": [
+        "Lot and Block numbers",
+        "Coordinates (X,Y,Z)",
+        "Bearings, Distances, and descriptive boundaries",
+        "Township and Range sections"
+      ],
+      "text": "A legal description reads: 'Beginning at the stone, thence North 50 degrees East 200 feet to the creek, thence along the creek...' Which type of legal description is this?",
+      "correctIndex": 2,
+      "id": "YPOsUNQCRzkBuy4JMHKi"
+    },
+    {
+      "reasoning": "A datum is a reference system for coordinates or elevations. NAD83 is a horizontal datum; NAVD88 is a vertical datum.",
+      "options": [
+        "A specific date of survey",
+        "A reference surface or model (Horizontal or Vertical)",
+        "A type of GPS receiver",
+        "A software file format"
+      ],
+      "text": "Coordinates mean nothing without context. NAD83 and NAVD88 are examples of what fundamental surveying concept?",
+      "correctIndex": 1,
+      "id": "YxE8DgXzPBiFpUQA4gGm"
+    },
+    {
+      "reasoning": "Contour lines represent points of equal elevation. If they are close together horizontally on the map, it means the elevation is changing rapidly over a short distance, indicating a steep slope.",
+      "options": [
+        "A flat plain",
+        "A steep slope or cliff",
+        "A river bed",
+        "A depression"
+      ],
+      "text": "On a topographic map, you notice a section where the contour lines are extremely close together. What physical terrain feature does this represent?",
+      "correctIndex": 1,
+      "id": "airGXciSir9hNSX8pd1Y"
+    },
+    {
+      "reasoning": "Closing the loop means returning to the starting known benchmark (or another known benchmark) at the end of the survey. The difference between the start elevation and the measured end elevation is the 'misclosure' error.",
+      "options": [
+        "Returning to the starting Benchmark to check for error",
+        "Finishing the job on time",
+        "Drawing the property lines in CAD",
+        "Walking the perimeter fence"
+      ],
+      "text": "To verify the accuracy of a leveling run, surveyors typically perform a specific procedure where they survey back to the point of origin. What is this called?",
+      "correctIndex": 0,
+      "id": "bWu7fgS7N9je1AC27ifG"
+    },
+    {
+      "reasoning": "Township lines run East-West. They measure the distance North or South of the Base Line.",
+      "options": [
+        "East-West",
+        "North-South",
+        "Diagonally",
+        "Vertical"
+      ],
+      "text": "In the PLSS system, distinct from Range lines, which direction do Township lines run?",
+      "correctIndex": 0,
+      "id": "d3bfzV67aGevEWlMA2U5"
+    },
+    {
+      "reasoning": "LAS (LASer) is the industry standard binary format for storing airborne or terrestrial LiDAR point cloud data.",
+      "options": [
+        ".DWG",
+        ".LAS",
+        ".TXT",
+        ".JPG"
+      ],
+      "text": "You need to export a LiDAR Point Cloud to share with an engineer. What is the industry-standard file extension for 3D point cloud data?",
+      "correctIndex": 1,
+      "id": "dKJA7x8a8oZddt974rg7"
+    },
+    {
+      "reasoning": "Triangulation involves measuring the angles of a triangle to determine the lengths of sides. If you know one side length (baseline) and two angles, you can calculate the rest using trigonometry.",
+      "options": [
+        "Triangulation",
+        "Trilateration",
+        "Differential Leveling",
+        "Stationing"
+      ],
+      "text": "Before EDMs existed, surveyors would measure a baseline and then measure only angles to distant peaks to calculate their position. What is this method called?",
+      "correctIndex": 0,
+      "id": "dYkjShx85H7P0xjWRU69"
+    },
+    {
+      "reasoning": "A standard Township is a square measuring 6 miles by 6 miles, resulting in a total area of 36 square miles.",
+      "options": [
+        "1 x 1 mile",
+        "6 x 6 miles",
+        "10 x 10 miles",
+        "24 x 24 miles"
+      ],
+      "text": "A standard Township in the PLSS grid is composed of 36 sections. What are the external dimensions of this Township?",
+      "correctIndex": 1,
+      "id": "djU4ejHImd2pV2kdNpK3"
+    },
+    {
+      "reasoning": "A Backsight (BS) is the first reading taken after setting up the instrument. It is taken to a point of *known* elevation (Benchmark) to establish the Height of Instrument (HI).",
+      "options": [
+        "A reading to a point of unknown elevation",
+        "A reading to a point of known elevation to establish HI",
+        "A reading taken behind the surveyor",
+        "Checking the plumb bob"
+      ],
+      "text": "In differential leveling, what is the definition of a Backsight (BS)?",
+      "correctIndex": 1,
+      "id": "eIzWemu8XRriGHcIxsNn"
+    },
+    {
+      "reasoning": "1 Chain = 66 feet. 1 Chain = 100 Links. Therefore, 1 Link = 0.66 feet.",
+      "options": [
+        "1.0 feet",
+        "0.66 feet",
+        "0.33 feet",
+        "2.5 feet"
+      ],
+      "text": "For rapid field conversion, a surveyor knows that 1 Link is roughly equal to what decimal portion of a foot?",
+      "correctIndex": 1,
+      "id": "eNDusxoCz3r5fb1QSJyO"
+    },
+    {
+      "reasoning": "N 30° W is a bearing. Bearings are referenced from North or South toward East or West. 330° is an azimuth (clockwise from North).",
+      "options": [
+        "330°",
+        "N 30° W",
+        "S 30° E",
+        "W 30° N"
+      ],
+      "text": "Which of the following notations represents a Quadrant Bearing?",
+      "correctIndex": 1,
+      "id": "ey3DPLOsiV2vEeEwjtLp"
+    },
+    {
+      "reasoning": "Geomatics is the integrated approach to the measurement, analysis, management, storage, and display of descriptions and location of Earth-based data (Surveying, GIS, GPS, Remote Sensing).",
+      "options": [
+        "The study of rock formations",
+        "The collection, analysis, and interpretation of spatial data",
+        "The legal drafting of property deeds",
+        "The manual drawing of maps only"
+      ],
+      "text": "Modern surveying is often referred to as 'Geomatics'. What does this broader term encompass?",
+      "correctIndex": 1,
+      "id": "f0CtZwWAVNQl3ifFuCd8"
+    },
+    {
+      "reasoning": "A township contains 36 sections. Each section is 1 sq mile. Total area = 36 sq miles.",
+      "options": [
+        "6 square miles",
+        "36 square miles",
+        "100 square miles",
+        "640 square miles"
+      ],
+      "text": "What is the total area of a standard PLSS Township?",
+      "correctIndex": 1,
+      "id": "fr8SNmOTs8Rf0ozvHOBw"
+    },
+    {
+      "reasoning": "Triangulation is the process of determining the location of a point by measuring only angles to it from known points at either end of a fixed baseline, rather than measuring distances to the point directly.",
+      "options": [
+        "Using distances to find a point",
+        "Using angular intersections to find a point",
+        "Using GPS satellites",
+        "Using a tape measure"
+      ],
+      "text": "Before the invention of the EDM, how did surveyors accurately measure long distances across inaccessible terrain (like a wide river)?",
+      "correctIndex": 1,
+      "id": "hPa9X4yQCO0pa3pa7k6Q"
+    },
+    {
+      "reasoning": "A Benchmark (BM) is a permanent or semi-permanent physical mark whose elevation (and often coordinates) are known with a high degree of accuracy, used as a starting point for surveys.",
+      "options": [
+        "A temporary turning point",
+        "A permanent point of known elevation",
+        "A property corner",
+        "A GPS satellite"
+      ],
+      "text": "You see a brass disk set in concrete stamped with an elevation and an agency name (e.g., NGS). What is this point called?",
+      "correctIndex": 1,
+      "id": "jLWtKuMWzqLIICw5DDJs"
+    },
+    {
+      "reasoning": "ALTA (American Land Title Association) and NSPS (National Society of Professional Surveyors) set strict standards for these surveys, which are typically required by lenders for commercial real estate transactions to insure the title.",
+      "options": [
+        "American Land Title Association",
+        "Associated Land and Topography Agency",
+        "Aerial Lidar Terrain Assessment",
+        "All Legal Title Acts"
+      ],
+      "text": "A commercial lender requests a highly detailed survey that shows all improvements, easements, and encroachments according to a specific national standard. This is known as an ALTA/NSPS survey. What does ALTA stand for?",
+      "correctIndex": 0,
+      "id": "jiv4akQaniDQpowF3Wh0"
+    },
+    {
+      "reasoning": "A Plat is a map drawn to scale, showing the divisions of a piece of land (lots), usually for a subdivision, that is recorded with the county clerk.",
+      "options": [
+        "A legal deed description",
+        "A recorded map showing the subdivision of land",
+        "A type of soil sample",
+        "A flat area of ground"
+      ],
+      "text": "After subdividing a large parcel into 50 residential lots, the surveyor produces a final map to be recorded at the county courthouse. What is this official map called?",
+      "correctIndex": 1,
+      "id": "kg7gaiB9HV58iPZhXpod"
+    },
+    {
+      "reasoning": "A traverse is a method of establishing control points by measuring the lengths and directions of lines connecting them. It can be Open (ends at unknown point) or Closed (returns to start or another known point).",
+      "options": [
+        "A series of connected lines with measured lengths and angles",
+        "A single GPS observation",
+        "A vertical profile of a road",
+        "A list of coordinates"
+      ],
+      "text": "To establish control around a job site, you measure a sequence of lengths and angles between a series of points, eventually returning to the start. What is this network called?",
+      "correctIndex": 0,
+      "id": "m0843Flbt4VW9IwhnqDn"
+    },
+    {
+      "reasoning": "PLSS stands for the Public Land Survey System, the method used to divide public domain lands in the US (Township/Range/Section).",
+      "options": [
+        "Public Land Survey System",
+        "Private Land Survey Standard",
+        "Primary Local Survey System",
+        "Professional Land Survey Society"
+      ],
+      "text": "The rectangular survey system used in the majority of the United States (excluding the original 13 colonies) is known by the acronym PLSS. What does it stand for?",
+      "correctIndex": 0,
+      "id": "myX82RNFzmnfUof6FI3w"
+    },
+    {
+      "reasoning": "In a level loop, the foresight is the 'forward' look to the next turning point or benchmark to determine its elevation relative to the current HI.",
+      "options": [
+        "The first reading on the backsight",
+        "The final reading on a point of unknown elevation",
+        "The height of the tripod",
+        "The error in the loop"
+      ],
+      "text": "In the differential leveling equation 'New Elevation = HI - ???', what term fills the blank?",
+      "correctIndex": 1,
+      "id": "nPeRDDmWZnYbFHjXxis7"
+    },
+    {
+      "reasoning": "A datum (plural: data) is a set of reference points on the Earth's surface against which position measurements are made. WGS84, NAD83, and NAVD88 are all datums.",
+      "options": [
+        "A software glitch",
+        "A reference system for defining coordinates or elevations",
+        "A specific brand of GPS",
+        "The date the survey was performed"
+      ],
+      "text": "In geodesy, what is the term for the reference model (including an origin and orientation) used to define a coordinate system?",
+      "correctIndex": 1,
+      "id": "niLfyw2JbhT2hCZqOlah"
+    },
+    {
+      "reasoning": "Zero is a valid prism constant (common for some brands). -30mm (or 30mm offset) is standard for many others. Using the wrong one introduces a systematic error equal to the constant difference.",
+      "options": [
+        "-30 mm",
+        "+30 mm",
+        "0 mm",
+        "Depends on the manufacturer and model"
+      ],
+      "text": "Not all survey prisms are the same. A standard round prism often has an offset (constant) different from a mini-prism or a reflectorless shot. What is the most common 'standard' prism constant for a round prism?",
+      "correctIndex": 3,
+      "id": "oBu1PCuJjtjPrhcTarB0"
+    },
+    {
+      "reasoning": "One acre is 43,560 square feet. A square acre would have sides of roughly 208.71 feet.",
+      "options": [
+        "100 ft x 100 ft",
+        "208.71 ft x 208.71 ft",
+        "500 ft x 500 ft",
+        "1000 ft x 1000 ft"
+      ],
+      "text": "If a perfect square lot is exactly 1.0 Acre in area, what is the approximate length of one side in feet?",
+      "correctIndex": 1,
+      "id": "oGX03CYtdlf5RA3WCwnT"
+    },
+    {
+      "reasoning": "An Open Traverse starts at a known point but ends at an unknown point without checking into a control point. This is risky because there is no way to detect or calculate error/misclosure.",
+      "options": [
+        "Closed Loop Traverse",
+        "Connecting Traverse (Point A to Point B)",
+        "Open Traverse",
+        "Network Traverse"
+      ],
+      "text": "Which type of traverse is considered the least reliable because it provides no mathematical check on the accuracy of the work?",
+      "correctIndex": 2,
+      "id": "oaDiSBFRVtyqTC56Sq2V"
+    },
+    {
+      "reasoning": "Because tectonic plates move (plate tectonics), a coordinate fixed to the ground (like NAD83) will drift relative to the stars/satellites over time. An 'Epoch' specifies the date for which the coordinates are valid (e.g., NAD83(2011) Epoch 2010.00).",
+      "options": [
+        "The brand of GPS used",
+        "The specific point in time (date) a coordinate is referenced to",
+        "The duration of the survey",
+        "The software version"
+      ],
+      "text": "Due to tectonic plate movement, a fixed coordinate on the ground changes slightly every year. When reporting high-precision coordinates, you must specify the 'Epoch'. What does Epoch refer to?",
+      "correctIndex": 1,
+      "id": "pMEATcgZBb9gqGhmvtzR"
+    },
+    {
+      "reasoning": "WGS84 (World Geodetic System 1984) is the reference frame for GPS. NAD83 is the legal datum for US Federal surveying. They differ by about 1-2 meters in North America.",
+      "options": [
+        "They are identical",
+        "They differ by approximately 1 to 2 meters",
+        "They differ by 100+ meters",
+        "They differ only in vertical height"
+      ],
+      "text": "In North America, what is the approximate difference in position between the WGS84 datum (GPS native) and the NAD83 datum?",
+      "correctIndex": 1,
+      "id": "pQJEgiNrTcQYEpjvqhvL"
+    },
+    {
+      "reasoning": "Misclosure is the error remaining when a traverse or level loop is closed. It is distributed (adjusted) among the segments of the survey to mathematically 'close' the figure perfectly.",
+      "options": [
+        "Precision",
+        "Misclosure",
+        "Accuracy",
+        "Standard Deviation"
+      ],
+      "text": "When a level loop ends at the starting benchmark, the difference between the starting elevation and the final measured elevation is called the:",
+      "correctIndex": 1,
+      "id": "pdHFrwts4bckYUUKO9AZ"
+    },
+    {
+      "reasoning": "RTK (Real-Time Kinematic) relies on a continuous radio or cellular link between the base and rover. If this link is broken (radio shadow, no cell service), the rover cannot calculate corrected positions.",
+      "options": [
+        "It stops tracking satellites",
+        "It reverts to autonomous (low accuracy) mode",
+        "It automatically switches to a Total Station",
+        "It shuts down"
+      ],
+      "text": "What happens to the accuracy of an RTK Rover if it loses the radio link with the Base Station?",
+      "correctIndex": 1,
+      "id": "qmob5H3iNruozEfF6qza"
+    },
+    {
+      "reasoning": "In a Network RTK (VRS/CORS) setup, the physical base station is replaced by a network of permanent stations. The rover connects to a server via cellular internet (NTRIP) to receive corrections.",
+      "options": [
+        "Radio (UHF/Spread Spectrum)",
+        "Cellular Internet (NTRIP)",
+        "Bluetooth",
+        "Infrared"
+      ],
+      "text": "Instead of setting up your own Base Station, you decide to use a VRS (Virtual Reference Station) network. How does your rover typically receive corrections in this setup?",
+      "correctIndex": 1,
+      "id": "qzPYPFPVxHOPwzPLHjab"
+    },
+    {
+      "reasoning": "Natural monuments (rivers, large rocks) are considered the most permanent and least likely to move or be mistaken, followed by artificial monuments (survey pins), then calls for adjoiners, then bearings/distances.",
+      "options": [
+        "Distance",
+        "Bearings",
+        "Artificial Monuments (Iron pipes)",
+        "Natural Monuments (Rivers, Trees)"
+      ],
+      "text": "According to the 'Priority of Calls' in boundary law, which evidence carries the highest weight?",
+      "correctIndex": 3,
+      "id": "r1cCcLwSam9VSIlhjIF8"
+    },
+    {
+      "reasoning": "LiDAR stands for Light Detection and Ranging. It uses pulsed laser light to measure distances.",
+      "options": [
+        "Radio waves",
+        "Sound waves",
+        "Laser light pulses",
+        "X-Rays"
+      ],
+      "text": "What is the active sensing technology used in LiDAR?",
+      "correctIndex": 2,
+      "id": "rEB3nQ1YWZe10GtxseGg"
+    },
+    {
+      "reasoning": "A Right of Way (ROW) is a specific type of easement or land ownership typically dedicated for transportation (roads, railways) or major utility corridors.",
+      "options": [
+        "A strip of land designated for transportation or utilities",
+        "The right to pass someone on the highway",
+        "A zoning law",
+        "A building setback"
+      ],
+      "text": "When surveying a municipal road, the boundary between the private property and the public road corridor is formally known as the:",
+      "correctIndex": 0,
+      "id": "rw3zGm13oAsZW8fw4JAT"
+    },
+    {
+      "reasoning": "This scenario describes a 'Prescriptive Easement' or a ROW issue. However, specifically for utilities, this strip is usually an easement or fee-simple ROW. The question asks for the definition of ROW in a utility context.",
+      "options": [
+        "The voltage of the line",
+        "The legal corridor allowing the utility to exist and be maintained",
+        "The height of the wire",
+        "The depth of the pipe"
+      ],
+      "text": "A high-tension power line crosses a farm. The land under the wires is cleared and fenced off. This strip of land is best described as:",
+      "correctIndex": 1,
+      "id": "sGKQ0QVjZHKgIFOMmu2x"
+    },
+    {
+      "reasoning": "The Ordinary High Water Mark (OHWM) is the physical mark on the shore established by the fluctuations of water and indicated by physical characteristics (erosion, vegetation change). It often defines the boundary.",
+      "options": [
+        "The middle of the lake",
+        "The lowest point of the water in summer",
+        "The Ordinary High Water Mark (OHWM)",
+        "The 100-year flood plain"
+      ],
+      "text": "For a property bordering a lake (littoral), the legal boundary is most commonly fixed at which natural line?",
+      "correctIndex": 2,
+      "id": "tZ8M0fhvvdzSPSpKVgre"
+    },
+    {
+      "reasoning": "NAD83 (2011) Epoch 2010.00 is a realization. The Epoch specifically freezes the coordinates to how the plate looked at that point in time.",
+      "options": [
+        "The survey was done in 2010",
+        "The coordinates represent the position of the point as of 2010.00",
+        "The GPS receiver was manufactured in 2010",
+        "The vertical datum is from 2010"
+      ],
+      "text": "A coordinate sheet lists 'Epoch 2010.00'. What does this tell the surveyor?",
+      "correctIndex": 1,
+      "id": "uT4uf9Ev7Fj92MSAY7ok"
+    },
+    {
+      "reasoning": "Northing is the Y-coordinate (North-South distance from origin). Easting is the X-coordinate (East-West distance).",
+      "options": [
+        "X = Northing, Y = Easting",
+        "X = Easting, Y = Northing",
+        "X = Elevation, Y = Station",
+        "X = Latitude, Y = Departure"
+      ],
+      "text": "In standard grid coordinates (like CAD), how are Northing and Easting mapped to X and Y?",
+      "correctIndex": 1,
+      "id": "v1zOowWoOdJP0CkzVrrU"
+    },
+    {
+      "reasoning": "An ellipsoid is a smooth mathematical surface (an ellipse rotated about an axis) that approximates the Earth's shape. It is smooth, unlike the Geoid (gravity) or Topography (physical).",
+      "options": [
+        "A sphere",
+        "A flat plane",
+        "A mathematical oblate spheroid approximating Earth's shape",
+        "The physical surface of the terrain"
+      ],
+      "text": "GPS calculations are based on the GRS80 or WGS84 Ellipsoid. How is an Ellipsoid best described?",
+      "correctIndex": 2,
+      "id": "w9SDlxxXHGOq35XJhRsa"
+    },
+    {
+      "reasoning": "Table A of the ALTA/NSPS standards contains optional items the client can request (and pay for), such as flood zone classification, parking counts, building heights, or underground utility location.",
+      "options": [
+        "The list of surveyors who worked on the project",
+        "Optional items for the survey (e.g., flood zone, utilities, zoning)",
+        "The invoice for the work",
+        "The mathematical closure report"
+      ],
+      "text": "When contracting an ALTA/NSPS Land Title Survey, the client typically selects 'Table A' items. What are these?",
+      "correctIndex": 1,
+      "id": "wfSwgpcnqOipoZ4IbYNZ"
+    },
+    {
+      "reasoning": "This is a repetition of the Backsight logic but asks for the calculation. Elev + BS = HI.",
+      "options": [
+        "Subtract BS from Elevation",
+        "Add BS to Elevation",
+        "Multiply BS by Elevation",
+        "Subtract FS from BS"
+      ],
+      "text": "To calculate the Height of Instrument (HI), what math operation do you perform with the Backsight (BS) and the Benchmark Elevation?",
+      "correctIndex": 1,
+      "id": "xHVeBNNl4DF5wejLMkC8"
+    },
+    {
+      "reasoning": "Initialization (or 'fixing') is the process where the RTK rover resolves the integer ambiguities (the number of full wavelengths between satellite and receiver) to achieve centimeter accuracy.",
+      "options": [
+        "Initialization (Fixing)",
+        "Localization",
+        "Calibration",
+        "Scanning"
+      ],
+      "text": "When starting an RTK survey, the rover must resolve integer ambiguities to transition from 'Float' to 'Fixed' solution. What is this process called?",
+      "correctIndex": 0,
+      "id": "xmwWJhyzYbr2AhNHrfwz"
+    },
+    {
+      "reasoning": "The geoid undulation (or separation) is the difference between the Ellipsoid and the Geoid. N = h - H.",
+      "options": [
+        "Orthometric Height",
+        "Geoid Separation (Undulation)",
+        "Ellipsoid Height",
+        "Dynamic Height"
+      ],
+      "text": "What is the term for the vertical distance between the reference Ellipsoid and the Geoid?",
+      "correctIndex": 1,
+      "id": "y4Ztfp2J1QKOU6AKOTbY"
+    },
+    {
+      "id": "q_075",
+      "text": "You are setting grade stakes for a sewer line that requires a -2.0% slope. If the pipe run is 100 feet long, what is the vertical drop in elevation from start to finish?",
+      "options": [
+        "0.2 feet",
+        "2.0 feet",
+        "1.0 foot",
+        "5.0 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Slope = Rise / Run. 2.0% = 0.02. Drop = 0.02 * 100 feet = 2.0 feet."
+    },
+    {
+      "id": "q_076",
+      "text": "While digging for a property corner, you find an iron pipe leaning at a 45-degree angle. The disturbance appears old. Where should you measure the coordinate?",
+      "options": [
+        "At the top of the pipe",
+        "At the geometric center of the pipe",
+        "At the base of the pipe (where it enters undisturbed soil)",
+        "Pull the pipe out and reset it straight"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Monuments often get knocked over. The most reliable position is the base of the monument where it enters the undisturbed soil, as the top has likely pivoted away from the original position."
+    },
+    {
+      "id": "q_077",
+      "text": "You are working on a construction site. A 'Cut' of 3.5 feet is marked on a grade stake. What does this tell the excavator operator?",
+      "options": [
+        "They need to add 3.5 feet of dirt (Fill)",
+        "They need to remove 3.5 feet of dirt",
+        "The stake is 3.5 feet away from the centerline",
+        "The finished floor is 3.5 feet high"
+      ],
+      "correctIndex": 1,
+      "reasoning": "In construction staking, 'Cut' means the current ground is too high and material must be removed to reach the design grade. 'Fill' means material must be added."
+    },
+    {
+      "id": "q_078",
+      "text": "Which color of flagging or paint is universally used to mark buried gas, oil, or steam lines in the United States (APWA Uniform Color Code)?",
+      "options": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "Green"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Yellow is the standard color for gas/oil/steam. Red is electric, Blue is water, Green is sewer, Orange is comms/telecom."
+    },
+    {
+      "id": "q_079",
+      "text": "A 'Blue Top' stake in road construction typically signifies what?",
+      "options": [
+        "Location of a water valve",
+        "Top of the subgrade or base course (precise grade)",
+        "A benchmark location",
+        "The edge of the right of way"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Blue tops are finish grade stakes where the top of the stake (often painted blue) is driven to the exact design elevation of the subgrade or base material."
+    },
+    {
+      "id": "q_080",
+      "text": "When calibrating an EDM, you measure a baseline of known length (e.g., a NGS Calibration Baseline). If your distance is consistently short by a fixed amount regardless of distance, what type of error is this?",
+      "options": [
+        "Cyclic Error",
+        "Scale Factor Error",
+        "Index Error (Constant Error)",
+        "Random Error"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A constant error (Index error) is the same regardless of distance (e.g., -0.02' at 100' and -0.02' at 1000'). Scale errors grow with distance."
+    },
+    {
+      "id": "q_081",
+      "text": "In a horizontal curve, the 'PC' stands for:",
+      "options": [
+        "Point of Curvature (Start of curve)",
+        "Point of Compound",
+        "Point of Contact",
+        "Primary Control"
+      ],
+      "correctIndex": 0,
+      "reasoning": "PC = Point of Curvature (where tangent ends and curve begins). PT = Point of Tangency (where curve ends). PI = Point of Intersection."
+    },
+    {
+      "id": "q_082",
+      "text": "You are working in a confined space (e.g., a deep manhole). Before entering, what is the single most critical safety step?",
+      "options": [
+        "Wear a vest",
+        "Test the atmosphere for gas/oxygen levels",
+        "Check your GPS signal",
+        "Bring a flashlight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Atmospheric hazards (lack of oxygen, H2S gas) are the leading cause of death in confined spaces. Air monitoring is mandatory."
+    },
+    {
+      "id": "q_083",
+      "text": "The deviation of the magnetic needle from True North is called:",
+      "options": [
+        "Magnetic Dip",
+        "Magnetic Declination",
+        "Local Attraction",
+        "Secular Variation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Magnetic Declination is the angle between Magnetic North (where the compass points) and True North (Geographic North). It varies by location and time."
+    },
+    {
+      "id": "q_084",
+      "text": "What is the primary purpose of a 'Tribrach' in surveying?",
+      "options": [
+        "To mount a GPS antenna to a backpack",
+        "To attach the instrument to the tripod and allow for leveling/centering",
+        "To store data",
+        "To measure distances"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The tribrach is the three-jawed base with leveling screws and an optical plummet that secures the instrument (Total Station/GPS/Target) to the tripod head."
+    },
+    {
+      "id": "q_085",
+      "text": "A 'Hub and Tack' is a common term for:",
+      "options": [
+        "A plastic cap on a rebar",
+        "A wooden stake driven flush with the ground with a tack for precision",
+        "A hole in the pavement",
+        "A nail in a tree"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Hub is a 2x2 wooden stake driven flush. A Tack is driven into the top to mark the precise point. It is a stable, precise control point."
+    },
+    {
+      "id": "q_086",
+      "text": "In the context of ethics, if a client asks you to adjust a property line on your map to avoid a zoning setback issue without physical evidence to support it, what must you do?",
+      "options": [
+        "Do it, because the client pays the bill",
+        "Refuse, as this constitutes professional misconduct and fraud",
+        "Do it, but put a disclaimer note",
+        "Ask the neighbor if they mind"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Surveyors have a duty to the public and the integrity of the land records system. Falsifying a boundary location is unethical and illegal."
+    },
+    {
+      "id": "q_087",
+      "text": "What is 'Parallax' in the context of an optical instrument?",
+      "options": [
+        "The apparent movement of the crosshairs relative to the object when you move your eye",
+        "The curvature of the earth",
+        "The battery running out",
+        "The refraction of heat waves"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Parallax occurs when the crosshairs and the image are not on the same focal plane. If moving your eye causes the crosshair to move across the target, the focus is incorrect."
+    },
+    {
+      "id": "q_088",
+      "text": "Which unit of measurement is defined as exactly 1/12th of a foot?",
+      "options": [
+        "Link",
+        "Inch",
+        "Centimeter",
+        "Tenth"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is a basic check. Surveyors usually work in Decimal Feet (1.50'), but architects/builders work in Inches (1' 6\"). Conversion errors are common."
+    },
+    {
+      "id": "q_089",
+      "text": "You are performing a 'Resection'. What are you doing?",
+      "options": [
+        "Setting up at an unknown point and measuring to known control points to determine your location",
+        "Setting up on a known point and measuring to unknown points",
+        "Staking out a curb line",
+        "Checking a benchmark"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Resection (or Free Stationing) involves setting up the Total Station at a convenient (unknown) spot and measuring angles/distances to 2 or more known control points to calculate the instrument's position."
+    },
+    {
+      "id": "q_090",
+      "text": "Under ALTA standards, what is the 'Relative Positional Precision' requirement roughly equivalent to?",
+      "options": [
+        "1 foot accuracy",
+        "2 centimeters (plus 50ppm)",
+        "10 meters",
+        "Whatever the surveyor thinks is best"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Current ALTA/NSPS standards define Relative Positional Precision as 2 cm + 50 parts per million. It ensures high confidence in the relative location of monuments."
+    },
+    {
+      "id": "q_091",
+      "text": "A 'Quitclaim Deed' transfers:",
+      "options": [
+        "A guaranteed clear title",
+        "Whatever interest the grantor has (if any), with no warranties",
+        "The mineral rights only",
+        "A life estate"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Quitclaim deed offers no warranty. The seller says 'I sell you whatever I own,' which might be nothing. A Warranty Deed guarantees the title is clear."
+    },
+    {
+      "id": "q_092",
+      "text": "The scale on a map is 1 inch = 50 feet. You measure a distance of 4.5 inches on the paper. What is the ground distance?",
+      "options": [
+        "225 feet",
+        "200 feet",
+        "450 feet",
+        "50 feet"
+      ],
+      "correctIndex": 0,
+      "reasoning": "4.5 inches * 50 feet/inch = 225 feet."
+    },
+    {
+      "id": "q_093",
+      "text": "Which of these is a 'Systematic Error'?",
+      "options": [
+        "Reading the tape wrong by accident",
+        "Wind shaking the instrument",
+        "A steel tape shrinking due to cold temperature",
+        "Writing down 45 instead of 54"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Systematic errors follow physical laws (physics/math) and can be corrected (e.g., thermal expansion/contraction of steel). Random errors are accidental; Blunders are mistakes."
+    },
+    {
+      "id": "q_094",
+      "text": "In a curve, the 'Delta Angle' represents:",
+      "options": [
+        "The total change in direction (central angle) of the curve",
+        "The bank of the road",
+        "The length of the chord",
+        "The radius"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Delta angle is the angle between the back tangent and the forward tangent. It determines the 'sharpness' and length of the curve for a given radius."
+    },
+    {
+      "id": "q_095",
+      "text": "When using a UAV (Drone) for surveying in the US, what FAA certification is typically required for the pilot?",
+      "options": [
+        "Part 107 Remote Pilot Certificate",
+        "Private Pilot License",
+        "Driver's License",
+        "Radio Operator License"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Commercial drone operations in the US generally require an FAA Part 107 Remote Pilot Certificate."
+    },
+    {
+      "id": "q_096",
+      "text": "You are measuring a long distance with a steel tape. You simply hold the tape in the air without supporting the middle. The tape sags. This introduces what type of error?",
+      "options": [
+        "Catenary (Sag) Error",
+        "Tension Error",
+        "Temperature Error",
+        "Alignment Error"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Sag creates a Catenary curve. The measured distance (along the curve) is longer than the straight-line distance. This must be corrected mathematically or by supporting the tape."
+    },
+    {
+      "id": "q_097",
+      "text": "What is the primary function of an 'Invert Elevation' in utility surveying?",
+      "options": [
+        "The elevation of the ground above the pipe",
+        "The elevation of the inside bottom of the pipe (flow line)",
+        "The top of the manhole rim",
+        "The center of the pipe"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Invert is the lowest point inside the pipe where water flows. This is the critical elevation for ensuring gravity flow in sewers/drains."
+    },
+    {
+      "id": "q_098",
+      "text": "A 'witness corner' is set when:",
+      "options": [
+        "The true corner is inaccessible (e.g., in a tree or lake)",
+        "The surveyor runs out of rebar",
+        "The client wants an extra point",
+        "The true corner is on a slope"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the true boundary corner falls in a river, a cliff, or a tree, a Witness Corner is set on the boundary line at a known distance to mark the location."
+    },
+    {
+      "id": "q_099",
+      "text": "Which constellation is GLONASS associated with?",
+      "options": [
+        "United States",
+        "European Union",
+        "Russia",
+        "China"
+      ],
+      "correctIndex": 2,
+      "reasoning": "GPS = USA, GLONASS = Russia, Galileo = EU, BeiDou = China. Modern receivers track all of them (GNSS)."
+    },
+    {
+      "id": "q_100",
+      "text": "In determining the area of a non-rectangular polygon given by coordinates, which mathematical formula is commonly used?",
+      "options": [
+        "Pythagorean Theorem",
+        "Coordinate Method (Shoelace Formula)",
+        "Quadratic Formula",
+        "Law of Cosines"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Shoelace Formula (or Coordinate Method/Double Meridian Distance) allows the calculation of area by cross-multiplying the Northing and Easting coordinates of the vertices."
+    }
+  ]
+}

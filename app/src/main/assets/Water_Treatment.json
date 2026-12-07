@@ -1,0 +1,1004 @@
+{
+  "icon": "water_drop",
+  "title": "Water Treatment",
+  "desc": "EPA & Chemistry",
+  "id": "water",
+  "questions": [
+    {
+      "id": "2oYANzY8n2pf62b23vl7",
+      "text": "To ensure Giardia cysts are inactivated, operators must calculate the 'CT' value. What two variables are multiplied to determine this value?",
+      "options": [
+        "Disinfectant Concentration x Contact Time",
+        "Chlorine Cost x Temperature",
+        "Clearwell Capacity x Turbidity",
+        "Chemical Total x Tank Volume"
+      ],
+      "correctIndex": 0,
+      "reasoning": "CT = Concentration (mg/L) x Time (minutes). This formula ensures that the disinfectant has enough time at a specific strength to kill pathogens before the water reaches the first customer."
+    },
+    {
+      "id": "3uliN6PtOh4Ql3ANX3iy",
+      "text": "A wastewater treatment plant discharges treated effluent into a nearby river. Which federal permit limits the amount of pollutants allowed in this discharge?",
+      "options": [
+        "OSHA Safety Permit",
+        "NPDES (National Pollutant Discharge Elimination System)",
+        "FDA Food Safety Permit",
+        "Local Building Permit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The NPDES permit program, authorized by the Clean Water Act, controls water pollution by regulating point sources that discharge pollutants into waters of the United States."
+    },
+    {
+      "id": "66sBMejXLyo3OxFhpSet",
+      "text": "You are treating groundwater with high hardness. You add lime to raise the pH above 10. What is the primary physical result of this process?",
+      "options": [
+        "The water becomes acidic",
+        "Calcium and Magnesium precipitate out as solids",
+        "The chlorine residual increases",
+        "The water becomes aerated"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Lime softening raises the pH, causing dissolved Calcium and Magnesium (hardness minerals) to become insoluble and precipitate out as sludge, which is then settled or filtered out."
+    },
+    {
+      "id": "6XHRfWYflLpts9pCjkLh",
+      "text": "In a Reverse Osmosis (RO) system, the feed water is split into two streams. What is the technical term for the purified water that passes through the membrane?",
+      "options": [
+        "Concentrate",
+        "Brine",
+        "Permeate",
+        "Influent"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Permeate is the product water that has successfully passed (permeated) through the semi-permeable membrane. The rejected contaminant-heavy water is the Concentrate or Brine. "
+    },
+    {
+      "id": "6Zfq7cWzrxNjVxfBWV61",
+      "text": "You are analyzing chlorine levels in the distribution system. Which formula correctly represents the relationship between the different forms of chlorine?",
+      "options": [
+        "Total Chlorine - Free Chlorine = Combined Chlorine",
+        "Free Chlorine + Total Chlorine = Combined Chlorine",
+        "Combined Chlorine x 2 = Total Chlorine",
+        "Total Chlorine + Free Chlorine = Residual"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Total Chlorine is the sum of Free Chlorine (available for disinfection) and Combined Chlorine (already reacted with organics/ammonia). Therefore, Total - Free = Combined."
+    },
+    {
+      "id": "7F1MGXY5WogL9A9HB2yZ",
+      "text": "A lab test involves incubating a wastewater sample for 5 days at 20°C to see how much oxygen bacteria consume. What is this test measuring?",
+      "options": [
+        "pH",
+        "BOD (Biochemical Oxygen Demand)",
+        "Chlorine Residual",
+        "Turbidity"
+      ],
+      "correctIndex": 1,
+      "reasoning": "BOD measures the strength of wastewater by determining the amount of dissolved oxygen needed by aerobic biological organisms to break down organic material."
+    },
+    {
+      "id": "7eM0EHvs9wVjU71O9Ifa",
+      "text": "A nephelometer measures the scattering of light in a water sample. What specific water quality parameter is being tested?",
+      "options": [
+        "Temperature",
+        "Acidity",
+        "Turbidity",
+        "Conductivity"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Turbidity is the measure of relative clarity of a liquid. A nephelometer measures the amount of light scattered by suspended particles (cloudiness) in the water."
+    },
+    {
+      "id": "8al4EQojwBveddtUhgQF",
+      "text": "In the flash mix chamber, you add Alum to neutralize the negative electrical charges on suspended particles. This process of destabilization is called:",
+      "options": [
+        "Flocculation",
+        "Sedimentation",
+        "Filtration",
+        "Coagulation"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Coagulation is the chemical process of neutralizing charges (destabilization) so particles stop repelling each other. Flocculation follows, where they gently mix to form clumps."
+    },
+    {
+      "id": "9PIFH9qlEYwk2mhWyjh6",
+      "text": "The EPA sets a legal limit of 10 mg/L for Nitrate. If a utility exceeds this, they violate the standard. What is the acronym for this enforceable limit?",
+      "options": [
+        "MCL (Maximum Contaminant Level)",
+        "MCLG (Maximum Contaminant Level Goal)",
+        "SMCL (Secondary Maximum Contaminant Level)",
+        "AL (Action Level)"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MCL is the highest level of a contaminant that is allowed in drinking water. MCLGs are non-enforceable health goals. SMCLs are for aesthetics."
+    },
+    {
+      "id": "9tEGo2ELBlz4SPQiClOD",
+      "text": "Customers are complaining of an earthy/musty taste and odor in the water. Which treatment process is most effective for adsorbing the organic compounds causing this?",
+      "options": [
+        "Aeration",
+        "Activated Carbon (GAC/PAC)",
+        "Lime Softening",
+        "Rapid Sand Filtration"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Activated Carbon has a massive surface area that adsorbs dissolved organics, taste, and odor compounds. Aeration removes gases, but Carbon is best for organic odors."
+    },
+    {
+      "id": "A2n8498uNKqJQcI1BfAa",
+      "text": "By July 1st of each year, community water systems must deliver a report to their customers regarding water quality and compliance. What is this report called?",
+      "options": [
+        "NPDES Report",
+        "Sanitary Survey",
+        "Consumer Confidence Report (CCR)",
+        "Public Notice Tier 1"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The CCR (Consumer Confidence Report) is the annual water quality report required by the EPA to inform customers about the source and quality of their drinking water."
+    },
+    {
+      "id": "ACB5XdQc0yOMvLj36DjK",
+      "text": "Which form of chlorine is the most effective disinfectant for killing bacteria and viruses?",
+      "options": [
+        "Chloramines",
+        "Combined Chlorine",
+        "Total Chlorine",
+        "Free Chlorine (Hypochlorous Acid)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Free Chlorine (specifically Hypochlorous Acid, HOCl) is a much stronger oxidant and disinfectant than Combined Chlorine (chloramines)."
+    },
+    {
+      "id": "AHWE2h1yRW3AWZtWckjR",
+      "text": "After lime softening, the water pH is very high (above 10). What process is used to lower the pH and stabilize the water to prevent pipe scaling?",
+      "options": [
+        "Recarbonation (adding CO2)",
+        "Aeration",
+        "Sedimentation",
+        "Coagulation"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Recarbonation involves injecting Carbon Dioxide (CO2) into the water. The CO2 reacts to form carbonic acid, reducing the pH to a stable level."
+    },
+    {
+      "id": "AbHVksBH5GA4cznxbnAv",
+      "text": "You need to measure the pH of the plant effluent, which changes rapidly. Which sampling method is most appropriate?",
+      "options": [
+        "Composite Sample",
+        "Grab Sample",
+        "Split Sample",
+        "Flow-proportioned Sample"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Grab samples represent the water quality at that specific moment. Parameters that change quickly (pH, Dissolved Oxygen, Chlorine) must be measured via grab sample."
+    },
+    {
+      "id": "B7KBpDPos2smls5bEqV5",
+      "text": "Which chemical is the most commonly used primary coagulant in water treatment?",
+      "options": [
+        "Sodium Hypochlorite",
+        "Calcium Carbonate",
+        "Aluminum Sulfate (Alum)",
+        "Sodium Hydroxide"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Alum (Aluminum Sulfate) is the standard coagulant used to neutralize charges on suspended particles, allowing them to clump together."
+    },
+    {
+      "id": "BQt3kN3gWUqrI4qzRyI3",
+      "text": "A swimming pool smells strongly of 'chlorine'. This odor is actually caused by the reaction of chlorine with ammonia/organics. What is forming?",
+      "options": [
+        "Free Chlorine",
+        "Ozone",
+        "Chloramines (Combined Chlorine)",
+        "Hydrochloric Acid"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The 'chlorine smell' is typically Chloramines (Combined Chlorine). Free chlorine has almost no odor. Chloramines are weaker disinfectants and cause eye irritation."
+    },
+    {
+      "id": "Bvotxb4eWp1brSpIbl8X",
+      "text": "In the coagulation process, chemicals are added in a chamber with a high-speed impeller. What is the goal of this 'Flash Mix' stage?",
+      "options": [
+        "To settle the solids",
+        "To instantly and violently disperse the chemical throughout the water",
+        "To gently collide particles",
+        "To add oxygen"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Flash mixing must be violent and immediate to disperse the coagulant to all particles before the chemical reaction completes (which happens in seconds)."
+    },
+    {
+      "id": "BwvapLWvnbCjOMtxSfHt",
+      "text": "A customer complains about white scale deposits on their faucets and difficulty getting soap to lather. This indicates high levels of:",
+      "options": [
+        "Iron and Manganese",
+        "Calcium and Magnesium (Hardness)",
+        "Sodium and Potassium",
+        "Lead and Copper"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Hardness is defined by the content of Calcium and Magnesium. These minerals react with soap to form 'scum' and precipitate as scale on fixtures."
+    },
+    {
+      "id": "CBlLQKp2dkfQn5I0YWqx",
+      "text": "In a Slow Sand Filter, the primary filtration mechanism is a biological slime layer that forms on top of the sand. What is this layer called?",
+      "options": [
+        "Floc",
+        "Sludge",
+        "Schmutzdecke",
+        "Bio-film"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Schmutzdecke (German for 'dirty skin') is the biologically active layer of bacteria/protozoa on top of a slow sand filter that eats pathogens and traps fine particles. "
+    },
+    {
+      "id": "DGUiVDI2cagG9gPO02l2",
+      "text": "Which pathogen is a thick-shelled cyst that is highly resistant to chlorine disinfection but can be effectively removed by filtration or UV light?",
+      "options": [
+        "E. coli",
+        "Salmonella",
+        "Cholera",
+        "Cryptosporidium"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Cryptosporidium is a protozoan parasite encased in a tough shell. Chlorine cannot easily penetrate it. Filtration (removal) or UV (DNA inactivation) are required."
+    },
+    {
+      "id": "DLkEedZnDYhpHWq1irti",
+      "text": "Coliform bacteria are tested for in drinking water primarily because:",
+      "options": [
+        "They indicate the possible presence of fecal contamination and other pathogens",
+        "They cause water to turn green",
+        "They corrode pipes",
+        "They consume all the chlorine"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Coliforms are 'Indicator Organisms'. They are abundant in feces. If coliforms are found, it suggests the pathway is open for more dangerous pathogens (like Typhoid or Cholera)."
+    },
+    {
+      "id": "EaGF5LOsQ6VAJe1PUtqZ",
+      "text": "If the plant effluent pH is too low (acidic), which chemical is commonly added to raise the pH and alkalinity?",
+      "options": [
+        "Sulfuric Acid",
+        "Soda Ash (Sodium Carbonate)",
+        "Alum",
+        "Chlorine Gas"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Soda Ash (Sodium Carbonate) is a base used to raise pH and increase alkalinity. Acids lower pH. Alum consumes alkalinity."
+    },
+    {
+      "id": "H978TSzikCV5ixuCyAy5",
+      "text": "A janitor leaves a garden hose submerged in a bucket of soapy mop water. If the building water pressure suddenly drops, what hazard is created?",
+      "options": [
+        "Air Gap",
+        "Water Hammer",
+        "Backsiphonage (Cross Connection)",
+        "Cavitation"
+      ],
+      "correctIndex": 2,
+      "reasoning": "This is a Cross Connection. A drop in supply pressure creates a vacuum (backsiphonage), sucking the dirty mop water back into the drinking water supply."
+    },
+    {
+      "id": "HGkfjzyBdBbjYAL7YxQn",
+      "text": "The lab needs to measure organic pollution load quickly (in hours) rather than waiting 5 days for a BOD test. Which test uses a strong chemical oxidant?",
+      "options": [
+        "DO (Dissolved Oxygen)",
+        "COD (Chemical Oxygen Demand)",
+        "pH",
+        "TSS"
+      ],
+      "correctIndex": 1,
+      "reasoning": "COD (Chemical Oxygen Demand) measures the oxygen equivalent of the organic matter content susceptible to oxidation by a strong chemical oxidant. It is faster than BOD."
+    },
+    {
+      "id": "K0wPvQ64oxmu6g7wcRK4",
+      "text": "When chlorine reacts with natural organic matter (decaying leaves, humus) in the water, it forms carcinogenic byproducts known as:",
+      "options": [
+        "Trihalomethanes (THMs)",
+        "Hardness",
+        "Nitrates",
+        "Radionuclides"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Disinfection Byproducts (DBPs) like Trihalomethanes (THMs) and Haloacetic Acids (HAA5) form when chlorine reacts with organics. They are regulated carcinogens."
+    },
+    {
+      "id": "K3vmSORy0IYpZLLoJHBh",
+      "text": "To prevent 'short-circuiting' and ensure gentle settling in a clarifier, water flows over the edge of the tank. The rate of flow per foot of this edge is called:",
+      "options": [
+        "Detention Time",
+        "Weir Loading Rate",
+        "Surface Overflow Rate",
+        "Filtration Rate"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Weir Loading Rate (gpm/ft) determines if the water is exiting the tank gently enough to avoid pulling settled solids up and out with the effluent."
+    },
+    {
+      "id": "K4EDye9JhFS7EgluIx5D",
+      "text": "What is the only 100% failsafe method to prevent backflow between a potable and non-potable water supply?",
+      "options": [
+        "Double Check Valve",
+        "Reduced Pressure Zone (RPZ) Valve",
+        "Air Gap",
+        "Vacuum Breaker"
+      ],
+      "correctIndex": 2,
+      "reasoning": "An Air Gap (a physical vertical separation of at least 2x pipe diameter) makes backflow physically impossible. Mechanical valves can fail."
+    },
+    {
+      "id": "LjRndEbEweqcq1wVV3Qq",
+      "text": "Water that is considered safe for human consumption and meets all federal health standards is termed:",
+      "options": [
+        "Palatable",
+        "Potable",
+        "Turbid",
+        "Raw"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Potable means safe to drink (health). Palatable means pleasing to drink (taste/temp). Water can be potable but not palatable (e.g., warm and chlorine smell)."
+    },
+    {
+      "id": "Lsj6oMgeFfjOkcLsgIIR",
+      "text": "Closing a hydrant or valve too quickly can send a damaging shockwave through the piping system. This phenomenon is called:",
+      "options": [
+        "Cavitation",
+        "Water Hammer",
+        "Head Loss",
+        "Backflow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Water Hammer is a pressure surge or wave caused when a fluid in motion is forced to stop or change direction suddenly."
+    },
+    {
+      "id": "ORCvkAQoLbGyKo3ry7my",
+      "text": "Modern treatment plants use a computer system to monitor sensors, control pumps, and log data remotely. This system is called:",
+      "options": [
+        "OSHA",
+        "SCADA (Supervisory Control And Data Acquisition)",
+        "NPDES",
+        "MSDS"
+      ],
+      "correctIndex": 1,
+      "reasoning": "SCADA systems allow operators to visualize the plant process, receive alarms, and control equipment from a central computer room."
+    },
+    {
+      "id": "P4bhyIHh8gYH03VZlX19",
+      "text": "A pressure gauge at the bottom of a tank reads 10 psi. Roughly how many feet of water are in the tank?",
+      "options": [
+        "2.31 feet",
+        "10 feet",
+        "23.1 feet",
+        "4.33 feet"
+      ],
+      "correctIndex": 2,
+      "reasoning": "1 psi = 2.31 feet of head. Therefore, 10 psi x 2.31 = 23.1 feet of water height."
+    },
+    {
+      "id": "QxQhUsQJ6XzwMelLWGXN",
+      "text": "Operators perform a 'Jar Test' in the lab using a multi-paddle stirrer. What is the primary purpose of this test?",
+      "options": [
+        "To determine the best coagulant dosage",
+        "To measure pH",
+        "To test for bacteria",
+        "To clean the glassware"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Jar Test simulates the coagulation/flocculation process on a small scale to determine the optimal dose of chemical (Alum/Polymer) needed for the current raw water conditions."
+    },
+    {
+      "id": "TJZ1XnVslP3jNLE0BOzX",
+      "text": "Groundwater often contains dissolved gases like Hydrogen Sulfide (rotten egg smell). What simple physical process releases these gases?",
+      "options": [
+        "Filtration",
+        "Aeration",
+        "Coagulation",
+        "Sedimentation"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aeration exposes water to air (spraying or bubbling). This strips out volatile gases like H2S, Radon, and CO2, and adds Oxygen."
+    },
+    {
+      "id": "Umpn1yuSTAmyuP11Vuvt",
+      "text": "In a wastewater treatment plant outfall, low levels of Dissolved Oxygen (DO) are dangerous because:",
+      "options": [
+        "They cause corrosion",
+        "They kill fish and aquatic life",
+        "They cause explosions",
+        "They increase pH"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Aquatic life requires Dissolved Oxygen to breathe. Discharging effluent with low DO can suffocate fish in the receiving stream."
+    },
+    {
+      "id": "Vf6XJK7qBoXLtAsR8jOO",
+      "text": "Greensand filters are specifically designed to oxidize and remove which common groundwater contaminants that cause staining?",
+      "options": [
+        "Iron and Manganese",
+        "Calcium and Magnesium",
+        "Nitrate and Nitrite",
+        "Lead and Copper"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Manganese Greensand (coated with potassium permanganate) oxidizes dissolved Iron and Manganese into solids, which are then filtered out to prevent red/black staining."
+    },
+    {
+      "id": "WNoxVJdjjkLSbYY7Vb0y",
+      "text": "If water flows straight from the inlet to the outlet of a sedimentation tank without dispersing, reducing settling time, it is called:",
+      "options": [
+        "Short-circuiting",
+        "Backwashing",
+        "Flocculating",
+        "Surging"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Short-circuiting occurs due to poor baffling or temperature stratification. It dramatically reduces the effective detention time, causing solids to carry over."
+    },
+    {
+      "id": "YOLTtKohiPTFAC4Swg7u",
+      "text": "You are chlorinating water containing ammonia. As you add chlorine, the residual drops before rising again. The point where the demand is fully satisfied and free residual begins is called:",
+      "options": [
+        "Saturation Point",
+        "Flash Point",
+        "Breakpoint Chlorination",
+        "Contact Point"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Breakpoint chlorination is the point where enough chlorine has been added to oxidize all organics and ammonia. Beyond this point, every mg of chlorine added creates free residual. "
+    },
+    {
+      "id": "Z0Sq4N16Z3JuT0mLvqh7",
+      "text": "On the pH scale, a value of 7 is considered:",
+      "options": [
+        "Acidic",
+        "Basic (Alkaline)",
+        "Neutral",
+        "Corrosive"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The pH scale ranges from 0-14. 7 is Neutral. Below 7 is Acidic. Above 7 is Basic (Alkaline)."
+    },
+    {
+      "id": "c36CrexLcT9sy8Cuvorm",
+      "text": "After the violent flash mix, water enters a basin with slow-moving paddles. The goal is to allow particles to collide and grow larger. This is called:",
+      "options": [
+        "Coagulation",
+        "Sedimentation",
+        "Flocculation",
+        "Aeration"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Flocculation is the gentle stirring phase that encourages the destabilized particles (micro-floc) to collide and stick together into larger, settleable clumps (macro-floc)."
+    },
+    {
+      "id": "hKXTTM09fovuF0P8yyFn",
+      "text": "Before entering a confined space like a sewer manhole, you must test the air. Which gas smells like rotten eggs and dulls your sense of smell at lethal concentrations?",
+      "options": [
+        "Carbon Monoxide",
+        "Hydrogen Sulfide (H2S)",
+        "Methane",
+        "Chlorine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "H2S is a deadly gas common in wastewater. It smells like rotten eggs initially, but quickly causes olfactory fatigue (you stop smelling it), leading to sudden unconsciousness."
+    },
+    {
+      "id": "isvWhI3uftN253xhIP0Z",
+      "text": "A centrifugal pump sounds like it is pumping marbles/gravel. This indicates vapor bubbles are forming and collapsing inside the volute. This damaging condition is:",
+      "options": [
+        "Priming",
+        "Cavitation",
+        "Water Hammer",
+        "Backflow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cavitation occurs when suction pressure drops below the vapor pressure of the water. Bubbles form and implode violently against the impeller, pitting the metal."
+    },
+    {
+      "id": "kvSPIvGzSUb2NrXRNSo8",
+      "text": "Many water utilities add Fluoride to the finished water. What is the sole public health purpose of this additive?",
+      "options": [
+        "To kill bacteria",
+        "To improve taste",
+        "To reduce dental caries (tooth decay) in children",
+        "To clarify the water"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Fluoridation is a public health measure strictly for dental health protection. It does not treat the water itself."
+    },
+    {
+      "id": "tdjmZdvS97W3bJciZwwP",
+      "text": "In a Reverse Osmosis system, the rejection stream contains high levels of Total Dissolved Solids (TDS). This waste stream is called:",
+      "options": [
+        "Permeate",
+        "Concentrate (Brine)",
+        "Feed",
+        "Sludge"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The water carrying the rejected salts away from the membrane is the Concentrate or Brine. It requires proper disposal."
+    },
+    {
+      "id": "tvwk3ZydC2gFKZYNnxwc",
+      "text": "A rapid sand filter is clogged, indicated by high head loss. The operator reverses the flow of water to expand the bed and wash away trapped dirt. This process is:",
+      "options": [
+        "Short-circuiting",
+        "Backwashing",
+        "Recycling",
+        "Draining"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Backwashing is the cleaning cycle of a filter. Upward flow expands the media bed, scrubbing the grains and flushing the trapped solids to waste."
+    },
+    {
+      "id": "q_047",
+      "text": "Which federal law acts as the primary regulation ensuring the safety of public drinking water supplies in the US?",
+      "options": [
+        "Clean Water Act (CWA)",
+        "Safe Drinking Water Act (SDWA)",
+        "Resource Conservation and Recovery Act (RCRA)",
+        "Superfund Act"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The SDWA (Safe Drinking Water Act) regulates drinking water quality. The CWA (Clean Water Act) regulates pollution discharged into waterways."
+    },
+    {
+      "id": "q_048",
+      "text": "You discover a chlorine gas cylinder is leaking. You see a fusible metal plug on the valve. At what temperature is this safety plug designed to melt to prevent tank explosion?",
+      "options": [
+        "100°F to 110°F",
+        "158°F to 165°F",
+        "212°F (Boiling point)",
+        "500°F"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Fusible plugs in chlorine cylinders are designed to melt between 158°F and 165°F to relieve pressure in a fire, preventing a catastrophic tank rupture."
+    },
+    {
+      "id": "q_049",
+      "text": "In a centrifugal pump, which component rotates to add velocity and energy to the water?",
+      "options": [
+        "Volute",
+        "Impeller",
+        "Packing",
+        "Shaft Sleeve"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Impeller spins, slinging water outwards. The Volute (casing) captures this high-velocity water and converts it into pressure. "
+    },
+    {
+      "id": "q_050",
+      "text": "You need to inject a precise dosage of chemical into a pipe. Which type of pump is best suited for accurate metering?",
+      "options": [
+        "Centrifugal Pump",
+        "Positive Displacement Pump (Diaphragm/Piston)",
+        "Turbine Pump",
+        "Jet Pump"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Positive Displacement (PD) pumps move a specific volume of fluid per stroke/rotation, making them ideal for precise chemical dosing regardless of system pressure."
+    },
+    {
+      "id": "q_051",
+      "text": "Chlorine gas reacts with water to form Hypochlorous Acid (HOCl) and Hypochlorite Ion (OCl-). At lower pH (below 7.5), which form dominates and why does it matter?",
+      "options": [
+        "OCl- dominates; it is a stronger disinfectant",
+        "HOCl dominates; it is a much stronger disinfectant",
+        "They are equal in strength",
+        "Chlorine gas dominates"
+      ],
+      "correctIndex": 1,
+      "reasoning": "HOCl (Hypochlorous Acid) is nearly 100x more effective than OCl-. Lower pH favors the formation of HOCl, making disinfection more efficient."
+    },
+    {
+      "id": "q_053",
+      "text": "Alkalinity is often confused with pH. What does Alkalinity specifically measure?",
+      "options": [
+        "The acidity of the water",
+        "The water's capacity to buffer (resist) changes in pH",
+        "The salt content",
+        "The temperature"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Alkalinity is the buffering capacity—the ability to neutralize acids without a significant drop in pH. High alkalinity creates stable water."
+    },
+    {
+      "id": "q_054",
+      "text": "In a distribution system using chloramines, you notice a drop in residual, a drop in pH, and an increase in Nitrate. What biological issue is occurring?",
+      "options": [
+        "Nitrification",
+        "Sedimentation",
+        "Flocculation",
+        "Corrosion"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Nitrification occurs when bacteria consume the ammonia in chloramines, producing nitrites/nitrates and acid, which degrades water quality."
+    },
+    {
+      "id": "q_055",
+      "text": "Under the Lead and Copper Rule, samples must be taken from 'first draw' water. What does this mean?",
+      "options": [
+        "Water that has been running for 5 minutes",
+        "Water that has sat stagnant in the plumbing for at least 6 hours",
+        "Water from the treatment plant",
+        "Hot water only"
+      ],
+      "correctIndex": 1,
+      "reasoning": "First draw ensures the sample represents the worst-case scenario: water that has been in contact with household pipes/solder long enough to leach metals."
+    },
+    {
+      "id": "q_056",
+      "text": "To prevent lead leaching from pipes, utilities often add a corrosion inhibitor. Which chemical forms a protective film inside the pipes?",
+      "options": [
+        "Sulfuric Acid",
+        "Orthophosphate",
+        "Chlorine",
+        "Fluoride"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Orthophosphate reacts with pipe metals to form an insoluble microscopic scale lining, preventing the water from contacting and corroding the lead/copper."
+    },
+    {
+      "id": "q_057",
+      "text": "EPA drinking water standards are divided into Primary and Secondary. Primary standards relate to:",
+      "options": [
+        "Aesthetics (Taste, Odor, Color)",
+        "Human Health",
+        "Plumbing codes",
+        "Cost"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Primary Standards (MCLs) protect public health (e.g., Arsenic, Lead). Secondary Standards (SMCLs) protect aesthetics (e.g., Iron staining, Sulfur smell)."
+    },
+    {
+      "id": "q_058",
+      "text": "Giardia lamblia is a protozoan parasite. Unlike bacteria, it forms a protective cyst. What is the most reliable way to remove these cysts?",
+      "options": [
+        "Low doses of chlorine",
+        "Coagulation, Flocculation, Sedimentation, and Filtration",
+        "Aeration",
+        "Adding Fluoride"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Giardia cysts are resistant to chlorine but are large enough (8-14 microns) to be effectively removed by proper conventional filtration processes."
+    },
+    {
+      "id": "q_060",
+      "text": "As a filter runs, it traps particles and the pressure required to push water through increases. This pressure difference is called:",
+      "options": [
+        "Head Loss",
+        "Turbidity",
+        "Flow Rate",
+        "Backwash"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Head Loss is the pressure drop across the filter bed. When head loss reaches a set point, the filter must be backwashed to restore flow."
+    },
+    {
+      "id": "q_061",
+      "text": "Improper backwashing can lead to the formation of clumps of mud and filter media called:",
+      "options": [
+        "Floc",
+        "Mudballs",
+        "Sludge",
+        "Sediment"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Mudballs form when sticky floc is not fully washed out. They grow over time, sinking in the filter and reducing effective surface area."
+    },
+    {
+      "id": "q_062",
+      "text": "If you dose 5.0 mg/L of chlorine and measure a free residual of 1.5 mg/L, what is the Chlorine Demand of the water?",
+      "options": [
+        "6.5 mg/L",
+        "3.5 mg/L",
+        "1.5 mg/L",
+        "5.0 mg/L"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Demand = Dosage - Residual. 5.0 - 1.5 = 3.5 mg/L. This represents the chlorine consumed by organics and bacteria."
+    },
+    {
+      "id": "q_063",
+      "text": "Alongside THMs, another group of regulated disinfection byproducts (HAA5) is formed. What does HAA5 stand for?",
+      "options": [
+        "Haloacetic Acids",
+        "High Acid Atoms",
+        "Heavy Ammonia Acids",
+        "Hydro-Aerated Atoms"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Haloacetic Acids (group of 5) are carcinogenic byproducts regulated by the EPA under the Disinfection Byproducts Rule."
+    },
+    {
+      "id": "q_064",
+      "text": "Gas cylinders are color-coded for safety. What color is a Chlorine gas cylinder typically painted?",
+      "options": [
+        "Green",
+        "Blue",
+        "Silver or Gray (often with a yellow shoulder)",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Chlorine cylinders are standard Silver/Gray (sometimes with yellow marking). Ammonia is silver with orange. Oxygen is green (US) or blue (EU)."
+    },
+    {
+      "id": "q_065",
+      "text": "A pump with a packing gland seal should drip slightly during operation. Why?",
+      "options": [
+        "It is leaking and needs repair",
+        "To cool and lubricate the shaft and packing",
+        "To sample the water",
+        "To prevent air entry"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Packing glands rely on a slow leak (e.g., 1 drop per second) to carry away friction heat. If tightened too much (no drip), the shaft will score and burn."
+    },
+    {
+      "id": "q_066",
+      "text": "Unlike packing, a 'Mechanical Seal' on a pump consists of two smooth faces (stationary and rotating). How much should it leak?",
+      "options": [
+        "Zero visible leakage",
+        "1 drop per second",
+        "A steady stream",
+        "It depends on pressure"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Mechanical seals are designed to be leak-free. Any visible dripping indicates a failed seal face or O-ring."
+    },
+    {
+      "id": "q_067",
+      "text": "You need to throttle (regulate) the flow of water. Which valve type is best suited for this?",
+      "options": [
+        "Gate Valve",
+        "Check Valve",
+        "Butterfly or Globe Valve",
+        "Foot Valve"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Gate valves are for open/close only (isolation). Butterfly and Globe valves are designed to partially obstruct flow for regulation (throttling)."
+    },
+    {
+      "id": "q_068",
+      "text": "A Gate Valve should always be operated in which positions?",
+      "options": [
+        "Fully Open or Fully Closed",
+        "Half Open",
+        "Slightly cracked",
+        "It doesn't matter"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Using a gate valve partially open causes the gate to chatter and erode (wire draw) due to high velocity water, ruining the seal."
+    },
+    {
+      "id": "q_069",
+      "text": "What is the specific function of a Check Valve?",
+      "options": [
+        "To measure flow",
+        "To allow flow in only one direction (prevent backflow)",
+        "To release air",
+        "To throttle pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Check valves open with forward flow and slam shut if flow reverses, protecting pumps from backspin and preventing tank draining."
+    },
+    {
+      "id": "q_071",
+      "text": "A 'Venturi' injector uses a constriction in the pipe to create:",
+      "options": [
+        "Heat",
+        "A vacuum (low pressure) to suck in chemicals/gas",
+        "Turbidity",
+        "Backflow"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The Venturi effect states that as fluid velocity increases through a constriction, pressure drops. This vacuum is used to pull chlorine gas or chemicals into the stream."
+    },
+    {
+      "id": "q_073",
+      "text": "You need to calculate the Detention Time of a sedimentation basin. What formula do you use?",
+      "options": [
+        "Volume / Flow Rate",
+        "Flow Rate / Volume",
+        "Volume x Flow Rate",
+        "Depth x Width"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Detention Time = Tank Volume (Gallons) divided by Flow Rate (GPM). This tells you how many minutes a drop of water stays in the tank."
+    },
+    {
+      "id": "q_074",
+      "text": "When reading the volume in a glass graduated cylinder, you should read the bottom of the curved liquid surface. This curve is called the:",
+      "options": [
+        "Bubble",
+        "Meniscus",
+        "Horizon",
+        "Parallax"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Surface tension causes water to curve up at the glass edges. The accurate volume measurement is at the lowest point of the curve, the meniscus."
+    },
+    {
+      "id": "q_075",
+      "text": "In a lab titration, the point where the indicator changes color (e.g., clear to pink) is called the:",
+      "options": [
+        "Start point",
+        "Endpoint",
+        "Flash point",
+        "Precipitation point"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The endpoint signifies that the chemical reaction is complete, allowing you to calculate the concentration of the unknown substance."
+    },
+    {
+      "id": "q_077",
+      "text": "To measure Settleable Solids in wastewater, which cone-shaped lab glassware is used?",
+      "options": [
+        "Beaker",
+        "Imhoff Cone",
+        "Pipette",
+        "Erlenmeyer Flask"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An Imhoff Cone is a graduated cone used to measure the volume of solids that settle out of a liter of water in one hour."
+    },
+    {
+      "id": "q_080",
+      "text": "What is the difference between Sterilization and Disinfection?",
+      "options": [
+        "They are the same",
+        "Sterilization kills ALL life; Disinfection kills/inactivates harmful pathogens",
+        "Disinfection kills everything",
+        "Sterilization is weaker"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Drinking water is disinfected, not sterilized. Sterilization (like in surgery) means zero microbial life. Disinfection means safe levels of pathogens."
+    },
+    {
+      "id": "q_081",
+      "text": "How does Ultraviolet (UV) light disinfect water?",
+      "options": [
+        "It poisons the bacteria",
+        "It alters the DNA of pathogens, preventing them from reproducing",
+        "It heats the water to boil them",
+        "It filters them out"
+      ],
+      "correctIndex": 1,
+      "reasoning": "UV light penetrates the cell wall and damages the genetic material (DNA/RNA). The organism isn't killed instantly but cannot reproduce or cause infection."
+    },
+    {
+      "id": "q_082",
+      "text": "Ozone is a powerful disinfectant but has one major disadvantage for distribution systems. What is it?",
+      "options": [
+        "It creates a strong taste",
+        "It provides no lasting residual protection in the pipes",
+        "It is blue",
+        "It adds salt"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Ozone dissipates rapidly. While it kills everything at the plant, it doesn't stay in the water to protect against re-contamination in the pipe network."
+    },
+    {
+      "id": "q_086",
+      "text": "Basins often have 'Baffles' installed. What is their purpose?",
+      "options": [
+        "To look decorative",
+        "To prevent short-circuiting and ensure full mixing/contact time",
+        "To filter water",
+        "To aerate water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Baffles are walls or guides that force water to take a long, winding path through the tank, ensuring it stays for the full theoretical detention time."
+    },
+    {
+      "id": "q_088",
+      "text": "Why do utilities perform unidirectional hydrant flushing?",
+      "options": [
+        "To water the grass",
+        "To remove accumulated sediment and stagnant water from the mains",
+        "To test the fire department's hoses",
+        "To lower pressure"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Over time, sediment and biofilm build up in pipes. High-velocity flushing scourers the pipes and brings fresh disinfectant to dead ends."
+    },
+    {
+      "id": "q_089",
+      "text": "A water tower has an 'Altitude Valve'. What does this valve do?",
+      "options": [
+        "Measures height",
+        "Automatically shuts off the inflow when the tank is full to prevent overflow",
+        "Releases air",
+        "Adds chlorine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Altitude valves sense the pressure head. When the tank reaches its max level, the valve closes to stop the pumps/flow from overfilling it."
+    },
+    {
+      "id": "q_090",
+      "text": "To prevent steel water tanks from rusting, 'Cathodic Protection' is often used. How does it work?",
+      "options": [
+        "It paints the tank",
+        "It uses a sacrificial anode (magnesium/zinc) or DC current to corrode instead of the steel tank",
+        "It heats the steel",
+        "It adds oil"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Cathodic protection makes the steel tank the cathode (protected) and the sacrificial anode the element that corrodes (rusts) in its place."
+    },
+    {
+      "id": "q_091",
+      "text": "Before entering a permit-required confined space, you test the atmosphere. What is the safe Oxygen range?",
+      "options": [
+        "0% to 10%",
+        "19.5% to 23.5%",
+        "100%",
+        "50% to 60%"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Normal air is 20.9%. OSHA defines oxygen deficiency as <19.5% (suffocation risk) and enrichment as >23.5% (fire risk)."
+    },
+    {
+      "id": "q_093",
+      "text": "Chlorine gas is heavier than air. If a leak occurs in a chlorination room, where will the gas settle?",
+      "options": [
+        "Near the ceiling",
+        "It will float away immediately",
+        "Near the floor / low lying areas",
+        "In the corners"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Chlorine gas is 2.5x heavier than air. Leaks sink to the floor. Ventilation exhaust fans must be located near the floor for this reason."
+    },
+    {
+      "id": "q_096",
+      "text": "When collecting a sample for metals (Lead/Copper), how should the sample bottle be prepared?",
+      "options": [
+        "Rinsed with soap",
+        "Preserved with Nitric Acid to pH < 2",
+        "Preserved with Chlorine",
+        "Left empty"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Acid preservation keeps the metals dissolved in solution. Without it, metals might plate out on the plastic bottle walls, giving a false low reading."
+    },
+    {
+      "id": "q_098",
+      "text": "A 'Tier 1' Violation (e.g., E. coli positive or high Nitrate) poses an immediate health risk. How soon must the public be notified?",
+      "options": [
+        "Within 24 hours",
+        "Within 30 days",
+        "Within 1 year (CCR)",
+        "Whenever convenient"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Tier 1 violations are acute health threats (boil water advisory). The public must be notified via radio, TV, or hand delivery within 24 hours."
+    },
+    {
+      "id": "q_099",
+      "text": "Every 3-5 years, the state conducts a detailed inspection of the water system's physical and operational capabilities. This is called a:",
+      "options": [
+        "Financial Audit",
+        "Sanitary Survey",
+        "Census",
+        "Plumbing Check"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Sanitary Survey allows the state primacy agency to review the entire water system (source, pumps, treatment, storage) to ensure capacity and safety."
+    },
+    {
+      "id": "q_100",
+      "text": "Water Operator Certification is required by law to:",
+      "options": [
+        "Increase salaries",
+        "Ensure that responsible personnel have the knowledge to protect public health",
+        "Limit the number of workers",
+        "Collect fees"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Certification ensures operators understand the regulations, chemistry, and mechanics necessary to produce safe water and protect the community from waterborne disease."
+    }
+  ]
+}

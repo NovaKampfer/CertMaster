@@ -1,0 +1,920 @@
+{
+  "icon": "elevator",
+  "title": "Elevator Mechanic",
+  "desc": "NEIEP & Safety",
+  "id": "elevator",
+  "questions": [
+    {
+      "text": "You are servicing a modern 4-story office building. You cannot find a machine room on the roof or basement. You locate the controller in a closet next to the top landing and the machine inside the top of the hoistway. What type of system is this?",
+      "options": [
+        "Machine Room-Less (MRL)",
+        "Hydraulic",
+        "Geared Traction",
+        "Drum Machine"
+      ],
+      "correctIndex": 0,
+      "reasoning": "MRL (Machine Room-Less) elevators place the hoisting machine directly inside the hoistway (usually at the top) to save rentable building space, eliminating the need for a traditional rooftop penthouse.",
+      "id": "1jkOiZ3aUCKONlDM2VcH"
+    },
+    {
+      "text": "During an acceptance inspection of a new escalator, you measure the angle of the truss relative to the floor. According to ASME A17.1 code, what is the maximum allowable angle of inclination?",
+      "options": [
+        "30 degrees",
+        "45 degrees",
+        "10 degrees",
+        "35 degrees"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Standard escalators are strictly limited to an inclination of 30 degrees to ensure passenger safety and balance. Some older systems or transit systems may differ slightly, but 30 is the standard.",
+      "id": "2FUmdHUQCE53HRUa65M4"
+    },
+    {
+      "text": "You are troubleshooting a door operator that is moving erratically. The motor is a 3-phase AC motor controlled by a drive that adjusts both voltage and frequency to control speed and torque. What type of control is this?",
+      "options": [
+        "VVVF (Variable Voltage Variable Frequency)",
+        "Rheostatic Control",
+        "Ward-Leonard System",
+        "Across the Line"
+      ],
+      "correctIndex": 0,
+      "reasoning": "VVVF drives are the modern standard for door operators and traction motors. They provide smooth acceleration and deceleration by manipulating the frequency and voltage supplied to the motor.",
+      "id": "2mS8bO1dfheYRcGOcDi0"
+    },
+    {
+      "text": "A car is failing to level properly at floors. You inspect the shaft and find a steel tape running the entire length of the hoistway connected to a box on top of the car. What is the function of this tape?",
+      "options": [
+        "It provides position feedback (Selector Tape)",
+        "It supports the car weight",
+        "It acts as a ground wire",
+        "It pulls the governor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The selector tape (or landing tape) drives the encoding mechanism (selector) that tells the controller the car's exact vertical position in the hoistway.",
+      "id": "2oqM1YMWQ4AQLOChwjzu"
+    },
+    {
+      "text": "During a pit inspection, you examine the hydraulic device mounted to the floor designed to stop the car if it travels past the bottom terminal landing. What is this component?",
+      "options": [
+        "Car Buffer",
+        "Limit Switch",
+        "Pit Switch",
+        "Scavenger Pump"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Buffers (oil or spring) are the final safety device located in the pit to absorb the energy of a descending car that over-travels the bottom floor.",
+      "id": "3iHelwK2vtGV3Z8yKGox"
+    },
+    {
+      "text": "The Overspeed Governor has tripped. Which component on the car does the governor rope mechanically activate to stop the elevator?",
+      "options": [
+        "The Safeties",
+        "The Door Operator",
+        "The Traveling Cable",
+        "The Roller Guides"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The governor rope pulls on the safety plank linkage, forcing the wedge-shaped safety jaws to clamp onto the guide rails, mechanically stopping the car.",
+      "id": "4IquriS22trMlV9JA9x5"
+    },
+    {
+      "text": "You are adjusting the closing force of a center-opening door. You see a reel-type device with a cable attached to the door panel. It mechanically pulls the door closed. What is this device called?",
+      "options": [
+        "Spirator",
+        "Clutch",
+        "Interlock",
+        "Gate Switch"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Spirator is a spring-loaded reel used to provide closing tension on hoistway doors, ensuring they close fully if the car leaves the floor.",
+      "id": "7ZLM91MC8th3G99Qw3hm"
+    },
+    {
+      "text": "A hydraulic elevator pump motor starts, but the car does not move up. You suspect the valve that allows oil to bypass back to the tank is not closing. Which valve section is this?",
+      "options": [
+        "Up Start / Bypass Valve",
+        "Down High Speed Valve",
+        "Check Valve",
+        "Relief Valve"
+      ],
+      "correctIndex": 0,
+      "reasoning": "In a hydraulic valve, the 'Up Start' or bypass valve routes oil back to the tank to allow the motor to spin up without load. It must close to direct oil to the jack and lift the car.",
+      "id": "7ns0c1JJfzOIhGnsYyZt"
+    },
+    {
+      "text": "You are maintaining an elevator with sliding guide shoes. What maintenance task is critical for these shoes that is NOT required for roller guides?",
+      "options": [
+        "Rail Lubrication",
+        "Bearing Greasing",
+        "Tire Replacement",
+        "Electrical Testing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Slide guides create friction against the rail and require a film of oil (via rail wick/lube cup) to run smoothly. Roller guides roll dry and should never be lubricated.",
+      "id": "8YgPBCKjDNVGCMtHwvYY"
+    },
+    {
+      "text": "You are inspecting the inside of an escalator truss. You see a heavy-duty double-strand roller chain connecting the step axles. What is this chain called?",
+      "options": [
+        "Step Chain",
+        "Handrail Drive Chain",
+        "Governor Chain",
+        "Compensating Chain"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The step chain connects all the steps together and is driven by the main drive sprocket to move the stairs.",
+      "id": "9F1minNpFzVblgo1ogSb"
+    },
+    {
+      "text": "When properly balancing a traction elevator, the counterweight should weigh as much as the empty car plus what percentage of its rated capacity?",
+      "options": [
+        "40% to 50%",
+        "10%",
+        "100%",
+        "0%"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Counterweights are typically balanced to the weight of the car plus 40-50% of the live load. This allows the motor to lift half the load and lower half the load with equal effort.",
+      "id": "CUaFBaRE0y8MxrC3sO70"
+    },
+    {
+      "text": "You are working in a hoistway where the first 10 floors are express (no openings). What safety feature is required in this 'Blind Hoistway'?",
+      "options": [
+        "Emergency Access Doors",
+        "Extra Ventilators",
+        "Glass Walls",
+        "Double Rails"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Blind hoistways (long zones without landings) require emergency access doors at specified intervals to allow rescue of trapped passengers.",
+      "id": "DNYM9OvUwmzWCNdf0vg8"
+    },
+    {
+      "text": "In a 60-story building, you notice heavy chains hanging from the bottom of the car and attaching to the bottom of the counterweight. What is their purpose?",
+      "options": [
+        "To compensate for the weight of the hoist ropes",
+        "To provide extra grounding",
+        "To anchor the car",
+        "To act as a backup safety"
+      ],
+      "correctIndex": 0,
+      "reasoning": "In high-rises, the weight of the wire ropes is significant. Compensating cables/chains balance this weight so the motor doesn't have to lift the heavy ropes when the car is at the top.",
+      "id": "DVIbkblQTI20WgIubJil"
+    },
+    {
+      "text": "You are replacing the emergency phone in an elevator cab. To be ADA compliant, what specific feature must the phone have?",
+      "options": [
+        "Hands-free operation (Push button to dial)",
+        "A handset with a cord",
+        "Video capability",
+        "Coin slot"
+      ],
+      "correctIndex": 0,
+      "reasoning": "ADA requires emergency communication devices to be hands-free so they can be operated by someone with limited dexterity.",
+      "id": "De0gbqsa7NZjXROI2aiD"
+    },
+    {
+      "text": "You are performing an annual pressure relief test on a hydraulic elevator. You close the gate valve and run the pump. The pressure gauge should read no more than what percentage of working pressure?",
+      "options": [
+        "150%",
+        "100%",
+        "200%",
+        "110%"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The relief valve is set to bypass oil back to the tank if pressure exceeds 150% of the working pressure, preventing the jack or lines from bursting.",
+      "id": "DtK9W5RbPnSZ5JhoYS2j"
+    },
+    {
+      "text": "You are inspecting the overhead sheaves. You see a sheave that is not directly driven by the motor but acts to offset the ropes so they align with the counterweight. What is this sheave called?",
+      "options": [
+        "Deflector Sheave",
+        "Drive Sheave",
+        "Governor Sheave",
+        "Compensating Sheave"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The drive sheave moves the ropes. The deflector sheave is an idler used to angle (deflect) the ropes to the correct drop point for the counterweight.",
+      "id": "EYOkcTSzzXuVXEhuEmMk"
+    },
+    {
+      "text": "In the pit, you find a weighted sheave that the governor rope loops around. What is the primary purpose of this weight?",
+      "options": [
+        "To maintain tension on the governor rope",
+        "To lubricate the rope",
+        "To stop the car",
+        "To signal the controller"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The tension sheave ensures the governor rope remains tight. If the rope goes slack, the governor cannot accurately sense car speed or trip the safeties.",
+      "id": "GGGK2STgC8fXTavXSiGP"
+    },
+    {
+      "text": "The elevator controller allows the doors to start opening before the car is fully stopped, but only when it is within a narrow range of the floor (e.g., +/- 3 to 18 inches). What is this safety zone called?",
+      "options": [
+        "Unlocking Zone",
+        "Flight Zone",
+        "Parking Zone",
+        "Buffer Zone"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The unlocking zone is the specific region where the door interlock roller can engage the clutch to unlock the hoistway doors.",
+      "id": "GGLFYRo1bCsHknWIvy5w"
+    },
+    {
+      "text": "A passenger holds the door open for too long, blocking the light curtain. The elevator sounds a buzzer and the doors begin to close at a reduced speed and torque. What is this mode called?",
+      "options": [
+        "Nudging",
+        "Forced Entry",
+        "Emergency Recall",
+        "Phase 1"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Nudging is a feature that forces the doors closed at low speed/torque to prevent a single passenger from holding the elevator indefinitely.",
+      "id": "HCRYxhoTy4ZA6e19Oj41"
+    },
+    {
+      "text": "You are servicing an older geared traction machine. It uses a worm gear reduction unit. What is a key inherent safety characteristic of a worm gear?",
+      "options": [
+        "It resists back-driving (holds the load)",
+        "It is 100% efficient",
+        "It speeds up the motor",
+        "It requires no oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Worm gears are generally non-reversing (or resist back-driving), meaning the heavy car cannot easily spin the motor backwards. This provides an inherent braking/holding effect.",
+      "id": "IRfqf4ZECQY4JyGTt9n6"
+    },
+    {
+      "text": "You are installing a hydraulic elevator. You mount a safety valve directly on the cylinder inlet. Its job is to stop the flow of oil if the supply line bursts. What is this valve?",
+      "options": [
+        "Rupture Valve (Velocity Fuse)",
+        "Gate Valve",
+        "Relief Valve",
+        "Check Valve"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A rupture valve senses the excessive flow rate caused by a broken line and snaps shut, hydraulically locking the cylinder so the car doesn't fall.",
+      "id": "JSWsrnlxX7VUJHj4IIz9"
+    },
+    {
+      "text": "At what percentage of rated speed is the Overspeed Governor switch typically set to trip electrically?",
+      "options": [
+        "115% to 125%",
+        "150%",
+        "100%",
+        "200%"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The governor usually has an electrical switch that cuts power at ~115% of rated speed, and a mechanical trip that engages the safeties slightly higher (e.g., 125%).",
+      "id": "KEBGrJCLNjwJqz8ruYVS"
+    },
+    {
+      "text": "While riding an escalator, you notice the handrail is moving significantly slower than the steps. What component is likely slipping or worn?",
+      "options": [
+        "Handrail Drive Sheave/Roller",
+        "Step Chain",
+        "Comb Plate",
+        "Skirt Brush"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The handrail is friction-driven by a drive sheave or roller cluster. If tension is loose or the roller is worn, the handrail slips and desynchronizes.",
+      "id": "KsF1PFSeEWF3M816Eiqi"
+    },
+    {
+      "text": "You are troubleshooting a car that won't run. You find that the car will move if you manually jump the 'Door Interlock' circuit. What does the interlock confirm?",
+      "options": [
+        "That the Hoistway Door is legally locked",
+        "That the Car Door is closed",
+        "That the car is level",
+        "That the light curtain is clear"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The interlock (hoistway door lock) mechanically locks the door and electrically confirms to the controller that the door is locked so the car can move safely.",
+      "id": "LGkSj9NyCADiNAta6hkl"
+    },
+    {
+      "text": "Distinct from the Hoistway Door Interlock, what does the 'Gate Switch' monitor?",
+      "options": [
+        "The position of the Car Door (Cab Door)",
+        "The position of the Hall Door",
+        "The speed of the door operator",
+        "The door zone"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Gate Switch is the electrical contact on the car door itself. The car will not run if the car gate is open, even if the hall doors are locked.",
+      "id": "LQxCOBoet5Z6PnNhj4ZN"
+    },
+    {
+      "text": "Modern traction drives use a 'Regenerative' feature. What happens to the energy generated by the motor when a heavy car travels down (or empty car travels up)?",
+      "options": [
+        "It is fed back into the building's power grid",
+        "It is dissipated as heat in resistors",
+        "It charges a battery in the pit",
+        "It is grounded out"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Regenerative drives convert the motor's generator-action energy back into clean AC power and return it to the building, improving energy efficiency.",
+      "id": "LU5FkriBlIHWlaUxwKOF"
+    },
+    {
+      "text": "The fire alarm has triggered. The elevator has returned to the lobby (Phase 1). A firefighter enters the car and turns the key switch to 'ON'. What is this mode called?",
+      "options": [
+        "Phase 2 Firefighters' Service",
+        "Phase 1 Recall",
+        "Independent Service",
+        "Inspection Mode"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Phase 2 allows firefighters to manually control the car from inside the cab to rescue passengers or move equipment to upper floors.",
+      "id": "LatQNYpezFIeV9U0dPY7"
+    },
+    {
+      "text": "Oil buffers are used on high-speed elevators. Unlike spring buffers, how do oil buffers dissipate the energy of impact?",
+      "options": [
+        "By forcing oil through small orifices (hydraulic damping)",
+        "By compressing a metal coil",
+        "By friction pads",
+        "By magnets"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Oil buffers use a piston displacing oil through sized holes. This creates resistance that increases with speed, providing a smooth retardation stop.",
+      "id": "Lft83FX0hdRHLFnIQhc2"
+    },
+    {
+      "text": "You are determining the required pit depth for a new installation. What is the primary factor that dictates how deep the pit must be?",
+      "options": [
+        "The rated speed of the car (Buffer stroke requirement)",
+        "The capacity of the car",
+        "The width of the shaft",
+        "The type of doors"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Higher speeds require longer buffer strokes to stop the car safely without excessive G-forces. Longer buffers require deeper pits.",
+      "id": "OVhEnIpX23mEcuuybTKH"
+    },
+    {
+      "text": "A passenger enters a call. The elevator arrives, but before the doors open, a light flashes and a chime sounds. What is this fixture called?",
+      "options": [
+        "Hall Lantern",
+        "Position Indicator",
+        "Car Operating Panel",
+        "Hall Station"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Hall Lantern indicates arrival and direction of travel (Up/Down arrow) to waiting passengers before the doors fully open.",
+      "id": "Qvzaz0CDVbwaRyMzD4Uo"
+    },
+    {
+      "text": "You are measuring the vertical distance the car can travel past the top terminal floor before the counterweight hits its buffer in the pit. What is this clearance called?",
+      "options": [
+        "Runby",
+        "Overhead",
+        "Travel",
+        "Jump"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Runby is the designed distance the car (or counterweight) can travel past the terminal floor before striking the buffer. It ensures the car stops at the floor without hitting the buffer during normal operation.",
+      "id": "R5Qbi4WbDtmmR4N4oDZy"
+    },
+    {
+      "text": "What is the 'Sill' in an elevator entrance?",
+      "options": [
+        "The metal track/threshold at the bottom of the door opening",
+        "The top of the door frame",
+        "The rubber bumper",
+        "The sensor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The sill is the grooved metal plate on the floor of the landing and the car. The door gibs slide in the sill grooves.",
+      "id": "TQpzIjkoFfJJ6BunLdms"
+    },
+    {
+      "text": "You switch the elevator to 'Inspection Mode' using the station on top of the car. What is the maximum speed allowed by code for inspection operation?",
+      "options": [
+        "150 ft/min (0.76 m/s)",
+        "50 ft/min",
+        "Rated speed",
+        "10 ft/min"
+      ],
+      "correctIndex": 0,
+      "reasoning": "ASME A17.1 limits inspection speed to 150 fpm to ensure the safety of the mechanic riding on top of the car.",
+      "id": "XJOYVSYopB8It0mcKRQv"
+    },
+    {
+      "text": "What is the fundamental difference between a 'Drum' machine and a 'Traction' machine?",
+      "options": [
+        "Drum machines wind the rope onto a spool (limiting rise), Traction machines use friction on a sheave",
+        "Drum machines use chains, Traction uses ropes",
+        "Drum machines are hydraulic",
+        "Traction machines are only for freight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Drum machines are obsolete for passengers because the drum size limits the building height and they lack the traction-loss safety inherent in traction systems.",
+      "id": "XNl03f95rqnrtJfwB4Dq"
+    },
+    {
+      "text": "In a machine room with fire sprinklers, you find a 'Shunt Trip' breaker. What is its function?",
+      "options": [
+        "To disconnect main power before the sprinkler head activates",
+        "To turn on emergency lights",
+        "To recall the elevator",
+        "To pump water out of the pit"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Water and high-voltage electricity are a deadly mix. Also, wet brakes can slip. The shunt trip kills power to the elevator completely before water is released.",
+      "id": "Xq6j6FswuXu6SXxhAu5l"
+    },
+    {
+      "text": "What component keeps the bottom of the elevator door panel connected to the sill track?",
+      "options": [
+        "Gibs",
+        "Rollers",
+        "Hangers",
+        "Clutches"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Gibs are the small plastic/metal guides at the bottom of the door panel that slide in the sill grooves, preventing the door from swinging out.",
+      "id": "YLu1Vwa3HYZjufdbHkCk"
+    },
+    {
+      "text": "You see a rubber molding running vertically along the leading edge of a center-opening door. It cushions the impact if the doors close on an object. What is this called?",
+      "options": [
+        "Astragal",
+        "Safety Edge",
+        "Sill",
+        "Strike"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The Astragal seals the gap between door panels (or door and jamb) and provides a cushion.",
+      "id": "YTAq0k3zQHVk65gQIMWX"
+    },
+    {
+      "text": "A smoke detector in the elevator lobby activates. The elevator immediately travels to the designated recall floor and opens its doors. What is this operation called?",
+      "options": [
+        "Phase 1 Fire Service (Recall)",
+        "Phase 2 Fire Service",
+        "Emergency Power",
+        "Earthquake Mode"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Phase 1 is the automatic recall of the car to the lobby to remove passengers from danger and make the car available for firefighters.",
+      "id": "afcAQKJP5aZ0AYMySjMs"
+    },
+    {
+      "text": "Why must machine room temperature be controlled (typically 55-90°F)?",
+      "options": [
+        "To prevent microprocessor overheating and maintain hydraulic oil viscosity",
+        "For mechanic comfort only",
+        "To prevent the ropes from freezing",
+        "To keep the floor clean"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Modern controllers are sensitive computers. Heat causes failure. For hydraulics, oil viscosity changes with temp, affecting leveling accuracy.",
+      "id": "dBn8zg3hDztmOylQxQkI"
+    },
+    {
+      "text": "What is the function of the 'Traveling Cable'?",
+      "options": [
+        "It provides the electrical connection (power/signal) between the moving car and the stationary controller",
+        "It lifts the car",
+        "It connects the counterweight",
+        "It is a spare rope"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The traveling cable (umbilical) hangs from the car and carries all button signals, voice communication, and power to the cab.",
+      "id": "hDEOX0VjZM2JihUNWnh9"
+    },
+    {
+      "text": "On an escalator, you see green fluorescent lights glowing under the steps at the top and bottom landings. What is their purpose?",
+      "options": [
+        "Step Demarcation (visual cue for the gap between steps)",
+        "To look cool",
+        "To heat the steps",
+        "To detect cracks"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Step demarcation lights warn passengers where the steps separate or flatten out, helping prevent tripping.",
+      "id": "hKoSZQeG0N8Z3qt50m6X"
+    },
+    {
+      "text": "At the entry and exit of an escalator, there is a plate with teeth that mesh with the grooves of the steps. What is this plate called?",
+      "options": [
+        "Comb Plate",
+        "Floor Plate",
+        "Landing Plate",
+        "Step Riser"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The comb plate's teeth prevent objects (like shoe laces) from getting trapped in the gap where the steps go under the floor.",
+      "id": "itNLlAe3aDBZm7DG0u6t"
+    },
+    {
+      "text": "What is the primary operational limit of a Hydraulic elevator compared to Traction?",
+      "options": [
+        "Limited Rise (Height) and Speed",
+        "Cannot carry heavy loads",
+        "More expensive to install",
+        "Requires 3-phase power"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Hydraulics require a jack that goes into the ground (or telescoping). This makes them impractical for buildings higher than ~6-8 stories due to the massive size of the jack required.",
+      "id": "wVtFxJ2bk74mnycJ9Eni"
+    },
+    {
+      "text": "A 'Dumbwaiter' is legally distinct from an elevator because:",
+      "options": [
+        "It is designed for materials only and typically has a car too small for a person to enter",
+        "It is slower",
+        "It has no doors",
+        "It is made of wood"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Dumbwaiters are restricted by size (usually max 9 sq ft area / 4ft height) to prevent humans from riding them.",
+      "id": "luDjwlfVQCvHXIrxi4hJ"
+    },
+    {
+      "text": "Why do high-speed elevators typically use 'Roller Guides' instead of slide guides?",
+      "options": [
+        "To reduce friction and noise for a smoother ride",
+        "They are cheaper",
+        "They carry more weight",
+        "They act as brakes"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Roller guides use spring-loaded wheels to roll on the rail. This isolates the car from rail imperfections better than rigid slide guides.",
+      "id": "mopJPQeJdqGsKiyDsImX"
+    },
+    {
+      "text": "Escalators have brushes running along the side panels (skirts) next to the steps. What is their safety function?",
+      "options": [
+        "To discourage passengers from standing too close to the edge (preventing entrapment)",
+        "To clean the steps",
+        "To static discharge the passengers",
+        "To polish the shoes"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Skirt brushes provide tactile feedback. If a passenger's foot touches the bristles, they instinctively move their foot away from the dangerous gap between the step and the skirt.",
+      "id": "n9rZtqRXag6E9HoLaKxW"
+    },
+    {
+      "text": "In the elevator pit, there is a red mushroom-head switch. What happens when this switch is activated?",
+      "options": [
+        "It cuts power to the motor and applies the brake (Emergency Stop)",
+        "It calls the fire department",
+        "It turns on the pit lights",
+        "It pumps out water"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The pit switch is a safety device to protect a mechanic working in the pit. It prevents the elevator from moving.",
+      "id": "tdr0hI3kLvZywJzaN7Qo"
+    },
+    {
+      "text": "You are verifying the safety circuit. You see a series of switches including the Governor, Final Limits, and Pit Switch. How are these wired?",
+      "options": [
+        "In Series",
+        "In Parallel",
+        "In a Loop",
+        "Independently"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Safety switches are wired in series. If *any single* switch opens (fails/trips), the entire circuit breaks and the elevator stops.",
+      "id": "new_001"
+    },
+    {
+      "text": "You suspect a blown fuse on the controller. You set your digital multimeter to check it. Which setting should you use to test the fuse *after removing it from the circuit*?",
+      "options": [
+        "Continuity / Ohms",
+        "AC Voltage",
+        "DC Voltage",
+        "Amperage"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A good fuse is a continuous wire (0 Ohms). A blown fuse is an open circuit (Infinite Ohms). Voltage checks are done while the fuse is installed and powered.",
+      "id": "new_002"
+    },
+    {
+      "text": "Before entering the hoistway pit, what is the 'Try' step in the 'Lockout/Tagout/Try' procedure?",
+      "options": [
+        "Attempt to run the elevator to verify that power is undeniably off",
+        "Try to call your boss",
+        "Try to open the door",
+        "Try to turn the light on"
+      ],
+      "correctIndex": 0,
+      "reasoning": "After applying locks, you must test the system to ensure it is actually de-energized before putting your body in harm's way.",
+      "id": "new_003"
+    },
+    {
+      "text": "A car is stuck between floors. You can push the doors open easily. What safety device is likely missing or broken?",
+      "options": [
+        "Door Restrictor",
+        "Gate Switch",
+        "Clutch",
+        "Gib"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Door restrictors prevent the car doors from being opened from the inside when the car is outside the unlocking zone, preventing passengers from falling out.",
+      "id": "new_004"
+    },
+    {
+      "text": "The traction motor brake is 'Electromechanical'. How does it function?",
+      "options": [
+        "Spring Applied, Electrically Released",
+        "Electrically Applied, Spring Released",
+        "Hydraulically Applied",
+        "Manually Applied"
+      ],
+      "correctIndex": 0,
+      "reasoning": "For safety, brakes must apply automatically if power fails. Springs push the brake shoes onto the drum/disc. Power is required to energize a coil and lift the shoes *off*.",
+      "id": "new_005"
+    },
+    {
+      "text": "You notice the counterweight buffer is closer to the strike plate than usual. What has likely happened to the ropes?",
+      "options": [
+        "They have stretched (lengthened)",
+        "They have shrunk",
+        "They are twisted",
+        "The sheave has grown"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Ropes stretch over time. This lowers the counterweight (and car) relative to the machine. The ropes must be shortened to restore correct clearances.",
+      "id": "new_006"
+    },
+    {
+      "text": "On the top of the car, the hoist ropes terminate into shackles. These shackles pass through springs. What is the purpose of these springs?",
+      "options": [
+        "To equalize tension between the individual ropes",
+        "To absorb shock",
+        "To weigh the car",
+        "To ground the car"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If one rope is tighter than others, it wears faster and grooves the sheave. Springs help distribute the load evenly across all ropes.",
+      "id": "new_007"
+    },
+    {
+      "text": "A hydraulic elevator is 'creeping' down while parked at the top floor. You see oil around the piston. What is the likely cause?",
+      "options": [
+        "Worn Packing (Seals)",
+        "Bad Pump",
+        "Low Oil Level",
+        "Overheated Oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The packing seals the pressurized oil inside the cylinder. If it leaks, oil escapes and the car slowly sinks.",
+      "id": "new_008"
+    },
+    {
+      "text": "What is the purpose of the 'Scavenger Pump' in a hydraulic pit?",
+      "options": [
+        "To automatically return leaked oil from the packing bucket back to the tank",
+        "To clean the pit",
+        "To cool the oil",
+        "To filter the oil"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Packing always weeps slightly. The leakage collects in a bucket. The scavenger pump returns this oil to the reservoir.",
+      "id": "new_009"
+    },
+    {
+      "text": "You are troubleshooting a cold hydraulic elevator that levels poorly in the morning but works fine later. What fluid property is changing?",
+      "options": [
+        "Viscosity (Thickness)",
+        "Color",
+        "Acidity",
+        "Voltage"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Cold oil is thick (high viscosity) and flows slowly through valves. As it warms, it thins out. Valves must be adjusted to handle the operating temp range.",
+      "id": "new_010"
+    },
+    {
+      "text": "What is the primary danger of a 'buried cylinder' hydraulic elevator installed before 1972 (single bottom)?",
+      "options": [
+        "Catastrophic failure due to electrolysis/corrosion causing the bottom to drop out",
+        "It uses too much oil",
+        "It is too slow",
+        "It has no relief valve"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Single bottom jacks can corrode underground. If the bottom fails, the oil dumps instantly and the car falls. They must be replaced or fitted with safety plungers/grips.",
+      "id": "new_011"
+    },
+    {
+      "text": "The 'Safety Edge' or infrared curtain on a door is blocked. What should the door do?",
+      "options": [
+        "Reopen immediately",
+        "Close faster",
+        "Stop and hold",
+        "Nudge"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Safety edges detect obstructions (people). The immediate safety response is to reverse direction and reopen to prevent impact.",
+      "id": "new_012"
+    },
+    {
+      "text": "An elevator has 'Load Weighing' sensors. If the car is full (100% load), what feature is often triggered?",
+      "options": [
+        "Bypass Hall Calls (keeps running to destination)",
+        "Shut down",
+        "Open doors",
+        "Trigger alarm"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the car is full, stopping for more passengers is inefficient. The controller bypasses hall calls until people exit.",
+      "id": "new_013"
+    },
+    {
+      "text": "In a seismic zone, you see a 'Ring on a String' device in the hoistway. What does it detect?",
+      "options": [
+        "Counterweight derailment (displacement)",
+        "Building sway",
+        "Wind speed",
+        "Flood"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If the building shakes, the counterweight can jump the rails. The ring wire runs parallel to the rails. If the counterweight hits it, the elevator stops to prevent collision.",
+      "id": "new_014"
+    },
+    {
+      "text": "Power has failed and the backup generator starts. There are 4 elevators. Why do they start one at a time?",
+      "options": [
+        "To prevent overloading the generator with multiple starting currents",
+        "Because the computer is slow",
+        "To verify they work",
+        "Random chance"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Motor starting current is very high. Generators can't handle starting all motors at once. The system sequences them to recall one by one.",
+      "id": "new_015"
+    },
+    {
+      "text": "An escalator has a 'Skirt Switch'. When does it trip?",
+      "options": [
+        "If an object (shoe/clothing) gets wedged between the step and the skirt panel",
+        "If the handrail stops",
+        "If the emergency button is pushed",
+        "If the motor overheats"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The skirt panel is flexible. If an object wedges in the gap, it pushes the panel out, hitting the switch to stop the escalator and prevent severe injury.",
+      "id": "new_016"
+    },
+    {
+      "text": "What is the function of the 'Step Upthrust' switch on an escalator?",
+      "options": [
+        "Stops the unit if a step is physically lifted/displaced near the comb plate",
+        "Speeds up the unit",
+        "Counts passengers",
+        "Lubricates the chain"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If debris gets under a step and pushes it up, it could crash into the comb plate. The upthrust switch detects this and stops the drive.",
+      "id": "new_017"
+    },
+    {
+      "text": "You are inspecting the 'Newel' (end) of an escalator handrail. There is a safety switch where the handrail enters the base. What is it for?",
+      "options": [
+        "Handrail Entry Device (prevents hands/objects from being pulled into the mechanism)",
+        "Speed sensor",
+        "Tension device",
+        "Cleaning brush"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The inlet is a pinch point. The switch uses a flexible guard that cuts power if anything pushes against it.",
+      "id": "new_018"
+    },
+    {
+      "text": "The 'Missing Step Device' on an escalator uses a sensor to detect what?",
+      "options": [
+        "The gap in the step train (missing axle/roller)",
+        "Dirt",
+        "Speed",
+        "Weight"
+      ],
+      "correctIndex": 0,
+      "reasoning": "If a step breaks and falls out, the resulting gap is deadly. This sensor ensures the continuous loop of steps is intact.",
+      "id": "new_019"
+    },
+    {
+      "text": "You are inspecting a traction sheave and notice the ropes are sitting deep in the grooves, and there is rouge (red dust) present. What does this indicate?",
+      "options": [
+        "Sheave wear (Undercutting) and rope fretting",
+        "Proper lubrication",
+        "New installation",
+        "Rust from water"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Rouge is oxidized steel dust caused by the ropes grinding against the sheave. Deep grooves mean the traction relationship is compromised.",
+      "id": "new_020"
+    },
+    {
+      "text": "What is 'Double Wrapping' in a traction system?",
+      "options": [
+        "The ropes pass over the drive sheave, around a secondary sheave, and back over the drive sheave again",
+        "Using two ropes per groove",
+        "Wrapping the rope in tape",
+        "Using two motors"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Double wrapping increases the surface contact area (traction) between the rope and the drive sheave, used for heavy loads or high speeds.",
+      "id": "new_021"
+    },
+    {
+      "text": "On a geared machine, you measure 'Backlash'. What are you checking?",
+      "options": [
+        "The play/gap between the worm gear and the bronze ring gear teeth",
+        "The rope stretch",
+        "The motor speed",
+        "The brake gap"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Backlash is necessary for lubrication but too much indicates excessive gear wear. It is felt as a 'clunk' when direction changes.",
+      "id": "new_022"
+    },
+    {
+      "text": "Legacy elevators used an 'MG Set' (Motor Generator). What was its purpose?",
+      "options": [
+        "To convert building AC power into variable DC power for the hoist motor",
+        "To generate emergency power",
+        "To power the lights",
+        "To act as a brake"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Before solid-state drives, the best way to control elevator speed was using a DC motor. The MG set created the DC current controlled by the generator field.",
+      "id": "new_023"
+    },
+    {
+      "text": "You are using a Megohmmeter ('Megger'). What are you testing?",
+      "options": [
+        "The insulation resistance of motor windings or wiring (checking for shorts to ground)",
+        "The voltage of the line",
+        "The resistance of a resistor",
+        "The speed of the car"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Megger sends high voltage to detect breakdown in wire insulation. It is used to find ground faults.",
+      "id": "new_024"
+    },
+    {
+      "text": "In a 'Series' circuit, if one contact opens, what happens to the current?",
+      "options": [
+        "Current stops flowing through the entire circuit",
+        "Current flows through other branches",
+        "Current increases",
+        "Nothing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The safety string is a series circuit. One break stops everything. This is fail-safe logic.",
+      "id": "new_025"
+    },
+    {
+      "text": "You are working on the top of a car. ASME A17.1 requires a railing if the gap between the car side and the hoistway wall exceeds what distance?",
+      "options": [
+        "12 inches (300 mm)",
+        "24 inches",
+        "6 inches",
+        "36 inches"
+      ],
+      "correctIndex": 0,
+      "reasoning": "To prevent mechanics from falling into the gap between the car and the shaft wall, a railing is required if the gap is wide enough to fall through.",
+      "id": "new_026"
+    },
+    {
+      "text": "You placed a 'Jumper' on the door lock circuit to diagnose a fault. What MUST you do before returning the car to service?",
+      "options": [
+        "Remove the jumper and verify the circuit is open when doors are open",
+        "Leave it for the next guy",
+        "Tape over it",
+        "Write a note"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Leaving a jumper on a safety circuit is the #1 cause of catastrophic accidents. It disables the safety device. You must remove it and functionally test the safety.",
+      "id": "new_027"
+    },
+    {
+      "text": "A 'Diode' allows current to flow in how many directions?",
+      "options": [
+        "One direction only",
+        "Two directions",
+        "Zero directions",
+        "Any direction"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Diodes are check valves for electricity. They are used in rectifiers to convert AC to DC.",
+      "id": "new_028"
+    },
+    {
+      "text": "The 'Final Limit' switches are located where?",
+      "options": [
+        "Past the normal terminal stopping limits (top and bottom)",
+        "On the car door",
+        "In the machine room",
+        "On the governor"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Final limits are the last line of electrical defense. If the car passes the normal stop and the directional limit, the final limit kills all power to the motor and brake.",
+      "id": "new_029"
+    }
+  ]
+}

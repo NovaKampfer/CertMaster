@@ -1,0 +1,1220 @@
+{
+  "icon": "wall",
+  "title": "Masonry",
+  "desc": "Concrete & Brick",
+  "id": "masonry",
+  "questions": [
+    {
+      "id": "18SgNDcOQeoo9PTWLhE7",
+      "text": "You are applying mortar to the end of a brick before placing it in a wall to ensure a full vertical head joint. What is this specific technique called?",
+      "options": [
+        "Furrowing",
+        "Buttering",
+        "Parging",
+        "Pointing"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Buttering is the act of applying mortar to the end of a masonry unit (the head joint) before laying it. Furrowing creates an indentation in the bed joint. Parging is coating a wall surface. Pointing is repairing joints."
+    },
+    {
+      "id": "1qHpgznNYFkQHHr24l3u",
+      "text": "In a structural brick wall, you need to bond two separate wythes together using masonry units. Which brick orientation should be used to span across the wythes?",
+      "options": [
+        "Stretcher",
+        "Soldier",
+        "Header",
+        "Rowlock"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A Header is a brick laid flat with its end facing out; its length extends into the wall to tie two wythes together. Stretchers run parallel to the wall. Soldiers stand vertically. Rowlocks are laid on edge."
+    },
+    {
+      "id": "2J1BsyMd7vqLstH7x7To",
+      "text": "Immediately after screeding a concrete slab, you need to push down aggregate and raise cream to the surface for finishing. When should you use the bull float?",
+      "options": [
+        "Before bleed water appears",
+        "After the concrete hardens",
+        "After the bleed water has evaporated",
+        "While pouring the concrete"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Bull floating must be done immediately after screeding and before bleed water appears. Floating with bleed water present can weaken the surface and cause scaling/dusting later."
+    },
+    {
+      "id": "2UiWFV4ARBSXzFRFFzWd",
+      "text": "When calculating structural requirements for a masonry floor, how would you classify the weight of people, furniture, and movable equipment?",
+      "options": [
+        "Dead load",
+        "Shear load",
+        "Live load",
+        "Lateral load"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Live loads are variable weights that move (people, furniture, snow). Dead loads are permanent parts of the structure (walls, roof). Shear and lateral loads refer to forces acting on the structure, not the weight source itself."
+    },
+    {
+      "id": "2o2GBLIPmszhyRgMyLSi",
+      "text": "During a large pour, a delivery truck is delayed. The first layer of concrete begins to harden before the next load arrives. What structural defect is likely to form?",
+      "options": [
+        "Expansion joint",
+        "Cold joint",
+        "Control joint",
+        "Isolation joint"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A cold joint is a plane of weakness caused when new concrete is poured over concrete that has already begun to set, preventing a chemical bond. The other options are intentional joints designed to manage cracking."
+    },
+    {
+      "id": "40bBu6TGbWht0TnT4yjv",
+      "text": "You are building a below-grade foundation wall that requires high compressive strength to resist soil pressure. Which mortar type is required?",
+      "options": [
+        "Type M",
+        "Type N",
+        "Type O",
+        "Type K"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Type M is High Strength (2500 psi) and recommended for below-grade applications or heavy loads. Type S is medium-high. Type N is medium (general purpose). Type O/K are low strength for restoration."
+    },
+    {
+      "id": "48S1Uf2uNx5llU0YparV",
+      "text": "A client complains about water seeping through a concrete block foundation. You decide to apply a coat of cement-based mortar over the entire exterior face. This process is called:",
+      "options": [
+        "Pointing",
+        "Slushing",
+        "Parging",
+        "Screeding"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Parging is the application of a thin coat of mortar to a masonry wall to waterproof or improve appearance. Slushing is filling joints. Screeding is leveling wet concrete. Pointing is joint repair."
+    },
+    {
+      "id": "4BbIhAb61MKC6FTxdEpw",
+      "text": "Which tool is the primary implement used by a mason for picking up, spreading, and shaping mortar?",
+      "options": [
+        "Hawk",
+        "Float",
+        "Jointer",
+        "Trowel"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The trowel is the primary tool for handling mortar. A hawk holds plaster/mortar but doesn't shape it. A float smooths concrete. A jointer tools the joints after laying."
+    },
+    {
+      "id": "5xnhxvNu4UisxAOMSt33",
+      "text": "You are laying a standard running bond wall. Most bricks will be laid flat with the long narrow side facing out. What is this brick position called?",
+      "options": [
+        "Header",
+        "Soldier",
+        "Rowlock",
+        "Stretcher"
+      ],
+      "correctIndex": 3,
+      "reasoning": "A Stretcher is laid flat with the long face visible. This is the standard position for the majority of brick walls. Headers show the end. Soldiers stand up. Rowlocks are on edge."
+    },
+    {
+      "id": "6KPLoVOOrdIJ6X2dS33t",
+      "text": "To ensure that all courses of brick line up perfectly with window sills and door heights, what marked guide should you create and use?",
+      "options": [
+        "Snap tie",
+        "Plumb bob",
+        "Story pole",
+        "Ranging rod"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A story pole is a marked rod used to establish and check the vertical height of masonry courses, ensuring alignment with headers, sills, and lintels. Plumb bobs check verticality, not course height."
+    },
+    {
+      "id": "7VvDwQ9ezHvZbIfiZPrm",
+      "text": "White powdery salt deposits (efflorescence) have appeared on a new brick wall. How should this be removed initially?",
+      "options": [
+        "Sandblasting",
+        "Dry brushing",
+        "Applying sealant",
+        "Soaking with water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dry brushing is the first step. Adding water dissolves the salts, allowing them to soak back into the brick only to reappear later. Acid/chemicals are a secondary resort if dry brushing fails."
+    },
+    {
+      "id": "7okmLrneHbsEj7SPaPP5",
+      "text": "You are finishing an exterior concrete walkway that will be exposed to rain. Why is a broom finish preferred over a steel trowel finish?",
+      "options": [
+        "It cures faster",
+        "It seals the pores",
+        "It provides slip resistance",
+        "It increases compressive strength"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A broom finish creates a rough texture that provides traction (slip resistance) when wet. A steel trowel finish makes exterior concrete dangerously slippery when wet."
+    },
+    {
+      "id": "Ar47mckmg9THthMeobYE",
+      "text": "Before pouring a foundation, the inspector requests a slump test. What specific property of the concrete is this test measuring?",
+      "options": [
+        "Compressive strength",
+        "Consistency and workability",
+        "Entrained air content",
+        "Curing temperature"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The slump test measures the consistency (wetness) and workability of the mix. While high slump *implies* lower strength due to water content, the test itself measures flow/consistency."
+    },
+    {
+      "id": "BNUSppvW99Y1Q1YSHSCK",
+      "text": "You are preparing a slab-on-grade. To ensure the rebar remains in the center of the slab during the pour, what device should be used?",
+      "options": [
+        "Chair",
+        "Stirrup",
+        "Tie wire",
+        "Dowel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Chairs (plastic or metal) support rebar at a specific height to ensure proper concrete coverage. Stirrups hold rebar in beams. Dowels connect slabs. Tie wire connects bars but doesn't elevate them."
+    },
+    {
+      "id": "BmVe1UlA5xakEGtCFdGh",
+      "text": "You are pouring a large concrete driveway abutting a house foundation. What must be installed between the slab and the house to prevent damage from thermal movement?",
+      "options": [
+        "Rebar dowels",
+        "Expansion joint material",
+        "Bonding agent",
+        "Vapor barrier"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Expansion joint material (fiber, asphalt, or foam) allows independent movement between the slab and the fixed structure, preventing cracking during thermal expansion."
+    },
+    {
+      "id": "CkzBUm3DmocJl6d16Fo7",
+      "text": "A historic building has deteriorating mortar joints. You are hired to grind out the old mortar and replace it with fresh mortar. What is this process called?",
+      "options": [
+        "Parging",
+        "Tuckpointing",
+        "Buttering",
+        "Grouting"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Tuckpointing (or repointing) involves removing damaged mortar and refilling the joints with new mortar. Parging is a surface coat. Grouting fills cores. Buttering is for laying brick."
+    },
+    {
+      "id": "DXmF1hl8K5yVjasidfkz",
+      "text": "When applying a three-coat stucco system, why is the first coat (scratch coat) horizontally grooved before it hardens?",
+      "options": [
+        "To allow water drainage",
+        "To create a mechanical bond for the brown coat",
+        "To improve aesthetic appearance",
+        "To reduce the weight of the wall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The scratches (grooves) in the first coat provide a mechanical key (tooth) for the second layer (brown coat) to adhere to. It has nothing to do with drainage or aesthetics."
+    },
+    {
+      "id": "FXRB8lWRUViko4VTIvgb",
+      "text": "You are pouring a concrete column. You insert a mechanical vibrator into the wet mix. What is the primary purpose of this action?",
+      "options": [
+        "To mix the aggregate",
+        "To speed up hydration",
+        "To consolidate the mix and remove air pockets",
+        "To level the top surface"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Vibration consolidates concrete by driving out trapped air (honeycombing) and ensuring the mix settles around reinforcement. It should not be used to move/mix concrete."
+    },
+    {
+      "id": "KZpkJ0g2VU5rKVQLLWPn",
+      "text": "In a masonry wall, what structural element is required to span across the top of a door or window opening to support the load above?",
+      "options": [
+        "Lintel",
+        "Sill",
+        "Jamb",
+        "Threshold"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A lintel (steel, concrete, or stone) carries the load of the masonry above an opening. A sill is at the bottom. The jamb is the side. The threshold is the floor piece."
+    },
+    {
+      "id": "M8Fv2zwW7ysv0XibWjBu",
+      "text": "Concrete hardens not by drying, but by a chemical reaction between cement and water. What is this reaction called?",
+      "options": [
+        "Evaporation",
+        "Carbonation",
+        "Hydration",
+        "Oxidation"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Hydration is the exothermic chemical reaction between cement and water that forms the crystals binding the aggregate together. Evaporation (drying) actually stops this process."
+    },
+    {
+      "id": "NDueNvKfKMp8pSGmUj9T",
+      "text": "When splicing two pieces of rebar together in a run, they must overlap by a calculated distance to maintain structural integrity. What is the general rule of thumb for this overlap?",
+      "options": [
+        "6 inches",
+        "12 inches",
+        "30 times the bar diameter",
+        "There is no minimum overlap"
+      ],
+      "correctIndex": 2,
+      "reasoning": "While specific codes vary by engineer, a general rule of thumb is 30x the bar diameter (or roughly 15-18 inches for #4 bar). 6 or 12 inches is generally insufficient for structural continuity."
+    },
+    {
+      "id": "OTNCPeyCRhx1kAEiQ9YS",
+      "text": "A laborer adds extra water to the concrete truck to make it easier to pour. How does this affect the final concrete product?",
+      "options": [
+        "It increases compressive strength",
+        "It decreases compressive strength",
+        "It has no effect on strength",
+        "It prevents cracking"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The water-cement ratio is the most critical factor in concrete strength. Adding excess water dilutes the cement paste, significantly lowering strength and increasing the likelihood of cracks."
+    },
+    {
+      "id": "PHP7kS1zMsp4GSJxAujv",
+      "text": "You are laying a brick windowsill. You place the bricks on their edge with the end visible. What is this bond course called?",
+      "options": [
+        "Soldier",
+        "Rowlock",
+        "Sailor",
+        "Shiner"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A Rowlock is a brick laid on its face edge (shorter dimension) with the end visible. It is standard for sills to provide a slope. A soldier is vertical showing the long face."
+    },
+    {
+      "id": "PQrHjsFu0E9JqvPc7Whq",
+      "text": "Unless otherwise specified by architectural drawings, what is the standard thickness for a mortar joint in unit masonry?",
+      "options": [
+        "1/4 inch",
+        "3/8 inch",
+        "1/2 inch",
+        "3/4 inch"
+      ],
+      "correctIndex": 1,
+      "reasoning": "3/8 inch (approx 10mm) is the industry standard for mortar joints. This spacing accommodates size variations in standard modular bricks."
+    },
+    {
+      "id": "RjSCeUKuhjK4KosUWrOS",
+      "text": "When analyzing the structural forces on a masonry arch, the weight of the arch itself and the wall above it is considered what type of load?",
+      "options": [
+        "Live load",
+        "Wind load",
+        "Dead load",
+        "Seismic load"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dead load refers to the permanent, static weight of the structure itself (the masonry materials). Live loads are temporary (traffic, people)."
+    },
+    {
+      "id": "TQqCrEpJJeLaYoS1hat9",
+      "text": "If you leave a vibrator in wet concrete for too long in one spot, the heavy aggregate sinks to the bottom and the sand/cement paste rises to the top. What is this defect called?",
+      "options": [
+        "Segregation",
+        "Hydration",
+        "Scaling",
+        "Spalling"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Segregation is the separation of the ingredients in the mix. Over-vibration causes heavy rocks to sink and weak paste to rise, resulting in a weak, non-uniform structure."
+    },
+    {
+      "id": "U27thcP4frmToDVMe56S",
+      "text": "Rebar sizes are designated by numbers representing eighths of an inch. What is the diameter of a #4 rebar?",
+      "options": [
+        "1/4 inch",
+        "3/8 inch",
+        "1/2 inch",
+        "5/8 inch"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Rebar number indicates 1/8 inches. #4 = 4/8, which reduces to 1/2 inch. #3 is 3/8, #5 is 5/8, etc."
+    },
+    {
+      "id": "Vm4dp6fN02sxrwR1p7jY",
+      "text": "Technically, what is the difference between 'pointing' and 'tuckpointing'?",
+      "options": [
+        "Pointing is filling joints in new work; Tuckpointing is removing and replacing old mortar",
+        "They are exactly the same process",
+        "Pointing uses cement; Tuckpointing uses lime",
+        "Tuckpointing is strictly for stone; Pointing is for brick"
+      ],
+      "correctIndex": 0,
+      "reasoning": "While often used interchangeably, Pointing is the actual finishing of a joint in new construction. Tuckpointing specifically implies the repair process of cutting out old mortar and replacing it."
+    },
+    {
+      "id": "W3vfOZiPpqOn3eJ0mRyc",
+      "text": "You are building an unreinforced exterior load-bearing wall subjected to high wind loads. Which mortar type offers the best balance of high flexural bond strength and workability?",
+      "options": [
+        "Type M",
+        "Type S",
+        "Type N",
+        "Type O"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Type S (Structural) is designed for high flexural bond strength, making it ideal for structures subjected to lateral loads like wind or soil pressure. Type N is general purpose. Type M is for compression."
+    },
+    {
+      "id": "XCt1AjyNh8IsaK6cISga",
+      "text": "In trade blueprints, you see the acronym 'CMU'. What does this material refer to?",
+      "options": [
+        "Cement Mortar Unit",
+        "Concrete Masonry Unit",
+        "Clay Masonry Unit",
+        "Composite Material Unit"
+      ],
+      "correctIndex": 1,
+      "reasoning": "CMU stands for Concrete Masonry Unit, commonly referred to as a cinder block or concrete block."
+    },
+    {
+      "id": "awhnjeZObpYGBlHJzLHc",
+      "text": "After bull floating a sidewalk, you run a tool along the form boards to create a rounded radius on the concrete corner. What tool is this?",
+      "options": [
+        "Groover",
+        "Edger",
+        "Darby",
+        "Screed"
+      ],
+      "correctIndex": 1,
+      "reasoning": "An edger creates a rounded radius on the perimeter of the slab. This prevents the sharp corners from chipping off (spalling) once the forms are removed."
+    },
+    {
+      "id": "ca7zzy1yjemCUKy57eO1",
+      "text": "You are installing a steel lintel over a 3-foot window opening. What is the minimum required bearing length for the lintel on the masonry at each end?",
+      "options": [
+        "1 inch",
+        "2 inches",
+        "4 inches",
+        "12 inches"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Standard building codes typically require a minimum of 4 inches of bearing on masonry for lintels to safely distribute the load."
+    },
+    {
+      "id": "d1nXAYNw3JwNw59irBVr",
+      "text": "You are repairing the interior brickwork of a fireplace (non-load bearing). You need a workable, low-strength mortar. Which type is most appropriate?",
+      "options": [
+        "Type M",
+        "Type S",
+        "Type N",
+        "Type O"
+      ],
+      "correctIndex": 3,
+      "reasoning": "Type O is low strength (350 psi) and high workability. It is suitable for interior, non-load-bearing use and restoration where the mortar should be softer than the historic brick."
+    },
+    {
+      "id": "eisNUeR5NevHOrT1xZV7",
+      "text": "A long concrete wall will inevitably crack due to shrinkage. You cut a straight groove into the fresh concrete at regular intervals. What is this joint called?",
+      "options": [
+        "Isolation joint",
+        "Construction joint",
+        "Control joint",
+        "Cold joint"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A control joint weakens the slab at a specific line so that when the concrete cracks (due to shrinkage), it cracks in a straight, hidden line rather than randomly across the face."
+    },
+    {
+      "id": "kIQCT3slDONWEdEZgAPh",
+      "text": "Which mortar type is considered 'General Purpose' and is the standard choice for exterior, above-grade brick veneer?",
+      "options": [
+        "Type M",
+        "Type S",
+        "Type N",
+        "Type O"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Type N is the general-purpose standard for exterior veneers. It has good bond strength and flexibility to withstand thermal expansion/contraction without cracking the brick."
+    },
+    {
+      "id": "kJkPoZbUgJiPWuJy7fQ6",
+      "text": "After pouring a slab on a hot, windy day, you cover it with wet burlap or plastic. Why is this 'curing' step necessary?",
+      "options": [
+        "To cool the concrete down",
+        "To keep moisture in the concrete for hydration",
+        "To prevent animals from walking on it",
+        "To compress the surface"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Curing maintains moisture and temperature. If water evaporates too fast (due to sun/wind), the hydration reaction stops, resulting in weak, chalky concrete."
+    },
+    {
+      "id": "l27Qm7GJn1fjspu301qr",
+      "text": "In a stucco application, a 'dash coat' involves spraying a rough mortar mix onto the wall. What is the main purpose of this coat?",
+      "options": [
+        "To finish the wall with a smooth texture",
+        "To improve bonding for the next coat",
+        "To waterproof the wall",
+        "To color the wall"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A dash coat creates a very rough, pebbled surface that acts as a strong mechanical key for subsequent coats of plaster or stucco to adhere to."
+    },
+    {
+      "id": "lLcr8d8ARldTeCvmj2It",
+      "text": "In a freeze-thaw climate, the face of a brick has popped off, revealing the interior. What is the technical term for this defect?",
+      "options": [
+        "Spalling",
+        "Efflorescence",
+        "Checking",
+        "Crazing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Spalling is the flaking or popping off of the masonry surface. It is usually caused by moisture freezing inside the brick and expanding."
+    },
+    {
+      "id": "limK3FRcR8Bj7LRa9r6W",
+      "text": "Immediately after pouring concrete into forms, you use a straightedge board in a sawing motion to level the concrete with the top of the forms. This process is:",
+      "options": [
+        "Floating",
+        "Troweling",
+        "Screeding",
+        "Edging"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Screeding (or striking off) is the first step in finishing. It removes excess concrete and brings the surface level with the top of the forms."
+    },
+    {
+      "id": "mrw4GEjioEZFUHjRHBfy",
+      "text": "A slump test result of 4 inches is reported for a sidewalk pour. How would you interpret this consistency?",
+      "options": [
+        "Too dry to work",
+        "Too wet/soupy",
+        "Medium workability (Standard)",
+        "Already hardened"
+      ],
+      "correctIndex": 2,
+      "reasoning": "A 4-inch slump is considered medium workability—plastic enough to place and finish, but stiff enough to hold shape. 1-2 is dry/stiff; 7+ is wet/soupy."
+    },
+    {
+      "id": "oO0tyokIlo03p0zaY6dz",
+      "text": "In a traditional three-coat stucco system, what is the name of the second coat that levels the surface before the final finish is applied?",
+      "options": [
+        "Scratch coat",
+        "Brown coat",
+        "Dash coat",
+        "Finish coat"
+      ],
+      "correctIndex": 1,
+      "reasoning": "The sequence is: 1. Scratch coat (base), 2. Brown coat (levels the wall), 3. Finish coat (texture/color)."
+    },
+    {
+      "id": "obz44uVHLChiESSQUCcg",
+      "text": "You need to fill the vertical cells of a CMU wall that contains rebar. Should you use mortar or grout, and why?",
+      "options": [
+        "Mortar, because it is sticky",
+        "Grout, because it is fluid and pours easily",
+        "Mortar, because it is stronger",
+        "Either one works fine"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Grout is a high-slump (fluid) mix designed to be poured or pumped into small voids and flow around rebar without segregating. Mortar is too stiff and will leave voids."
+    },
+    {
+      "id": "ojSeu5PHc774owl5K7mK",
+      "text": "You are finishing a large concrete slab and need to level ridges left by screeding, but the area is too wide for a hand float. Which long-handled tool is appropriate before bull floating?",
+      "options": [
+        "Darby",
+        "Edger",
+        "Jointer",
+        "Power Trowel"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A Darby is a long handheld float (3-4 feet) used to level ridges and fill voids immediately after screeding in tight areas or where a bull float is awkward."
+    },
+    {
+      "id": "p9xQ1XLSmEs1wpOCeW00",
+      "text": "Your mortar has stiffened slightly on the board due to evaporation, but it was mixed only 1 hour ago. Can you add water to it?",
+      "options": [
+        "Yes, this is called retempering",
+        "No, you must throw it away",
+        "No, it will ruin the color",
+        "Yes, but you must add more cement too"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Retempering (adding water to restore workability) is permitted within a specific timeframe (usually 2.5 hours) after initial mixing. After that, the hydration set has begun, and it must be discarded."
+    },
+    {
+      "id": "pPxb77auQ9MA18eecyGm",
+      "text": "Concrete has very high compressive strength but breaks easily when pulled apart. What kind of strength does steel rebar add to solve this?",
+      "options": [
+        "Compressive strength",
+        "Tensile strength",
+        "Hydraulic strength",
+        "Vertical strength"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Concrete is weak in tension (pulling apart). Steel has high tensile strength. Together, reinforced concrete handles both compression and tension."
+    },
+    {
+      "id": "vc3sUl1Arl8nzxLnqvpU",
+      "text": "You are building a brick feature where each course projects outward slightly further than the one below it to create a shelf. What is this technique called?",
+      "options": [
+        "Corbeling",
+        "Coping",
+        "Chasing",
+        "Coursing"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Corbeling is the stepping out of masonry units from the face of the wall. Limitations (usually 1 inch per course) apply to maintain stability."
+    },
+    {
+      "id": "wCl1ShuPYe6KfEqNVYI0",
+      "text": "In a cavity wall, you install weep holes at the bottom of the wall. What is the standard maximum spacing for these holes?",
+      "options": [
+        "12 inches",
+        "24 to 33 inches",
+        "48 inches",
+        "60 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Weep holes allow water to exit the cavity. Standard code typically requires them every 24 inches (for open head joints) or up to 33 inches (for wicked/tubed holes)."
+    },
+    {
+      "id": "x2cOgxaUfLaCokNWlitz",
+      "text": "For a decorative band above a window, you lay bricks vertically with the long narrow side facing out. What is this bond called?",
+      "options": [
+        "Soldier course",
+        "Sailor course",
+        "Header course",
+        "Rowlock course"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A soldier stands vertically on its end, showing the stretcher (long) face. A sailor stands vertically showing the broad (bed) face."
+    },
+    {
+      "id": "y6q7SVWXvojrySwSj4xO",
+      "text": "A mason needs to clean hardened mortar smears off a finished brick wall. They mix 1 part Muriatic acid to 10 parts water. What safety gear is most critical?",
+      "options": [
+        "Ear plugs",
+        "Cotton gloves",
+        "Acid-resistant gloves, goggles, and face shield",
+        "Steel toe boots"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Muriatic acid is highly corrosive and can cause blindness or severe skin burns. Full eye and skin protection is mandatory. Cotton gloves would absorb the acid and burn the skin."
+    },
+    {
+      "id": "yrDBY7IkzKIgEqQfKaGb",
+      "text": "The lowest part of a structure that transmits the load from the walls into the soil is widely known as the:",
+      "options": [
+        "Stem wall",
+        "Sill plate",
+        "Lintel",
+        "Footer (Footing)"
+      ],
+      "correctIndex": 3,
+      "reasoning": "The footing (or footer) is the widened concrete base that spreads the building load over a larger area of soil to prevent sinking."
+    },
+    {
+      "id": "q_050",
+      "text": "Which personal protective equipment (PPE) is strictly required by OSHA when dry-cutting masonry units to prevent Silicosis?",
+      "options": [
+        "Impact-resistant goggles",
+        "Leather gloves",
+        "NIOSH-approved respirator",
+        "Steel-toed boots"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Dry cutting generates crystalline silica dust, which causes permanent lung damage (Silicosis). A respirator (N95 or better) is mandatory if engineering controls (water) aren't used."
+    },
+    {
+      "id": "q_051",
+      "text": "You are verifying the layout of a building corner. You measure 3 feet along one wall and 4 feet along the other. To confirm a perfect 90-degree angle, what must the diagonal measurement be?",
+      "options": [
+        "4 feet",
+        "5 feet",
+        "6 feet",
+        "7 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This uses the Pythagorean theorem (3-4-5 rule). 3² + 4² = 9 + 16 = 25. The square root of 25 is 5. If the diagonal is 5 feet, the corner is square."
+    },
+    {
+      "id": "q_052",
+      "text": "What is the primary function of a 'bond beam' in block construction?",
+      "options": [
+        "To improve insulation",
+        "To provide horizontal reinforcement",
+        "To look decorative",
+        "To drain water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A bond beam is a course of U-shaped blocks filled with grout and horizontal rebar. It ties the wall together horizontally and increases lateral strength."
+    },
+    {
+      "id": "q_053",
+      "text": "When mixing mortar by hand in a wheelbarrow, what is the recommended order of adding ingredients?",
+      "options": [
+        "All sand, then all cement, then water",
+        "All water, then all dry materials",
+        "Some water, some sand, cement, remaining sand/water",
+        "Cement first, then sand, then water"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Adding some water and sand first prevents the dry cement from sticking to the bottom or flying up as dust. Alternating ensures a consistent mix without clumps."
+    },
+    {
+      "id": "q_054",
+      "text": "A standard modular brick has nominal dimensions of 4x8 inches. What are its actual manufactured dimensions?",
+      "options": [
+        "4 x 8 inches",
+        "3 5/8 x 7 5/8 inches",
+        "3 1/2 x 7 1/2 inches",
+        "3 3/4 x 7 3/4 inches"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Actual dimensions are 3/8 inch smaller than nominal to account for the standard 3/8 inch mortar joint. 3 5/8 + 3/8 = 4 inches."
+    },
+    {
+      "id": "q_055",
+      "text": "What is the purpose of 'face shell bedding' when laying CMU blocks?",
+      "options": [
+        "Mortar is applied only to the vertical webs",
+        "Mortar is applied to the entire top surface",
+        "Mortar is applied only to the front and back outer walls",
+        "No mortar is used"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Face shell bedding places mortar only on the longitudinal outer walls (face shells) of the block, not the cross webs. This is standard for most block work to save mortar and reduce thermal bridging."
+    },
+    {
+      "id": "q_056",
+      "text": "You are building a chimney. Which material must be used for the inner lining that touches the fire/smoke?",
+      "options": [
+        "Standard red brick",
+        "Concrete block",
+        "Firebrick (Refractory brick)",
+        "Type S Mortar"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Firebrick is a refractory ceramic capable of withstanding extreme heat without cracking. Standard brick or concrete will degrade rapidly in direct contact with fire."
+    },
+    {
+      "id": "q_057",
+      "text": "When installing brick veneer, what is the function of the 'air space' or cavity between the brick and the sheathing?",
+      "options": [
+        "Insulation",
+        "Drainage and drying",
+        "Soundproofing",
+        "It is a mistake; there should be no space"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Brick is porous. The air space (usually 1 inch) breaks the capillary action, preventing water from reaching the sheathing and allowing moisture to drain down to the weeps."
+    },
+    {
+      "id": "q_058",
+      "text": "Which tool would you use to create a 'concave' joint finish, which is considered the most weather-resistant?",
+      "options": [
+        "Rake tool",
+        "Convex jointer",
+        "Trowel tip",
+        "Brush"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A convex jointer (rounded steel bar) presses the mortar tight against the brick edges, sealing the joint. Raked joints leave a ledge that collects water."
+    },
+    {
+      "id": "q_059",
+      "text": "What does the term 'wythe' refer to in masonry?",
+      "options": [
+        "The width of a mortar joint",
+        "A continuous vertical section of a wall, one unit thick",
+        "The type of sand used",
+        "A tool for cutting brick"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A wythe is a continuous vertical section of masonry one unit in thickness. A cavity wall typically has two wythes (inner block, outer brick)."
+    },
+    {
+      "id": "q_060",
+      "text": "When cutting a concrete slab with a walk-behind saw, the blade gets pinched and kicks back. What is the most likely cause?",
+      "options": [
+        "Cutting too shallow",
+        "Using too much water",
+        "Twisting the saw in the cut",
+        "Using a diamond blade"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Twisting the machine or failing to cut in a straight line causes the sides of the cut to grab the spinning blade, leading to dangerous kickback or blade breakage."
+    },
+    {
+      "id": "q_061",
+      "text": "You are estimating concrete for a slab 30 feet long, 10 feet wide, and 6 inches (0.5 ft) deep. How many cubic yards do you need? (L x W x D / 27)",
+      "options": [
+        "3.5 yards",
+        "5.5 yards",
+        "10 yards",
+        "15 yards"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Volume in feet = 30 * 10 * 0.5 = 150 cubic feet. Divide by 27 (cubic feet in a yard) = 150 / 27 = 5.55 cubic yards."
+    },
+    {
+      "id": "q_062",
+      "text": "What is the primary danger of working with wet concrete without waterproof gloves and boots?",
+      "options": [
+        "Hypothermia",
+        "Chemical burns (Cement burns)",
+        "Staining clothes",
+        "Slipping"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Wet cement is highly alkaline (high pH). Prolonged contact causes severe chemical burns that may not be painful immediately but destroy tissue over hours."
+    },
+    {
+      "id": "q_063",
+      "text": "In English Bond, the courses alternate between:",
+      "options": [
+        "All stretchers",
+        "All headers",
+        "One course of headers, one course of stretchers",
+        "Headers and stretchers in the same course"
+      ],
+      "correctIndex": 2,
+      "reasoning": "English Bond consists of alternating courses: one full row of headers, followed by one full row of stretchers. Flemish bond alternates headers and stretchers within the same row."
+    },
+    {
+      "id": "q_064",
+      "text": "What is the purpose of 'tin-canning' or covering a fresh mortar wall at the end of the workday?",
+      "options": [
+        "To prevent theft",
+        "To protect from rain and overnight moisture",
+        "To keep the wall warm",
+        "To mark it as finished"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Covering the top of the wall prevents rain from entering the cores of the block or saturating the fresh mortar, which would weaken the bond or cause efflorescence."
+    },
+    {
+      "id": "q_065",
+      "text": "Which saw blade type is specifically designed for cutting cured concrete with rebar inside?",
+      "options": [
+        "Carbide tip",
+        "Abrasive disc",
+        "Segmented diamond blade",
+        "Wood blade"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Diamond blades are required for hard concrete. Segmented rims help clear dust and cool the blade. Abrasive discs wear down too fast; wood blades will shatter."
+    },
+    {
+      "id": "q_066",
+      "text": "When referencing rebar placement, what does 'on center' (O.C.) mean?",
+      "options": [
+        "The distance from the edge of one bar to the edge of the next",
+        "The distance from the center of one bar to the center of the next",
+        "The distance from the wall",
+        "The depth of the bar"
+      ],
+      "correctIndex": 1,
+      "reasoning": "O.C. means measuring from the center of one element to the center of the next. This ensures consistent spacing regardless of the bar's thickness."
+    },
+    {
+      "id": "q_067",
+      "text": "A 'drip edge' is a slot cut into the underside of a concrete sill. What is its function?",
+      "options": [
+        "Decoration",
+        "To weaken the sill",
+        "To stop water from running back against the wall",
+        "To help the sill dry"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Water follows surfaces. A drip edge (kerf) breaks the surface tension, forcing water to drip off the outer edge rather than running back underneath and staining/damaging the wall."
+    },
+    {
+      "id": "q_068",
+      "text": "What is the main ingredient in mortar that provides plasticity and water retention (workability)?",
+      "options": [
+        "Portland Cement",
+        "Hydrated Lime",
+        "Sand",
+        "Gravel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Portland cement provides strength. Sand is the aggregate. Hydrated Lime acts as a lubricant, making the mortar smooth ('buttery') and helping it hold water."
+    },
+    {
+      "id": "q_069",
+      "text": "You are pouring concrete in freezing temperatures (below 40°F). What precaution should you take?",
+      "options": [
+        "Add ice to the mix",
+        "Use hot water in the mix and cover the pour with insulating blankets",
+        "Add more water",
+        "Pour in thin layers"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Concrete must not freeze before it sets. Using heated water accelerates the set, and insulating blankets retain the heat generated by hydration."
+    },
+    {
+      "id": "q_070",
+      "text": "What is a 'deadman' in the context of building a retaining wall?",
+      "options": [
+        "A buried anchor tied to the wall to prevent tipping",
+        "A broken block",
+        "A safety hazard",
+        "The worker at the end of the line"
+      ],
+      "correctIndex": 0,
+      "reasoning": "A deadman is a heavy object (concrete block, log) buried in the soil behind a retaining wall and connected to it. It uses the weight of the soil to hold the wall back."
+    },
+    {
+      "id": "q_071",
+      "text": "Which joint finish is most difficult to waterproof and generally recommended only for interior walls?",
+      "options": [
+        "Concave",
+        "V-joint",
+        "Raked",
+        "Flush"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Raked joints involve removing mortar to a depth of 1/4 inch. This creates a ledge that catches water/snow, making it poor for exterior weatherproofing."
+    },
+    {
+      "id": "q_072",
+      "text": "When laying the first course of block on a footing, what is the best way to ensure the wall is straight?",
+      "options": [
+        "Eyeball it",
+        "Use a chalk line snapped on the footing",
+        "Use a 2-foot level on every block",
+        "Follow the edge of the footing exactly"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Footings are rarely perfectly straight. A chalk line provides a precise reference line to align the face of the first course."
+    },
+    {
+      "id": "q_073",
+      "text": "What is 'laitance' on a concrete surface?",
+      "options": [
+        "A high-quality finish",
+        "A weak layer of cement dust and water caused by over-troweling",
+        "A type of sealer",
+        "The aggregate pattern"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Laitance is a weak, milky layer of cement and fines that rises to the surface if concrete is too wet or over-worked. It dusts easily and prevents bonding of overlays."
+    },
+    {
+      "id": "q_074",
+      "text": "Why do masons often wet high-suction clay bricks before laying them in hot weather?",
+      "options": [
+        "To clean them",
+        "To prevent them from sucking water out of the mortar too fast",
+        "To make them heavier",
+        "To change their color"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Dry, porous bricks suck water from the mortar instantly ('flash set'), preventing a good bond. Wetting them reduces suction, allowing the mortar to cure properly."
+    },
+    {
+      "id": "q_075",
+      "text": "What is the purpose of a 'corner pole' or 'deadman' guide when laying block?",
+      "options": [
+        "To support the wall structurally",
+        "To hold the string line so you don't have to build corners first",
+        "To measure mortar usage",
+        "To clean tools"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Usually, corners (leads) are built first. A corner pole is a braced post with course markings that holds the line, allowing masons to lay the wall without building corners first."
+    },
+    {
+      "id": "q_076",
+      "text": "If a concrete truck has been spinning for 90 minutes and the drum revolution count is high, what risk does the concrete pose?",
+      "options": [
+        "It is too cold",
+        "It is likely beginning to set and may be rejected",
+        "It is stronger than usual",
+        "It will be too white"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Concrete has a limited lifespan in the truck (usually 90 mins or 300 revs). Beyond this, hydration makes it stiff, hard to place, and structurally compromised."
+    },
+    {
+      "id": "q_077",
+      "text": "In a retaining wall, what is 'hydrostatic pressure'?",
+      "options": [
+        "Pressure from the wind",
+        "Pressure from the weight of the block",
+        "Pressure from water building up behind the wall",
+        "Pressure from the mortar"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Hydrostatic pressure is the force exerted by water accumulated in the soil behind the wall. It is a leading cause of retaining wall failure, solved by drainage (weeps/gravel)."
+    },
+    {
+      "id": "q_078",
+      "text": "Which tool is best for cutting a clean line through a brick or block by hand?",
+      "options": [
+        "Claw hammer",
+        "Brick set (wide chisel) and hammer",
+        "Screwdriver",
+        "Wood chisel"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A brick set is a wide-blade chisel specifically designed to score and snap bricks cleanly. A standard wood chisel will chip or break."
+    },
+    {
+      "id": "q_079",
+      "text": "What is the standard weight of a bag of Portland Cement?",
+      "options": [
+        "50 lbs",
+        "80 lbs",
+        "94 lbs",
+        "100 lbs"
+      ],
+      "correctIndex": 2,
+      "reasoning": "The US industry standard for a cubic foot of cement (one bag) is 94 lbs. Pre-mixed concrete bags are often 60 or 80 lbs, but pure cement is 94."
+    },
+    {
+      "id": "q_080",
+      "text": "When vibrating concrete, how do you know when to stop in a specific spot?",
+      "options": [
+        "When the surface becomes shiny (paste rises) and air bubbles stop appearing",
+        "After 5 minutes",
+        "When the vibrator gets hot",
+        "When the aggregate sinks to the bottom"
+      ],
+      "correctIndex": 0,
+      "reasoning": "The visual cue is a sheen on the surface (cream rising) and the cessation of large air bubbles popping. Continuing beyond this causes segregation."
+    },
+    {
+      "id": "q_081",
+      "text": "Which type of concrete foundation is poured all at once, combining the footing and the slab?",
+      "options": [
+        "Stem wall",
+        "Pier and beam",
+        "Monolithic slab",
+        "Crawl space"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Monolithic means 'one stone'. It is a single pour that forms the thickened edges (footings) and the floor slab simultaneously."
+    },
+    {
+      "id": "q_082",
+      "text": "What is the purpose of 'flashing' at the base of a brick veneer wall?",
+      "options": [
+        "To look shiny",
+        "To catch water that penetrates the brick and direct it out the weep holes",
+        "To stop termites",
+        "To insulate the floor"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Flashing is a waterproof membrane installed behind the brick and under the bottom course. It catches water dripping down the cavity and directs it out."
+    },
+    {
+      "id": "q_083",
+      "text": "You see a drawing calling for '#5 @ 12 O.C.' in a wall. What does this mean?",
+      "options": [
+        "5 inch thick concrete every 12 feet",
+        "Number 5 rebar spaced 12 inches on center",
+        "5 bars total in 12 inches",
+        "Grade 5 concrete"
+      ],
+      "correctIndex": 1,
+      "reasoning": "This is standard shorthand: #5 Rebar (5/8 inch), spaced at 12 inches On Center."
+    },
+    {
+      "id": "q_084",
+      "text": "What is 'aggregate' in a concrete mix?",
+      "options": [
+        "The water",
+        "The cement paste",
+        "The sand, gravel, or crushed stone",
+        "The chemical additives"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Concrete is essentially gravel and sand (aggregates) glued together by cement paste. Aggregates make up 60-75% of the volume."
+    },
+    {
+      "id": "q_085",
+      "text": "If you are using a 'line block' or 'trigs', what are you doing?",
+      "options": [
+        "Preventing the mason's line from sagging over a long distance",
+        "Blocking the wall end",
+        "Measuring the corner",
+        "Mixing mortar"
+      ],
+      "correctIndex": 0,
+      "reasoning": "On long walls, the mason's line will sag. A trig (or twig) is a small clip or string support placed in the middle to hold the line up to the correct height."
+    },
+    {
+      "id": "q_086",
+      "text": "What is the defining characteristic of a 'Running Bond'?",
+      "options": [
+        "All vertical joints align",
+        "Vertical joints are centered on the unit below (staggered by half)",
+        "Diagonal placement",
+        "Mixed sizes of block"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Running bond is the most common pattern where head joints are offset by half the length of the unit in the course below, creating maximum interlocking strength."
+    },
+    {
+      "id": "q_087",
+      "text": "Which chemical accelerator is commonly used to speed up concrete set time in cold weather?",
+      "options": [
+        "Sugar",
+        "Calcium Chloride",
+        "Retarder",
+        "Lime"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Calcium Chloride is the most common accelerator. It speeds up hydration to generate heat and set the concrete before it freezes. Sugar is a retarder (slows it down)."
+    },
+    {
+      "id": "q_088",
+      "text": "What is the purpose of 'chamfering' the edge of a concrete column form?",
+      "options": [
+        "To make the column cheaper",
+        "To create a beveled corner that is less likely to chip",
+        "To sharpen the corner",
+        "To make form removal harder"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Sharp 90-degree concrete corners are fragile and dangerous. A chamfer strip in the form creates a 45-degree bevel that is durable and safe."
+    },
+    {
+      "id": "q_089",
+      "text": "A 'closure' brick is:",
+      "options": [
+        "The first brick laid",
+        "The last brick laid in a course, usually cut to fit",
+        "A broken brick",
+        "A cornerstone"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Masons work from the corners inward. The closure is the final brick placed in the middle, which often must be cut to fit the remaining gap."
+    },
+    {
+      "id": "q_090",
+      "text": "Which masonry unit has the highest fire resistance rating?",
+      "options": [
+        "Clay brick",
+        "Gypsum block",
+        "Glass block",
+        "Wood"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Fired clay brick acts as a ceramic and has excellent fire resistance ratings, often lasting hours in intense heat without structural failure."
+    },
+    {
+      "id": "q_091",
+      "text": "When building a cornerstone (lead), why is it 'racked back' (stepped back)?",
+      "options": [
+        "To allow the line to be attached for filling in the wall",
+        "It looks better",
+        "To use fewer bricks",
+        "Because it is unstable"
+      ],
+      "correctIndex": 0,
+      "reasoning": "Racking back creates a step pattern that allows the mason to hook a line to the corner and lay the middle section (the 'infill') to the guide string."
+    },
+    {
+      "id": "q_092",
+      "text": "What is a 'Power Buggy' used for on a masonry site?",
+      "options": [
+        "Cutting block",
+        "Transporting mortar or concrete from the mixer to the work area",
+        "Smoothing walls",
+        "Lifting pallets"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A power buggy is a motorized wheelbarrow used to move heavy loads of wet concrete or mortar across a job site efficiently."
+    },
+    {
+      "id": "q_093",
+      "text": "You are applying a stucco finish. What does the term 'flashing' mean in the context of paint/stucco discoloration (not waterproofing)?",
+      "options": [
+        "Uneven gloss or color resulting from variable suction in the substrate",
+        "Using a camera flash",
+        "Waterproofing metal",
+        "Applying it too fast"
+      ],
+      "correctIndex": 0,
+      "reasoning": "In finishing, flashing refers to an uneven appearance (shiny/dull spots) caused when the wall absorbs the binder at different rates."
+    },
+    {
+      "id": "q_094",
+      "text": "What is the maximum height you can generally build a scaffold without requiring a professional engineer's design (varies by region, but standard rule)?",
+      "options": [
+        "50 feet",
+        "125 feet",
+        "10 feet",
+        "200 feet"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Standard OSHA regulations typically allow scaffolds up to 125 feet before requiring a registered engineer to design the system. (Always check local codes)."
+    },
+    {
+      "id": "q_095",
+      "text": "What does 'buttering the back' of a floor tile or stone veneer mean?",
+      "options": [
+        "Cleaning it",
+        "Applying mortar directly to the back of the unit before placing",
+        "Soaking it in water",
+        "Polishing it"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Back-buttering ensures 100% mortar coverage and adhesion, preventing hollow spots that could crack later."
+    },
+    {
+      "id": "q_096",
+      "text": "Ideally, where should the top of a concrete footing be located regarding the frost line?",
+      "options": [
+        "Above the frost line",
+        "Exactly at the frost line",
+        "Below the frost line",
+        "It does not matter"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Footings must be below the frost line. If the ground freezes below the footing, the soil expands (frost heave) and cracks the foundation."
+    },
+    {
+      "id": "q_097",
+      "text": "What tool is used to make a hole in a concrete block for a pipe after the wall is built?",
+      "options": [
+        "Trowel",
+        "Core drill",
+        "Sledgehammer",
+        "Auger"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A core drill with a diamond-tipped bit cuts a clean, perfect circle through hardened concrete/masonry without damaging the surrounding structure."
+    },
+    {
+      "id": "q_098",
+      "text": "The term 'cubing' a pallet of brick refers to:",
+      "options": [
+        "Cutting them into cubes",
+        "The standard packaging shape of stacked bricks for transport",
+        "Throwing them away",
+        "Measuring their weight"
+      ],
+      "correctIndex": 1,
+      "reasoning": "Bricks are delivered in 'cubes'—strapped stacks with holes for forklift tines. A cube of standard brick typically contains around 500 units."
+    },
+    {
+      "id": "q_099",
+      "text": "When laying glass block, why must you use a specific white mortar or glass block mortar?",
+      "options": [
+        "It is cheaper",
+        "It contains no sand",
+        "It creates a waterproof seal and doesn't visually shadow the glass",
+        "It dries instantly"
+      ],
+      "correctIndex": 2,
+      "reasoning": "Glass blocks are non-porous. Special mortar is needed for adhesion (often with additives) and white sand is used to keep the joints bright and prevent dark shadows inside the glass."
+    },
+    {
+      "id": "q_100",
+      "text": "What is the primary purpose of 'parapet' walls on a flat roof masonry building?",
+      "options": [
+        "To hold the roof up",
+        "To prevent fire spread and protect people/objects from falling",
+        "To add weight",
+        "To drain water"
+      ],
+      "correctIndex": 1,
+      "reasoning": "A parapet is the low wall extension above the roofline. It serves as a guardrail for safety and a fire barrier to prevent flames from jumping up the exterior and onto the roof surface."
+    }
+  ]
+}
